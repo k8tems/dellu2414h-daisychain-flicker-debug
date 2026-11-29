@@ -1,0 +1,84 @@
+# Project structure
+
+This repository is an evidence-driven investigation of Dell U2414H flickering
+with DisplayPort 1.2 and MST daisy-chaining enabled. Its structure separates
+canonical inputs, captured datasets, reproducible experiments, and accumulated
+technical documentation.
+
+```text
+README.md                  # human-authored; AI edits require an explicit request
+AGENTS.md
+docs/
+└─ AI/                     # AI-maintained documentation
+bin/                       # local binary inputs; payloads are ignored by Git
+datasets/                  # canonical captures and collected observations
+experiments/               # grouped, self-contained investigations
+pyproject.toml
+uv.lock
+```
+
+Do not create a repository-level `src/<project_name>/` package merely to hold
+experiment code. The repository is an experimental workspace, not currently
+an installable Python package. Reconsider shared packaging only when a stable,
+genuinely shared application or library exists.
+
+For the experiment directory layout and its rules, read
+[`experiments_directory.md`](experiments_directory.md) before planning,
+creating, or modifying an experiment.
+
+## Canonical binary inputs
+
+Use `bin/` for locally held firmware images, executables, installers, and other
+binary research inputs:
+
+```text
+bin/
+├─ dell_u2414h/
+│  └─ firmware/
+│     └─ a25l040a/
+│        └─ A25L040A0-F.bin
+└─ xtw100/
+   ├─ firmware/
+   │  └─ stm32f103c8t6/
+   │     └─ xtw100编程器固件.bin
+   └─ desktop_client/
+      ├─ readme.txt
+      ├─ supported_chips.txt
+      ├─ XTW100.exe
+      ├─ XTW100.ini
+      └─ XTW100.txt
+```
+
+Binary payloads under `bin/` must remain ignored by Git for intellectual-
+property reasons. The directory layout itself may be documented under
+`docs/AI/`, but AI agents must not create documentation or README files under
+`bin/`. Any README the user adds there is a personal note and is human-owned.
+
+Treat acquired files under `bin/` as canonical inputs and do not overwrite
+them. Record their source, size, SHA-256, and relevant transformations in the
+corresponding technical document or experiment README.
+
+## Datasets
+
+Use `datasets/` for canonical evidence captured from hardware, the operating
+system, or diagnostic tools. Keep related flickering evidence together by
+capture time and format. Keep XTW100 USB captures as timestamped files with a
+shared README describing capture setup and purpose.
+
+```text
+datasets/
+├─ flickering/
+│  └─ YYYY-MM-DD_HHMMSS/
+│     ├─ etw/
+│     ├─ event_logs/
+│     └─ recordings/
+├─ mst/
+│  └─ YYYY-MM-DD_HHMMSS/
+└─ xtw100_usb/
+   ├─ README.md
+   └─ YYYY-MM-DD_HHMMSS_description.pcapng
+```
+
+Experiments reference canonical dataset files rather than silently duplicating
+them. Experiment-generated conversions and subsets belong in `artifacts/` and
+must identify their source dataset.

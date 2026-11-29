@@ -8,8 +8,11 @@
   README anywhere under `bin/`, treat it as a personal note and do not modify
   it unless the user explicitly requests that file to be changed.
 - Before planning, creating, or modifying an experiment, read
-  [`docs/AI/project_structure.md`](docs/AI/project_structure.md) and follow its
-  experiment-layout, configuration, provenance, and reproducibility rules.
+  [`docs/AI/project_structure/project_structure.md`](docs/AI/project_structure/project_structure.md),
+  then follow its link to
+  [`experiments_directory.md`](docs/AI/project_structure/experiments_directory.md)
+  and follow that document's experiment-group, layout, configuration,
+  provenance, and reproducibility rules.
 - Before investigating Dell U2414H flickering or firmware, DisplayPort MST,
   XTW100 firmware, or the XTW100 desktop client, read
   [`docs/AI/documentation_structure.md`](docs/AI/documentation_structure.md).

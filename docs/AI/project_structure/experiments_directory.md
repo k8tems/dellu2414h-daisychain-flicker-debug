@@ -1,0 +1,133 @@
+# Experiments directory
+
+Read this document before planning, creating, or modifying an experiment.
+
+## Experiment groups
+
+Experiments are organized beneath user-defined groups. A group is an
+organizational boundary exclusive to `experiments/`; do not mirror the group
+hierarchy under `docs/`, `datasets/`, `bin/`, or elsewhere in the repository.
+
+Use the group specified by the user. Do not invent a new group. If the group is
+not specified and the correct existing group is ambiguous, ask the user which
+group to use before creating the experiment. Create a new group only when the
+user explicitly names or approves it.
+
+## Reproducibility over deduplication
+
+Each experiment is a historical unit. Preserve the exact scripts, helper code,
+configuration schema, inputs, outputs, and execution order used for it. Copy
+the relevant helpers from the most recent compatible experiment, then allow
+the new copies to evolve independently. Do not import helpers at runtime from
+another experiment or retroactively synchronize copied helpers across old
+experiments.
+
+Small amounts of intentional duplication are preferable to making a completed
+experiment depend on mutable shared code.
+
+## Experiment layout
+
+Create new experiments within the selected group using local time and a
+sortable timestamp:
+
+```text
+experiments/
+└─ group_name/
+   └─ YYYY-MM-DD_HHMMSS_experiment_name/
+      ├─ README.md
+      ├─ main.py                       # optional
+      ├─ role_or_stage_script.py       # optional
+      ├─ helpers/
+      │  ├─ __init__.py
+      │  ├─ project/
+      │  │  ├─ __init__.py
+      │  │  ├─ paths.py
+      │  │  └─ config/
+      │  │     ├─ __init__.py
+      │  │     ├─ paths.example.ini
+      │  │     └─ paths.ini            # ignored machine-local values
+      │  └─ ghidra/                    # include only for Ghidra experiments
+      │     ├─ __init__.py
+      │     ├─ project.py
+      │     ├─ program.py
+      │     └─ config/
+      │        ├─ __init__.py
+      │        ├─ projects.example.ini
+      │        └─ projects.ini         # ignored machine-local values
+      └─ artifacts/
+```
+
+Use lowercase snake case for group and experiment names and stable,
+role-oriented script names inside an experiment. `main.py` is optional; do not
+force a multi-stage experiment into a single entry point when separate scripts
+communicate the execution order more clearly.
+
+## Helper responsibilities
+
+`helpers/project/` is independent of Ghidra and is the only interface scripts
+should use for configured filesystem inputs. It should:
+
+- resolve canonical paths under `bin/` and `datasets/`;
+- resolve the experiment's `artifacts/` directory;
+- expose typed, named accessors instead of raw INI reads in each script;
+- validate required file existence and, where recorded, size and SHA-256;
+- resolve repository-relative paths against a configured or discovered
+  repository root.
+
+Do not hardcode canonical binary or dataset paths in experiment scripts.
+Machine-local `paths.ini` is ignored; the adjacent example is committed and
+documents the complete schema used by that experiment.
+
+`helpers/ghidra/` is included only when an experiment uses Ghidra. It should:
+
+- start or connect through PyGhidra as appropriate;
+- open configured Ghidra projects and internal program paths;
+- provide the Ghidra-specific utilities used by that experiment;
+- depend on `helpers/project/` when it needs canonical filesystem inputs.
+
+The dependency direction is one-way: `helpers/ghidra/` may depend on
+`helpers/project/`; `helpers/project/` must never depend on Ghidra.
+Machine-local `projects.ini` is ignored and its example schema is committed.
+
+## Initializing an experiment
+
+Before creating files:
+
+1. Read this document and the technical documentation selected through
+   `../documentation_structure.md`.
+2. Decide whether the request is a new experiment or maintenance of an
+   existing one. Keep maintenance in the existing experiment unless migration
+   is explicitly requested.
+3. Identify the user-specified group. If the correct group is ambiguous, ask
+   the user before creating anything. Do not invent a group.
+4. Create
+   `experiments/<group>/YYYY-MM-DD_HHMMSS_experiment_name/`.
+5. Copy only the required helper packages and configuration schemas from the
+   most recent compatible experiment. Record that source experiment in the new
+   README.
+6. Review every copied machine-local setting. Keep populated local INI files
+   ignored and commit their adjacent examples.
+7. Route every generated report, log, extracted file, intermediate file, and
+   snapshot into the experiment's `artifacts/` directory.
+8. Write the experiment README with its objective, hypotheses or acceptance
+   criteria, canonical inputs, source experiment, scripts, execution order,
+   environment requirements, and expected outputs.
+9. Run proportionate syntax, configuration, hash, and dry-run checks before
+   mutation or external-device operations.
+
+Scripts must derive experiment-relative locations from their own source file,
+not from the process working directory. Ordinary Python scripts should use
+`Path(__file__).resolve()`. Ghidra-hosted scripts should use the equivalent
+source-file facility available in their runtime.
+
+## Maintaining existing experiments
+
+Treat completed experiments as reproducible records. A small maintenance
+change stays in the existing directory and must preserve its configuration and
+artifact conventions. If a change alters the question, inputs, method, or
+acceptance criteria substantially, create a new timestamped experiment in the
+appropriate user-specified group and reference the earlier one.
+
+Never restructure or migrate an existing experiment merely because a newer
+layout is available. Migration requires an explicit request and must preserve
+traceability to old paths and artifacts.

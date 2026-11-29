@@ -17,7 +17,9 @@ unrelated technical documentation merely because it is present.
 docs/
 └─ AI/
    ├─ documentation_structure.md
-   ├─ project_structure.md
+   ├─ project_structure/
+   │  ├─ project_structure.md
+   │  └─ experiments_directory.md
    ├─ flickering/
    │  ├─ problem_statement.md
    │  ├─ test_topology.md
@@ -47,7 +49,8 @@ or new evidence is recorded.
 
 | Task | Read first | Then read |
 | --- | --- | --- |
-| Create or change an experiment | `project_structure.md` | The technical documents for the experiment's subject |
+| Understand the repository layout | `project_structure/project_structure.md` | The focused directory guide linked for the area of interest |
+| Create or change an experiment | `project_structure/experiments_directory.md` | The technical documents for the experiment's subject |
 | Reproduce or characterize flickering | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant parts of `hypotheses.md` |
 | Collect or interpret DisplayPort MST evidence | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant experiment README |
 | Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
