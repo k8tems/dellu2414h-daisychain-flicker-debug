@@ -62,6 +62,37 @@ role-oriented script names inside an experiment. `main.py` is optional; do not
 force a multi-stage experiment into a single entry point when separate scripts
 communicate the execution order more clearly.
 
+### Experiment initializer
+
+Use `experiments/create_experiment.py` to create the timestamped directory,
+README scaffold, and tracked `artifacts/` directory. Pass the user-approved
+group and experiment name as lowercase snake_case positional arguments:
+
+```powershell
+uv run --no-project python experiments/create_experiment.py group_name experiment_name
+```
+
+Copy only required helper packages. Repeat `--copy-helper` for each selected
+package; by default they are copied from the latest experiment in the group:
+
+```powershell
+uv run --no-project python experiments/create_experiment.py `
+  group_name experiment_name `
+  --copy-helper project `
+  --copy-helper ghidra
+```
+
+Use `--source-experiment` when the latest experiment is not the most recent
+compatible source. The initializer excludes Python caches and machine-local
+INI files that have adjacent `.example.ini` schemas.
+
+The script implements the creation format described in this document. Any
+change to the experiment creation format—including naming, directory layout,
+required README sections, helper-copy rules, configuration treatment, or
+artifact conventions—must update `experiments/create_experiment.py` in the
+same change. Likewise, changes to the script's creation behavior must update
+this document.
+
 ## Helper responsibilities
 
 `helpers/project/` is independent of Ghidra and is the only interface scripts
@@ -100,7 +131,7 @@ Before creating files:
    is explicitly requested.
 3. Identify the user-specified group. If the correct group is ambiguous, ask
    the user before creating anything. Do not invent a group.
-4. Create
+4. Run `experiments/create_experiment.py` to create
    `experiments/<group>/YYYY-MM-DD_HHMMSS_experiment_name/`.
 5. Copy only the required helper packages and configuration schemas from the
    most recent compatible experiment. Record that source experiment in the new
