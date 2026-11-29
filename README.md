@@ -8,9 +8,20 @@
 
 ### Software
 
+**XTW100 Client and usb driver**
+
+- Website: [XTW100 Mini Programmer Usage and Tests](https://www.onetransistor.eu/2024/09/xtw100-mini-programmer-usage-and-tests.html?utm_source=chatgpt.com)
+- Client Software: [XTW100PRO_English](https://extra.onetransistor.eu/download/software/XTW100PRO_English.zip)
+
+  Not only have some of the texts not been translated, they show up as garbled up text in my Japanese OS.
+  
+  I used AI to extract the raw text from the resource section of the binary and create a table matching the garbled up text and readable Chinese.
+- usbdriver installer: [Zadig](https://zadig.akeo.ie/)
+
 **XTW100 Firmware**
 
 - Download link: [数码之家 (MyDigit)](https://www.mydigit.cn/thread-435009-1-1.html)
+Zadig
 
 ### 数码之家(MyDigit)
 
