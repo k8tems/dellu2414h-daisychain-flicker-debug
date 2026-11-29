@@ -11,7 +11,7 @@ Use this file as a task-to-document index. Read the overview for the relevant
 area first, followed by any focused documents matching the task. Do not load
 unrelated technical documentation merely because it is present.
 
-## Planned documentation layout
+## Current and planned documentation layout
 
 ```text
 docs/
@@ -38,9 +38,9 @@ docs/
          └─ device_auto_detection.md
 ```
 
-The layout above describes the intended destinations. A listed focused
-document may not exist until relevant prior work is migrated or new evidence
-is recorded.
+The Dell U2414H A25L040A firmware documents shown above have been migrated.
+Other listed focused documents describe their intended destinations and may
+not exist until relevant prior work is migrated or new evidence is recorded.
 
 ## Task-to-document index
 
