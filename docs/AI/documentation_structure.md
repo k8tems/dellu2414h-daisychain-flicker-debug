@@ -38,9 +38,10 @@ docs/
          └─ device_auto_detection.md
 ```
 
-The Dell U2414H A25L040A firmware documents shown above have been migrated.
-Other listed focused documents describe their intended destinations and may
-not exist until relevant prior work is migrated or new evidence is recorded.
+The Dell U2414H A25L040A firmware documents and XTW100 desktop-client documents
+shown above have been migrated. Other listed focused documents describe their
+intended destinations and may not exist until relevant prior work is migrated
+or new evidence is recorded.
 
 ## Task-to-document index
 
