@@ -4,6 +4,9 @@
   write-up. Do not create, replace, or edit it unless the user explicitly asks
   for that file to be changed.
 - Store AI-maintained documentation under `docs/AI/`.
+- Do not create documentation or README files under `bin/`. If the user adds a
+  README anywhere under `bin/`, treat it as a personal note and do not modify
+  it unless the user explicitly requests that file to be changed.
 - Before planning, creating, or modifying an experiment, read
   [`docs/AI/project_structure.md`](docs/AI/project_structure.md) and follow its
   experiment-layout, configuration, provenance, and reproducibility rules.

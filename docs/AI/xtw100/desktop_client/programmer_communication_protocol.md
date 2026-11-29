@@ -19,7 +19,7 @@ the legacy repository until migrated.
 
 ## Reference binary
 
-- File: `bin/xtw100/desktop_client/original/XTW100.exe`
+- File: `bin/xtw100/desktop_client/XTW100.exe`
 - SHA-256: `578dc0c33dd4b31dcec2b9d6fd4e976c2b678f22ced522fccb8fc091893ec8af`
 - Architecture/compiler: x86 PE32, Borland C++
 - USB VID:PID: `1fc8:300b`
@@ -79,7 +79,7 @@ this application version.
 ## Chip descriptor
 
 `XTW100.exe` reads chip definitions from
-`bin/xtw100/desktop_client/original/XTW100.txt`. Each line has this form:
+`bin/xtw100/desktop_client/XTW100.txt`. Each line has this form:
 
 ```text
 name;id;total_size;page_size;algorithm;variant;erase_delay

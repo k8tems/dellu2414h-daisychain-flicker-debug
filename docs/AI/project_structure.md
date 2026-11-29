@@ -35,28 +35,27 @@ bin/
 ├─ dell_u2414h/
 │  └─ firmware/
 │     └─ a25l040a/
-│        ├─ README.md
-│        └─ original/
+│        └─ A25L040A0-F.bin
 └─ xtw100/
    ├─ firmware/
    │  └─ stm32f103c8t6/
-   │     ├─ README.md
-   │     └─ original/
+   │     └─ xtw100编程器固件.bin
    └─ desktop_client/
-      ├─ README.md
-      └─ original/
+      ├─ readme.txt
+      ├─ supported_chips.txt
+      ├─ XTW100.exe
+      ├─ XTW100.ini
+      └─ XTW100.txt
 ```
 
 Binary payloads under `bin/` must remain ignored by Git for intellectual-
-property reasons. The directory layout itself may be documented. Track the
-per-target `README.md` files when the ignore rules permit it; each should record
-the original filename, source or acquisition method, acquisition date, size,
-SHA-256, claimed device or version, and transformations. Files under
-`original/` are canonical byte-for-byte inputs and must not be modified.
+property reasons. The directory layout itself may be documented under
+`docs/AI/`, but AI agents must not create documentation or README files under
+`bin/`. Any README the user adds there is a personal note and is human-owned.
 
-Store patched, extracted, rebased, or otherwise derived binaries under the
-producing experiment's `artifacts/` directory. Record the canonical input and
-transformation used to produce them.
+Treat the acquired files under `bin/` as canonical inputs and do not overwrite
+them. Record their source, size, SHA-256, and any transformation relevant to an
+analysis in the corresponding technical document or experiment README.
 
 ## Datasets
 

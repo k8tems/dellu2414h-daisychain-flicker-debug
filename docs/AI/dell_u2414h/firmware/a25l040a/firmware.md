@@ -19,7 +19,7 @@ legacy references.
 
 ## Reference image
 
-- File: `bin/dell_u2414h/firmware/a25l040a/original/A25L040A0-F.bin`
+- File: `bin/dell_u2414h/firmware/a25l040a/A25L040A0-F.bin`
 - SHA-256: `ab82e2c2141e88909d7596f48b28c089bbede84b6416301f8397e9f41ca89085`
 - Size: 512 KiB
 - Apparent instruction set: 8051-compatible
