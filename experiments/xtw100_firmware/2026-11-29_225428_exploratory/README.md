@@ -2,13 +2,22 @@
 
 ## Objective
 
-Provide a reproducible workspace for exploratory analysis of the XTW100
-STM32F103C8T6 firmware. The specific questions and methods will be recorded as
-handlers and analysis scripts are migrated into this experiment.
+Identify the target architecture of the XTW100 firmware from evidence in the
+binary, while providing a reproducible workspace for subsequent exploratory
+analysis and migrated handlers.
 
 ## Hypotheses and acceptance criteria
 
-Not defined yet.
+Hypothesis: the image targets the little-endian Arm Cortex-M3 core in an
+STM32F103C8T6 and executes Thumb/Thumb-2 code from flash at `0x08000000`.
+
+Acceptance criteria:
+
+- identify a plausible initial stack pointer and reset vector;
+- determine byte order and instruction-state evidence;
+- identify a Cortex-M vector-table structure without relying solely on the
+  source filename;
+- state separately what the binary proves and what depends on provenance.
 
 ## Canonical inputs
 
@@ -36,13 +45,21 @@ files; the adjacent example files document their schemas.
 
 ## Scripts and execution order
 
-No scripts have been added yet.
+1. Run `uv run python analyze_architecture.py` from this directory.
+2. Review the human-readable `artifacts/architecture_analysis.md`.
+3. Use `artifacts/architecture_analysis.json` for machine-readable results.
 
 ## Environment requirements
 
-Not defined yet.
+- Python 3.12 or newer.
+- No third-party Python dependencies are required by the architecture analysis.
 
 ## Expected outputs
 
-Generated reports, logs, extracted files, intermediate files, and snapshots
-will be written under `artifacts/`.
+- `artifacts/architecture_analysis.md`: human-readable conclusion, evidence,
+  endianness comparison, and limitations.
+- `artifacts/architecture_analysis.json`: machine-readable source identity,
+  endianness tests, parsed vector table, conclusion, and evidence.
+
+All further generated reports, logs, extracted files, intermediate files, and
+snapshots will also be written under `artifacts/`.
