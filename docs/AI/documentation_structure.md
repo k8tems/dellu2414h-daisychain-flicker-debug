@@ -1,0 +1,72 @@
+# Documentation structure
+
+This repository continues the Dell U2414H and XTW100 investigation previously
+conducted in `xtw100_mojibake`. Migrated findings must retain enough source and
+experiment provenance to distinguish verified evidence from interpretation.
+
+All AI-maintained documentation belongs under `docs/AI/`. The root `README.md`
+is reserved for the user's human-authored project write-up.
+
+Use this file as a task-to-document index. Read the overview for the relevant
+area first, followed by any focused documents matching the task. Do not load
+unrelated technical documentation merely because it is present.
+
+## Planned documentation layout
+
+```text
+docs/
+└─ AI/
+   ├─ documentation_structure.md
+   ├─ project_structure.md
+   ├─ flickering/
+   │  ├─ problem_statement.md
+   │  ├─ test_topology.md
+   │  ├─ observations.md
+   │  └─ hypotheses.md
+   ├─ dell_u2414h/
+   │  └─ firmware/
+   │     └─ a25l040a/
+   │        ├─ firmware.md
+   │        ├─ bank.md
+   │        ├─ main_loop.md
+   │        └─ interrupts.md
+   └─ xtw100/
+      ├─ firmware/
+      │  └─ stm32f103c8t6/
+      └─ desktop_client/
+         ├─ programmer_communication_protocol.md
+         └─ device_auto_detection.md
+```
+
+The layout above describes the intended destinations. A listed focused
+document may not exist until relevant prior work is migrated or new evidence
+is recorded.
+
+## Task-to-document index
+
+| Task | Read first | Then read |
+| --- | --- | --- |
+| Create or change an experiment | `project_structure.md` | The technical documents for the experiment's subject |
+| Reproduce or characterize flickering | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant parts of `hypotheses.md` |
+| Collect or interpret DisplayPort MST evidence | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant experiment README |
+| Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
+| Analyze firmware banks or address mapping | `dell_u2414h/firmware/a25l040a/firmware.md` | `bank.md` |
+| Analyze firmware startup or polling behavior | `dell_u2414h/firmware/a25l040a/firmware.md` | `main_loop.md` |
+| Analyze firmware interrupt behavior | `dell_u2414h/firmware/a25l040a/firmware.md` | `interrupts.md` |
+| Analyze XTW100 embedded firmware | The overview under `xtw100/firmware/stm32f103c8t6/` | Any focused document matching the question |
+| Analyze the XTW100 desktop client or USB protocol | `xtw100/desktop_client/programmer_communication_protocol.md` | `device_auto_detection.md` when detection is relevant |
+
+If a required document has not been created yet, inspect the relevant source
+evidence and experiment records rather than inventing the missing context.
+
+## Scope boundaries
+
+- Dell U2414H firmware documentation concerns the image acquired from the
+  monitor's A25L040A flash device.
+- XTW100 firmware documentation concerns firmware for the programmer's
+  STM32F103C8T6 controller.
+- XTW100 desktop-client documentation concerns the host application and its
+  communication with the programmer.
+- Flickering documentation connects those supporting investigations to the
+  actual goal: explaining the Dell U2414H flicker observed with DisplayPort
+  1.2 and MST daisy-chaining enabled.

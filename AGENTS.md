@@ -1,0 +1,14 @@
+# Repository instructions
+
+- The root `README.md` is reserved for the user's human-authored project
+  write-up. Do not create, replace, or edit it unless the user explicitly asks
+  for that file to be changed.
+- Store AI-maintained documentation under `docs/AI/`.
+- Before planning, creating, or modifying an experiment, read
+  [`docs/AI/project_structure.md`](docs/AI/project_structure.md) and follow its
+  experiment-layout, configuration, provenance, and reproducibility rules.
+- Before investigating Dell U2414H flickering or firmware, DisplayPort MST,
+  XTW100 firmware, or the XTW100 desktop client, read
+  [`docs/AI/documentation_structure.md`](docs/AI/documentation_structure.md).
+  Use its task-to-document index to identify and read the relevant technical
+  documentation before beginning the work.
