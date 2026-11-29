@@ -1,1 +1,5 @@
 bin/
+**/__pycache__/
+*.py[cod]
+experiments/**/helpers/project/config/paths.ini
+experiments/**/helpers/ghidra/config/ghidra_projects.ini
