@@ -8,9 +8,10 @@ the host-visible endpoint addresses to the STM32 USB registers, packet memory,
 interrupt handler, and firmware callbacks.
 
 The desktop-client endpoint mapping is confirmed by executable analysis and a
-USB capture. The STM32-side flow is based on RM0008 and the firmware call-graph
-experiment. The exact command-parser buffers and all endpoint callback roles
-have not yet been traced end to end.
+USB capture. The STM32-side flow is based on RM0008, the firmware call-graph
+experiment, and a follow-up receive-buffer data-flow trace. The endpoint 4
+command buffer has been followed to its application parser; the endpoint 5
+stream consumer remains unresolved beyond an indirect callback.
 
 ## Host-visible transport
 
@@ -60,12 +61,20 @@ USB interrupt handler at 0x080006B6
     |
     | dispatches EP4's callback with firmware-private event value 2
     v
-Firmware copies or parses the received bytes from PMA
+PMA receive helper at 0x080005EC copies bytes into SRAM
+    |
+    v
+Endpoint 4 receive function at 0x08002704
+    |
+    | passes the SRAM command buffer onward
+    v
+Application parser at 0x08001F20 dispatches on payload byte 1
 ```
 
 For endpoint 5 OUT data, the mechanism is the same but uses EP5's receive
-buffer. A low-level firmware helper can copy PMA contents into ordinary SRAM
-before higher-level command or programming logic sees them.
+buffer. The receive function at `0x08002734` accumulates data in SRAM and then
+passes completed chunks to a configured function pointer whose target remains
+unresolved.
 
 ## Packet sent to the PC
 
@@ -122,9 +131,9 @@ parsing a command directly from `USB_EPnR`.
 - Callback values `2` and `3` are constants observed in this firmware. Their
   descriptions as OUT/RX and IN/TX are analyst interpretations derived from
   the STM32 flags tested at their call sites.
-- Statements about copying into a particular higher-level command buffer are
-  conceptual until the EP4 and EP5 callback paths are traced to their final
-  consumers.
+- The endpoint 4 SRAM command-buffer path to parser `0x08001F20` is confirmed
+  by the receive-caller data-flow experiment. The endpoint 5 consumer remains
+  an unresolved indirect call.
 
 ## Related evidence
 
@@ -132,4 +141,5 @@ parsing a command directly from `USB_EPnR`.
 - [Device auto-detection exchange](desktop_client/device_auto_detection.md)
 - [XTW100 firmware interrupts](firmware/interrupts.md)
 - [USB IRQ call-graph experiment](../../../experiments/xtw100_firmware/2026-11-30_152846_usb_irq_call_graph/docs/result_interpretation.md)
+- [USB RX caller/data-flow experiment](../../../experiments/xtw100_firmware/2026-11-30_174439_usb_rx_caller_dataflow_trace/docs/result_interpretation.md)
 - STMicroelectronics [RM0008 reference manual](https://www.st.com/resource/en/reference_manual/rm0008-stm32f103xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)

@@ -1,0 +1,8 @@
+XTW100 USB RX caller/data-flow trace
+Source SHA-256: 4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb
+Direct call sites: 6
+Distinct callers: 5
+Application parser: 08001f20 (dispatches on command[1])
+USB control parser: 0800086a
+Stream consumer: unresolved configured function pointer
+All traced functions present in prior IRQ graph: True

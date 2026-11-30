@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "E:\\Projects\\dellu2414h-daisychain-flicker-debug\\bin\\xtw100\\firmware\\stm32f103c8t6\\xtw100编程器固件.bin",
+    "size_bytes": 131072,
+    "sha256": "4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb",
+    "architecture": "Arm Cortex-M3 / Thumb-2"
+  },
+  "target": {
+    "address": "080005ec",
+    "name": "usb_copy_rx_pma_to_sram",
+    "direct_call_site_count": 6,
+    "distinct_direct_caller_count": 5
+  },
+  "call_sites": [
+    {
+      "address": "08002742",
+      "caller": "08002734",
+      "endpoint_argument": "0x05",
+      "destination": "DAT_080027dc",
+      "return_use": "initializes accumulated byte count"
+    },
+    {
+      "address": "08002786",
+      "caller": "08002734",
+      "endpoint_argument": "0x05",
+      "destination": "DAT_080027dc + accumulated_byte_count",
+      "return_use": "advances accumulated byte count"
+    },
+    {
+      "address": "0800270c",
+      "caller": "08002704",
+      "endpoint_argument": "0x04",
+      "destination": "DAT_080027d8",
+      "return_use": "nonzero length gates command parsing"
+    },
+    {
+      "address": "080007f4",
+      "caller": "080007ee",
+      "endpoint_argument": "0x00",
+      "destination": "DAT_08000b00",
+      "return_use": "ignored"
+    },
+    {
+      "address": "08000836",
+      "caller": "0800082e",
+      "endpoint_argument": "0x00",
+      "destination": "*DAT_08000b04 (current control-data pointer)",
+      "return_use": "advances pointer and reduces remaining length"
+    },
+    {
+      "address": "08000864",
+      "caller": "0800085e",
+      "endpoint_argument": "0x00",
+      "destination": "DAT_08000b08",
+      "return_use": "ignored"
+    }
+  ],
+  "functions": [
+    {
+      "address": "080005ec",
+      "name": "usb_copy_rx_pma_to_sram",
+      "body_start": "080005ec",
+      "body_end": "08000641",
+      "body_size": 86,
+      "interface": "uint32_t usb_copy_rx_pma_to_sram(uint32_t endpoint_address, uint16_t *destination)",
+      "interface_confidence": "high",
+      "role": "copy endpoint RX payload from USB PMA to SRAM and return byte count",
+      "direct_callers": [
+        "08002734",
+        "08002704",
+        "080007ee",
+        "0800082e",
+        "0800085e"
+      ],
+      "direct_callees": [
+        "08000352"
+      ],
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 3
+    },
+    {
+      "address": "08002734",
+      "name": "FUN_08002734",
+      "body_start": "08002734",
+      "body_end": "080027c3",
+      "body_size": 144,
+      "interface": "void FUN_08002734(void)",
+      "interface_confidence": "high",
+      "role": "endpoint 5 stream receive and accumulation",
+      "direct_callers": [
+        "08000b24",
+        "08000b4e"
+      ],
+      "direct_callees": [
+        "080005ec",
+        null
+      ],
+      "buffer_flow": "accumulate DAT_080027dc, then pass buffer to *(DAT_080027c8 + 0x14)",
+      "terminal_consumer": "unresolved configured function pointer",
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 2
+    },
+    {
+      "address": "08002704",
+      "name": "FUN_08002704",
+      "body_start": "08002704",
+      "body_end": "08002733",
+      "body_size": 48,
+      "interface": "void FUN_08002704(void)",
+      "interface_confidence": "high",
+      "role": "endpoint 4 command receive, dispatch, and optional response",
+      "direct_callers": [
+        "08000b44"
+      ],
+      "direct_callees": [
+        "080005ec",
+        "08001f20",
+        "08000642"
+      ],
+      "buffer_flow": "pass DAT_080027d8 directly to FUN_08001f20",
+      "terminal_consumer": "application command parser at 0x08001F20",
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 2
+    },
+    {
+      "address": "080007ee",
+      "name": "FUN_080007ee",
+      "body_start": "080007ee",
+      "body_end": "080007f9",
+      "body_size": 12,
+      "interface": "void FUN_080007ee(void)",
+      "interface_confidence": "high",
+      "role": "copy endpoint 0 SETUP payload into setup buffer",
+      "direct_callers": [
+        "0800086a"
+      ],
+      "direct_callees": [
+        "080005ec"
+      ],
+      "buffer_flow": "FUN_0800086a immediately parses DAT_08000b00 as an 8-byte USB setup request",
+      "terminal_consumer": "endpoint 0 control-request parser at 0x0800086A",
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 2
+    },
+    {
+      "address": "0800082e",
+      "name": "FUN_0800082e",
+      "body_start": "0800082e",
+      "body_end": "0800084f",
+      "body_size": 34,
+      "interface": "void FUN_0800082e(void)",
+      "interface_confidence": "high",
+      "role": "receive endpoint 0 OUT data stage into configured target buffer",
+      "direct_callers": [
+        "0800086a"
+      ],
+      "direct_callees": [
+        "080005ec"
+      ],
+      "buffer_flow": "advance configured buffer pointer and decrement remaining control-data length",
+      "terminal_consumer": "request-specific buffer configured during endpoint 0 SETUP handling",
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 2
+    },
+    {
+      "address": "0800085e",
+      "name": "FUN_0800085e",
+      "body_start": "0800085e",
+      "body_end": "08000869",
+      "body_size": 12,
+      "interface": "void FUN_0800085e(void)",
+      "interface_confidence": "high",
+      "role": "receive endpoint 0 payload into fixed auxiliary/status buffer",
+      "direct_callers": [
+        "0800086a"
+      ],
+      "direct_callees": [
+        "080005ec"
+      ],
+      "buffer_flow": "copy into DAT_08000b08; no subsequent parse recovered in this shallow scope",
+      "terminal_consumer": "likely endpoint 0 status-stage sink",
+      "role_confidence": "medium",
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 2
+    },
+    {
+      "address": "08000b24",
+      "name": "FUN_08000b24",
+      "body_start": "08000b24",
+      "body_end": "08000b41",
+      "body_size": 30,
+      "interface": "void FUN_08000b24(int event_code)",
+      "interface_confidence": "high",
+      "role": "endpoint 2 callback table entry sharing the stream handlers",
+      "direct_callers": [],
+      "direct_callees": [
+        "08002734",
+        "08002674"
+      ],
+      "note": "Event 2 selects RX and event 3 selects TX completion; RX helper itself explicitly reads endpoint 5.",
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 1
+    },
+    {
+      "address": "08000b4e",
+      "name": "usb_ep5_stream_callback",
+      "body_start": "08000b4e",
+      "body_end": "08000b6b",
+      "body_size": 30,
+      "interface": "void usb_ep5_stream_callback(int event_code)",
+      "interface_confidence": "high",
+      "role": "endpoint 5 callback; event 2 receives and event 3 continues transmission",
+      "direct_callers": [],
+      "direct_callees": [
+        "08002734",
+        "08002674"
+      ],
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 1
+    },
+    {
+      "address": "08000b44",
+      "name": "usb_ep4_command_callback",
+      "body_start": "08000b44",
+      "body_end": "08000b4d",
+      "body_size": 10,
+      "interface": "void usb_ep4_command_callback(int event_code)",
+      "interface_confidence": "medium",
+      "role": "endpoint 4 callback that unconditionally delegates to command receive",
+      "direct_callers": [],
+      "direct_callees": [
+        "08002704"
+      ],
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 1
+    },
+    {
+      "address": "0800086a",
+      "name": "FUN_0800086a",
+      "body_start": "0800086a",
+      "body_end": "08000ae7",
+      "body_size": 618,
+      "interface": "void FUN_0800086a(int event_code)",
+      "interface_confidence": "high",
+      "role": "endpoint 0 control-transfer state machine and setup-request parser",
+      "direct_callers": [],
+      "direct_callees_of_interest": [
+        "080007ee",
+        "0800082e",
+        "0800085e"
+      ],
+      "parser_evidence": "on event 1, parses bmRequestType, bRequest, wValue, wIndex, and wLength fields from DAT_08000b00",
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 1
+    },
+    {
+      "address": "08001f20",
+      "name": "FUN_08001f20",
+      "body_start": "08001f20",
+      "body_end": "08002091",
+      "body_size": 356,
+      "interface": "void FUN_08001f20(uint8_t *command, uint8_t *response, ...)",
+      "interface_confidence": "medium",
+      "role": "XTW100 application command parser",
+      "direct_callers": [
+        "08002704"
+      ],
+      "dispatch_field": "command[1]",
+      "observed_cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "note": "The only observed caller explicitly supplies command and response pointers; Ghidra also models live r2/r3 values in one case.",
+      "in_prior_usb_irq_graph": true,
+      "prior_call_depth": 3
+    }
+  ],
+  "receive_paths": {
+    "endpoint_0_setup": [
+      "080006b6 USB IRQ",
+      "0800086a endpoint 0 callback event 1",
+      "080007ee setup copy",
+      "080005ec PMA-to-SRAM copy",
+      "0800086a parses standard USB setup fields"
+    ],
+    "endpoint_0_out_data": [
+      "080006b6 USB IRQ",
+      "0800086a endpoint 0 callback event 2",
+      "0800082e data-stage copy",
+      "080005ec PMA-to-SRAM copy",
+      "request-specific configured target buffer"
+    ],
+    "endpoint_4_command": [
+      "080006b6 USB IRQ",
+      "08000b44 endpoint 4 callback",
+      "08002704 command receive",
+      "080005ec PMA-to-SRAM copy",
+      "08001f20 application parser dispatches on command[1]"
+    ],
+    "endpoint_5_stream": [
+      "080006b6 USB IRQ",
+      "08000b4e endpoint 5 callback event 2",
+      "08002734 stream accumulator",
+      "080005ec PMA-to-SRAM copy",
+      "unresolved configured stream consumer"
+    ]
+  },
+  "interpretation_summary": {
+    "application_parser": "08001f20",
+    "application_parser_dispatch_field": "command[1]",
+    "usb_control_parser": "0800086a",
+    "stream_consumer": "unresolved function pointer at *(DAT_080027c8 + 0x14)",
+    "independent_application_parser_per_copy_caller": false
+  },
+  "prior_graph": {
+    "path": "experiments/xtw100_firmware/2026-11-30_152846_usb_irq_call_graph/artifacts/usb_irq_call_graph.json",
+    "root": "080006b6",
+    "all_traced_functions_present": true,
+    "callback_targets_verified": {
+      "0": "0800086a",
+      "2": "08000b24",
+      "4": "08000b44",
+      "5": "08000b4e"
+    }
+  },
+  "limitations": [
+    "The endpoint 5 stream consumer remains an unresolved function pointer.",
+    "The endpoint 0 fixed-buffer helper at 0x0800085E is interpreted as a likely status-stage sink with medium confidence.",
+    "Interfaces are inferred from decompiler output and call sites; original symbols and prototypes are absent.",
+    "The experiment preserves captured Ghidra observations but does not automate the Ghidra UI."
+  ]
+}
