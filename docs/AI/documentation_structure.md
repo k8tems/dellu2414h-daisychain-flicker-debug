@@ -34,16 +34,20 @@ docs/
    │        └─ interrupts.md
    └─ xtw100/
       ├─ firmware/
-      │  └─ stm32f103c8t6/
+      │  └─ processor.md
       └─ desktop_client/
          ├─ programmer_communication_protocol.md
          └─ device_auto_detection.md
 ```
 
-The Dell U2414H A25L040A firmware documents and XTW100 desktop-client documents
-shown above have been migrated. Other listed focused documents describe their
-intended destinations and may not exist until relevant prior work is migrated
-or new evidence is recorded.
+The Dell U2414H A25L040A firmware documents, XTW100 processor document, and
+XTW100 desktop-client documents shown above have been created or migrated.
+Other listed focused documents describe their intended destinations and may
+not exist until relevant prior work is migrated or new evidence is recorded.
+
+Keep `xtw100/firmware/` flat while it contains only a small number of focused
+documents. Reconsider subdirectories when the document set grows enough that a
+clear subject grouping improves navigation.
 
 ## Task-to-document index
 
@@ -57,7 +61,8 @@ or new evidence is recorded.
 | Analyze firmware banks or address mapping | `dell_u2414h/firmware/a25l040a/firmware.md` | `bank.md` |
 | Analyze firmware startup or polling behavior | `dell_u2414h/firmware/a25l040a/firmware.md` | `main_loop.md` |
 | Analyze firmware interrupt behavior | `dell_u2414h/firmware/a25l040a/firmware.md` | `interrupts.md` |
-| Analyze XTW100 embedded firmware | The overview under `xtw100/firmware/stm32f103c8t6/` | Any focused document matching the question |
+| Analyze the XTW100 processor or import assumptions | `xtw100/firmware/processor.md` | The relevant experiment plan and result interpretation |
+| Analyze XTW100 embedded firmware behavior | `xtw100/firmware/processor.md` | Any focused firmware document matching the question |
 | Analyze the XTW100 desktop client or USB protocol | `xtw100/desktop_client/programmer_communication_protocol.md` | `device_auto_detection.md` when detection is relevant |
 
 If a required document has not been created yet, inspect the relevant source
