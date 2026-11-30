@@ -68,7 +68,7 @@ Endpoint 4 receive function at 0x08002704
     |
     | passes the SRAM command buffer onward
     v
-Application parser at 0x08001F20 dispatches on payload byte 1
+`recv_opcode_dispatcher` at 0x08001F20 dispatches on payload byte 1
 ```
 
 For endpoint 5 OUT data, the mechanism is the same but uses EP5's receive
@@ -131,7 +131,8 @@ parsing a command directly from `USB_EPnR`.
 - Callback values `2` and `3` are constants observed in this firmware. Their
   descriptions as OUT/RX and IN/TX are analyst interpretations derived from
   the STM32 flags tested at their call sites.
-- The endpoint 4 SRAM command-buffer path to parser `0x08001F20` is confirmed
+- The endpoint 4 SRAM command-buffer path to `recv_opcode_dispatcher` at
+  `0x08001F20` is confirmed
   by the receive-caller data-flow experiment. The endpoint 5 consumer remains
   an unresolved indirect call.
 
