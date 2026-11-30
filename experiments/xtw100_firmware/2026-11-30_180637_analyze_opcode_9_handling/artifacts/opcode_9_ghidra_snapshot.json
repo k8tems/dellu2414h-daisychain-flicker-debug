@@ -1,0 +1,209 @@
+{
+  "program": {
+    "name": "xtw100编程器固件.bin",
+    "language": "ARM:LE:32:Cortex",
+    "mapped_range": [
+      "08000000",
+      "0800ffff"
+    ],
+    "sha256": "4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb"
+  },
+  "dispatcher_case_9": {
+    "range": [
+      "08001fde",
+      "0800203e"
+    ],
+    "calls": [
+      {
+        "site": "08001ff0",
+        "kind": "direct",
+        "target": "08002ddc",
+        "role": "copy descriptor"
+      },
+      {
+        "site": "08001ff4",
+        "kind": "direct",
+        "target": "08003710",
+        "role": "install first table"
+      },
+      {
+        "site": "08002000",
+        "kind": "table[0]",
+        "target": "08003156",
+        "role": "initialize first path using request[0x10] speed"
+      },
+      {
+        "site": "08002008",
+        "kind": "table[3]",
+        "target": "08003624",
+        "role": "first probe"
+      },
+      {
+        "site": "0800200c",
+        "kind": "direct",
+        "target": "080042d4",
+        "role": "install fallback table after first probe returns zero"
+      },
+      {
+        "site": "08002018",
+        "kind": "table[0]",
+        "target": "08003cae",
+        "role": "initialize fallback path using request[0x10] speed"
+      },
+      {
+        "site": "08002020",
+        "kind": "table[3]",
+        "target": "0800422a",
+        "role": "fallback probe"
+      }
+    ],
+    "failure_store": {
+      "site": "0800203c",
+      "value": 0,
+      "destination": "response[4]"
+    }
+  },
+  "function_metadata": [
+    {
+      "address": "08001f20",
+      "name": "recv_opcode_dispatcher",
+      "body_start": "08001f20",
+      "body_end": "08002091",
+      "body_size": 356,
+      "role": "opcode switch and case 9 orchestration",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": true
+    },
+    {
+      "address": "08002ddc",
+      "name": "FUN_08002ddc",
+      "body_start": "08002ddc",
+      "body_end": "08002dff",
+      "body_size": 36,
+      "role": "copy 32-byte request descriptor into firmware state",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": true
+    },
+    {
+      "address": "08003710",
+      "name": "FUN_08003710",
+      "body_start": "08003710",
+      "body_end": "08003755",
+      "body_size": 70,
+      "role": "install serial-flash function table",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": true
+    },
+    {
+      "address": "080042d4",
+      "name": "FUN_080042d4",
+      "body_start": "080042d4",
+      "body_end": "080042fb",
+      "body_size": 40,
+      "role": "install serial-memory fallback function table",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": true
+    },
+    {
+      "address": "08003156",
+      "name": "FUN_08003156",
+      "body_start": "08003156",
+      "body_end": "080031cb",
+      "body_size": 118,
+      "role": "initialize first probe GPIO/SPI path and speed",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": false
+    },
+    {
+      "address": "08003624",
+      "name": "FUN_08003624",
+      "body_start": "08003624",
+      "body_end": "0800365d",
+      "body_size": 58,
+      "role": "read and validate three-byte JEDEC-style ID",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": false
+    },
+    {
+      "address": "080031cc",
+      "name": "FUN_080031cc",
+      "body_start": "080031cc",
+      "body_end": "080031fb",
+      "body_size": 48,
+      "role": "poll serial-flash status command 0x05",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": false
+    },
+    {
+      "address": "080031fc",
+      "name": "FUN_080031fc",
+      "body_start": "080031fc",
+      "body_end": "0800323b",
+      "body_size": 64,
+      "role": "issue serial-flash ID command 0x9f and copy reply bytes",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": false
+    },
+    {
+      "address": "08003cae",
+      "name": "FUN_08003cae",
+      "body_start": "08003cae",
+      "body_end": "08003da7",
+      "body_size": 214,
+      "role": "initialize bit-banged two-wire fallback path",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": false
+    },
+    {
+      "address": "0800422a",
+      "name": "FUN_0800422a",
+      "body_start": "0800422a",
+      "body_end": "080042bf",
+      "body_size": 150,
+      "role": "detect serial-memory addressing and capacity",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": false
+    },
+    {
+      "address": "08003da8",
+      "name": "FUN_08003da8",
+      "body_start": "08003da8",
+      "body_end": "08003dcd",
+      "body_size": 38,
+      "role": "generate two-wire start condition",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": false
+    },
+    {
+      "address": "08003dce",
+      "name": "FUN_08003dce",
+      "body_start": "08003dce",
+      "body_end": "08003df9",
+      "body_size": 44,
+      "role": "generate two-wire stop condition",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": false
+    },
+    {
+      "address": "08003f5a",
+      "name": "FUN_08003f5a",
+      "body_start": "08003f5a",
+      "body_end": "08003fa1",
+      "body_size": 72,
+      "role": "send one two-wire byte and sample acknowledgement",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": false
+    },
+    {
+      "address": "080040b2",
+      "name": "FUN_080040b2",
+      "body_start": "080040b2",
+      "body_end": "08004229",
+      "body_size": 360,
+      "role": "test address aliasing while restoring modified bytes",
+      "role_provenance": "analyst interpretation of captured decompilation and call sites",
+      "in_prior_usb_irq_graph": false
+    }
+  ],
+  "capture_method": "Ghidra MCP decompilation, disassembly, function metadata, and one-level call queries"
+}

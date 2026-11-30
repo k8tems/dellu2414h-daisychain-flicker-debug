@@ -1,0 +1,7 @@
+XTW100 opcode 9 handling
+Source SHA-256: 4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb
+First probe: serial flash ID command 0x9f; response type 1
+Fallback probe: two-wire address/capacity alias test; response type 2
+Both probes failed: response type 0
+Two call layers sufficient: False
+Deepest semantic path below dispatcher: 4 layers
