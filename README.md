@@ -54,13 +54,15 @@ AI surprisingly did not suggest me this one, my Chinese friends did.
 
 ### 数码之家(MyDigit)
 
+Chinese message board website for hardware modding
+
 #### Account Creation and Limitations
 
-- A referral from an existing user is required to create an account.
+- Either a referral from an existing user or a one time payment is required to create an account.
 - Neither Alipay nor WeChat Pay works out of the box for overseas users:
   - **Alipay:** Requires a Chinese phone number to create an account.
   - **WeChat Pay:** Does not support the required payments using overseas cards.
-- Phone number verification is not required for account creation but is necessary to complete one of the 家元 reward missions.
+- Phone number verification is not required for account creation, but is necessary to publish posts.
 
 #### Firmware Download Requirements
 
