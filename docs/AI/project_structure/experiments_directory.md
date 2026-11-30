@@ -34,7 +34,9 @@ sortable timestamp:
 experiments/
 └─ group_name/
    └─ YYYY-MM-DD_HHMMSS_experiment_name/
-      ├─ README.md
+      ├─ docs/
+      │  ├─ plan.md                    # pre-experiment intent and method
+      │  └─ result_interpretation.md   # created after execution and reviewed
       ├─ main.py                       # optional
       ├─ role_or_stage_script.py       # optional
       ├─ helpers/
@@ -65,7 +67,7 @@ communicate the execution order more clearly.
 ### Experiment initializer
 
 Use `experiments/create_experiment.py` to create the timestamped directory,
-README scaffold, and tracked `artifacts/` directory. Pass the user-approved
+experiment plan, and tracked `artifacts/` directory. Pass the user-approved
 group and experiment name as lowercase snake_case positional arguments:
 
 ```powershell
@@ -88,10 +90,24 @@ INI files that have adjacent `.example.ini` schemas.
 
 The script implements the creation format described in this document. Any
 change to the experiment creation format—including naming, directory layout,
-required README sections, helper-copy rules, configuration treatment, or
-artifact conventions—must update `experiments/create_experiment.py` in the
+required plan or results sections, helper-copy rules, configuration treatment,
+or artifact conventions—must update `experiments/create_experiment.py` in the
 same change. Likewise, changes to the script's creation behavior must update
 this document.
+
+Do not create an experiment-level README. Store pre-experiment identity and
+intent in `docs/plan.md`, including the objective, hypotheses or acceptance
+criteria, canonical inputs, source experiment, selected helpers, scripts and
+execution order, environment requirements, and expected outputs. Store actual
+execution status, observations, evidence, deviations, conclusions, and open
+questions in `docs/result_interpretation.md`.
+
+The initializer creates `docs/plan.md` but not the interpretation document.
+After running the experiment, generate machine-readable evidence and other raw
+outputs under `artifacts/`, then draft `docs/result_interpretation.md` from that
+evidence. Treat it as a reviewable interpretation rather than script-generated
+output. Revise it through post-experiment discussion when the user requests
+updates, and preserve the accepted version when the experiment is complete.
 
 ## Helper responsibilities
 
@@ -135,14 +151,15 @@ Before creating files:
    `experiments/<group>/YYYY-MM-DD_HHMMSS_experiment_name/`.
 5. Copy only the required helper packages and configuration schemas from the
    most recent compatible experiment. Record that source experiment in the new
-   README.
+   `docs/plan.md`.
 6. Review every copied machine-local setting. Keep populated local INI files
    ignored and commit their adjacent examples.
 7. Route every generated report, log, extracted file, intermediate file, and
    snapshot into the experiment's `artifacts/` directory.
-8. Write the experiment README with its objective, hypotheses or acceptance
+8. Complete `docs/plan.md` with the objective, hypotheses or acceptance
    criteria, canonical inputs, source experiment, scripts, execution order,
-   environment requirements, and expected outputs.
+   environment requirements, and expected outputs. After execution, draft and
+   review `docs/result_interpretation.md` from the evidence in `artifacts/`.
 9. Run proportionate syntax, configuration, hash, and dry-run checks before
    mutation or external-device operations.
 

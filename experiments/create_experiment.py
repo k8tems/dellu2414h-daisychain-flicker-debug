@@ -97,7 +97,12 @@ def _copy_helpers(source: Path, destination: Path, names: list[str]) -> None:
         )
 
 
-def _readme(group: str, name: str, source: Path | None, helpers: list[str]) -> str:
+def _plan(
+    group: str,
+    name: str,
+    source: Path | None,
+    helpers: list[str],
+) -> str:
     source_text = (
         f"`{source.relative_to(EXPERIMENTS_DIR).as_posix()}`"
         if source is not None
@@ -108,7 +113,13 @@ def _readme(group: str, name: str, source: Path | None, helpers: list[str]) -> s
         if helpers
         else "No helper packages were copied."
     )
-    return f"""# {name.replace('_', ' ').title()}
+    title = name.replace("_", " ").title()
+    return f"""# Plan: {title}
+
+## Experiment identity
+
+- Group: `{group}`
+- Name: `{name}`
 
 ## Objective
 
@@ -147,10 +158,6 @@ Not defined yet.
 Generated reports, logs, extracted files, intermediate files, and snapshots
 must be written under `artifacts/`.
 
-## Experiment identity
-
-- Group: `{group}`
-- Name: `{name}`
 """
 
 
@@ -180,10 +187,12 @@ def create_experiment(
         artifacts = destination / "artifacts"
         artifacts.mkdir()
         (artifacts / ".gitkeep").write_text("", encoding="utf-8")
+        docs = destination / "docs"
+        docs.mkdir()
         if source is not None:
             _copy_helpers(source, destination, copy_helpers)
-        (destination / "README.md").write_text(
-            _readme(group, name, source, copy_helpers),
+        (docs / "plan.md").write_text(
+            _plan(group, name, source, copy_helpers),
             encoding="utf-8",
         )
     except Exception:

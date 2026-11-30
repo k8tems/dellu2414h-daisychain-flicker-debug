@@ -1,4 +1,9 @@
-# XTW100 firmware exploratory experiment
+# Plan: XTW100 firmware exploratory experiment
+
+## Experiment identity
+
+- Group: `xtw100_firmware`
+- Name: `exploratory`
 
 ## Objective
 
@@ -45,9 +50,9 @@ files; the adjacent example files document their schemas.
 
 ## Scripts and execution order
 
-1. Run `uv run python analyze_architecture.py` from this directory.
-2. Review the human-readable `artifacts/architecture_analysis.md`.
-3. Use `artifacts/architecture_analysis.json` for machine-readable results.
+1. Run `uv run python analyze_architecture.py` from the experiment directory.
+2. Review `artifacts/architecture_analysis.json`.
+3. Draft and review `docs/result_interpretation.md` from the evidence.
 
 ## Environment requirements
 
@@ -56,10 +61,10 @@ files; the adjacent example files document their schemas.
 
 ## Expected outputs
 
-- `artifacts/architecture_analysis.md`: human-readable conclusion, evidence,
-  endianness comparison, and limitations.
 - `artifacts/architecture_analysis.json`: machine-readable source identity,
   endianness tests, parsed vector table, conclusion, and evidence.
+- `docs/result_interpretation.md`: post-experiment interpretation drafted from
+  the evidence and revised through review.
 
 All further generated reports, logs, extracted files, intermediate files, and
 snapshots will also be written under `artifacts/`.

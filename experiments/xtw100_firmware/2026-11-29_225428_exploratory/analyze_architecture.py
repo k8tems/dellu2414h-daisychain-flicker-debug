@@ -173,78 +173,6 @@ def analyze(data: bytes, source: Path) -> dict[str, object]:
     }
 
 
-def markdown_report(report: dict[str, object]) -> str:
-    """Render the architecture analysis as a concise human-readable report."""
-    source = report["source"]
-    result = report["result"]
-    header = report["header"]
-    endianness = report["endianness_test"]
-    evidence = report["evidence"]
-
-    lines = [
-        "# XTW100 firmware architecture analysis",
-        "",
-        "## Conclusion",
-        "",
-        f"The firmware targets a **{result['byte_order']} "
-        f"{result['isa_profile']}** processor using **{result['instruction_set']}**. "
-        f"The most likely core is **{result['most_likely_core']}**, with "
-        f"**{result['confidence']} confidence**.",
-        "",
-        f"> {result['qualification']}",
-        "",
-        "## Source image",
-        "",
-        "| Property | Value |",
-        "| --- | --- |",
-        f"| Path | `{source['path']}` |",
-        f"| Size | {source['size_bytes']} bytes |",
-        f"| SHA-256 | `{source['sha256']}` |",
-        "",
-        "## Header and vector-table findings",
-        "",
-        "| Finding | Value | Interpretation |",
-        "| --- | --- | --- |",
-        f"| Image base | `{header['image_base']}` | Standard STM32 flash mapping |",
-        f"| Initial stack pointer | `{header['initial_sp']}` | Address in Cortex-M SRAM region |",
-        f"| Reset vector | `{header['reset_vector']}` | In-image address with Thumb bit set |",
-        f"| Reset-handler file offset | `{header['reset_handler_file_offset']}` | Reset code location in the image |",
-        f"| Vector count | {header['vector_count_before_code']} | 16 core vectors plus {header['external_irq_vector_count']} external IRQ vectors |",
-        f"| Nonzero handlers | {header['nonzero_handler_count']} | All use odd Thumb-state addresses |",
-        f"| Vector-table end | `{header['vector_table_end_offset']}` | Executable code begins here |",
-        f"| First code bytes | `{header['first_bytes_after_vectors']}` | Starts with Thumb-2 `LDR.W` |",
-        "",
-        "## Endianness comparison",
-        "",
-        "| Interpretation | Initial SP | Reset vector | Passed checks |",
-        "| --- | --- | --- | --- |",
-        f"| Little-endian | `{endianness['little']['initial_sp']}` | `{endianness['little']['reset_vector']}` | {endianness['little']['score']}/3 |",
-        f"| Big-endian | `{endianness['big']['initial_sp']}` | `{endianness['big']['reset_vector']}` | {endianness['big']['score']}/3 |",
-        "",
-        "The little-endian interpretation produces both a valid SRAM stack pointer "
-        "and an in-image Thumb reset vector. The big-endian values do not.",
-        "",
-        "## Evidence",
-        "",
-    ]
-    lines.extend(f"- {item}" for item in evidence)
-    lines.extend(
-        [
-            "",
-            "## Scope and limitations",
-            "",
-            "The vector-table layout, address ranges, Thumb-state handler pointers, "
-            "and first instruction establish a little-endian Arm Cortex-M target "
-            "using Thumb/Thumb-2. The image's STM32F103C8T6 provenance supplies the "
-            "device-specific link to Cortex-M3/Armv7-M. Architecture identification "
-            "does not yet identify the exact firmware version, compiler, memory-map "
-            "configuration, or behavior of individual interrupt handlers.",
-            "",
-        ]
-    )
-    return "\n".join(lines)
-
-
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -252,12 +180,6 @@ def main() -> None:
         type=Path,
         default=artifacts_directory() / "architecture_analysis.json",
         help="JSON output path (default: artifacts/architecture_analysis.json)",
-    )
-    parser.add_argument(
-        "--markdown-output",
-        type=Path,
-        default=artifacts_directory() / "architecture_analysis.md",
-        help="Markdown output path (default: artifacts/architecture_analysis.md)",
     )
     args = parser.parse_args()
 
@@ -268,10 +190,8 @@ def main() -> None:
         json.dumps(report, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
-    args.markdown_output.write_text(markdown_report(report), encoding="utf-8")
     print(json.dumps(report["result"], indent=2))
     print(f"Wrote {args.output}")
-    print(f"Wrote {args.markdown_output}")
 
 
 if __name__ == "__main__":
