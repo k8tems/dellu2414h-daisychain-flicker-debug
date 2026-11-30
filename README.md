@@ -1,10 +1,11 @@
 ## About
 
-This project is an attempt to fix an issue where my 12 year old dellu2414h flickers when daisychain(DP1.2) is enabled
+This project is an attempt to fix an issue where my 13 year old dellu2414h flickers when daisychain(DP1.2) is enabled
 
 https://www.youtube.com/watch?v=ZaS5HUK-wPY
 
-I currently have 3 of these monitors, but one has been disassembled for the purpose of extracting the firmware from the PCB board.
+I currently have 3 of these monitors, but one has been disassembled for the purpose of extracting the firmware from the PCB board. All three units are REV A00. 
+Although a firmware patch was introduced in REV A03 as a fix, reports suggest that the issue still persists.
 
 ## Extracting the firmware
 
