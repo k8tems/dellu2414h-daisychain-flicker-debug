@@ -14,14 +14,27 @@ have not yet been traced end to end.
 
 ## Host-visible transport
 
-| Endpoint address | USB direction | Observed purpose |
-| ---: | --- | --- |
-| `0x04` | OUT: PC to programmer | 64-byte command packets |
-| `0x05` | OUT: PC to programmer | Firmware/program data stream |
-| `0x85` | IN: programmer to PC | Command responses and flash-read data |
+| Endpoint address | USB direction | Observed purpose | Firmware dispatch after a USB event |
+| ---: | --- | --- | --- |
+| `0x04` | OUT: PC to programmer | 64-byte command packets | Endpoint 4 callback `0x08000B44`, then command receive/dispatch at `0x08002704` |
+| `0x05` | OUT: PC to programmer | Firmware/program data stream | Endpoint 5 callback `0x08000B4E`, whose receive-event path calls stream receiver `0x08002734` |
+| `0x85` | IN: programmer to PC | Command responses and flash-read data | The same endpoint 5 callback, whose transmit-complete path calls transmitter `0x08002674` |
 
 USB endpoint addresses use bit 7 for direction. Therefore `0x05` and `0x85`
 are the OUT and IN directions of endpoint number 5.
+
+These endpoint addresses are USB transport identifiers, not bytes prefixed to
+the application payload and not XTW100 command opcodes. For example,
+auto-detection sends a 64-byte payload beginning `00 09` *to* endpoint `0x04`;
+the transmitted application payload does not begin `04 00 09`.
+
+On the device, the USB peripheral reports which endpoint raised an event. The
+firmware interrupt handler uses the endpoint number to select an entry in its
+callback table, then tells that callback whether the event was receive/OUT or
+transmit-complete/IN. Consequently, the relationship is not a one-to-one map
+from every host-visible endpoint address to a completely separate function:
+`0x05` and `0x85` share endpoint number 5 and its callback, but follow different
+event paths within that callback.
 
 Endpoint zero is used first for standard USB enumeration and control requests.
 The XTW100 application protocol uses endpoints 4 and 5 after enumeration.
