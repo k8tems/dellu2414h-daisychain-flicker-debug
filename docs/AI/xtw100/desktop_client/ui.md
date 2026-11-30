@@ -24,15 +24,12 @@ From top to bottom, the left control panel contains:
    the right of the button.
 7. **Verify chip**: compares the chip contents with the application's buffer.
    A checkbox appears to the right of the button.
-8. **Auto burn**: appears to start an automated programming sequence. The
-   exact included operations and stopping conditions have not yet been
-   verified.
+8. **Auto burn**: runs the operations whose checkboxes are selected, in their
+   top-to-bottom sequence.
 9. **Quit**: closes the application.
 
 The checkboxes beside **Auto detect**, **Erase chip**, **Write chip**, and
-**Verify chip** appear to select stages for the automated sequence, but this
-interpretation has not yet been confirmed through runtime observation or
-reverse engineering.
+**Verify chip** select the stages included in the **Auto burn** sequence.
 
 ## File controls and data display
 
