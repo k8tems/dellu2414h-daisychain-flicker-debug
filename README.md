@@ -60,3 +60,10 @@ Chinese message board website for hardware modding
 
 - An active MyDigit account.
 - 66 points (家元), which can be earned by completing missions on the website.
+
+## Other tools
+
+- multimeter
+- logic analyzer
+
+both purchased from amazon
