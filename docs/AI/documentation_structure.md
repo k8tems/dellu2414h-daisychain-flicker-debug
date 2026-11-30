@@ -34,6 +34,7 @@ docs/
    │        ├─ main_loop.md
    │        └─ interrupts.md
    └─ xtw100/
+      ├─ usb_packet_flow.md
       ├─ firmware/
       │  ├─ processor.md
       │  ├─ image_layout.md
@@ -70,6 +71,7 @@ clear subject grouping improves navigation.
 | Analyze XTW100 interrupt vectors or handlers | `xtw100/firmware/processor.md` | `xtw100/firmware/interrupts.md` |
 | Analyze other XTW100 embedded firmware behavior | `xtw100/firmware/processor.md` | Any focused firmware document matching the question |
 | Analyze the XTW100 desktop client or USB protocol | `xtw100/desktop_client/programmer_communication_protocol.md` | `device_auto_detection.md` when detection is relevant |
+| Understand conceptual USB packet movement between the PC and XTW100 firmware | `xtw100/usb_packet_flow.md` | The linked desktop-client protocol, firmware interrupt, and call-graph evidence |
 
 If a required document has not been created yet, inspect the relevant source
 evidence and experiment records rather than inventing the missing context.
