@@ -45,7 +45,8 @@ docs/
       └─ desktop_client/
          ├─ chip_definition_file_format.md
          ├─ programmer_communication_protocol.md
-         └─ device_auto_detection.md
+         ├─ device_auto_detection.md
+         └─ ui.md
 ```
 
 The Dell U2414H A25L040A firmware documents, XTW100 processor document, and
@@ -78,6 +79,7 @@ clear subject grouping improves navigation.
 | Look up or assign XTW100 firmware labels | `xtw100/firmware/labels.md` | The focused firmware document matching the labeled behavior |
 | Analyze other XTW100 embedded firmware behavior | `xtw100/firmware/processor.md` | Any focused firmware document matching the question |
 | Analyze the XTW100 desktop client or USB protocol | `xtw100/desktop_client/programmer_communication_protocol.md` | `device_auto_detection.md` when detection is relevant |
+| Identify XTW100 desktop-client controls or UI text | `xtw100/desktop_client/ui.md` | `programmer_communication_protocol.md` for the behavior behind each operation |
 | Understand or modify the XTW100 desktop-client chip list | `xtw100/desktop_client/chip_definition_file_format.md` | `programmer_communication_protocol.md` for descriptor and USB behavior |
 | Understand conceptual USB packet movement between the PC and XTW100 firmware | `xtw100/usb_packet_flow.md` | The linked desktop-client protocol, firmware interrupt, and call-graph evidence |
 
