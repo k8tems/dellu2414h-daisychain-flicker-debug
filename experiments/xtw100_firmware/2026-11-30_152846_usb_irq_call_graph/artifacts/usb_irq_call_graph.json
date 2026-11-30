@@ -13,6 +13,45 @@
     "scope": "transitive closure of Ghidra direct calls plus statically resolved endpoint callbacks",
     "function_metadata_source": "artifacts/ghidra_call_graph_snapshot.json",
     "register_reference_method": "Capstone disassembly with lightweight PC-relative constant propagation",
+    "label_provenance": {
+      "stm32_rm0008": [
+        "USB_ISTR",
+        "USB_CNTR",
+        "USB_EPnR",
+        "RESET",
+        "SUSP",
+        "WKUP",
+        "ESOF",
+        "CTR",
+        "CTR_RX",
+        "CTR_TX",
+        "SETUP register bit"
+      ],
+      "usb_specification": [
+        "endpoint",
+        "control endpoint",
+        "SETUP transaction",
+        "IN transaction",
+        "OUT transaction"
+      ],
+      "observed_firmware_constants": [
+        "callback event code 1",
+        "callback event code 2",
+        "callback event code 3"
+      ],
+      "analyst_inference": [
+        "1 = SETUP",
+        "2 = OUT/RX",
+        "3 = IN/TX",
+        "semantic function names"
+      ],
+      "ghidra_generated": [
+        "FUN_*",
+        "DAT_*",
+        "LAB_*"
+      ],
+      "note": "The firmware contains no original symbols. Addresses and numeric constants are observed; semantic function names and callback descriptions are analyst-created."
+    },
     "limitations": [
       "Unresolved register-indirect calls below the endpoint callback layer remain explicit and are not guessed.",
       "Interfaces without an inferred prototype retain Ghidra's auto-signature and are marked not_recovered.",
@@ -615,163 +654,211 @@
           "call_site": "080006c4",
           "target": "08000426",
           "kind": "direct",
-          "condition": "USB_ISTR.RESET"
+          "condition": "USB_ISTR.RESET",
+          "condition_label_source": "STM32 RM0008"
         },
         {
           "call_site": "080006c8",
           "target": "08000b14",
           "kind": "direct",
-          "condition": "USB_ISTR.RESET"
+          "condition": "USB_ISTR.RESET",
+          "condition_label_source": "STM32 RM0008"
         },
         {
           "call_site": "080006dc",
           "target": "08000488",
           "kind": "direct",
-          "condition": "USB_ISTR.SUSP"
+          "condition": "USB_ISTR.SUSP",
+          "condition_label_source": "STM32 RM0008"
         },
         {
           "call_site": "080006e0",
           "target": "08000b1c",
           "kind": "direct",
-          "condition": "USB_ISTR.SUSP"
+          "condition": "USB_ISTR.SUSP",
+          "condition_label_source": "STM32 RM0008"
         },
         {
           "call_site": "080006f4",
           "target": "080004a6",
           "kind": "direct",
-          "condition": "USB_ISTR.WKUP"
+          "condition": "USB_ISTR.WKUP",
+          "condition_label_source": "STM32 RM0008"
         },
         {
           "call_site": "080006f8",
           "target": "08000b1e",
           "kind": "direct",
-          "condition": "USB_ISTR.WKUP"
+          "condition": "USB_ISTR.WKUP",
+          "condition_label_source": "STM32 RM0008"
         },
         {
           "call_site": "0800077a",
           "target": "0800086a",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=0, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+          "condition": "endpoint=0, event_code=1, event=SETUP (CTR_RX with SETUP set)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "08000786",
           "target": "0800086a",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=0, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+          "condition": "endpoint=0, event_code=2, event=OUT/RX (CTR_RX without SETUP)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "080007b4",
           "target": "0800086a",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=0, event_code=3, event=IN/TX (CTR_TX)"
+          "condition": "endpoint=0, event_code=3, event=IN/TX (CTR_TX)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "0800077a",
           "target": "08000b22",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=1, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+          "condition": "endpoint=1, event_code=1, event=SETUP (CTR_RX with SETUP set)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "08000786",
           "target": "08000b22",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=1, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+          "condition": "endpoint=1, event_code=2, event=OUT/RX (CTR_RX without SETUP)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "080007b4",
           "target": "08000b22",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=1, event_code=3, event=IN/TX (CTR_TX)"
+          "condition": "endpoint=1, event_code=3, event=IN/TX (CTR_TX)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "0800077a",
           "target": "08000b24",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=2, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+          "condition": "endpoint=2, event_code=1, event=SETUP (CTR_RX with SETUP set)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "08000786",
           "target": "08000b24",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=2, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+          "condition": "endpoint=2, event_code=2, event=OUT/RX (CTR_RX without SETUP)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "080007b4",
           "target": "08000b24",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=2, event_code=3, event=IN/TX (CTR_TX)"
+          "condition": "endpoint=2, event_code=3, event=IN/TX (CTR_TX)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "0800077a",
           "target": "08000b42",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=3, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+          "condition": "endpoint=3, event_code=1, event=SETUP (CTR_RX with SETUP set)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "08000786",
           "target": "08000b42",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=3, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+          "condition": "endpoint=3, event_code=2, event=OUT/RX (CTR_RX without SETUP)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "080007b4",
           "target": "08000b42",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=3, event_code=3, event=IN/TX (CTR_TX)"
+          "condition": "endpoint=3, event_code=3, event=IN/TX (CTR_TX)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "0800077a",
           "target": "08000b44",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=4, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+          "condition": "endpoint=4, event_code=1, event=SETUP (CTR_RX with SETUP set)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "08000786",
           "target": "08000b44",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=4, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+          "condition": "endpoint=4, event_code=2, event=OUT/RX (CTR_RX without SETUP)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "080007b4",
           "target": "08000b44",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=4, event_code=3, event=IN/TX (CTR_TX)"
+          "condition": "endpoint=4, event_code=3, event=IN/TX (CTR_TX)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "0800077a",
           "target": "08000b4e",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=5, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+          "condition": "endpoint=5, event_code=1, event=SETUP (CTR_RX with SETUP set)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "08000786",
           "target": "08000b4e",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=5, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+          "condition": "endpoint=5, event_code=2, event=OUT/RX (CTR_RX without SETUP)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "080007b4",
           "target": "08000b4e",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=5, event_code=3, event=IN/TX (CTR_TX)"
+          "condition": "endpoint=5, event_code=3, event=IN/TX (CTR_TX)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "0800077a",
           "target": "08000b6c",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=6, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+          "condition": "endpoint=6, event_code=1, event=SETUP (CTR_RX with SETUP set)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "08000786",
           "target": "08000b6c",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=6, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+          "condition": "endpoint=6, event_code=2, event=OUT/RX (CTR_RX without SETUP)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         },
         {
           "call_site": "080007b4",
           "target": "08000b6c",
           "kind": "resolved_indirect_callback",
-          "condition": "endpoint=6, event_code=3, event=IN/TX (CTR_TX)"
+          "condition": "endpoint=6, event_code=3, event=IN/TX (CTR_TX)",
+          "event_code_source": "observed firmware constant",
+          "event_label_source": "analyst inference from STM32 RM0008 flags at the call site"
         }
       ]
     },

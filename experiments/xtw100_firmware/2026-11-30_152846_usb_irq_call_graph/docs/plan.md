@@ -29,6 +29,8 @@ Acceptance criteria:
   the handler and each reachable function;
 - identify USB peripheral register references by absolute address, register
   name, access type, and instruction site;
+- record whether each important label comes from STM32 RM0008, the USB
+  specification, observed firmware constants, Ghidra, or analyst inference;
 - distinguish Ghidra-defined metadata from experiment inferences; and
 - generate deterministic JSON evidence from the canonical firmware image.
 

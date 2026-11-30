@@ -31,6 +31,26 @@ USB_REGISTERS = {
     USB_BASE + 0x50: "USB_BTABLE",
 }
 
+LABEL_PROVENANCE = {
+    "stm32_rm0008": [
+        "USB_ISTR", "USB_CNTR", "USB_EPnR", "RESET", "SUSP", "WKUP",
+        "ESOF", "CTR", "CTR_RX", "CTR_TX", "SETUP register bit",
+    ],
+    "usb_specification": [
+        "endpoint", "control endpoint", "SETUP transaction", "IN transaction",
+        "OUT transaction",
+    ],
+    "observed_firmware_constants": ["callback event code 1", "callback event code 2", "callback event code 3"],
+    "analyst_inference": [
+        "1 = SETUP", "2 = OUT/RX", "3 = IN/TX", "semantic function names",
+    ],
+    "ghidra_generated": ["FUN_*", "DAT_*", "LAB_*"],
+    "note": (
+        "The firmware contains no original symbols. Addresses and numeric constants are observed; "
+        "semantic function names and callback descriptions are analyst-created."
+    ),
+}
+
 # Ghidra did not define the vector target as a function because the vector table
 # had not been typed. Its body has two code ranges separated by a literal pool.
 HANDLER = {
@@ -80,12 +100,12 @@ INFERRED_INTERFACES = {
 }
 
 HANDLER_DIRECT_CALLS = [
-    {"call_site": "080006c4", "target": "08000426", "kind": "direct", "condition": "USB_ISTR.RESET"},
-    {"call_site": "080006c8", "target": "08000b14", "kind": "direct", "condition": "USB_ISTR.RESET"},
-    {"call_site": "080006dc", "target": "08000488", "kind": "direct", "condition": "USB_ISTR.SUSP"},
-    {"call_site": "080006e0", "target": "08000b1c", "kind": "direct", "condition": "USB_ISTR.SUSP"},
-    {"call_site": "080006f4", "target": "080004a6", "kind": "direct", "condition": "USB_ISTR.WKUP"},
-    {"call_site": "080006f8", "target": "08000b1e", "kind": "direct", "condition": "USB_ISTR.WKUP"},
+    {"call_site": "080006c4", "target": "08000426", "kind": "direct", "condition": "USB_ISTR.RESET", "condition_label_source": "STM32 RM0008"},
+    {"call_site": "080006c8", "target": "08000b14", "kind": "direct", "condition": "USB_ISTR.RESET", "condition_label_source": "STM32 RM0008"},
+    {"call_site": "080006dc", "target": "08000488", "kind": "direct", "condition": "USB_ISTR.SUSP", "condition_label_source": "STM32 RM0008"},
+    {"call_site": "080006e0", "target": "08000b1c", "kind": "direct", "condition": "USB_ISTR.SUSP", "condition_label_source": "STM32 RM0008"},
+    {"call_site": "080006f4", "target": "080004a6", "kind": "direct", "condition": "USB_ISTR.WKUP", "condition_label_source": "STM32 RM0008"},
+    {"call_site": "080006f8", "target": "08000b1e", "kind": "direct", "condition": "USB_ISTR.WKUP", "condition_label_source": "STM32 RM0008"},
 ]
 
 CALLBACK_CALL_SITES = {
@@ -302,6 +322,8 @@ def main() -> None:
                         f"endpoint={callback['endpoint']}, event_code={event_code}, "
                         f"event={event['event']}"
                     ),
+                    "event_code_source": "observed firmware constant",
+                    "event_label_source": "analyst inference from STM32 RM0008 flags at the call site",
                 }
             )
 
@@ -360,6 +382,7 @@ def main() -> None:
             "scope": "transitive closure of Ghidra direct calls plus statically resolved endpoint callbacks",
             "function_metadata_source": "artifacts/ghidra_call_graph_snapshot.json",
             "register_reference_method": "Capstone disassembly with lightweight PC-relative constant propagation",
+            "label_provenance": LABEL_PROVENANCE,
             "limitations": [
                 "Unresolved register-indirect calls below the endpoint callback layer remain explicit and are not guessed.",
                 "Interfaces without an inferred prototype retain Ghidra's auto-signature and are marked not_recovered.",

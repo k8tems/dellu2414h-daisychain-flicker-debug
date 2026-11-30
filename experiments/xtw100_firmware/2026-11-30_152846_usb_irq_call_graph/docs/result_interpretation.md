@@ -16,9 +16,32 @@ and three two-byte callback stubs that are valid table targets but were not
 independently defined as functions in Ghidra. Twenty-two deeper computed calls
 remain unresolved and are retained explicitly in the JSON artifact.
 
+## Label provenance and naming policy
+
+The firmware image contains addresses, instructions, constants, and callback
+values, but no original function or register symbols. Labels in this report
+therefore have different sources and must not be treated as equally
+authoritative:
+
+| Label or notation | Provenance | Meaning in this experiment |
+| --- | --- | --- |
+| `USB_ISTR`, `USB_CNTR`, `USB_EPnR`, `RESET`, `SUSP`, `WKUP`, `ESOF`, `CTR`, `CTR_RX`, `CTR_TX`, and the endpoint-register `SETUP` bit | STM32F103 terminology specified by ST in RM0008 | Names assigned by matching observed addresses and bit masks to the documented peripheral registers |
+| USB endpoint, control endpoint, SETUP transaction, IN transaction, and OUT transaction | USB specification terminology | Standard USB concepts used to interpret the documented STM32 status flags |
+| `EP0` through `EP7` | Standard endpoint-number notation plus the STM32F103's eight endpoint-register indices | Human-readable rendering of numeric endpoint indices 0 through 7; it does not assign an application role to EP1-EP7 |
+| Callback values `1`, `2`, and `3` | Exact constants observed in this firmware | A private firmware callback ABI; neither the USB specification nor RM0008 assigns these numeric meanings |
+| `1 = SETUP`, `2 = OUT/RX`, and `3 = IN/TX` | Analyst-created semantic labels | Inferences from the STM32 flags tested immediately before each constant is passed to the callback |
+| `FUN_0800...`, `DAT_0800...`, and `LAB_0800...` | Ghidra-generated labels | Analysis-tool metadata, not names stored in the firmware |
+| `USB_LP_CAN_RX0_handler` | Analyst name based on the STM32 shared vector slot plus confirmed USB-register accesses | A convenient name for code at `0x080006B6`, not an original firmware symbol |
+| `usb_reset_reinitialize`, `usb_enter_suspend`, `endpoint_0_callback`, and similar semantic function names | Analyst-created names | Behavioral summaries inferred from call sites and register/data flow; addresses remain the canonical identifiers |
+
+RM0008 is the authority for STM32 register and bit names. The USB specification
+is the authority for protocol terms. All semantic function names and the
+English descriptions assigned to private callback values are experiment
+interpretations.
+
 ## Fixed interrupt-event paths
 
-| `USB_ISTR` condition | First call | Second call or effect |
+| STM32 RM0008 `USB_ISTR` condition | First call | Second call or effect |
 | --- | --- | --- |
 | `RESET` (`0x0400`) | `0x08000426`, inferred USB reset reinitialization | `0x08000B14`, which calls `0x080007CC` to reset software state |
 | `SUSP` (`0x0800`) | `0x08000488`, sets suspend-related `USB_CNTR` bits | `0x08000B1C`, currently a no-op hook |
@@ -30,7 +53,9 @@ remain unresolved and are retained explicitly in the JSON artifact.
 
 The handler extracts the endpoint number from `USB_ISTR`, reads the
 corresponding `USB_EPnR`, acknowledges the endpoint flag, and invokes the same
-per-endpoint callback with one of three event codes:
+per-endpoint callback with one of three firmware-private numeric event codes.
+The numbers are observed facts; the following English labels are analyst
+interpretations based on the STM32 flags controlling each call site:
 
 - `1`: SETUP, when `CTR_RX` and `SETUP` are both set;
 - `2`: OUT/RX, when `CTR_RX` is set without `SETUP`;
@@ -38,7 +63,7 @@ per-endpoint callback with one of three event codes:
 
 The table contains these targets:
 
-| Endpoint | Callback target | Interpretation |
+| Endpoint index | Callback target | Analyst interpretation |
 | --- | --- | --- |
 | EP0 | `0x0800086A` | 618-byte control-endpoint state machine |
 | EP1 | `0x08000B22` | two-byte no-op callback |
