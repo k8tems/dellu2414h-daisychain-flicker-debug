@@ -9,29 +9,20 @@ Although a firmware patch was introduced in REV A03 as a fix, reports suggest th
 
 ## Extracting the firmware
 
-The DELL chip runs on 3.3V, so we need a programmer that supports that.
-
-The first thing I was suggested was a CH341A.
+The DELL chip runs on 3.3V. The first thing AI suggested me was a CH341A.
 
 <img width="100" alt="image" src="https://github.com/user-attachments/assets/5b9356b7-0bd8-46ca-806d-be96bffc5d81" />
 
-This programmer has a known issue where despite the specs claiming to be 3.3V, some pins emit 5V.
-This could potentially damage the target chip.
-
-If you're comfortable with soldering, modding the device to output 3.3V is a solid option.
-
-The newer iterations of this CH341A is known to have fixed this issue, so another option would be to purchase one online and cross your fingers that it works.
+This programmer has a known issue where despite the specs claiming to be 3.3V, some pins emit 5V, potentially damaging the target chip. If you're comfortable with soldering, modding the device to output 3.3V is a solid option. The newer iterations of this CH341A is known to have fixed this issue, so another option would be to purchase one online and cross your fingers that it works.
 
 I tried purchasing one on amazon(Japan) that looked decent but received a packet that only contained the receipt.
+Do not buy these devices from amazon, they are overpriced and scammy.
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/7c8088b4-5c54-486e-9e54-97a4fc42da6d" />
 
-Do not buy these devices from amazon, they are overpriced and scammy.
-
 ### XTW100 Programmer
 
-Apparently this is a successor of the CH341A that doesn't have the 5V issue.
-AI surprisingly did not suggest me this one, my Chinese friends did.
+Apparently this is a successor of the CH341A that doesn't have the 5V issue. Surpsingly, AI did not recommend me this one, but my Chinese friends did.
 
 - Purchase link: [AliExpress](https://ja.aliexpress.com/item/1005005336229049.html)
 
@@ -42,9 +33,7 @@ AI surprisingly did not suggest me this one, my Chinese friends did.
 - Website: [XTW100 Mini Programmer Usage and Tests](https://www.onetransistor.eu/2024/09/xtw100-mini-programmer-usage-and-tests.html?utm_source=chatgpt.com)
 - Client Software: [XTW100PRO_English](https://extra.onetransistor.eu/download/software/XTW100PRO_English.zip)
 
-  Some of the texts have not been translated to English so they show up as garbled up text in my Japanese OS.
-  
-  I used AI to extract the raw text from the resource section of the binary and create a table matching the garbled up text and readable Chinese.
+  Some of the texts have not been translated to English so they show up as garbled up text in my Japanese OS. I used AI to extract the raw text from the resource section of the binary and create a table matching the garbled up text and readable Chinese.
 - usbdriver installer: [Zadig](https://zadig.akeo.ie/)
 
 **XTW100 Firmware**
