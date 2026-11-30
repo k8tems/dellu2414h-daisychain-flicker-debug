@@ -4,6 +4,9 @@
   write-up. Do not create, replace, or edit it unless the user explicitly asks
   for that file to be changed.
 - Store AI-maintained documentation under `docs/AI/`.
+- Do not fall back to computer-use or UI automation. If an agent determines
+  that such a fallback is needed to continue a task, stop the task and ask the
+  user to perform or assist with the required action.
 - Do not create documentation or README files under `bin/`. If the user adds a
   README anywhere under `bin/`, treat it as a personal note and do not modify
   it unless the user explicitly requests that file to be changed.
