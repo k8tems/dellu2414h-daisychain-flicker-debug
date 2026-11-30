@@ -29,6 +29,7 @@ docs/
    │  └─ firmware/
    │     └─ a25l040a/
    │        ├─ firmware.md
+   │        ├─ processor.md
    │        ├─ bank.md
    │        ├─ main_loop.md
    │        └─ interrupts.md
@@ -60,6 +61,7 @@ clear subject grouping improves navigation.
 | Reproduce or characterize flickering | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant parts of `hypotheses.md` |
 | Collect or interpret DisplayPort MST evidence | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant experiment README |
 | Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
+| Analyze the processor that executes the Dell firmware | `dell_u2414h/firmware/a25l040a/firmware.md` | `dell_u2414h/firmware/a25l040a/processor.md` |
 | Analyze firmware banks or address mapping | `dell_u2414h/firmware/a25l040a/firmware.md` | `bank.md` |
 | Analyze firmware startup or polling behavior | `dell_u2414h/firmware/a25l040a/firmware.md` | `main_loop.md` |
 | Analyze firmware interrupt behavior | `dell_u2414h/firmware/a25l040a/firmware.md` | `interrupts.md` |

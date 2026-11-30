@@ -6,6 +6,10 @@ the main loop, interrupts, and the still-unresolved interface between the
 firmware and its hardware. Bank organization is maintained separately in
 [`bank.md`](bank.md).
 
+The A25L040A is the SPI flash memory from which this image was acquired; it is
+not the processor that executes the firmware. Processor assumptions, evidence,
+and identification limits are documented in [`processor.md`](processor.md).
+
 This document does not describe the USB protocol between the XTW100 desktop
 client and programmer. That belongs under `docs/AI/xtw100/desktop_client/`.
 
@@ -37,6 +41,11 @@ The recovered main loop and interrupt handlers are documented in
 [`main_loop.md`](main_loop.md) and [`interrupts.md`](interrupts.md).
 
 ## Execution and vectors
+
+The exact executing SoC remains unidentified. The 8051-compatible processor
+model used below is derived from the firmware bytes and does not establish
+ownership of DisplayPort, HDMI, MST, or another monitor subsystem. See
+[`processor.md`](processor.md).
 
 Every programmed bank begins with the same reset vector:
 
