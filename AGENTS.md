@@ -1,5 +1,21 @@
 # Repository instructions
 
+## Project purpose
+
+This project investigates flickering on Dell U2414H monitors when DisplayPort
+1.2 MST daisy-chaining is enabled, with the eventual goal of identifying a
+practical fix.
+
+The Dell monitor hardware and firmware are the primary subject. Work on the
+XTW100 programmer, including its desktop client, USB protocol, and embedded
+firmware, is supporting work used to acquire, understand, and safely modify or
+test the monitor firmware. Do not treat the XTW100 investigation as the
+project's ultimate objective.
+
+The repository contains evidence with different confidence levels. Preserve
+the distinction between direct observations, reverse-engineering results,
+working hypotheses, and externally reported claims.
+
 - The root `README.md` is reserved for the user's human-authored project
   write-up. Do not create, replace, or edit it unless the user explicitly asks
   for that file to be changed.
