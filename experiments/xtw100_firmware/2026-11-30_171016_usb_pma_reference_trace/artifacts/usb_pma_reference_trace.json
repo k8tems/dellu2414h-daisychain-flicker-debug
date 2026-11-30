@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "E:\\Projects\\dellu2414h-daisychain-flicker-debug\\bin\\xtw100\\firmware\\stm32f103c8t6\\xtw100编程器固件.bin",
+    "size_bytes": 131072,
+    "sha256": "4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb",
+    "mapped_flash": {
+      "start": "0x08000000",
+      "length": 65536
+    }
+  },
+  "search": {
+    "value": "0x40006000",
+    "little_endian_bytes": "00 60 00 40",
+    "literal_hits": [
+      {
+        "file_offset": "0x0072C",
+        "address": "0800072c",
+        "classification": "referenced literal pool entry",
+        "ghidra_xrefs": [
+          "08000602",
+          "0800065a"
+        ]
+      },
+      {
+        "file_offset": "0x0EE98",
+        "address": "0800ee98",
+        "classification": "unreferenced programmed data",
+        "ghidra_xrefs": []
+      }
+    ]
+  },
+  "ghidra": {
+    "program_sha256": "4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb",
+    "literal_reference_users": [
+      "080005ec",
+      "08000642"
+    ],
+    "functions": [
+      {
+        "address": "080005ec",
+        "name": "FUN_080005ec",
+        "role": "copy USB endpoint RX payload from PMA to ordinary SRAM",
+        "interface": "uint(endpoint_address, uint16_t *destination)",
+        "pma_literal_load": "08000602",
+        "pma_access": "16-bit PMA reads with +4 address stride per payload word",
+        "length_source": "endpoint RX descriptor count masked to 10 bits",
+        "post_action": "FUN_08000352(endpoint, 0x3000)",
+        "direct_callers": [
+          "08002734",
+          "08002704",
+          "080007ee",
+          "0800082e",
+          "0800085e"
+        ],
+        "direct_callees": [
+          "08000352"
+        ],
+        "in_prior_usb_irq_graph": true,
+        "prior_call_depth": 3
+      },
+      {
+        "address": "08000642",
+        "name": "FUN_08000642",
+        "role": "copy ordinary SRAM payload to USB endpoint TX buffer in PMA",
+        "interface": "int(endpoint_address, const uint16_t *source, int length)",
+        "pma_literal_load": "0800065a",
+        "pma_access": "32-bit PMA writes with +4 address stride per payload word",
+        "length_sink": "endpoint TX descriptor count",
+        "post_action": "set endpoint TX status unless already VALID",
+        "direct_callers": [
+          "08002674",
+          "08002704",
+          "080007fa",
+          "08000850"
+        ],
+        "direct_callees": [
+          "08000352"
+        ],
+        "in_prior_usb_irq_graph": true,
+        "prior_call_depth": 3
+      },
+      {
+        "address": "08002704",
+        "name": "FUN_08002704",
+        "role": "endpoint 4 OUT receive and command dispatch",
+        "flow": [
+          "FUN_080005ec(4, SRAM command buffer)",
+          "FUN_08001f20(command buffer, response buffer)",
+          "if command byte 0 is zero: FUN_08000642(0x85, response, 64)"
+        ],
+        "direct_callers": [
+          "08000b44"
+        ],
+        "direct_callees": [
+          "080005ec",
+          "08001f20",
+          "08000642"
+        ],
+        "in_prior_usb_irq_graph": true,
+        "prior_call_depth": 2
+      },
+      {
+        "address": "08001f20",
+        "name": "FUN_08001f20",
+        "role": "application command interpreter",
+        "dispatch_field": "byte at command_buffer + 1",
+        "observed_cases": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direct_callers": [
+          "08002704"
+        ],
+        "note": "Case handlers include direct helpers and unresolved function-table calls.",
+        "in_prior_usb_irq_graph": true,
+        "prior_call_depth": 3
+      },
+      {
+        "address": "08002734",
+        "name": "FUN_08002734",
+        "role": "endpoint 5 OUT streaming receive path",
+        "flow": [
+          "FUN_080005ec(5, SRAM stream buffer)",
+          "accumulate split packets when configured transfer size exceeds 64 bytes",
+          "pass completed chunks to an unresolved function pointer"
+        ],
+        "direct_callers": [
+          "08000b24",
+          "08000b4e"
+        ],
+        "direct_callees": [
+          "080005ec"
+        ],
+        "in_prior_usb_irq_graph": true,
+        "prior_call_depth": 2
+      },
+      {
+        "address": "08000b44",
+        "name": "FUN_08000b44",
+        "role": "EP4 callback; delegates to endpoint 4 receive/parse path",
+        "direct_callees": [
+          "08002704"
+        ],
+        "in_prior_usb_irq_graph": true,
+        "prior_call_depth": 1
+      },
+      {
+        "address": "08000b24",
+        "name": "FUN_08000b24",
+        "role": "EP2 callback; event 2 receives and event 3 transmits",
+        "direct_callees": [
+          "08002734",
+          "08002674"
+        ],
+        "in_prior_usb_irq_graph": true,
+        "prior_call_depth": 1
+      },
+      {
+        "address": "08000b4e",
+        "name": "FUN_08000b4e",
+        "role": "EP5 callback; event 2 receives and event 3 transmits",
+        "direct_callees": [
+          "08002734",
+          "08002674"
+        ],
+        "in_prior_usb_irq_graph": true,
+        "prior_call_depth": 1
+      }
+    ]
+  },
+  "recovered_paths": {
+    "endpoint_4_command": [
+      "USB IRQ 080006b6",
+      "EP4 callback 08000b44",
+      "RX copy 080005ec",
+      "endpoint handler 08002704",
+      "command interpreter 08001f20",
+      "optional TX copy 08000642 to endpoint 0x85"
+    ],
+    "endpoint_5_stream": [
+      "USB IRQ 080006b6",
+      "EP5 callback 08000b4e",
+      "RX copy 080005ec",
+      "stream accumulator 08002734",
+      "unresolved configured consumer callback"
+    ]
+  },
+  "prior_experiment": {
+    "path": "experiments/xtw100_firmware/2026-11-30_152846_usb_irq_call_graph/artifacts/usb_irq_call_graph.json",
+    "root": "080006b6",
+    "all_recorded_functions_are_members": true
+  },
+  "limitations": [
+    "Ghidra observations were captured from the matching open program and encoded as reviewable experiment evidence; this script does not automate the Ghidra UI.",
+    "The unreferenced occurrence at 0x0800EE98 is not treated as a PMA access without corroborating code references.",
+    "The endpoint 5 consumer is an unresolved function-pointer call and is not guessed."
+  ]
+}

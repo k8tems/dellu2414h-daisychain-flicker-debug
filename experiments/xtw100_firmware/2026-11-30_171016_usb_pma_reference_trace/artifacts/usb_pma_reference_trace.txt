@@ -1,0 +1,8 @@
+XTW100 USB PMA reference trace
+Source SHA-256: 4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb
+Literal hits: 0800072c, 0800ee98
+Referenced literal: 0800072c from 08000602 and 0800065a
+PMA RX helper: 080005ec
+PMA TX helper: 08000642
+EP4 parser: 08001f20 (dispatches on command byte 1)
+All recorded functions present in prior IRQ graph: True
