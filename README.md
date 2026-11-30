@@ -9,7 +9,7 @@ The first thing I was suggested was a CH341A.
 This programmer has a known issue where despite the specs claiming to be 3.3V, some pins emit 5V.
 This could potentially damage the target chip.
 
-If you're comfortable with soldering, modding the device so that the output voltage becomes 5V is a solid option.
+If you're comfortable with soldering, modding the device to output 3.3V is a solid option.
 
 The newer iterations of this CH341A is known to have fixed this issue, so another option would be to purchase one online and cross your fingers that it works.
 
