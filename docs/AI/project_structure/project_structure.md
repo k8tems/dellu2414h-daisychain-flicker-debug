@@ -58,6 +58,12 @@ Treat acquired files under `bin/` as canonical inputs and do not overwrite
 them. Record their source, size, SHA-256, and relevant transformations in the
 corresponding technical document or experiment README.
 
+When a function or data item in the XTW100 firmware is assigned a label in
+Ghidra, add its address, exact label, and brief context to
+[`../xtw100/firmware/labels.md`](../xtw100/firmware/labels.md). Keep this table
+synchronized with the analysis database so later experiments can distinguish
+analyst-assigned names from symbols present in the firmware.
+
 ## Datasets
 
 Use `datasets/` for canonical evidence captured from hardware, the operating
