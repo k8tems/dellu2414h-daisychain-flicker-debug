@@ -22,7 +22,7 @@ Do not buy these devices from amazon, they are overpriced and scammy.
 
 ### XTW100 Programmer
 
-Apparently this is a successor of the CH341A that doesn't suffer from the same issue. Surpsingly, AI did not recommend me this one, but my Chinese friends did.
+This is a successor of the CH341A that doesn't suffer from the same issue. Surpsingly, AI did not recommend me this one, but my Chinese friends did.
 
 - Purchase link: [AliExpress](https://ja.aliexpress.com/item/1005005336229049.html)
 
