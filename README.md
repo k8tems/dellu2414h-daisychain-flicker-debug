@@ -65,5 +65,6 @@ Chinese message board website for hardware modding
 
 - multimeter
 - logic analyzer
-
-both purchased from amazon
+- Ghidra+MCP
+- Jupyter+MCP
+- ChatGPT Codex 5.6 Sol, from like three generations ago, but hey it works :)
