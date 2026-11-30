@@ -22,9 +22,11 @@ Do not buy these devices from amazon, they are overpriced and scammy.
 
 ### XTW100 Programmer
 
-Apparently this is a successor of the CH341A that doesn't have the 5V issue. Surpsingly, AI did not recommend me this one, but my Chinese friends did.
+Apparently this is a successor of the CH341A that doesn't suffer from the same issue. Surpsingly, AI did not recommend me this one, but my Chinese friends did.
 
 - Purchase link: [AliExpress](https://ja.aliexpress.com/item/1005005336229049.html)
+
+  You must select the image marked with the red circle. Other images will results in different products.
 
   <img width="500" alt="XTW100 Programmer" src="https://github.com/user-attachments/assets/53498335-8830-44c1-abcb-462a1f2386ef" />
 
