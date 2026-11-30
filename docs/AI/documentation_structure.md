@@ -26,6 +26,7 @@ docs/
    │  ├─ observations.md
    │  └─ hypotheses.md
    ├─ dell_u2414h/
+   │  ├─ hardware.md
    │  └─ firmware/
    │     └─ a25l040a/
    │        ├─ firmware.md
@@ -42,6 +43,7 @@ docs/
       │  ├─ auto_detection_opcode_9.md
       │  └─ labels.md
       └─ desktop_client/
+         ├─ chip_definition_file_format.md
          ├─ programmer_communication_protocol.md
          └─ device_auto_detection.md
 ```
@@ -64,6 +66,7 @@ clear subject grouping improves navigation.
 | Reproduce or characterize flickering | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant parts of `hypotheses.md` |
 | Collect or interpret DisplayPort MST evidence | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant experiment README |
 | Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
+| Identify Dell U2414H board devices or reference designators | `dell_u2414h/hardware.md` | The firmware overview for the relevant flash device, when applicable |
 | Analyze the processor that executes the Dell firmware | `dell_u2414h/firmware/a25l040a/firmware.md` | `dell_u2414h/firmware/a25l040a/processor.md` |
 | Analyze firmware banks or address mapping | `dell_u2414h/firmware/a25l040a/firmware.md` | `bank.md` |
 | Analyze firmware startup or polling behavior | `dell_u2414h/firmware/a25l040a/firmware.md` | `main_loop.md` |
@@ -75,6 +78,7 @@ clear subject grouping improves navigation.
 | Look up or assign XTW100 firmware labels | `xtw100/firmware/labels.md` | The focused firmware document matching the labeled behavior |
 | Analyze other XTW100 embedded firmware behavior | `xtw100/firmware/processor.md` | Any focused firmware document matching the question |
 | Analyze the XTW100 desktop client or USB protocol | `xtw100/desktop_client/programmer_communication_protocol.md` | `device_auto_detection.md` when detection is relevant |
+| Understand or modify the XTW100 desktop-client chip list | `xtw100/desktop_client/chip_definition_file_format.md` | `programmer_communication_protocol.md` for descriptor and USB behavior |
 | Understand conceptual USB packet movement between the PC and XTW100 firmware | `xtw100/usb_packet_flow.md` | The linked desktop-client protocol, firmware interrupt, and call-graph evidence |
 
 If a required document has not been created yet, inspect the relevant source

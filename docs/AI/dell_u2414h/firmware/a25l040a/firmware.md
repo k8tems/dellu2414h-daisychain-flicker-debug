@@ -9,6 +9,8 @@ firmware and its hardware. Bank organization is maintained separately in
 The A25L040A is the SPI flash memory from which this image was acquired; it is
 not the processor that executes the firmware. Processor assumptions, evidence,
 and identification limits are documented in [`processor.md`](processor.md).
+The board-level flash inventory and the distinction between U23 and U7 are
+documented in [`../../hardware.md`](../../hardware.md).
 
 This document does not describe the USB protocol between the XTW100 desktop
 client and programmer. That belongs under `docs/AI/xtw100/desktop_client/`.

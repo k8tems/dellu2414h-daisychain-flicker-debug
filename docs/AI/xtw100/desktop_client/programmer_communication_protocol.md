@@ -81,6 +81,9 @@ this application version.
 `XTW100.exe` reads chip definitions from
 `bin/xtw100/desktop_client/XTW100.txt`. Each line has this form:
 
+See [`chip_definition_file_format.md`](chip_definition_file_format.md) for the
+complete column reference and the locally added PM25LD020 definition.
+
 ```text
 name;id;total_size;page_size;algorithm;variant;erase_delay
 ```
