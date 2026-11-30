@@ -1,0 +1,240 @@
+{
+  "program": {
+    "name": "xtw100编程器固件.bin",
+    "language": "ARM:LE:32:Cortex",
+    "mapped_range": [
+      "08000000",
+      "0800ffff"
+    ],
+    "sha256": "4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb"
+  },
+  "function_metadata": [
+    {
+      "address": "08000b70",
+      "body_start": "08000b70",
+      "body_end": "08000ce7",
+      "body_size": 368,
+      "role": "configure and enable SPI1 or SPI2",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08000d08",
+      "body_start": "08000d08",
+      "body_end": "08000d25",
+      "body_size": 30,
+      "role": "blocking SPI byte exchange through SR and DR",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08002704",
+      "body_start": "08002704",
+      "body_end": "08002733",
+      "body_size": 48,
+      "role": "EP4 receive, dispatch, and 64-byte response queue",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "0800312c",
+      "body_start": "0800312c",
+      "body_end": "08003155",
+      "body_size": 42,
+      "role": "exchange a byte array through SPI1",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003156",
+      "body_start": "08003156",
+      "body_end": "080031cb",
+      "body_size": 118,
+      "role": "configure first-probe GPIO and SPI1",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "080031cc",
+      "body_start": "080031cc",
+      "body_end": "080031fb",
+      "body_size": 48,
+      "role": "chip-select-framed status command 0x05",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "080031fc",
+      "body_start": "080031fc",
+      "body_end": "0800323b",
+      "body_size": 64,
+      "role": "chip-select-framed identification command 0x9f",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003624",
+      "body_start": "08003624",
+      "body_end": "0800365d",
+      "body_size": 58,
+      "role": "first probe wrapper and ID validation",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003cae",
+      "body_start": "08003cae",
+      "body_end": "08003da7",
+      "body_size": 214,
+      "role": "configure fallback GPIO lines",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003da8",
+      "body_start": "08003da8",
+      "body_end": "08003dcd",
+      "body_size": 38,
+      "role": "generate two-wire start condition",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003dce",
+      "body_start": "08003dce",
+      "body_end": "08003df9",
+      "body_size": 44,
+      "role": "generate two-wire stop condition",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003dfa",
+      "body_start": "08003dfa",
+      "body_end": "08003e6d",
+      "body_size": 116,
+      "role": "release PA7 and sample acknowledgement",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003eb8",
+      "body_start": "08003eb8",
+      "body_end": "08003f35",
+      "body_size": 126,
+      "role": "receive one byte by sampling PA7",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003f36",
+      "body_start": "08003f36",
+      "body_end": "08003f59",
+      "body_size": 36,
+      "role": "pulse PA5 clock high then low",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003f5a",
+      "body_start": "08003f5a",
+      "body_end": "08003fa1",
+      "body_size": 72,
+      "role": "transmit one byte on PA7 then sample acknowledgement",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003fa2",
+      "body_start": "08003fa2",
+      "body_end": "08004011",
+      "body_size": 112,
+      "role": "frame device and memory address bytes",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "080040b2",
+      "body_start": "080040b2",
+      "body_end": "08004229",
+      "body_size": 360,
+      "role": "non-destructive address-alias capacity test",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "0800422a",
+      "body_start": "0800422a",
+      "body_end": "080042bf",
+      "body_size": 150,
+      "role": "fallback probe wrapper",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    }
+  ],
+  "validated_literals": [
+    {
+      "address": "08000d28",
+      "little_endian_bytes": "00300140",
+      "value": "40013000",
+      "interpretation": "SPI1 base 0x40013000"
+    },
+    {
+      "address": "08000d2c",
+      "little_endian_bytes": "00100240",
+      "value": "40021000",
+      "interpretation": "RCC base 0x40021000"
+    },
+    {
+      "address": "08000d30",
+      "little_endian_bytes": "00080140",
+      "value": "40010800",
+      "interpretation": "GPIOA_CRL 0x40010800"
+    },
+    {
+      "address": "0800352c",
+      "little_endian_bytes": "00300140",
+      "value": "40013000",
+      "interpretation": "SPI1 base 0x40013000"
+    },
+    {
+      "address": "08003538",
+      "little_endian_bytes": "140c0140",
+      "value": "40010c14",
+      "interpretation": "GPIOB_BRR 0x40010c14"
+    },
+    {
+      "address": "0800353c",
+      "little_endian_bytes": "10080140",
+      "value": "40010810",
+      "interpretation": "GPIOA_BSRR 0x40010810"
+    },
+    {
+      "address": "08003d68",
+      "little_endian_bytes": "100c0140",
+      "value": "40010c10",
+      "interpretation": "GPIOB_BSRR 0x40010c10"
+    },
+    {
+      "address": "08003d80",
+      "little_endian_bytes": "14080140",
+      "value": "40010814",
+      "interpretation": "GPIOA_BRR 0x40010814"
+    },
+    {
+      "address": "08004188",
+      "little_endian_bytes": "140c0140",
+      "value": "40010c14",
+      "interpretation": "GPIOB_BRR 0x40010c14"
+    },
+    {
+      "address": "0800418c",
+      "little_endian_bytes": "14080140",
+      "value": "40010814",
+      "interpretation": "GPIOA_BRR 0x40010814"
+    },
+    {
+      "address": "08004190",
+      "little_endian_bytes": "d8000020",
+      "value": "200000d8",
+      "interpretation": "SRAM pointer cell 0x200000d8 used as GPIOA_CRL pointer"
+    }
+  ],
+  "key_instruction_sites": {
+    "spi1_write_dr": "08000d14",
+    "spi1_read_dr": "08000d20",
+    "status_command_05": "080031dc",
+    "id_command_9f": "08003202",
+    "id_spi_exchange": "0800321c",
+    "id_result_copy_loop": [
+      "0800322a",
+      "08003238"
+    ],
+    "fallback_sample_pa7": "08003ef4",
+    "ep4_dispatch": "08002718",
+    "ep85_response_copy": "0800272e"
+  },
+  "capture_method": "Ghidra MCP decompilation, disassembly, function metadata, calls, xrefs, and memory reads"
+}

@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "E:\\Projects\\dellu2414h-daisychain-flicker-debug\\bin\\xtw100\\firmware\\stm32f103c8t6\\xtw100编程器固件.bin",
+    "size_bytes": 131072,
+    "sha256": "4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb",
+    "architecture": "Arm Cortex-M3 / Thumb-2"
+  },
+  "scope": "mechanisms below the two opcode-9 probe wrappers",
+  "functions": [
+    {
+      "address": "08000b70",
+      "body_start": "08000b70",
+      "body_end": "08000ce7",
+      "body_size": 368,
+      "role": "configure and enable SPI1 or SPI2",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08000d08",
+      "body_start": "08000d08",
+      "body_end": "08000d25",
+      "body_size": 30,
+      "role": "blocking SPI byte exchange through SR and DR",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08002704",
+      "body_start": "08002704",
+      "body_end": "08002733",
+      "body_size": 48,
+      "role": "EP4 receive, dispatch, and 64-byte response queue",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "0800312c",
+      "body_start": "0800312c",
+      "body_end": "08003155",
+      "body_size": 42,
+      "role": "exchange a byte array through SPI1",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003156",
+      "body_start": "08003156",
+      "body_end": "080031cb",
+      "body_size": 118,
+      "role": "configure first-probe GPIO and SPI1",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "080031cc",
+      "body_start": "080031cc",
+      "body_end": "080031fb",
+      "body_size": 48,
+      "role": "chip-select-framed status command 0x05",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "080031fc",
+      "body_start": "080031fc",
+      "body_end": "0800323b",
+      "body_size": 64,
+      "role": "chip-select-framed identification command 0x9f",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003624",
+      "body_start": "08003624",
+      "body_end": "0800365d",
+      "body_size": 58,
+      "role": "first probe wrapper and ID validation",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003cae",
+      "body_start": "08003cae",
+      "body_end": "08003da7",
+      "body_size": 214,
+      "role": "configure fallback GPIO lines",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003da8",
+      "body_start": "08003da8",
+      "body_end": "08003dcd",
+      "body_size": 38,
+      "role": "generate two-wire start condition",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003dce",
+      "body_start": "08003dce",
+      "body_end": "08003df9",
+      "body_size": 44,
+      "role": "generate two-wire stop condition",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003dfa",
+      "body_start": "08003dfa",
+      "body_end": "08003e6d",
+      "body_size": 116,
+      "role": "release PA7 and sample acknowledgement",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003eb8",
+      "body_start": "08003eb8",
+      "body_end": "08003f35",
+      "body_size": 126,
+      "role": "receive one byte by sampling PA7",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003f36",
+      "body_start": "08003f36",
+      "body_end": "08003f59",
+      "body_size": 36,
+      "role": "pulse PA5 clock high then low",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003f5a",
+      "body_start": "08003f5a",
+      "body_end": "08003fa1",
+      "body_size": 72,
+      "role": "transmit one byte on PA7 then sample acknowledgement",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "08003fa2",
+      "body_start": "08003fa2",
+      "body_end": "08004011",
+      "body_size": 112,
+      "role": "frame device and memory address bytes",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "080040b2",
+      "body_start": "080040b2",
+      "body_end": "08004229",
+      "body_size": 360,
+      "role": "non-destructive address-alias capacity test",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    },
+    {
+      "address": "0800422a",
+      "body_start": "0800422a",
+      "body_end": "080042bf",
+      "body_size": 150,
+      "role": "fallback probe wrapper",
+      "role_provenance": "analyst interpretation of captured Ghidra evidence"
+    }
+  ],
+  "registers": [
+    {
+      "address": "4002100c",
+      "name": "RCC_APB2RSTR",
+      "use": "reset SPI1 before configuration"
+    },
+    {
+      "address": "40021018",
+      "name": "RCC_APB2ENR",
+      "use": "enable GPIOA and SPI1 clocks"
+    },
+    {
+      "address": "40010800",
+      "name": "GPIOA_CRL",
+      "use": "configure PA2-PA7; SPI1 pins and fallback line direction"
+    },
+    {
+      "address": "40010808",
+      "name": "GPIOA_IDR",
+      "use": "sample fallback data/acknowledgement on PA7"
+    },
+    {
+      "address": "40010810",
+      "name": "GPIOA_BSRR",
+      "use": "set PA4 chip select and fallback PA5/PA7 high"
+    },
+    {
+      "address": "40010814",
+      "name": "GPIOA_BRR",
+      "use": "clear PA4 chip select and fallback PA5/PA7 low"
+    },
+    {
+      "address": "40010c10",
+      "name": "GPIOB_BSRR",
+      "use": "set auxiliary GPIOB control lines"
+    },
+    {
+      "address": "40010c14",
+      "name": "GPIOB_BRR",
+      "use": "clear auxiliary GPIOB control lines"
+    },
+    {
+      "address": "40013000",
+      "name": "SPI1_CR1",
+      "use": "master, software NSS, mode 3, baud divider, enable"
+    },
+    {
+      "address": "40013008",
+      "name": "SPI1_SR",
+      "use": "poll TXE bit 1 then RXNE bit 0"
+    },
+    {
+      "address": "4001300c",
+      "name": "SPI1_DR",
+      "use": "write transmitted byte and read simultaneously received byte"
+    }
+  ],
+  "first_probe": {
+    "mechanism": "STM32 SPI1 hardware in full-duplex master mode",
+    "pins": {
+      "PA4": "firmware-controlled active-low chip select",
+      "PA5": "SPI1 SCK under the default STM32F103 mapping",
+      "PA6": "SPI1 MISO under the default STM32F103 mapping",
+      "PA7": "SPI1 MOSI under the default STM32F103 mapping"
+    },
+    "spi_configuration": {
+      "CR1_MSTR": 1,
+      "CR1_SSM": 1,
+      "CR1_SSI": 1,
+      "CR1_CPOL": 1,
+      "CR1_CPHA": 1,
+      "mode": 3,
+      "baud_divider_field": "request[0x10], values 0..7 mapped to CR1 BR[2:0]",
+      "CR1_SPE": 1
+    },
+    "byte_exchange": [
+      "poll SPI1_SR.TXE",
+      "write one byte to SPI1_DR",
+      "poll SPI1_SR.RXNE",
+      "read the received byte from SPI1_DR"
+    ],
+    "status_transaction": {
+      "chip_select": "PA4 low before and high after",
+      "transfer_bytes": 2,
+      "command": "05",
+      "result": "bit 0 of received byte 1"
+    },
+    "identification_transaction": {
+      "chip_select": "PA4 low before and high after",
+      "transfer_bytes": 4,
+      "command": "9f",
+      "dummy_transmit_bytes": "three non-semantic stack bytes; only the first transmit byte is deliberately initialized",
+      "receive_staging": "four-byte stack-local RX area",
+      "result_copy": "received bytes 1..3 copied to response[0..2]"
+    }
+  },
+  "fallback_probe": {
+    "mechanism": "software-driven two-wire/I2C-like signaling; no STM32 I2C peripheral access recovered",
+    "pins": {
+      "PA5": "clock line, mask 0x20",
+      "PA7": "bidirectional data line, mask 0x80"
+    },
+    "line_control": {
+      "set_high": "write pin mask to GPIOA_BSRR",
+      "set_low": "write pin mask to GPIOA_BRR",
+      "sample": "read GPIOA_IDR bit 7",
+      "direction": "rewrite PA7 GPIOA_CRL nibble: 0x3 output 50 MHz push-pull, 0x8 input with pull-up/down"
+    },
+    "start": "clock and data high, data low while clock high, then clock low",
+    "stop": "data low, clock high, then data high",
+    "transmit_byte": "drive PA7 MSB-first and pulse PA5 once per bit, then release/sample acknowledgement",
+    "receive_byte": "place PA7 in input mode, pulse PA5, sample GPIOA_IDR bit 7 MSB-first, restore output mode",
+    "address_framing": "compose 0xa0/0xa1-family device bytes with one or two memory-address bytes depending on address width",
+    "capacity_test": {
+      "candidate_offsets": [
+        "2000",
+        "8000",
+        "10000"
+      ],
+      "method": "read address 0 and candidate, choose a distinguishing byte, write candidate, reread both locations, then restore the original byte",
+      "alias_result": "return candidate offset when address 0 changed with the candidate write; otherwise return zero"
+    }
+  },
+  "buffers": {
+    "usb_command_sram": "20000b04",
+    "shared_descriptor_sram": "200005d8",
+    "function_table_sram": "200005b0",
+    "usb_response_sram": "200005f8",
+    "spi_transfer_staging": "stack-local TX and RX byte arrays inside status/ID helpers",
+    "fallback_staging": "register/local scalar bytes; alias test operates on target memory and restores it"
+  },
+  "response_propagation": [
+    "EP4 receiver copies request PMA to SRAM at 0x20000b04",
+    "recv_opcode_dispatcher receives response pointer 0x200005f8",
+    "probe wrapper writes ID/capacity and response type into that SRAM buffer",
+    "EP4 receiver copies 64 bytes from 0x200005f8 to USB endpoint 0x85 PMA"
+  ],
+  "answer": {
+    "does_firmware_send_0x9f_to_target": true,
+    "explanation": "SPI1 hardware shifts command 0x9f on MOSI while PA4 is held low; three further byte times clock the ID response into SPI1_DR",
+    "single_probe_peripheral": false,
+    "distinction": "first probe uses hardware SPI1; fallback bit-bangs GPIOA PA5/PA7"
+  },
+  "limitations": [
+    "Pin-to-ZIF-socket routing and external level-shifting circuitry are not recoverable from firmware alone.",
+    "GPIO port pointer identities are corroborated by direct BSRR/BRR/IDR addresses and register-use patterns; original symbols are absent.",
+    "The fallback resembles I2C signaling but drives PA7 push-pull while transmitting, so it is described as I2C-like rather than standards-compliant I2C.",
+    "No hardware transaction was performed."
+  ]
+}

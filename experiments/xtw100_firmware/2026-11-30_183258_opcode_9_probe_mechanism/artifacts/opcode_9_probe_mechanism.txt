@@ -1,0 +1,7 @@
+XTW100 opcode 9 probe mechanism
+Source SHA-256: 4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb
+First probe: hardware SPI1, mode 3, PA4 active-low chip select
+ID transaction: 0x9f plus three clocking bytes; RX bytes 1..3 become response[0..2]
+Fallback: GPIO bit-bang on PA5 clock and PA7 data; no I2C peripheral
+Buffers: command 0x20000b04, response 0x200005f8, SPI staging on stack
+Hardware transaction performed: False
