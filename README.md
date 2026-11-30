@@ -4,6 +4,8 @@ This project is an attempt to fix an issue where my 12 year old dellu2414h flick
 
 https://www.youtube.com/watch?v=ZaS5HUK-wPY
 
+I currently have 3 of these monitors, but one has been disassembled for the purpose of extracting the firmware from the PCB board.
+
 ## Extracting the firmware
 
 The DELL chip runs on 3.3V, so we need a programmer that supports that.
