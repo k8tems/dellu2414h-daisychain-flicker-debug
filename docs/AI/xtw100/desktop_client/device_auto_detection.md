@@ -8,6 +8,11 @@ The behavior was reconstructed from `FUN_00405730` in the reference executable
 and compared with captured USB traffic. Names such as `result_type` are
 descriptive names assigned during reverse engineering.
 
+This document covers the desktop side of the exchange. For the STM32
+firmware's opcode-9 dispatcher case, serial-flash ID probe, fallback capacity
+probe, and response construction, see
+[`../firmware/auto_detection_opcode_9.md`](../firmware/auto_detection_opcode_9.md).
+
 ## Migration provenance
 
 This document was migrated from

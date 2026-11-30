@@ -71,6 +71,11 @@ Endpoint 4 receive function at 0x08002704
 `recv_opcode_dispatcher` at 0x08001F20 dispatches on payload byte 1
 ```
 
+Opcode `0x09` follows a confirmed case in this dispatcher. It first attempts a
+serial-flash ID probe and then a two-wire/I2C-like capacity probe if the first
+attempt fails. See [Firmware auto-detection: opcode 9](firmware/auto_detection_opcode_9.md)
+for the case-specific control flow and response construction.
+
 For endpoint 5 OUT data, the mechanism is the same but uses EP5's receive
 buffer. The receive function at `0x08002734` accumulates data in SRAM and then
 passes completed chunks to a configured function pointer whose target remains
@@ -140,7 +145,9 @@ parsing a command directly from `USB_EPnR`.
 
 - [Desktop-client programmer protocol](desktop_client/programmer_communication_protocol.md)
 - [Device auto-detection exchange](desktop_client/device_auto_detection.md)
+- [Firmware auto-detection: opcode 9](firmware/auto_detection_opcode_9.md)
 - [XTW100 firmware interrupts](firmware/interrupts.md)
 - [USB IRQ call-graph experiment](../../../experiments/xtw100_firmware/2026-11-30_152846_usb_irq_call_graph/docs/result_interpretation.md)
 - [USB RX caller/data-flow experiment](../../../experiments/xtw100_firmware/2026-11-30_174439_usb_rx_caller_dataflow_trace/docs/result_interpretation.md)
+- [Opcode 9 handling experiment](../../../experiments/xtw100_firmware/2026-11-30_180637_analyze_opcode_9_handling/docs/result_interpretation.md)
 - STMicroelectronics [RM0008 reference manual](https://www.st.com/resource/en/reference_manual/rm0008-stm32f103xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
