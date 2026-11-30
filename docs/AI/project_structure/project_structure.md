@@ -64,6 +64,13 @@ Ghidra, add its address, exact label, and brief context to
 synchronized with the analysis database so later experiments can distinguish
 analyst-assigned names from symbols present in the firmware.
 
+When the user asks to rename a function or data label, do not propagate that
+rename into past experiments. Completed experiment contents preserve the names
+and analysis state used when they were executed, and generated files under
+their `artifacts/` directories are immutable historical evidence. Apply the
+new name only to the current analysis database and current technical label
+documentation unless the user explicitly requests a new experiment.
+
 ## Datasets
 
 Use `datasets/` for canonical evidence captured from hardware, the operating
