@@ -1,3 +1,9 @@
+## About
+
+This project is an attempt to fix an issue where my 12 year old dellu2414h flickers when daisychain(DP1.2) is enabled
+
+https://www.youtube.com/watch?v=ZaS5HUK-wPY
+
 ## Extracting the firmware
 
 The DELL chip runs on 3.3V, so we need a programmer that supports that.
