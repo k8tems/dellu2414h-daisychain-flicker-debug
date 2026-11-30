@@ -1,0 +1,3568 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "E:\\Projects\\dellu2414h-daisychain-flicker-debug\\bin\\xtw100\\firmware\\stm32f103c8t6\\xtw100编程器固件.bin",
+    "size_bytes": 131072,
+    "sha256": "4a41014bcb542dfff5fc09bdfee01f5f61e72b8fbf3ef6ef872eda75de3f9bfb",
+    "architecture": "Arm Cortex-M3 / Thumb-2"
+  },
+  "analysis": {
+    "root": "080006b6",
+    "function_count": 70,
+    "reachable_function_count": 70,
+    "scope": "transitive closure of Ghidra direct calls plus statically resolved endpoint callbacks",
+    "function_metadata_source": "artifacts/ghidra_call_graph_snapshot.json",
+    "register_reference_method": "Capstone disassembly with lightweight PC-relative constant propagation",
+    "limitations": [
+      "Unresolved register-indirect calls below the endpoint callback layer remain explicit and are not guessed.",
+      "Interfaces without an inferred prototype retain Ghidra's auto-signature and are marked not_recovered.",
+      "Constant propagation is intentionally conservative and may omit addresses formed through complex arithmetic."
+    ]
+  },
+  "endpoint_callback_table": [
+    {
+      "endpoint": 0,
+      "stored_value": "0x0800086B",
+      "target": "0800086a",
+      "thumb_bit_set": true
+    },
+    {
+      "endpoint": 1,
+      "stored_value": "0x08000B23",
+      "target": "08000b22",
+      "thumb_bit_set": true
+    },
+    {
+      "endpoint": 2,
+      "stored_value": "0x08000B25",
+      "target": "08000b24",
+      "thumb_bit_set": true
+    },
+    {
+      "endpoint": 3,
+      "stored_value": "0x08000B43",
+      "target": "08000b42",
+      "thumb_bit_set": true
+    },
+    {
+      "endpoint": 4,
+      "stored_value": "0x08000B45",
+      "target": "08000b44",
+      "thumb_bit_set": true
+    },
+    {
+      "endpoint": 5,
+      "stored_value": "0x08000B4F",
+      "target": "08000b4e",
+      "thumb_bit_set": true
+    },
+    {
+      "endpoint": 6,
+      "stored_value": "0x08000B6D",
+      "target": "08000b6c",
+      "thumb_bit_set": true
+    },
+    {
+      "endpoint": 7,
+      "stored_value": "0x00000000",
+      "target": null,
+      "thumb_bit_set": false
+    }
+  ],
+  "usb_register_references": [
+    {
+      "function": "080006b6",
+      "instruction": "080006bc",
+      "register": "USB_ISTR",
+      "address": "0x40005C44",
+      "access": "read",
+      "instruction_text": "ldr r6, [r0]"
+    },
+    {
+      "function": "080006b6",
+      "instruction": "080006d4",
+      "register": "USB_ISTR",
+      "address": "0x40005C44",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "080006b6",
+      "instruction": "080006ec",
+      "register": "USB_ISTR",
+      "address": "0x40005C44",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "080006b6",
+      "instruction": "08000704",
+      "register": "USB_ISTR",
+      "address": "0x40005C44",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "080006b6",
+      "instruction": "08000714",
+      "register": "USB_ISTR",
+      "address": "0x40005C44",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "080006b6",
+      "instruction": "08000736",
+      "register": "USB_ISTR",
+      "address": "0x40005C44",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "080006b6",
+      "instruction": "08000746",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "read",
+      "instruction_text": "ldr r5, [r0]"
+    },
+    {
+      "function": "080006b6",
+      "instruction": "08000762",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "080006b6",
+      "instruction": "080007a2",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "080006b6",
+      "instruction": "080007b8",
+      "register": "USB_ISTR",
+      "address": "0x40005C44",
+      "access": "read",
+      "instruction_text": "ldr r0, [r0]"
+    },
+    {
+      "function": "08000426",
+      "instruction": "0800042c",
+      "register": "USB_ISTR",
+      "address": "0x40005C44",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "08000426",
+      "instruction": "08000434",
+      "register": "USB_CNTR",
+      "address": "0x40005C40",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "08000426",
+      "instruction": "08000442",
+      "register": "USB_BTABLE",
+      "address": "0x40005C50",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "08000426",
+      "instruction": "0800047c",
+      "register": "USB_EP0R",
+      "address": "0x40005C00",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "08000426",
+      "instruction": "08000484",
+      "register": "USB_DADDR",
+      "address": "0x40005C4C",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "08000488",
+      "instruction": "0800048c",
+      "register": "USB_CNTR",
+      "address": "0x40005C40",
+      "access": "read",
+      "instruction_text": "ldr r0, [r0]"
+    },
+    {
+      "function": "08000488",
+      "instruction": "08000496",
+      "register": "USB_CNTR",
+      "address": "0x40005C40",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "08000488",
+      "instruction": "0800049a",
+      "register": "USB_CNTR",
+      "address": "0x40005C40",
+      "access": "read",
+      "instruction_text": "ldr r0, [r0]"
+    },
+    {
+      "function": "08000488",
+      "instruction": "080004a0",
+      "register": "USB_CNTR",
+      "address": "0x40005C40",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "080004a6",
+      "instruction": "080004aa",
+      "register": "USB_CNTR",
+      "address": "0x40005C40",
+      "access": "read",
+      "instruction_text": "ldr r0, [r0]"
+    },
+    {
+      "function": "080004a6",
+      "instruction": "080004b4",
+      "register": "USB_CNTR",
+      "address": "0x40005C40",
+      "access": "write",
+      "instruction_text": "str r0, [r1]"
+    },
+    {
+      "function": "080004ba",
+      "instruction": "080004c2",
+      "register": "USB_DADDR",
+      "address": "0x40005C4C",
+      "access": "write",
+      "instruction_text": "str r1, [r2]"
+    },
+    {
+      "function": "08000318",
+      "instruction": "08000326",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "read",
+      "instruction_text": "ldr r2, [r3]"
+    },
+    {
+      "function": "08000318",
+      "instruction": "0800033c",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "write",
+      "instruction_text": "str r3, [r4]"
+    },
+    {
+      "function": "08000318",
+      "instruction": "0800034e",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "write",
+      "instruction_text": "str r3, [r4]"
+    },
+    {
+      "function": "08000352",
+      "instruction": "08000360",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "read",
+      "instruction_text": "ldr r3, [r4]"
+    },
+    {
+      "function": "08000352",
+      "instruction": "0800037c",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "write",
+      "instruction_text": "str r4, [r5]"
+    },
+    {
+      "function": "08000352",
+      "instruction": "08000394",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "write",
+      "instruction_text": "str r4, [r5]"
+    },
+    {
+      "function": "080004d8",
+      "instruction": "08000594",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "write",
+      "instruction_text": "str r0, [r3]"
+    },
+    {
+      "function": "08000642",
+      "instruction": "0800068e",
+      "register": "USB_EPnR",
+      "address": "0x40005C00 + 4*n",
+      "access": "read",
+      "instruction_text": "ldr r0, [r0]"
+    }
+  ],
+  "unresolved_indirect_calls": [
+    {
+      "caller": "08002734",
+      "call_site": "0800275e",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08002734",
+      "call_site": "080027b2",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08002674",
+      "call_site": "08002692",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08002674",
+      "call_site": "080026ca",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08001f7e",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08001f8e",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08001f9e",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08001fae",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08001fbe",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08001fcc",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08002000",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08002008",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08002018",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08002020",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08002060",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "0800206c",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "08001f20",
+      "call_site": "08002074",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "080054b8",
+      "call_site": "08005586",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "080054b8",
+      "call_site": "080055e2",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "080054b8",
+      "call_site": "08005700",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "080054b8",
+      "call_site": "08005712",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    },
+    {
+      "caller": "080054b8",
+      "call_site": "0800572a",
+      "target": null,
+      "name": null,
+      "ref_type": "COMPUTED_CALL",
+      "direct": false,
+      "external": false
+    }
+  ],
+  "functions": [
+    {
+      "name": "USB_LP_CAN_RX0_handler",
+      "address": "080006b6",
+      "body_start": "080006b6",
+      "body_end": "080007c3",
+      "body_ranges": [
+        {
+          "start": "080006b6",
+          "end": "08000717"
+        },
+        {
+          "start": "08000730",
+          "end": "080007c3"
+        }
+      ],
+      "body_size": 246,
+      "size_basis": "sum of reachable instruction bytes; literal pools excluded",
+      "ghidra_signature": null,
+      "interface": {
+        "prototype": "void USB_LP_CAN_RX0_handler(void)",
+        "abi": "Arm Cortex-M exception entry/return",
+        "parameters": [],
+        "return": "exception return via pop {..., pc}",
+        "confidence": "high"
+      },
+      "usb_register_references": [
+        {
+          "instruction": "080006bc",
+          "register": "USB_ISTR",
+          "address": "0x40005C44",
+          "access": "read",
+          "instruction_text": "ldr r6, [r0]"
+        },
+        {
+          "instruction": "080006d4",
+          "register": "USB_ISTR",
+          "address": "0x40005C44",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "080006ec",
+          "register": "USB_ISTR",
+          "address": "0x40005C44",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "08000704",
+          "register": "USB_ISTR",
+          "address": "0x40005C44",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "08000714",
+          "register": "USB_ISTR",
+          "address": "0x40005C44",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "08000736",
+          "register": "USB_ISTR",
+          "address": "0x40005C44",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "08000746",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "read",
+          "instruction_text": "ldr r5, [r0]"
+        },
+        {
+          "instruction": "08000762",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "080007a2",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "080007b8",
+          "register": "USB_ISTR",
+          "address": "0x40005C44",
+          "access": "read",
+          "instruction_text": "ldr r0, [r0]"
+        }
+      ],
+      "call_depth": 0,
+      "calls": [
+        {
+          "call_site": "080006c4",
+          "target": "08000426",
+          "kind": "direct",
+          "condition": "USB_ISTR.RESET"
+        },
+        {
+          "call_site": "080006c8",
+          "target": "08000b14",
+          "kind": "direct",
+          "condition": "USB_ISTR.RESET"
+        },
+        {
+          "call_site": "080006dc",
+          "target": "08000488",
+          "kind": "direct",
+          "condition": "USB_ISTR.SUSP"
+        },
+        {
+          "call_site": "080006e0",
+          "target": "08000b1c",
+          "kind": "direct",
+          "condition": "USB_ISTR.SUSP"
+        },
+        {
+          "call_site": "080006f4",
+          "target": "080004a6",
+          "kind": "direct",
+          "condition": "USB_ISTR.WKUP"
+        },
+        {
+          "call_site": "080006f8",
+          "target": "08000b1e",
+          "kind": "direct",
+          "condition": "USB_ISTR.WKUP"
+        },
+        {
+          "call_site": "0800077a",
+          "target": "0800086a",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=0, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+        },
+        {
+          "call_site": "08000786",
+          "target": "0800086a",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=0, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+        },
+        {
+          "call_site": "080007b4",
+          "target": "0800086a",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=0, event_code=3, event=IN/TX (CTR_TX)"
+        },
+        {
+          "call_site": "0800077a",
+          "target": "08000b22",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=1, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+        },
+        {
+          "call_site": "08000786",
+          "target": "08000b22",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=1, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+        },
+        {
+          "call_site": "080007b4",
+          "target": "08000b22",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=1, event_code=3, event=IN/TX (CTR_TX)"
+        },
+        {
+          "call_site": "0800077a",
+          "target": "08000b24",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=2, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+        },
+        {
+          "call_site": "08000786",
+          "target": "08000b24",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=2, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+        },
+        {
+          "call_site": "080007b4",
+          "target": "08000b24",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=2, event_code=3, event=IN/TX (CTR_TX)"
+        },
+        {
+          "call_site": "0800077a",
+          "target": "08000b42",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=3, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+        },
+        {
+          "call_site": "08000786",
+          "target": "08000b42",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=3, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+        },
+        {
+          "call_site": "080007b4",
+          "target": "08000b42",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=3, event_code=3, event=IN/TX (CTR_TX)"
+        },
+        {
+          "call_site": "0800077a",
+          "target": "08000b44",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=4, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+        },
+        {
+          "call_site": "08000786",
+          "target": "08000b44",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=4, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+        },
+        {
+          "call_site": "080007b4",
+          "target": "08000b44",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=4, event_code=3, event=IN/TX (CTR_TX)"
+        },
+        {
+          "call_site": "0800077a",
+          "target": "08000b4e",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=5, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+        },
+        {
+          "call_site": "08000786",
+          "target": "08000b4e",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=5, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+        },
+        {
+          "call_site": "080007b4",
+          "target": "08000b4e",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=5, event_code=3, event=IN/TX (CTR_TX)"
+        },
+        {
+          "call_site": "0800077a",
+          "target": "08000b6c",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=6, event_code=1, event=SETUP (CTR_RX with SETUP set)"
+        },
+        {
+          "call_site": "08000786",
+          "target": "08000b6c",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=6, event_code=2, event=OUT/RX (CTR_RX without SETUP)"
+        },
+        {
+          "call_site": "080007b4",
+          "target": "08000b6c",
+          "kind": "resolved_indirect_callback",
+          "condition": "endpoint=6, event_code=3, event=IN/TX (CTR_TX)"
+        }
+      ]
+    },
+    {
+      "name": "FUN_08000426",
+      "address": "08000426",
+      "signature": "undefined FUN_08000426(void)",
+      "namespace": "Global",
+      "body_start": "08000426",
+      "body_end": "08000487",
+      "body_size": 98,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void usb_reset_reinitialize(void)",
+        "ghidra_signature": "undefined FUN_08000426(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [
+        {
+          "instruction": "0800042c",
+          "register": "USB_ISTR",
+          "address": "0x40005C44",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "08000434",
+          "register": "USB_CNTR",
+          "address": "0x40005C40",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "08000442",
+          "register": "USB_BTABLE",
+          "address": "0x40005C50",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "0800047c",
+          "register": "USB_EP0R",
+          "address": "0x40005C00",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "08000484",
+          "register": "USB_DADDR",
+          "address": "0x40005C4C",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        }
+      ],
+      "call_depth": 1,
+      "calls": []
+    },
+    {
+      "name": "FUN_08000488",
+      "address": "08000488",
+      "signature": "undefined FUN_08000488(void)",
+      "namespace": "Global",
+      "body_start": "08000488",
+      "body_end": "080004a3",
+      "body_size": 28,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void usb_enter_suspend(void)",
+        "ghidra_signature": "undefined FUN_08000488(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [
+        {
+          "instruction": "0800048c",
+          "register": "USB_CNTR",
+          "address": "0x40005C40",
+          "access": "read",
+          "instruction_text": "ldr r0, [r0]"
+        },
+        {
+          "instruction": "08000496",
+          "register": "USB_CNTR",
+          "address": "0x40005C40",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        },
+        {
+          "instruction": "0800049a",
+          "register": "USB_CNTR",
+          "address": "0x40005C40",
+          "access": "read",
+          "instruction_text": "ldr r0, [r0]"
+        },
+        {
+          "instruction": "080004a0",
+          "register": "USB_CNTR",
+          "address": "0x40005C40",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        }
+      ],
+      "call_depth": 1,
+      "calls": []
+    },
+    {
+      "name": "FUN_080004a6",
+      "address": "080004a6",
+      "signature": "undefined FUN_080004a6(void)",
+      "namespace": "Global",
+      "body_start": "080004a6",
+      "body_end": "080004b7",
+      "body_size": 18,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void usb_leave_suspend(void)",
+        "ghidra_signature": "undefined FUN_080004a6(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [
+        {
+          "instruction": "080004aa",
+          "register": "USB_CNTR",
+          "address": "0x40005C40",
+          "access": "read",
+          "instruction_text": "ldr r0, [r0]"
+        },
+        {
+          "instruction": "080004b4",
+          "register": "USB_CNTR",
+          "address": "0x40005C40",
+          "access": "write",
+          "instruction_text": "str r0, [r1]"
+        }
+      ],
+      "call_depth": 1,
+      "calls": []
+    },
+    {
+      "name": "FUN_0800086a",
+      "address": "0800086a",
+      "signature": "undefined FUN_0800086a(void)",
+      "namespace": "Global",
+      "body_start": "0800086a",
+      "body_end": "08000ae7",
+      "body_size": 618,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void endpoint_0_callback(uint32_t event_code)",
+        "ghidra_signature": "undefined FUN_0800086a(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 1,
+      "calls": [
+        {
+          "call_site": "0800087e",
+          "target": "080007ee",
+          "name": "FUN_080007ee",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000888",
+          "target": "08000598",
+          "name": "FUN_08000598",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080008bc",
+          "target": "08002f98",
+          "name": "FUN_08002f98",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080008c4",
+          "target": "080007fa",
+          "name": "FUN_080007fa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080008cc",
+          "target": "080050e8",
+          "name": "FUN_080050e8",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080008d4",
+          "target": "08000850",
+          "name": "FUN_08000850",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080008dc",
+          "target": "080050e8",
+          "name": "FUN_080050e8",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080008e4",
+          "target": "08000850",
+          "name": "FUN_08000850",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000910",
+          "target": "08000850",
+          "name": "FUN_08000850",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000916",
+          "target": "08002ee0",
+          "name": "FUN_08002ee0",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "0800091e",
+          "target": "080007fa",
+          "name": "FUN_080007fa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000926",
+          "target": "080005c4",
+          "name": "FUN_080005c4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000954",
+          "target": "080007fa",
+          "name": "FUN_080007fa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "0800095a",
+          "target": "080051d4",
+          "name": "FUN_080051d4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000962",
+          "target": "08000850",
+          "name": "FUN_08000850",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000966",
+          "target": "08000b20",
+          "name": "FUN_08000b20",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080009b0",
+          "target": "080007fa",
+          "name": "FUN_080007fa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080009b6",
+          "target": "08005388",
+          "name": "FUN_08005388",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080009be",
+          "target": "08000850",
+          "name": "FUN_08000850",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080009fe",
+          "target": "08000d6c",
+          "name": "FUN_08000d6c",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000a04",
+          "target": "08000850",
+          "name": "FUN_08000850",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000a1a",
+          "target": "08000d7e",
+          "name": "FUN_08000d7e",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000a26",
+          "target": "080007fa",
+          "name": "FUN_080007fa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000a3c",
+          "target": "080005c4",
+          "name": "FUN_080005c4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000a5a",
+          "target": "0800082e",
+          "name": "FUN_0800082e",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000a9c",
+          "target": "0800085e",
+          "name": "FUN_0800085e",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000aae",
+          "target": "080007fa",
+          "name": "FUN_080007fa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000ace",
+          "target": "080004ba",
+          "name": "FUN_080004ba",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000ad6",
+          "target": "080005d4",
+          "name": "FUN_080005d4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000ade",
+          "target": "080005d4",
+          "name": "FUN_080005d4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08000b14",
+      "address": "08000b14",
+      "signature": "undefined FUN_08000b14(void)",
+      "namespace": "Global",
+      "body_start": "08000b14",
+      "body_end": "08000b1b",
+      "body_size": 8,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void usb_reset_hook(void)",
+        "ghidra_signature": "undefined FUN_08000b14(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 1,
+      "calls": [
+        {
+          "call_site": "08000b16",
+          "target": "080007cc",
+          "name": "FUN_080007cc",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08000b1c",
+      "address": "08000b1c",
+      "signature": "undefined FUN_08000b1c(void)",
+      "namespace": "Global",
+      "body_start": "08000b1c",
+      "body_end": "08000b1d",
+      "body_size": 2,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void usb_suspend_hook(void)",
+        "ghidra_signature": "undefined FUN_08000b1c(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 1,
+      "calls": []
+    },
+    {
+      "name": "FUN_08000b1e",
+      "address": "08000b1e",
+      "signature": "undefined FUN_08000b1e(void)",
+      "namespace": "Global",
+      "body_start": "08000b1e",
+      "body_end": "08000b1f",
+      "body_size": 2,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void usb_wakeup_hook(void)",
+        "ghidra_signature": "undefined FUN_08000b1e(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 1,
+      "calls": []
+    },
+    {
+      "name": "endpoint_1_noop_callback",
+      "address": "08000b22",
+      "body_start": "08000b22",
+      "body_end": "08000b23",
+      "body_size": 2,
+      "size_basis": "single Thumb bx lr instruction",
+      "ghidra_signature": null,
+      "interface": {
+        "prototype": "void endpoint_1_noop_callback(uint32_t event_code)",
+        "ghidra_signature": null,
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 1,
+      "calls": []
+    },
+    {
+      "name": "FUN_08000b24",
+      "address": "08000b24",
+      "signature": "undefined FUN_08000b24(void)",
+      "namespace": "Global",
+      "body_start": "08000b24",
+      "body_end": "08000b41",
+      "body_size": 30,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void endpoint_2_callback(uint32_t event_code)",
+        "ghidra_signature": "undefined FUN_08000b24(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 1,
+      "calls": [
+        {
+          "call_site": "08000b32",
+          "target": "08002734",
+          "name": "FUN_08002734",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000b38",
+          "target": "08002674",
+          "name": "FUN_08002674",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "endpoint_3_noop_callback",
+      "address": "08000b42",
+      "body_start": "08000b42",
+      "body_end": "08000b43",
+      "body_size": 2,
+      "size_basis": "single Thumb bx lr instruction",
+      "ghidra_signature": null,
+      "interface": {
+        "prototype": "void endpoint_3_noop_callback(uint32_t event_code)",
+        "ghidra_signature": null,
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 1,
+      "calls": []
+    },
+    {
+      "name": "FUN_08000b44",
+      "address": "08000b44",
+      "signature": "undefined FUN_08000b44(void)",
+      "namespace": "Global",
+      "body_start": "08000b44",
+      "body_end": "08000b4d",
+      "body_size": 10,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void endpoint_4_callback(uint32_t event_code)",
+        "ghidra_signature": "undefined FUN_08000b44(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 1,
+      "calls": [
+        {
+          "call_site": "08000b48",
+          "target": "08002704",
+          "name": "FUN_08002704",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08000b4e",
+      "address": "08000b4e",
+      "signature": "undefined FUN_08000b4e(void)",
+      "namespace": "Global",
+      "body_start": "08000b4e",
+      "body_end": "08000b6b",
+      "body_size": 30,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void endpoint_5_callback(uint32_t event_code)",
+        "ghidra_signature": "undefined FUN_08000b4e(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 1,
+      "calls": [
+        {
+          "call_site": "08000b5c",
+          "target": "08002734",
+          "name": "FUN_08002734",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08000b62",
+          "target": "08002674",
+          "name": "FUN_08002674",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "endpoint_6_noop_callback",
+      "address": "08000b6c",
+      "body_start": "08000b6c",
+      "body_end": "08000b6d",
+      "body_size": 2,
+      "size_basis": "single Thumb bx lr instruction",
+      "ghidra_signature": null,
+      "interface": {
+        "prototype": "void endpoint_6_noop_callback(uint32_t event_code)",
+        "ghidra_signature": null,
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 1,
+      "calls": []
+    },
+    {
+      "name": "FUN_080004ba",
+      "address": "080004ba",
+      "signature": "undefined FUN_080004ba(void)",
+      "namespace": "Global",
+      "body_start": "080004ba",
+      "body_end": "080004c5",
+      "body_size": 12,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080004ba(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [
+        {
+          "instruction": "080004c2",
+          "register": "USB_DADDR",
+          "address": "0x40005C4C",
+          "access": "write",
+          "instruction_text": "str r1, [r2]"
+        }
+      ],
+      "call_depth": 2,
+      "calls": []
+    },
+    {
+      "name": "FUN_08000598",
+      "address": "08000598",
+      "signature": "undefined FUN_08000598(void)",
+      "namespace": "Global",
+      "body_start": "08000598",
+      "body_end": "08000599",
+      "body_size": 2,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08000598(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": []
+    },
+    {
+      "name": "FUN_080005c4",
+      "address": "080005c4",
+      "signature": "undefined FUN_080005c4(void)",
+      "namespace": "Global",
+      "body_start": "080005c4",
+      "body_end": "080005d3",
+      "body_size": 16,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080005c4(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "080005ce",
+          "target": "08000352",
+          "name": "FUN_08000352",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_080005d4",
+      "address": "080005d4",
+      "signature": "undefined FUN_080005d4(void)",
+      "namespace": "Global",
+      "body_start": "080005d4",
+      "body_end": "080005e9",
+      "body_size": 22,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080005d4(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "080005da",
+          "target": "08000318",
+          "name": "FUN_08000318",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080005e4",
+          "target": "08000352",
+          "name": "FUN_08000352",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_080007cc",
+      "address": "080007cc",
+      "signature": "undefined FUN_080007cc(void)",
+      "namespace": "Global",
+      "body_start": "080007cc",
+      "body_end": "080007ed",
+      "body_size": 34,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": "void reset_usb_software_state(void)",
+        "ghidra_signature": "undefined FUN_080007cc(void)",
+        "status": "inferred",
+        "confidence": "high",
+        "note": "Inferred from call sites and decompiler data flow."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": []
+    },
+    {
+      "name": "FUN_080007ee",
+      "address": "080007ee",
+      "signature": "undefined FUN_080007ee(void)",
+      "namespace": "Global",
+      "body_start": "080007ee",
+      "body_end": "080007f9",
+      "body_size": 12,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080007ee(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "080007f4",
+          "target": "080005ec",
+          "name": "FUN_080005ec",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_080007fa",
+      "address": "080007fa",
+      "signature": "undefined FUN_080007fa(void)",
+      "namespace": "Global",
+      "body_start": "080007fa",
+      "body_end": "0800082d",
+      "body_size": 52,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080007fa(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "08000814",
+          "target": "08000642",
+          "name": "FUN_08000642",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_0800082e",
+      "address": "0800082e",
+      "signature": "undefined FUN_0800082e(void)",
+      "namespace": "Global",
+      "body_start": "0800082e",
+      "body_end": "0800084f",
+      "body_size": 34,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_0800082e(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "08000836",
+          "target": "080005ec",
+          "name": "FUN_080005ec",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08000850",
+      "address": "08000850",
+      "signature": "undefined FUN_08000850(void)",
+      "namespace": "Global",
+      "body_start": "08000850",
+      "body_end": "0800085d",
+      "body_size": 14,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08000850(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "08000858",
+          "target": "08000642",
+          "name": "FUN_08000642",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_0800085e",
+      "address": "0800085e",
+      "signature": "undefined FUN_0800085e(void)",
+      "namespace": "Global",
+      "body_start": "0800085e",
+      "body_end": "08000869",
+      "body_size": 12,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_0800085e(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "08000864",
+          "target": "080005ec",
+          "name": "FUN_080005ec",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08000b20",
+      "address": "08000b20",
+      "signature": "undefined FUN_08000b20(void)",
+      "namespace": "Global",
+      "body_start": "08000b20",
+      "body_end": "08000b21",
+      "body_size": 2,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08000b20(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": []
+    },
+    {
+      "name": "FUN_08000d6c",
+      "address": "08000d6c",
+      "signature": "undefined FUN_08000d6c(void)",
+      "namespace": "Global",
+      "body_start": "08000d6c",
+      "body_end": "08000d7d",
+      "body_size": 18,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08000d6c(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": []
+    },
+    {
+      "name": "FUN_08000d7e",
+      "address": "08000d7e",
+      "signature": "undefined FUN_08000d7e(void)",
+      "namespace": "Global",
+      "body_start": "08000d7e",
+      "body_end": "08000d87",
+      "body_size": 10,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08000d7e(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": []
+    },
+    {
+      "name": "FUN_08002674",
+      "address": "08002674",
+      "signature": "undefined FUN_08002674(void)",
+      "namespace": "Global",
+      "body_start": "08002674",
+      "body_end": "08002703",
+      "body_size": 144,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002674(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "08002692",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "080026a4",
+          "target": "08000642",
+          "name": "FUN_08000642",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080026ca",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "080026de",
+          "target": "08000642",
+          "name": "FUN_08000642",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080026fe",
+          "target": "08000642",
+          "name": "FUN_08000642",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08002704",
+      "address": "08002704",
+      "signature": "undefined FUN_08002704(void)",
+      "namespace": "Global",
+      "body_start": "08002704",
+      "body_end": "08002733",
+      "body_size": 48,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002704(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "0800270c",
+          "target": "080005ec",
+          "name": "FUN_080005ec",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08002718",
+          "target": "08001f20",
+          "name": "FUN_08001f20",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "0800272e",
+          "target": "08000642",
+          "name": "FUN_08000642",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08002734",
+      "address": "08002734",
+      "signature": "undefined FUN_08002734(void)",
+      "namespace": "Global",
+      "body_start": "08002734",
+      "body_end": "080027c3",
+      "body_size": 144,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002734(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "08002742",
+          "target": "080005ec",
+          "name": "FUN_080005ec",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "0800275e",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08002786",
+          "target": "080005ec",
+          "name": "FUN_080005ec",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080027b2",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08002ee0",
+      "address": "08002ee0",
+      "signature": "undefined FUN_08002ee0(void)",
+      "namespace": "Global",
+      "body_start": "08002ee0",
+      "body_end": "08002f83",
+      "body_size": 164,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002ee0(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": []
+    },
+    {
+      "name": "FUN_08002f98",
+      "address": "08002f98",
+      "signature": "undefined FUN_08002f98(void)",
+      "namespace": "Global",
+      "body_start": "08002f98",
+      "body_end": "08003037",
+      "body_size": 160,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002f98(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": []
+    },
+    {
+      "name": "FUN_080050e8",
+      "address": "080050e8",
+      "signature": "undefined FUN_080050e8(void)",
+      "namespace": "Global",
+      "body_start": "080050e8",
+      "body_end": "080051b9",
+      "body_size": 210,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080050e8(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "0800510a",
+          "target": "080004b8",
+          "name": "FUN_080004b8",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "0800511e",
+          "target": "080004b8",
+          "name": "FUN_080004b8",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08005178",
+          "target": "080005c4",
+          "name": "FUN_080005c4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08005196",
+          "target": "080005d4",
+          "name": "FUN_080005d4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_080051d4",
+      "address": "080051d4",
+      "signature": "undefined FUN_080051d4(void)",
+      "namespace": "Global",
+      "body_start": "080051d4",
+      "body_end": "08005363",
+      "body_size": 400,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080051d4(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "0800523a",
+          "target": "080005aa",
+          "name": "FUN_080005aa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08005250",
+          "target": "080005aa",
+          "name": "FUN_080005aa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "0800526e",
+          "target": "080004c6",
+          "name": "FUN_080004c6",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080052ce",
+          "target": "080004d8",
+          "name": "FUN_080004d8",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080052d4",
+          "target": "0800059a",
+          "name": "FUN_0800059a",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080052da",
+          "target": "080005b8",
+          "name": "FUN_080005b8",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08005310",
+          "target": "080005aa",
+          "name": "FUN_080005aa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08005326",
+          "target": "080005aa",
+          "name": "FUN_080005aa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08005342",
+          "target": "080004c6",
+          "name": "FUN_080004c6",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08005388",
+      "address": "08005388",
+      "signature": "undefined FUN_08005388(void)",
+      "namespace": "Global",
+      "body_start": "08005388",
+      "body_end": "0800549d",
+      "body_size": 276,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08005388(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 2,
+      "calls": [
+        {
+          "call_site": "08005446",
+          "target": "080004d8",
+          "name": "FUN_080004d8",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "0800544c",
+          "target": "0800059a",
+          "name": "FUN_0800059a",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08005452",
+          "target": "080005b8",
+          "name": "FUN_080005b8",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "0800547c",
+          "target": "080005aa",
+          "name": "FUN_080005aa",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08000318",
+      "address": "08000318",
+      "signature": "undefined FUN_08000318(void)",
+      "namespace": "Global",
+      "body_start": "08000318",
+      "body_end": "08000351",
+      "body_size": 58,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08000318(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [
+        {
+          "instruction": "08000326",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "read",
+          "instruction_text": "ldr r2, [r3]"
+        },
+        {
+          "instruction": "0800033c",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "write",
+          "instruction_text": "str r3, [r4]"
+        },
+        {
+          "instruction": "0800034e",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "write",
+          "instruction_text": "str r3, [r4]"
+        }
+      ],
+      "call_depth": 3,
+      "calls": []
+    },
+    {
+      "name": "FUN_08000352",
+      "address": "08000352",
+      "signature": "undefined FUN_08000352(void)",
+      "namespace": "Global",
+      "body_start": "08000352",
+      "body_end": "08000397",
+      "body_size": 70,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08000352(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [
+        {
+          "instruction": "08000360",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "read",
+          "instruction_text": "ldr r3, [r4]"
+        },
+        {
+          "instruction": "0800037c",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "write",
+          "instruction_text": "str r4, [r5]"
+        },
+        {
+          "instruction": "08000394",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "write",
+          "instruction_text": "str r4, [r5]"
+        }
+      ],
+      "call_depth": 3,
+      "calls": []
+    },
+    {
+      "name": "FUN_080004b8",
+      "address": "080004b8",
+      "signature": "undefined FUN_080004b8(void)",
+      "namespace": "Global",
+      "body_start": "080004b8",
+      "body_end": "080004b9",
+      "body_size": 2,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080004b8(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 3,
+      "calls": []
+    },
+    {
+      "name": "FUN_080004c6",
+      "address": "080004c6",
+      "signature": "undefined FUN_080004c6(void)",
+      "namespace": "Global",
+      "body_start": "080004c6",
+      "body_end": "080004d7",
+      "body_size": 18,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080004c6(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 3,
+      "calls": []
+    },
+    {
+      "name": "FUN_080004d8",
+      "address": "080004d8",
+      "signature": "undefined FUN_080004d8(void)",
+      "namespace": "Global",
+      "body_start": "080004d8",
+      "body_end": "08000597",
+      "body_size": 192,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080004d8(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [
+        {
+          "instruction": "08000594",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "write",
+          "instruction_text": "str r0, [r3]"
+        }
+      ],
+      "call_depth": 3,
+      "calls": []
+    },
+    {
+      "name": "FUN_0800059a",
+      "address": "0800059a",
+      "signature": "undefined FUN_0800059a(void)",
+      "namespace": "Global",
+      "body_start": "0800059a",
+      "body_end": "080005a9",
+      "body_size": 16,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_0800059a(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 3,
+      "calls": [
+        {
+          "call_site": "080005a4",
+          "target": "08000352",
+          "name": "FUN_08000352",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_080005aa",
+      "address": "080005aa",
+      "signature": "undefined FUN_080005aa(void)",
+      "namespace": "Global",
+      "body_start": "080005aa",
+      "body_end": "080005b7",
+      "body_size": 14,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080005aa(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 3,
+      "calls": [
+        {
+          "call_site": "080005b2",
+          "target": "08000352",
+          "name": "FUN_08000352",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_080005b8",
+      "address": "080005b8",
+      "signature": "undefined FUN_080005b8(void)",
+      "namespace": "Global",
+      "body_start": "080005b8",
+      "body_end": "080005c3",
+      "body_size": 12,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080005b8(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 3,
+      "calls": [
+        {
+          "call_site": "080005be",
+          "target": "08000318",
+          "name": "FUN_08000318",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_080005ec",
+      "address": "080005ec",
+      "signature": "undefined FUN_080005ec(void)",
+      "namespace": "Global",
+      "body_start": "080005ec",
+      "body_end": "08000641",
+      "body_size": 86,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080005ec(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 3,
+      "calls": [
+        {
+          "call_site": "08000638",
+          "target": "08000352",
+          "name": "FUN_08000352",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08000642",
+      "address": "08000642",
+      "signature": "undefined FUN_08000642(void)",
+      "namespace": "Global",
+      "body_start": "08000642",
+      "body_end": "080006a9",
+      "body_size": 104,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08000642(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [
+        {
+          "instruction": "0800068e",
+          "register": "USB_EPnR",
+          "address": "0x40005C00 + 4*n",
+          "access": "read",
+          "instruction_text": "ldr r0, [r0]"
+        }
+      ],
+      "call_depth": 3,
+      "calls": [
+        {
+          "call_site": "080006a0",
+          "target": "08000352",
+          "name": "FUN_08000352",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08001f20",
+      "address": "08001f20",
+      "signature": "undefined FUN_08001f20(void)",
+      "namespace": "Global",
+      "body_start": "08001f20",
+      "body_end": "08002091",
+      "body_size": 356,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08001f20(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 3,
+      "calls": [
+        {
+          "call_site": "08001f52",
+          "target": "08002ddc",
+          "name": "FUN_08002ddc",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001f72",
+          "target": "08003710",
+          "name": "FUN_08003710",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001f7e",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08001f82",
+          "target": "080042d4",
+          "name": "FUN_080042d4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001f8e",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08001f92",
+          "target": "080050a0",
+          "name": "FUN_080050a0",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001f9e",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08001fa2",
+          "target": "08004880",
+          "name": "FUN_08004880",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001fae",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08001fb2",
+          "target": "08003b8c",
+          "name": "FUN_08003b8c",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001fbe",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08001fcc",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08001ff0",
+          "target": "08002ddc",
+          "name": "FUN_08002ddc",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001ff4",
+          "target": "08003710",
+          "name": "FUN_08003710",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08002000",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08002008",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "0800200c",
+          "target": "080042d4",
+          "name": "FUN_080042d4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08002018",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08002020",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08002034",
+          "target": "08003058",
+          "name": "FUN_08003058",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08002060",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "0800206c",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08002074",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "0800207a",
+          "target": "08001ddc",
+          "name": "FUN_08001ddc",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08002084",
+          "target": "08001e46",
+          "name": "FUN_08001e46",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08002088",
+          "target": "08000100",
+          "name": "FUN_08000100",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08000100",
+      "address": "08000100",
+      "signature": "undefined FUN_08000100(void)",
+      "namespace": "Global",
+      "body_start": "08000100",
+      "body_end": "0800010f",
+      "body_size": 16,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08000100(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 4,
+      "calls": []
+    },
+    {
+      "name": "FUN_08001ddc",
+      "address": "08001ddc",
+      "signature": "undefined FUN_08001ddc(void)",
+      "namespace": "Global",
+      "body_start": "08001ddc",
+      "body_end": "08001e19",
+      "body_size": 62,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08001ddc(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 4,
+      "calls": [
+        {
+          "call_site": "08001dea",
+          "target": "08001a60",
+          "name": "FUN_08001a60",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001e0c",
+          "target": "08001db0",
+          "name": "FUN_08001db0",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08001e46",
+      "address": "08001e46",
+      "signature": "undefined FUN_08001e46(void)",
+      "namespace": "Global",
+      "body_start": "08001e46",
+      "body_end": "08001eb7",
+      "body_size": 102,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08001e46(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 4,
+      "calls": []
+    },
+    {
+      "name": "FUN_08002ddc",
+      "address": "08002ddc",
+      "signature": "undefined FUN_08002ddc(void)",
+      "namespace": "Global",
+      "body_start": "08002ddc",
+      "body_end": "08002dff",
+      "body_size": 36,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002ddc(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 4,
+      "calls": []
+    },
+    {
+      "name": "FUN_08003058",
+      "address": "08003058",
+      "signature": "undefined FUN_08003058(void)",
+      "namespace": "Global",
+      "body_start": "08003058",
+      "body_end": "0800306d",
+      "body_size": 22,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08003058(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 4,
+      "calls": [
+        {
+          "call_site": "08003064",
+          "target": "080054b8",
+          "name": "FUN_080054b8",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08003710",
+      "address": "08003710",
+      "signature": "undefined FUN_08003710(void)",
+      "namespace": "Global",
+      "body_start": "08003710",
+      "body_end": "08003755",
+      "body_size": 70,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08003710(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 4,
+      "calls": []
+    },
+    {
+      "name": "FUN_08003b8c",
+      "address": "08003b8c",
+      "signature": "undefined FUN_08003b8c(void)",
+      "namespace": "Global",
+      "body_start": "08003b8c",
+      "body_end": "08003bbf",
+      "body_size": 52,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08003b8c(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 4,
+      "calls": []
+    },
+    {
+      "name": "FUN_080042d4",
+      "address": "080042d4",
+      "signature": "undefined FUN_080042d4(void)",
+      "namespace": "Global",
+      "body_start": "080042d4",
+      "body_end": "080042fb",
+      "body_size": 40,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080042d4(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 4,
+      "calls": []
+    },
+    {
+      "name": "FUN_08004880",
+      "address": "08004880",
+      "signature": "undefined FUN_08004880(void)",
+      "namespace": "Global",
+      "body_start": "08004880",
+      "body_end": "080048a7",
+      "body_size": 40,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08004880(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 4,
+      "calls": []
+    },
+    {
+      "name": "FUN_080050a0",
+      "address": "080050a0",
+      "signature": "undefined FUN_080050a0(void)",
+      "namespace": "Global",
+      "body_start": "080050a0",
+      "body_end": "080050d7",
+      "body_size": 56,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080050a0(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 4,
+      "calls": []
+    },
+    {
+      "name": "FUN_08001a60",
+      "address": "08001a60",
+      "signature": "undefined FUN_08001a60(void)",
+      "namespace": "Global",
+      "body_start": "08001a60",
+      "body_end": "08001ab7",
+      "body_size": 88,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08001a60(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 5,
+      "calls": [
+        {
+          "call_site": "08001a78",
+          "target": "08001908",
+          "name": "FUN_08001908",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08001db0",
+      "address": "08001db0",
+      "signature": "undefined FUN_08001db0(void)",
+      "namespace": "Global",
+      "body_start": "08001db0",
+      "body_end": "08001dd3",
+      "body_size": 36,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08001db0(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 5,
+      "calls": [
+        {
+          "call_site": "08001dbc",
+          "target": "080019e4",
+          "name": "FUN_080019e4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001dca",
+          "target": "08001cae",
+          "name": "FUN_08001cae",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_080054b8",
+      "address": "080054b8",
+      "signature": "undefined FUN_080054b8(void)",
+      "namespace": "Global",
+      "body_start": "080054b8",
+      "body_end": "08005749",
+      "body_size": 656,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080054b8(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 5,
+      "calls": [
+        {
+          "call_site": "08005586",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "080055e2",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "080056c0",
+          "target": "08002e1a",
+          "name": "FUN_08002e1a",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08005700",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "08005712",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        },
+        {
+          "call_site": "0800572a",
+          "target": null,
+          "name": null,
+          "ref_type": "COMPUTED_CALL",
+          "direct": false,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08001908",
+      "address": "08001908",
+      "signature": "undefined FUN_08001908(void)",
+      "namespace": "Global",
+      "body_start": "08001908",
+      "body_end": "08001955",
+      "body_size": 78,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08001908(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 6,
+      "calls": []
+    },
+    {
+      "name": "FUN_080019e4",
+      "address": "080019e4",
+      "signature": "undefined FUN_080019e4(void)",
+      "namespace": "Global",
+      "body_start": "080019e4",
+      "body_end": "08001a5f",
+      "body_size": 124,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080019e4(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 6,
+      "calls": [
+        {
+          "call_site": "080019f6",
+          "target": "08001908",
+          "name": "FUN_08001908",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001a20",
+          "target": "08002aee",
+          "name": "FUN_08002aee",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001a36",
+          "target": "08002aee",
+          "name": "FUN_08002aee",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08001cae",
+      "address": "08001cae",
+      "signature": "undefined FUN_08001cae(void)",
+      "namespace": "Global",
+      "body_start": "08001cae",
+      "body_end": "08001daf",
+      "body_size": 222,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08001cae(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 6,
+      "calls": [
+        {
+          "call_site": "08001cce",
+          "target": "08001908",
+          "name": "FUN_08001908",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001d24",
+          "target": "08002aee",
+          "name": "FUN_08002aee",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001d32",
+          "target": "08001956",
+          "name": "FUN_08001956",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001d3a",
+          "target": "080019e4",
+          "name": "FUN_080019e4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001d5e",
+          "target": "08001a60",
+          "name": "FUN_08001a60",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001d74",
+          "target": "080019e4",
+          "name": "FUN_080019e4",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001d8c",
+          "target": "080028e8",
+          "name": "FUN_080028e8",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08001d9e",
+          "target": "08002aee",
+          "name": "FUN_08002aee",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08002e1a",
+      "address": "08002e1a",
+      "signature": "undefined FUN_08002e1a(void)",
+      "namespace": "Global",
+      "body_start": "08002e1a",
+      "body_end": "08002e7b",
+      "body_size": 98,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002e1a(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 6,
+      "calls": [
+        {
+          "call_site": "08002e38",
+          "target": "08002ebe",
+          "name": "FUN_08002ebe",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08002e4c",
+          "target": "08002ea0",
+          "name": "FUN_08002ea0",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08002e5e",
+          "target": "08002ea0",
+          "name": "FUN_08002ea0",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08001956",
+      "address": "08001956",
+      "signature": "undefined FUN_08001956(void)",
+      "namespace": "Global",
+      "body_start": "08001956",
+      "body_end": "080019b1",
+      "body_size": 92,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08001956(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 7,
+      "calls": [
+        {
+          "call_site": "0800195e",
+          "target": "08001908",
+          "name": "FUN_08001908",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_080028e8",
+      "address": "080028e8",
+      "signature": "undefined FUN_080028e8(void)",
+      "namespace": "Global",
+      "body_start": "080028e8",
+      "body_end": "0800292f",
+      "body_size": 72,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080028e8(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 7,
+      "calls": [
+        {
+          "call_site": "080028f2",
+          "target": "080028c2",
+          "name": "FUN_080028c2",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08002918",
+          "target": "080028c2",
+          "name": "FUN_080028c2",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08002aee",
+      "address": "08002aee",
+      "signature": "undefined FUN_08002aee(void)",
+      "namespace": "Global",
+      "body_start": "08002aee",
+      "body_end": "08002b29",
+      "body_size": 60,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002aee(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 7,
+      "calls": [
+        {
+          "call_site": "08002af8",
+          "target": "080028c2",
+          "name": "FUN_080028c2",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "08002b12",
+          "target": "080028c2",
+          "name": "FUN_080028c2",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08002ea0",
+      "address": "08002ea0",
+      "signature": "undefined FUN_08002ea0(void)",
+      "namespace": "Global",
+      "body_start": "08002ea0",
+      "body_end": "08002ebd",
+      "body_size": 30,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002ea0(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 7,
+      "calls": []
+    },
+    {
+      "name": "FUN_08002ebe",
+      "address": "08002ebe",
+      "signature": "undefined FUN_08002ebe(void)",
+      "namespace": "Global",
+      "body_start": "08002ebe",
+      "body_end": "08002edd",
+      "body_size": 32,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002ebe(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 7,
+      "calls": []
+    },
+    {
+      "name": "FUN_080028c2",
+      "address": "080028c2",
+      "signature": "undefined FUN_080028c2(void)",
+      "namespace": "Global",
+      "body_start": "080028c2",
+      "body_end": "080028e7",
+      "body_size": 38,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_080028c2(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 8,
+      "calls": [
+        {
+          "call_site": "080028c8",
+          "target": "08002892",
+          "name": "FUN_08002892",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        },
+        {
+          "call_site": "080028d0",
+          "target": "08002892",
+          "name": "FUN_08002892",
+          "ref_type": "UNCONDITIONAL_CALL",
+          "direct": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "name": "FUN_08002892",
+      "address": "08002892",
+      "signature": "undefined FUN_08002892(void)",
+      "namespace": "Global",
+      "body_start": "08002892",
+      "body_end": "080028c1",
+      "body_size": 48,
+      "calling_convention": "unknown",
+      "is_thunk": false,
+      "is_external": false,
+      "interface": {
+        "prototype": null,
+        "ghidra_signature": "undefined FUN_08002892(void)",
+        "status": "not_recovered",
+        "confidence": "unknown",
+        "note": "The Ghidra auto-signature is retained, but parameters and return type were not recovered."
+      },
+      "usb_register_references": [],
+      "call_depth": 9,
+      "calls": []
+    }
+  ]
+}

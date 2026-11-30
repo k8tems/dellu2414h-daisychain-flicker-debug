@@ -1,0 +1,122 @@
+XTW100 USB IRQ call graph
+===========================
+Root: 0x080006B6
+Reachable functions: 70
+Unresolved indirect calls: 22
+
+Functions
+---------
+depth= 0 0x080006B6 size= 246 void USB_LP_CAN_RX0_handler(void) USB=USB_EPnR,USB_ISTR
+depth= 1 0x08000426 size=  98 void usb_reset_reinitialize(void) USB=USB_BTABLE,USB_CNTR,USB_DADDR,USB_EP0R,USB_ISTR
+depth= 1 0x08000488 size=  28 void usb_enter_suspend(void) USB=USB_CNTR
+depth= 1 0x080004A6 size=  18 void usb_leave_suspend(void) USB=USB_CNTR
+depth= 1 0x0800086A size= 618 void endpoint_0_callback(uint32_t event_code) USB=-
+depth= 1 0x08000B14 size=   8 void usb_reset_hook(void) USB=-
+depth= 1 0x08000B1C size=   2 void usb_suspend_hook(void) USB=-
+depth= 1 0x08000B1E size=   2 void usb_wakeup_hook(void) USB=-
+depth= 1 0x08000B22 size=   2 void endpoint_1_noop_callback(uint32_t event_code) USB=-
+depth= 1 0x08000B24 size=  30 void endpoint_2_callback(uint32_t event_code) USB=-
+depth= 1 0x08000B42 size=   2 void endpoint_3_noop_callback(uint32_t event_code) USB=-
+depth= 1 0x08000B44 size=  10 void endpoint_4_callback(uint32_t event_code) USB=-
+depth= 1 0x08000B4E size=  30 void endpoint_5_callback(uint32_t event_code) USB=-
+depth= 1 0x08000B6C size=   2 void endpoint_6_noop_callback(uint32_t event_code) USB=-
+depth= 2 0x080004BA size=  12 undefined FUN_080004ba(void) USB=USB_DADDR
+depth= 2 0x08000598 size=   2 undefined FUN_08000598(void) USB=-
+depth= 2 0x080005C4 size=  16 undefined FUN_080005c4(void) USB=-
+depth= 2 0x080005D4 size=  22 undefined FUN_080005d4(void) USB=-
+depth= 2 0x080007CC size=  34 void reset_usb_software_state(void) USB=-
+depth= 2 0x080007EE size=  12 undefined FUN_080007ee(void) USB=-
+depth= 2 0x080007FA size=  52 undefined FUN_080007fa(void) USB=-
+depth= 2 0x0800082E size=  34 undefined FUN_0800082e(void) USB=-
+depth= 2 0x08000850 size=  14 undefined FUN_08000850(void) USB=-
+depth= 2 0x0800085E size=  12 undefined FUN_0800085e(void) USB=-
+depth= 2 0x08000B20 size=   2 undefined FUN_08000b20(void) USB=-
+depth= 2 0x08000D6C size=  18 undefined FUN_08000d6c(void) USB=-
+depth= 2 0x08000D7E size=  10 undefined FUN_08000d7e(void) USB=-
+depth= 2 0x08002674 size= 144 undefined FUN_08002674(void) USB=-
+depth= 2 0x08002704 size=  48 undefined FUN_08002704(void) USB=-
+depth= 2 0x08002734 size= 144 undefined FUN_08002734(void) USB=-
+depth= 2 0x08002EE0 size= 164 undefined FUN_08002ee0(void) USB=-
+depth= 2 0x08002F98 size= 160 undefined FUN_08002f98(void) USB=-
+depth= 2 0x080050E8 size= 210 undefined FUN_080050e8(void) USB=-
+depth= 2 0x080051D4 size= 400 undefined FUN_080051d4(void) USB=-
+depth= 2 0x08005388 size= 276 undefined FUN_08005388(void) USB=-
+depth= 3 0x08000318 size=  58 undefined FUN_08000318(void) USB=USB_EPnR
+depth= 3 0x08000352 size=  70 undefined FUN_08000352(void) USB=USB_EPnR
+depth= 3 0x080004B8 size=   2 undefined FUN_080004b8(void) USB=-
+depth= 3 0x080004C6 size=  18 undefined FUN_080004c6(void) USB=-
+depth= 3 0x080004D8 size= 192 undefined FUN_080004d8(void) USB=USB_EPnR
+depth= 3 0x0800059A size=  16 undefined FUN_0800059a(void) USB=-
+depth= 3 0x080005AA size=  14 undefined FUN_080005aa(void) USB=-
+depth= 3 0x080005B8 size=  12 undefined FUN_080005b8(void) USB=-
+depth= 3 0x080005EC size=  86 undefined FUN_080005ec(void) USB=-
+depth= 3 0x08000642 size= 104 undefined FUN_08000642(void) USB=USB_EPnR
+depth= 3 0x08001F20 size= 356 undefined FUN_08001f20(void) USB=-
+depth= 4 0x08000100 size=  16 undefined FUN_08000100(void) USB=-
+depth= 4 0x08001DDC size=  62 undefined FUN_08001ddc(void) USB=-
+depth= 4 0x08001E46 size= 102 undefined FUN_08001e46(void) USB=-
+depth= 4 0x08002DDC size=  36 undefined FUN_08002ddc(void) USB=-
+depth= 4 0x08003058 size=  22 undefined FUN_08003058(void) USB=-
+depth= 4 0x08003710 size=  70 undefined FUN_08003710(void) USB=-
+depth= 4 0x08003B8C size=  52 undefined FUN_08003b8c(void) USB=-
+depth= 4 0x080042D4 size=  40 undefined FUN_080042d4(void) USB=-
+depth= 4 0x08004880 size=  40 undefined FUN_08004880(void) USB=-
+depth= 4 0x080050A0 size=  56 undefined FUN_080050a0(void) USB=-
+depth= 5 0x08001A60 size=  88 undefined FUN_08001a60(void) USB=-
+depth= 5 0x08001DB0 size=  36 undefined FUN_08001db0(void) USB=-
+depth= 5 0x080054B8 size= 656 undefined FUN_080054b8(void) USB=-
+depth= 6 0x08001908 size=  78 undefined FUN_08001908(void) USB=-
+depth= 6 0x080019E4 size= 124 undefined FUN_080019e4(void) USB=-
+depth= 6 0x08001CAE size= 222 undefined FUN_08001cae(void) USB=-
+depth= 6 0x08002E1A size=  98 undefined FUN_08002e1a(void) USB=-
+depth= 7 0x08001956 size=  92 undefined FUN_08001956(void) USB=-
+depth= 7 0x080028E8 size=  72 undefined FUN_080028e8(void) USB=-
+depth= 7 0x08002AEE size=  60 undefined FUN_08002aee(void) USB=-
+depth= 7 0x08002EA0 size=  30 undefined FUN_08002ea0(void) USB=-
+depth= 7 0x08002EBE size=  32 undefined FUN_08002ebe(void) USB=-
+depth= 8 0x080028C2 size=  38 undefined FUN_080028c2(void) USB=-
+depth= 9 0x08002892 size=  48 undefined FUN_08002892(void) USB=-
+
+Endpoint callbacks
+------------------
+EP0: 0800086a
+EP1: 08000b22
+EP2: 08000b24
+EP3: 08000b42
+EP4: 08000b44
+EP5: 08000b4e
+EP6: 08000b6c
+EP7: NULL
+
+USB register accesses
+---------------------
+0x080006BC read  USB_ISTR    in 0x080006B6
+0x080006D4 write USB_ISTR    in 0x080006B6
+0x080006EC write USB_ISTR    in 0x080006B6
+0x08000704 write USB_ISTR    in 0x080006B6
+0x08000714 write USB_ISTR    in 0x080006B6
+0x08000736 write USB_ISTR    in 0x080006B6
+0x08000746 read  USB_EPnR    in 0x080006B6
+0x08000762 write USB_EPnR    in 0x080006B6
+0x080007A2 write USB_EPnR    in 0x080006B6
+0x080007B8 read  USB_ISTR    in 0x080006B6
+0x0800042C write USB_ISTR    in 0x08000426
+0x08000434 write USB_CNTR    in 0x08000426
+0x08000442 write USB_BTABLE  in 0x08000426
+0x0800047C write USB_EP0R    in 0x08000426
+0x08000484 write USB_DADDR   in 0x08000426
+0x0800048C read  USB_CNTR    in 0x08000488
+0x08000496 write USB_CNTR    in 0x08000488
+0x0800049A read  USB_CNTR    in 0x08000488
+0x080004A0 write USB_CNTR    in 0x08000488
+0x080004AA read  USB_CNTR    in 0x080004A6
+0x080004B4 write USB_CNTR    in 0x080004A6
+0x080004C2 write USB_DADDR   in 0x080004BA
+0x08000326 read  USB_EPnR    in 0x08000318
+0x0800033C write USB_EPnR    in 0x08000318
+0x0800034E write USB_EPnR    in 0x08000318
+0x08000360 read  USB_EPnR    in 0x08000352
+0x0800037C write USB_EPnR    in 0x08000352
+0x08000394 write USB_EPnR    in 0x08000352
+0x08000594 write USB_EPnR    in 0x080004D8
+0x0800068E read  USB_EPnR    in 0x08000642
