@@ -25,23 +25,20 @@ Do not buy these devices from amazon, they are overpriced and scammy.
 This is a successor of the CH341A that doesn't suffer from the same issue. Surpsingly, AI did not recommend me this one, but my Chinese friends did.
 
 - Purchase link: [AliExpress](https://ja.aliexpress.com/item/1005005336229049.html)
-
   You must select the image marked with the red circle. Other images will results in different products.
-
   <img width="500" alt="XTW100 Programmer" src="https://github.com/user-attachments/assets/53498335-8830-44c1-abcb-462a1f2386ef" />
 
 **XTW100 Client and usb driver**
 
 - Website: [XTW100 Mini Programmer Usage and Tests](https://www.onetransistor.eu/2024/09/xtw100-mini-programmer-usage-and-tests.html?utm_source=chatgpt.com)
 - Client Software: [XTW100PRO_English](https://extra.onetransistor.eu/download/software/XTW100PRO_English.zip)
-
-  Some of the texts have not been translated to English so they show up as garbled up text in my Japanese OS. I used AI to extract the raw text from the resource section of the binary and create a table matching the garbled up text and readable Chinese.
 - usbdriver installer: [Zadig](https://zadig.akeo.ie/)
+
+Some of the texts in the client have not been translated to English, so they show up as garbled up text in my Japanese OS. I used AI to extract the raw text from the resource section of the binary and create a table matching the garbled up text and readable Chinese. I purposely left the Chinese text untranslated for language learning purposes.
 
 **XTW100 Firmware**
 
-- Source: [数码之家 (MyDigit)](https://www.mydigit.cn/thread-435009-1-1.html)
-  
+- Source: [数码之家 (MyDigit)](https://www.mydigit.cn/thread-435009-1-1.html)  
   You need a working account and points(家元) to download the firmware, see below.
 
 ### 数码之家(MyDigit)
