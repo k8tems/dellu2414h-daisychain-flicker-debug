@@ -34,7 +34,9 @@ docs/
    │        └─ interrupts.md
    └─ xtw100/
       ├─ firmware/
-      │  └─ processor.md
+      │  ├─ processor.md
+      │  ├─ image_layout.md
+      │  └─ interrupts.md
       └─ desktop_client/
          ├─ programmer_communication_protocol.md
          └─ device_auto_detection.md
@@ -62,7 +64,9 @@ clear subject grouping improves navigation.
 | Analyze firmware startup or polling behavior | `dell_u2414h/firmware/a25l040a/firmware.md` | `main_loop.md` |
 | Analyze firmware interrupt behavior | `dell_u2414h/firmware/a25l040a/firmware.md` | `interrupts.md` |
 | Analyze the XTW100 processor or import assumptions | `xtw100/firmware/processor.md` | The relevant experiment plan and result interpretation |
-| Analyze XTW100 embedded firmware behavior | `xtw100/firmware/processor.md` | Any focused firmware document matching the question |
+| Analyze the XTW100 firmware file or address layout | `xtw100/firmware/processor.md` | `xtw100/firmware/image_layout.md` |
+| Analyze XTW100 interrupt vectors or handlers | `xtw100/firmware/processor.md` | `xtw100/firmware/interrupts.md` |
+| Analyze other XTW100 embedded firmware behavior | `xtw100/firmware/processor.md` | Any focused firmware document matching the question |
 | Analyze the XTW100 desktop client or USB protocol | `xtw100/desktop_client/programmer_communication_protocol.md` | `device_auto_detection.md` when detection is relevant |
 
 If a required document has not been created yet, inspect the relevant source

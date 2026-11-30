@@ -50,6 +50,9 @@ documented maximum of 43 external interrupt channels. This is strong
 family-level corroboration, although it does not by itself uniquely identify
 the Cortex-M3 core among every Cortex-M implementation.
 
+See [Interrupt mapping](interrupts.md) for the complete vector table and the
+currently known dedicated handler targets.
+
 ## Firmware extent
 
 The source file is 128 KiB, but only the lower 64 KiB contains programmed
@@ -58,6 +61,9 @@ file offset `0xEF77`.
 
 Treat the file as a 64 KiB STM32F103C8 flash image padded to a 128 KiB
 programmer container. There is no current evidence of firmware banks.
+
+See [Firmware image layout](image_layout.md) for the file regions, mapped
+addresses, hashes, and unresolved layout questions.
 
 ## Ghidra configuration
 
