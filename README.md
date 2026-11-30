@@ -41,6 +41,7 @@ AI surprisingly did not suggest me this one, my Chinese friends did.
 **XTW100 Firmware**
 
 - Source: [数码之家 (MyDigit)](https://www.mydigit.cn/thread-435009-1-1.html)
+  
   You need a working account and points(家元) to download the firmware, see below.
 
 ### 数码之家(MyDigit)
