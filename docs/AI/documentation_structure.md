@@ -20,6 +20,8 @@ docs/
    ├─ project_structure/
    │  ├─ project_structure.md
    │  └─ experiments_directory.md
+   ├─ logic_analyzer/
+   │  └─ CH341A_logic_analyzer_test.md
    ├─ flickering/
    │  ├─ problem_statement.md
    │  ├─ test_topology.md
@@ -64,6 +66,7 @@ clear subject grouping improves navigation.
 | --- | --- | --- |
 | Understand the repository layout | `project_structure/project_structure.md` | The focused directory guide linked for the area of interest |
 | Create or change an experiment | `project_structure/experiments_directory.md` | The technical documents for the experiment's subject |
+| Reuse the verified CH341A SPI capture configuration | `logic_analyzer/CH341A_logic_analyzer_test.md` | The technical documentation for the device being observed |
 | Reproduce or characterize flickering | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant parts of `hypotheses.md` |
 | Collect or interpret DisplayPort MST evidence | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant experiment README |
 | Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
