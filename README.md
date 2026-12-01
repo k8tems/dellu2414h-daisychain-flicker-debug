@@ -7,9 +7,21 @@ https://www.youtube.com/watch?v=ZaS5HUK-wPY
 I currently have 3 of these monitors, but one has been disassembled for the purpose of extracting the firmware from the PCB board. All three units are REV A00. 
 Although a firmware patch was introduced in REV A03 as a fix, reports suggest that the issue still persists.
 
-## Extracting the firmware
+## Documentation
 
-The DELL chip runs on 3.3V. The first thing AI suggested me was a CH341A.
+Currently most of the findings are AI generated under docs/AI/. I plan to rewrite the documentation manually in the future.
+
+## Obtaining the firmware
+
+According to the PCB datasheet, U7 and U23 are the chips capable of storing firmware.
+I physically inspected the PCB and found the chips which are marked with red on the image.
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/1be893f4-c943-4e4d-b8c2-64301dd69b9d" />
+
+<img width="300" alt="labeled_pcb" src="https://github.com/user-attachments/assets/3a68714e-9e4f-4744-9c03-076343e09356" />
+
+
+Both chips run on 3.3V, so I asked ChatGPT for a compatible programmer. It suggested a CH341A.
 
 <img width="100" alt="image" src="https://github.com/user-attachments/assets/5b9356b7-0bd8-46ca-806d-be96bffc5d81" />
 
@@ -24,7 +36,7 @@ Do not buy these devices from amazon, they are overpriced and scammy.
 
 This is a successor of the CH341A that doesn't suffer from the same issue. Surpsingly, AI did not recommend me this one, but my Chinese friends did.
 
-- Purchase link: [AliExpress](https://ja.aliexpress.com/item/1005005336229049.html)
+Purchase link: [AliExpress](https://ja.aliexpress.com/item/1005005336229049.html)
 
 <img width="500" alt="XTW100 Programmer" src="https://github.com/user-attachments/assets/53498335-8830-44c1-abcb-462a1f2386ef" />
 
@@ -40,9 +52,9 @@ Some of the texts in the client have not been translated to English, so they sho
 
 **XTW100 Firmware**
 
-- Source: [数码之家 (MyDigit)](https://www.mydigit.cn/thread-435009-1-1.html)  
-
-You need a working account and points(家元) to download the firmware, see below.
+I'm not sure if it's the programmer or a skill issue on my end, but the firmware extraction process is extremely inconsistent.
+To help with debugging, I decided to extract the firmware for this as well.
+According to the blog: [XTW100 Mini Programmer Usage and Tests](https://www.onetransistor.eu/2024/09/xtw100-mini-programmer-usage-and-tests.html?utm_source=chatgpt.com) the firmware chip is read/write protected. I also didn't want to purchase additional hardware anyways, so I decided to search online and found one on [数码之家 (MyDigit)](https://www.mydigit.cn/thread-435009-1-1.html). You need a working account and points(家元) to download the firmware, see below.
 
 ### 数码之家(MyDigit)
 
