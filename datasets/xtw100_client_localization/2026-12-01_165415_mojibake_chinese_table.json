@@ -1,0 +1,1063 @@
+{
+  "input": "E:\\Projects\\xtw100_mojibake\\bin\\XTW100.exe",
+  "method": "Reverse CP932 display decoding back to GBK/GB18030",
+  "candidate_count": 105,
+  "confidence_counts": {
+    "high": 31,
+    "medium": 26,
+    "low": 48
+  },
+  "warning": "Candidates are heuristic. Verify offsets and runtime use before patching. Rows containing replacement characters cannot be recovered reversibly.",
+  "candidates": [
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1481029,
+      "raw_hex": "ce c4 bc fe b3 a4 b6 c8 b4 f3 d3 da d0 be c6 ac c8 dd c1 bf 2c ca c7 b7 f1 bc cc d0 f8 c9 d5 c2 bc 3f",
+      "mojibake_cp932": "ﾎﾄｼｳ､ｶﾈｴﾚﾐｾﾆｬﾈﾝﾁｿ,ﾊﾇｷﾌﾐﾕﾂｼ?",
+      "recovered_chinese": "文件长度大于芯片容量,是否继续烧录?",
+      "confidence": "high",
+      "score": 15.264,
+      "known_terms": "芯片, 文件, 继续, 烧录, 容量"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1481537,
+      "raw_hex": "d7 d4 b6 af b1 e0 b3 cc d0 a3 d1 e9 ca a7 b0 dc a3 a1",
+      "mojibake_cp932": "ﾗﾔｶｯｱ犁ﾌﾐ｣ﾑ鯡ｧｰﾜ｣｡",
+      "recovered_chinese": "自动编程校验失败！",
+      "confidence": "high",
+      "score": 13.514,
+      "known_terms": "校验, 自动, 失败, 编程"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1481329,
+      "raw_hex": "d2 d1 bc ec b2 e2 bc ec b2 e2 b5 bd 32 34 cf b5 c1 d0 d0 be c6 ac a3 ac c7 eb ca d6 b6 af d1 a1 d4 f1 d0 cd ba c5",
+      "mojibake_cp932": "ﾒﾑｼ�ｲ箴�ｲ箏ｽ24ﾏｵﾁﾐﾐｾﾆｬ｣ｬﾇ�ﾊﾖｶｯﾑ｡ﾔﾍｺﾅ",
+      "recovered_chinese": "已检测检测到24系列芯片，请手动选择型号",
+      "confidence": "high",
+      "score": 13.144,
+      "known_terms": "芯片, 检测, 选择, 型号"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1481513,
+      "raw_hex": "d7 d4 b6 af b1 e0 b3 cc d0 a3 d1 e9 cd a8 b9 fd a3 a1",
+      "mojibake_cp932": "ﾗﾔｶｯｱ犁ﾌﾐ｣ﾑ鯱ｨｹ｣｡",
+      "recovered_chinese": "自动编程校验通过！",
+      "confidence": "high",
+      "score": 11.014,
+      "known_terms": "校验, 自动, 编程"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1480814,
+      "raw_hex": "b4 b4 bd a8 ce c4 bc fe ca a7 b0 dc",
+      "mojibake_cp932": "ｴｴｽｨﾎﾄｼﾊｧｰﾜ",
+      "recovered_chinese": "创建文件失败",
+      "confidence": "high",
+      "score": 11.0,
+      "known_terms": "失败, 文件, 创建"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1481460,
+      "raw_hex": "46 6c 61 73 68 20 d0 a3 d1 e9 b4 ed ce f3 b5 d8 d6 b7 3a 20 25 58 68",
+      "mojibake_cp932": "Flash ﾐ｣ﾑ魘﨔ﾘﾖｷ: %Xh",
+      "recovered_chinese": "Flash 校验错误地址: %Xh",
+      "confidence": "high",
+      "score": 10.353,
+      "known_terms": "校验, 错误, 地址"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1481291,
+      "raw_hex": "ce b4 d6 aa d0 cd ba c5 d0 be c6 ac 49 44 20 3d",
+      "mojibake_cp932": "ﾎｴﾖｪﾐﾍｺﾅﾐｾﾆｬID =",
+      "recovered_chinese": "未知型号芯片ID =",
+      "confidence": "high",
+      "score": 9.6,
+      "known_terms": "芯片, 未知, 型号"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1480827,
+      "raw_hex": "d0 b4 c8 eb ce c4 bc fe b3 f6 b4 ed a1 a3",
+      "mojibake_cp932": "ﾐｴﾈ�ﾎﾄｼｳ悅｣",
+      "recovered_chinese": "写入文件出错。",
+      "confidence": "high",
+      "score": 8.857,
+      "known_terms": "写入, 文件"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1481416,
+      "raw_hex": "bc ec b2 e2 b5 bd d0 be c6 ac a3 ba",
+      "mojibake_cp932": "ｼ�ｲ箏ｽﾐｾﾆｬ｣ｺ",
+      "recovered_chinese": "检测到芯片：",
+      "confidence": "high",
+      "score": 8.833,
+      "known_terms": "芯片, 检测"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1492360,
+      "raw_hex": "d0 be c6 ac c8 dd c1 bf",
+      "mojibake_cp932": "ﾐｾﾆｬﾈﾝﾁｿ",
+      "recovered_chinese": "芯片容量",
+      "confidence": "high",
+      "score": 8.25,
+      "known_terms": "芯片, 容量"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1481383,
+      "raw_hex": "c3 bb d3 d0 bc ec b2 e2 b5 bd d0 be c6 ac a3 ac c7 eb b7 c5 d6 c3 d0 be c6 ac d4 d9 ca d4 a3 a1",
+      "mojibake_cp932": "ﾃｻﾓﾐｼ�ｲ箏ｽﾐｾﾆｬ｣ｬﾇ�ｷﾅﾖﾃﾐｾﾆｬﾔﾙﾊﾔ｣｡",
+      "recovered_chinese": "没有检测到芯片，请放置芯片再试！",
+      "confidence": "high",
+      "score": 8.018,
+      "known_terms": "芯片, 检测"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1482129,
+      "raw_hex": "bc ec b2 e2 b5 bd b1 e0 b3 cc c6 f7 a3 ac b9 a4 d7 f7 d7 b4 cc ac d5 fd b3 a3 a1 a3",
+      "mojibake_cp932": "ｼ�ｲ箏ｽｱ犁ﾌﾆｬｹ､ﾗｴﾌｬﾕｳ｣｡｣",
+      "recovered_chinese": "检测到编程器，工作状态正常。",
+      "confidence": "high",
+      "score": 7.857,
+      "known_terms": "检测, 编程"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1480778,
+      "raw_hex": "ce c4 bc fe d2 d1 b4 e6 d4 da 2c ca c7 b7 f1 b8 b2 b8 c7 3f",
+      "mojibake_cp932": "ﾎﾄｼﾒﾑｴ贇ﾚ,ﾊﾇｷｲｸﾇ?",
+      "recovered_chinese": "文件已存在,是否覆盖?",
+      "confidence": "high",
+      "score": 7.818,
+      "known_terms": "文件, 覆盖"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1481436,
+      "raw_hex": "d0 c5 cf a2 cc e1 ca be",
+      "mojibake_cp932": "ﾐﾅﾏ｢ﾌ睫ｾ",
+      "recovered_chinese": "信息提示",
+      "confidence": "high",
+      "score": 7.5,
+      "known_terms": "信息, 提示"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1492344,
+      "raw_hex": "d0 be c6 ac d0 cd ba c5",
+      "mojibake_cp932": "ﾐｾﾆｬﾐﾍｺﾅ",
+      "recovered_chinese": "芯片型号",
+      "confidence": "high",
+      "score": 7.5,
+      "known_terms": "芯片, 型号"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1481308,
+      "raw_hex": "c7 eb ca d6 b6 af d1 a1 d4 f1 bc e6 c8 dd d0 cd ba c5 a1 a3",
+      "mojibake_cp932": "ﾇ�ﾊﾖｶｯﾑ｡ﾔ貶ﾝﾐﾍｺﾅ｡｣",
+      "recovered_chinese": "请手动选择兼容型号。",
+      "confidence": "high",
+      "score": 7.233,
+      "known_terms": "选择, 型号"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1492381,
+      "raw_hex": "d7 d3 c0 e0 d0 cd",
+      "mojibake_cp932": "ﾗﾓﾀ獎ﾍ",
+      "recovered_chinese": "子类型",
+      "confidence": "high",
+      "score": 7.0,
+      "known_terms": "类型, 子类型"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1482291,
+      "raw_hex": "b9 d8 d3 da",
+      "mojibake_cp932": "ｹﾘﾓﾚ",
+      "recovered_chinese": "关于",
+      "confidence": "high",
+      "score": 6.5,
+      "known_terms": "关于"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1481429,
+      "raw_hex": "0a 0a d0 be c6 ac",
+      "mojibake_cp932": "\n\nﾐｾﾆｬ",
+      "recovered_chinese": "\n\n芯片",
+      "confidence": "high",
+      "score": 6.0,
+      "known_terms": "芯片"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1492353,
+      "raw_hex": "d0 be c6 ac 49 44",
+      "mojibake_cp932": "ﾐｾﾆｬID",
+      "recovered_chinese": "芯片ID",
+      "confidence": "high",
+      "score": 6.0,
+      "known_terms": "芯片"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1481229,
+      "raw_hex": "b2 c1 b3 fd 20 46 6c 61 73 68 20 2e 2e 2e",
+      "mojibake_cp932": "ｲﾁｳ Flash ...",
+      "recovered_chinese": "擦除 Flash ...",
+      "confidence": "high",
+      "score": 5.667,
+      "known_terms": "擦除"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1481445,
+      "raw_hex": "d0 a3 d1 e9 20 46 6c 61 73 68 20 2e 2e 2e",
+      "mojibake_cp932": "ﾐ｣ﾑ� Flash ...",
+      "recovered_chinese": "校验 Flash ...",
+      "confidence": "high",
+      "score": 5.667,
+      "known_terms": "校验"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1481078,
+      "raw_hex": "d0 b4 c8 eb b2 d9 d7 f7 cd ea b3 c9 a3 a1",
+      "mojibake_cp932": "ﾐｴﾈ�ｲﾙﾗ�ｳﾉ｣｡",
+      "recovered_chinese": "写入操作完成！",
+      "confidence": "high",
+      "score": 5.357,
+      "known_terms": "写入"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1481253,
+      "raw_hex": "b2 c1 b3 fd b2 d9 d7 f7 cd ea b3 c9 a3 a1",
+      "mojibake_cp932": "ｲﾁｳｲﾙﾗ�ｳﾉ｣｡",
+      "recovered_chinese": "擦除操作完成！",
+      "confidence": "high",
+      "score": 5.357,
+      "known_terms": "擦除"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1481484,
+      "raw_hex": "d0 a3 d1 e9 b2 d9 d7 f7 cd ea b3 c9 a3 a1",
+      "mojibake_cp932": "ﾐ｣ﾑ魎ﾙﾗ�ｳﾉ｣｡",
+      "recovered_chinese": "校验操作完成！",
+      "confidence": "high",
+      "score": 5.357,
+      "known_terms": "校验"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1480682,
+      "raw_hex": "c3 bb d3 d0 d5 d2 b5 bd b1 e0 b3 cc c6 f7",
+      "mojibake_cp932": "ﾃｻﾓﾐﾕﾒｵｽｱ犁ﾌﾆ�",
+      "recovered_chinese": "没有找到编程器",
+      "confidence": "high",
+      "score": 5.214,
+      "known_terms": "编程"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1482168,
+      "raw_hex": "b1 e0 b3 cc c6 f7 ce b4 bd d3 c8 eb",
+      "mojibake_cp932": "ｱ犁ﾌﾆｴｽﾓﾈ�",
+      "recovered_chinese": "编程器未接入",
+      "confidence": "high",
+      "score": 5.0,
+      "known_terms": "编程"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1492388,
+      "raw_hex": "d1 d3 ca b1",
+      "mojibake_cp932": "ﾑﾓﾊｱ",
+      "recovered_chinese": "延时",
+      "confidence": "high",
+      "score": 5.0,
+      "known_terms": "延时"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1480959,
+      "raw_hex": "b4 f2 bf aa 20",
+      "mojibake_cp932": "ｴｪ ",
+      "recovered_chinese": "打开 ",
+      "confidence": "high",
+      "score": 4.667,
+      "known_terms": "打开"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1481223,
+      "raw_hex": "c8 dd c1 bf 20",
+      "mojibake_cp932": "ﾈﾝﾁｿ ",
+      "recovered_chinese": "容量 ",
+      "confidence": "high",
+      "score": 4.667,
+      "known_terms": "容量"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1481014,
+      "raw_hex": "b1 e0 b3 cc 20 46 6c 61 73 68 20 2e 2e 2e",
+      "mojibake_cp932": "ｱ犁ﾌ Flash ...",
+      "recovered_chinese": "编程 Flash ...",
+      "confidence": "high",
+      "score": 4.167,
+      "known_terms": "编程"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1492376,
+      "raw_hex": "c0 e0 d0 cd",
+      "mojibake_cp932": "ﾀ獎ﾍ",
+      "recovered_chinese": "类型",
+      "confidence": "medium",
+      "score": 3.5,
+      "known_terms": "类型"
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1480970,
+      "raw_hex": "b6 c1 b3 f6 20 46 6c 61 73 68 20 2e 2e 2e",
+      "mojibake_cp932": "ｶﾁｳ� Flash ...",
+      "recovered_chinese": "读出 Flash ...",
+      "confidence": "medium",
+      "score": 3.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1480994,
+      "raw_hex": "b6 c1 b3 f6 b2 d9 d7 f7 cd ea b3 c9 a3 a1",
+      "mojibake_cp932": "ｶﾁｳﾙﾗ�ｳﾉ｣｡",
+      "recovered_chinese": "读出操作完成！",
+      "confidence": "medium",
+      "score": 2.857,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 10781,
+      "raw_hex": "8d 45 c8 ba",
+      "mojibake_cp932": "孔ﾈｺ",
+      "recovered_chinese": "岴群",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 38431,
+      "raw_hex": "ba cf d4 56",
+      "mojibake_cp932": "ｺﾏﾔV",
+      "recovered_chinese": "合訴",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 90457,
+      "raw_hex": "8d 4d d0 e8",
+      "mojibake_cp932": "庚ﾐ�",
+      "recovered_chinese": "峂需",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 190144,
+      "raw_hex": "f0 80 bb b0",
+      "mojibake_cp932": "ｻｰ",
+      "recovered_chinese": "饊话",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 228952,
+      "raw_hex": "88 42 cf eb",
+      "mojibake_cp932": "�Bﾏ�",
+      "recovered_chinese": "圔想",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 236814,
+      "raw_hex": "88 42 d3 eb",
+      "mojibake_cp932": "�Bﾓ�",
+      "recovered_chinese": "圔与",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 249850,
+      "raw_hex": "c3 e9 d0 e8",
+      "mojibake_cp932": "ﾃ鰔�",
+      "recovered_chinese": "瞄需",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 340759,
+      "raw_hex": "b8 ef eb 56",
+      "mojibake_cp932": "ｸ��V",
+      "recovered_chinese": "革隫",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 436492,
+      "raw_hex": "b6 c8 83 f9",
+      "mojibake_cp932": "ｶﾈ��",
+      "recovered_chinese": "度凒",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 452877,
+      "raw_hex": "c3 e9 bd cf",
+      "mojibake_cp932": "ﾃ鮨ﾏ",
+      "recovered_chinese": "瞄较",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 539290,
+      "raw_hex": "be fc f2 56",
+      "mojibake_cp932": "ｾ�",
+      "recovered_chinese": "军騐",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 644410,
+      "raw_hex": "c2 80 bb b0",
+      "mojibake_cp932": "ﾂｻｰ",
+      "recovered_chinese": "聙话",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 647668,
+      "raw_hex": "c3 e9 d6 d6",
+      "mojibake_cp932": "ﾃ鰒ﾖ",
+      "recovered_chinese": "瞄种",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 906843,
+      "raw_hex": "c3 b4 e0 4d",
+      "mojibake_cp932": "ﾃｴ潼",
+      "recovered_chinese": "么郙",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 917180,
+      "raw_hex": "bc db c1 eb",
+      "mojibake_cp932": "ｼﾛﾁ�",
+      "recovered_chinese": "价岭",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 919828,
+      "raw_hex": "c3 e9 b6 af",
+      "mojibake_cp932": "ﾃ鮓ｯ",
+      "recovered_chinese": "瞄动",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 965698,
+      "raw_hex": "b8 b4 86 57",
+      "mojibake_cp932": "ｸｴ�W",
+      "recovered_chinese": "复哤",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 968581,
+      "raw_hex": "b8 b4 d2 4e",
+      "mojibake_cp932": "ｸｴﾒN",
+      "recovered_chinese": "复襈",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 992694,
+      "raw_hex": "8d 45 d0 e8",
+      "mojibake_cp932": "孔ﾐ�",
+      "recovered_chinese": "岴需",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1127446,
+      "raw_hex": "83 b8 c8 e7",
+      "mojibake_cp932": "�ｸﾈ�",
+      "recovered_chinese": "兏如",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1128233,
+      "raw_hex": "8b 80 c8 e7",
+      "mojibake_cp932": "朽ﾈ�",
+      "recovered_chinese": "媭如",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1348854,
+      "raw_hex": "8b 45 c8 eb",
+      "mojibake_cp932": "畿ﾈ�",
+      "recovered_chinese": "婨入",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1480697,
+      "raw_hex": "be cd d0 f7",
+      "mojibake_cp932": "ｾﾍﾐ�",
+      "recovered_chinese": "就绪",
+      "confidence": "medium",
+      "score": 2.5,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 25310,
+      "raw_hex": "8b 45 d0 e8 62",
+      "mojibake_cp932": "畿ﾐ鐫",
+      "recovered_chinese": "婨需b",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 27405,
+      "raw_hex": "8d 45 d0 e8 27",
+      "mojibake_cp932": "孔ﾐ�'",
+      "recovered_chinese": "岴需'",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 35461,
+      "raw_hex": "8d 45 d0 e8 63",
+      "mojibake_cp932": "孔ﾐ鐵",
+      "recovered_chinese": "岴需c",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 190126,
+      "raw_hex": "33 f6 80 bb af",
+      "mojibake_cp932": "3ｻｯ",
+      "recovered_chinese": "3鰛化",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 351105,
+      "raw_hex": "c9 e8 bd 48 0a",
+      "mojibake_cp932": "ﾉ霓H\n",
+      "recovered_chinese": "设紿\n",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 384270,
+      "raw_hex": "c3 e9 bc db 09",
+      "mojibake_cp932": "ﾃ鮠ﾛ\t",
+      "recovered_chinese": "瞄价\t",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 448602,
+      "raw_hex": "c2 8b c8 ba 0d",
+      "mojibake_cp932": "ﾂ曲ｺ\r",
+      "recovered_chinese": "聥群\r",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 578910,
+      "raw_hex": "90 90 b8 df 48",
+      "mojibake_cp932": "瑞ｸﾟH",
+      "recovered_chinese": "悙高H",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 691604,
+      "raw_hex": "33 d2 e8 b9 ab",
+      "mojibake_cp932": "3ﾒ雹ｫ",
+      "recovered_chinese": "3诣公",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 710116,
+      "raw_hex": "33 c9 e8 95 54",
+      "mojibake_cp932": "3ﾉ阨T",
+      "recovered_chinese": "3设昑",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 710130,
+      "raw_hex": "33 c9 e8 87 54",
+      "mojibake_cp932": "3ﾉ閾T",
+      "recovered_chinese": "3设嘥",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 719962,
+      "raw_hex": "d0 a1 e4 83 57",
+      "mojibake_cp932": "ﾐ｡艫W",
+      "recovered_chinese": "小鋬W",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 723588,
+      "raw_hex": "8b 45 fc e8 c8 bb",
+      "mojibake_cp932": "畿�霾ｻ",
+      "recovered_chinese": "婨然",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 840012,
+      "raw_hex": "8d 45 fc e8 b8 ef",
+      "mojibake_cp932": "孔�雕�",
+      "recovered_chinese": "岴革",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 882031,
+      "raw_hex": "8b ce d1 f9 79",
+      "mojibake_cp932": "勤ﾑ",
+      "recovered_chinese": "嬑样y",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 971106,
+      "raw_hex": "90 90 bc db 4e",
+      "mojibake_cp932": "瑞ｼﾛN",
+      "recovered_chinese": "悙价N",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1025919,
+      "raw_hex": "81 fb d0 a9 57",
+      "mojibake_cp932": "�鋗ｩW",
+      "recovered_chinese": "侞些W",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1038534,
+      "raw_hex": "8b c3 33 c9 e8",
+      "mojibake_cp932": "凝3ﾉ�",
+      "recovered_chinese": "嬅3设",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 1096505,
+      "raw_hex": "8d 45 d0 e8 3f",
+      "mojibake_cp932": "孔ﾐ�?",
+      "recovered_chinese": "岴需?",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1260971,
+      "raw_hex": "8b cf d1 f9 79",
+      "mojibake_cp932": "均ﾑ",
+      "recovered_chinese": "嬒样y",
+      "confidence": "low",
+      "score": 2.167,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 87895,
+      "raw_hex": "88 45 fc 83 bb b0",
+      "mojibake_cp932": "�E��ｻｰ",
+      "recovered_chinese": "圗鼉话",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 99620,
+      "raw_hex": "b6 f8 8b c6 c1 e8",
+      "mojibake_cp932": "ｶﾆﾁ�",
+      "recovered_chinese": "而嬈凌",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 117697,
+      "raw_hex": "8b 45 f0 e8 cf f2",
+      "mojibake_cp932": "畿ﾏ�",
+      "recovered_chinese": "婨痂向",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 307423,
+      "raw_hex": "8b da d3 eb 8b cb",
+      "mojibake_cp932": "芹ﾓ�桐",
+      "recovered_chinese": "嬟与嬎",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 433999,
+      "raw_hex": "8b 45 fc 83 b8 b4",
+      "mojibake_cp932": "畿��ｸｴ",
+      "recovered_chinese": "婨鼉复",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 472648,
+      "raw_hex": "8b 55 fc 80 ba dc",
+      "mojibake_cp932": "偽�ｺﾜ",
+      "recovered_chinese": "婾鼆很",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 477765,
+      "raw_hex": "45 c8 a1 30 82 57",
+      "mojibake_cp932": "Eﾈ｡0８",
+      "recovered_chinese": "E取0俉",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 520786,
+      "raw_hex": "83 c4 f0 e8 b2 c1",
+      "mojibake_cp932": "ζｲﾁ",
+      "recovered_chinese": "兡痂擦",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 523604,
+      "raw_hex": "8b 45 f4 e8 c0 cf",
+      "mojibake_cp932": "畿ﾀﾏ",
+      "recovered_chinese": "婨翳老",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 527354,
+      "raw_hex": "8b 45 9c e8 c6 bd",
+      "mojibake_cp932": "畿懆ﾆｽ",
+      "recovered_chinese": "婨滆平",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 527759,
+      "raw_hex": "8d 45 d0 e8 e9 be",
+      "mojibake_cp932": "孔ﾐ韜ｾ",
+      "recovered_chinese": "岴需榫",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 625829,
+      "raw_hex": "8b 45 fc 80 b8 ef",
+      "mojibake_cp932": "畿�ｸ�",
+      "recovered_chinese": "婨鼆革",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 649368,
+      "raw_hex": "8d 45 d0 e8 e0 e3",
+      "mojibake_cp932": "孔ﾐ鞨�",
+      "recovered_chinese": "岴需嚆",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932 (lossy CP932 display)",
+      "file_offset": 739731,
+      "raw_hex": "8d 45 d0 e8 e5 82",
+      "mojibake_cp932": "孔ﾐ韃�",
+      "recovered_chinese": "岴需鍌",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 783035,
+      "raw_hex": "e8 71 b9 a6 e3 d1",
+      "mojibake_cp932": "鑷ｹｦ耜",
+      "recovered_chinese": "鑡功阊",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 783141,
+      "raw_hex": "cc cc cc e1 fc 4b",
+      "mojibake_cp932": "ﾌﾌﾌ磬K",
+      "recovered_chinese": "烫提麷",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 825455,
+      "raw_hex": "8d 45 d0 e8 6d 2f",
+      "mojibake_cp932": "孔ﾐ鑪/",
+      "recovered_chinese": "岴需m/",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 835148,
+      "raw_hex": "8b c8 ba dc c8 4c",
+      "mojibake_cp932": "曲ｺﾜﾈL",
+      "recovered_chinese": "嬋很萀",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 874779,
+      "raw_hex": "8d 45 d0 e8 5d 73",
+      "mojibake_cp932": "孔ﾐ鐓s",
+      "recovered_chinese": "岴需]s",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 935416,
+      "raw_hex": "2b c8 8b c1 bf 64",
+      "mojibake_cp932": "+ﾈ驚ｿd",
+      "recovered_chinese": "+葖量d",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 938712,
+      "raw_hex": "8b c7 ba dc 5d 4e",
+      "mojibake_cp932": "局ｺﾜ]N",
+      "recovered_chinese": "嬊很]N",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 993959,
+      "raw_hex": "8d 45 dc e8 d1 a1",
+      "mojibake_cp932": "孔ﾜ靦｡",
+      "recovered_chinese": "岴荑选",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1253503,
+      "raw_hex": "2b d7 f7 ea 8b 56",
+      "mojibake_cp932": "+ﾗ儀",
+      "recovered_chinese": "+作陭V",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 1285210,
+      "raw_hex": "8b 45 f8 83 b8 b4",
+      "mojibake_cp932": "畿ｸｴ",
+      "recovered_chinese": "婨鴥复",
+      "confidence": "low",
+      "score": 2.0,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 117595,
+      "raw_hex": "33 c0 55 68 c1 d6 41",
+      "mojibake_cp932": "3ﾀUhﾁﾖA",
+      "recovered_chinese": "3繳h林A",
+      "confidence": "low",
+      "score": 1.9,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 249303,
+      "raw_hex": "8b 55 c8 a1 38 7a 57",
+      "mojibake_cp932": "偽ﾈ｡8zW",
+      "recovered_chinese": "婾取8zW",
+      "confidence": "low",
+      "score": 1.9,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 644390,
+      "raw_hex": "74 55 33 c0 80 bb af",
+      "mojibake_cp932": "tU3ﾀｻｯ",
+      "recovered_chinese": "tU3纮化",
+      "confidence": "low",
+      "score": 1.9,
+      "known_terms": ""
+    },
+    {
+      "source_kind": "raw bytes: GBK/GB18030 interpreted as CP932",
+      "file_offset": 836951,
+      "raw_hex": "33 c0 55 68 ba cf 4c",
+      "mojibake_cp932": "3ﾀUhｺﾏL",
+      "recovered_chinese": "3繳h合L",
+      "confidence": "low",
+      "score": 1.9,
+      "known_terms": ""
+    }
+  ]
+}
