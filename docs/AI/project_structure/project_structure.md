@@ -13,6 +13,7 @@ docs/
 bin/                       # local binary inputs; payloads are ignored by Git
 datasets/                  # canonical captures and collected observations
 experiments/               # grouped, self-contained investigations
+logs/                      # timestamped general-purpose working notes and TODOs
 pyproject.toml
 uv.lock
 ```
@@ -25,6 +26,32 @@ genuinely shared application or library exists.
 For the experiment directory layout and its rules, read
 [`experiments_directory.md`](experiments_directory.md) before planning,
 creating, or modifying an experiment.
+
+## General-purpose working notes
+
+Use the repository-level `logs/` directory for quick, informal notes, TODOs,
+and observations that are useful during ongoing work but are not yet canonical
+technical documentation, captured datasets, or reproducible experiments.
+
+Name new notes with the local creation date and time followed by a short,
+lowercase underscore-separated description:
+
+```text
+logs/YYYY_MM_DD_HH_mm_description.md
+```
+
+For example:
+
+```text
+logs/2026_12_02_22_30_test_other_ground_vias.md
+```
+
+Keep each note understandable from its text and record whether statements are
+observations, intended follow-up work, or hypotheses. Move durable conclusions
+into the relevant document under `docs/AI/`; place captured evidence in
+`datasets/`; and use `experiments/` when reproducible procedure, configuration,
+provenance, and artifacts are required. Do not treat an informal `logs/` note
+as canonical evidence merely because it is committed to the repository.
 
 ## Canonical binary inputs
 
