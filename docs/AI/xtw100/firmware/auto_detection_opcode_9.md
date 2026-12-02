@@ -92,6 +92,9 @@ The firmware does not compare the returned ID with the chip descriptor's
 configured ID. It returns the observed bytes to the desktop client, which
 performs the chip-table match.
 
+For the interpretation of all-zero, all-one, and apparently corrupted SPI
+values, see [SPI identification errors](spi_errors.md).
+
 ### First-probe response layout
 
 | Offset | Size | Firmware value |

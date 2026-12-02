@@ -44,6 +44,7 @@ docs/
       │  ├─ image_layout.md
       │  ├─ interrupts.md
       │  ├─ auto_detection_opcode_9.md
+      │  ├─ spi_errors.md
       │  └─ labels.md
       └─ desktop_client/
          ├─ chip_definition_file_format.md
@@ -80,6 +81,7 @@ clear subject grouping improves navigation.
 | Analyze the XTW100 firmware file or address layout | `xtw100/firmware/processor.md` | `xtw100/firmware/image_layout.md` |
 | Analyze XTW100 interrupt vectors or handlers | `xtw100/firmware/processor.md` | `xtw100/firmware/interrupts.md` |
 | Analyze XTW100 firmware auto-detection or opcode 9 | `xtw100/firmware/auto_detection_opcode_9.md` | `xtw100/usb_packet_flow.md` and `xtw100/desktop_client/device_auto_detection.md` for cross-layer context |
+| Interpret XTW100 SPI identification failures or anomalous ID bytes | `xtw100/firmware/spi_errors.md` | `xtw100/firmware/auto_detection_opcode_9.md` |
 | Look up or assign XTW100 firmware labels | `xtw100/firmware/labels.md` | The focused firmware document matching the labeled behavior |
 | Analyze other XTW100 embedded firmware behavior | `xtw100/firmware/processor.md` | Any focused firmware document matching the question |
 | Understand the XTW100 socket or auxiliary-board orientation and recorded short-circuit incident | `xtw100/pin_alignment.md` | The relevant hardware evidence or experiment record, when available |
