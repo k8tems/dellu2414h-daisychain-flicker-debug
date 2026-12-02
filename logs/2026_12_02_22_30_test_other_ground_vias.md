@@ -1,7 +1,7 @@
 # TODO: test the other suspected GND vias
 
 The via near the Pm25LD020 has already shown continuity to pin 4 (GND) on the
-XTW100 breakout board with the SOIC clip installed.
+programmer breakout board with the SOIC clip installed.
 
 Test the other nearby holes that appear to be vias in the same copper region.
 Do not assume that they are grounded based only on their appearance.

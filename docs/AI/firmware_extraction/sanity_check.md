@@ -1,4 +1,4 @@
-# XTW100 firmware investigation sanity checks
+# Firmware extraction sanity checks
 
 ## Is the SOIC clip connected to the SPI chip properly?
 
@@ -56,18 +56,20 @@ Continuity establishes a DC conductive path; it does not prove that SPI edges
 are clean during operation. A marginal contact can pass a multimeter test but
 still distort `/CS`, CLK, MOSI, or MISO. After continuity passes, capture those
 four signals at the flash legs with a voltage-compatible logic analyzer while
-the XTW100 performs AutoDetect. See [SPI identification errors](spi_errors.md)
-for interpretation of constant and apparently corrupted responses.
+the programmer performs an identification or read transaction. For the
+XTW100-specific interpretation of constant and apparently corrupted
+auto-detection responses, see
+[XTW100 SPI identification errors](../xtw100/firmware/spi_errors.md).
 
 ### Pm25LD020 GND test point
 
 A small exposed hole near the Pm25LD020 was tested with the board unpowered.
-Continuity was observed between this point and pin 4, GND, on the XTW100
+Continuity was observed between this point and pin 4, GND, on the programmer
 breakout board while the SOIC clip was installed. The point is therefore a
 verified GND-connected test point for this setup. Its appearance is consistent
 with a plated PCB via, so this document refers to it as the **GND via**.
 
-![Close-up of the GND-connected via near the Pm25LD020](../../../img/hole_under_Pm25LD020.png)
+![Close-up of the GND-connected via near the Pm25LD020](../../img/hole_under_Pm25LD020.png)
 
 The via remains accessible from the side while the clip covers the flash pins.
 Touch the exposed copper annulus around the via with a fine probe; do not force
@@ -81,7 +83,7 @@ In the following overview, the red arrow identifies the location of the small
 GND via and shows the direction and angle from which to approach it with the
 probe:
 
-![Red arrow marking the Pm25LD020 GND-via location and the direction from which to probe it](../../../img/probing_Pm25LD020_ground_via.png)
+![Red arrow marking the Pm25LD020 GND-via location and the direction from which to probe it](../../img/probing_Pm25LD020_ground_via.png)
 
 This provides a practical complete-path check:
 
