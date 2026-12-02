@@ -3,6 +3,28 @@
 This document records board-level devices identified in the Dell U2414H and
 keeps physical reference designators distinct from firmware-image names.
 
+## External connectors
+
+When facing the front of the monitor and looking underneath at the connector
+panel, the bottom-row connectors are arranged from left to right as:
+
+```text
+3x USB 3.0 downstream | USB 3.0 upstream | audio line-out |
+2x HDMI (MHL) in | DisplayPort out (MST) | Mini DisplayPort in |
+DisplayPort in | AC power
+```
+
+The monitor also has a fourth USB 3.0 downstream connector on its side. The
+soundbar mounting slots along the bottom are mechanical features, not
+electrical connectors.
+
+The full-size DisplayPort connector on the right of the DisplayPort group is
+the input from the computer. The full-size connector on the left, beside the
+HDMI connectors, is the MST output to the next monitor in a daisy chain.
+
+This identification comes from the connector descriptions in Dell's U2414H
+User's Guide; it is not a board-level trace result.
+
 ## Serial flash devices
 
 | Reference | Marked/identified part | Capacity | Interface | Expected identification | I2C fallback needed |
