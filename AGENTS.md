@@ -20,6 +20,12 @@ working hypotheses, and externally reported claims.
   write-up. Do not create, replace, or edit it unless the user explicitly asks
   for that file to be changed.
 - Store AI-maintained documentation under `docs/AI/`.
+- Do not open, render, inspect, or analyze image files stored in the repository.
+  Repository images, especially large phone photographs, consume excessive
+  context. Skip linked and unlinked images and infer as much as possible from
+  the surrounding text, captions, filenames, and recorded observations. Only
+  inspect a repository image when the user explicitly asks for that specific
+  image to be visually analyzed.
 - Do not fall back to computer-use or UI automation. If an agent determines
   that such a fallback is needed to continue a task, stop the task and ask the
   user to perform or assist with the required action.

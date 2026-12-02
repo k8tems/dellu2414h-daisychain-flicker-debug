@@ -59,3 +59,37 @@ four signals at the flash legs with a voltage-compatible logic analyzer while
 the XTW100 performs AutoDetect. See [SPI identification errors](spi_errors.md)
 for interpretation of constant and apparently corrupted responses.
 
+### Pm25LD020 GND test point
+
+A small exposed hole near the Pm25LD020 was tested with the board unpowered.
+Continuity was observed between this point and pin 4, GND, on the XTW100
+breakout board while the SOIC clip was installed. The point is therefore a
+verified GND-connected test point for this setup. Its appearance is consistent
+with a plated PCB via, so this document refers to it as the **GND via**.
+
+![Close-up of the GND-connected via near the Pm25LD020](../../../img/hole_under_Pm25LD020.png)
+
+The via remains accessible from the side while the clip covers the flash pins.
+Touch the exposed copper annulus around the via with a fine probe; do not force
+the probe into the hole. Because the via is very small, magnification and
+several placement attempts may be required before the meter beeps. A missed
+beep during placement is not by itself evidence of a bad clip connection.
+Confirm the result only after obtaining stable continuity while the probe is
+visibly on the copper annulus.
+
+In the following overview, the red arrow identifies the location of the small
+GND via and shows the direction and angle from which to approach it with the
+probe:
+
+![Red arrow marking the Pm25LD020 GND-via location and the direction from which to probe it](../../../img/probing_Pm25LD020_ground_via.png)
+
+This provides a practical complete-path check:
+
+```text
+breakout pin 4 -> cable -> SOIC clip -> flash GND pin -> PCB GND -> GND via
+```
+
+Keep the board and programmer unpowered during this continuity test. This
+observation verifies the GND path only; other clip conductors require their own
+electrically connected and physically accessible test points.
+

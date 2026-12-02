@@ -11,6 +11,16 @@ Use this file as a task-to-document index. Read the overview for the relevant
 area first, followed by any focused documents matching the task. Do not load
 unrelated technical documentation merely because it is present.
 
+## Image-handling policy
+
+Do not open, render, inspect, or visually analyze image files stored in this
+repository. In particular, skip large phone photographs even when a Markdown
+document embeds or links them. Use the accompanying prose, captions,
+filenames, measurements, and recorded observations to infer as much as
+possible without loading the image. Image paths may be preserved or linked in
+documentation without opening the files. Only inspect a repository image when
+the user explicitly asks for visual analysis of that specific image.
+
 ## Current and planned documentation layout
 
 ```text
