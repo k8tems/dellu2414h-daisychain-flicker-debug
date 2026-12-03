@@ -1,0 +1,108 @@
+# Plan: test HDMI hotplug on Ubuntu laptop
+
+## Experiment identity
+
+- Group: `ubuntu_mst_daisychain_logging`
+- Name: `test_hdmi_hotplug_on_ubuntu_laptop`
+
+## Objective
+
+Verify that the Ubuntu logging workflow captures a deliberate external-display
+hotplug event by disconnecting and reconnecting a Dell U2414H over HDMI.
+
+This is a workflow and DRM/KMS logging test. It does not test DisplayPort, MST
+topology discovery, an MST branch device, or the reported U2414H flicker.
+
+## Hypotheses and acceptance criteria
+
+- The complete remote capture, packaging, checksum verification, download, and
+  extraction workflow succeeds.
+- The disconnect and reconnect phases each produce their own kernel, DRM udev,
+  and timing files.
+- Each phase records capture start, prompt, operator confirmation, and capture
+  stop times so its logs have explicit action context.
+- Results are described only as HDMI/DRM hotplug evidence and are not treated as
+  evidence about DisplayPort MST behavior.
+
+## Canonical inputs
+
+- Dell U2414H connected directly to the Ubuntu laptop through HDMI.
+- Experiment-local `config/connection.ini`, derived from
+  `config/connection.example.ini` and ignored by Git.
+- OpenSSH credentials managed outside the repository.
+
+## Source experiment
+
+`ubuntu_mst_daisychain_logging/2026-12-03_121547_test_on_ubuntu_laptop_no_daisychain`
+
+## Copied implementation
+
+The source experiment's `controller.py`, `target/`, `.gitignore`, and `config/`
+were copied, then tailored for this HDMI hotplug test. The populated
+`config/connection.ini` remains machine-local and ignored.
+
+## Scripts and execution order
+
+Before starting, connect the U2414H over HDMI and confirm that Ubuntu detects
+and uses it. No Displays UI interaction is required during capture.
+
+Run the target preflight after deployment. Then, from an interactive PowerShell
+terminal, start the end-to-end controller from this experiment directory:
+
+```powershell
+python controller.py run-end-to-end
+```
+
+The target enables DRM debugging once and then runs two separate phases:
+
+1. It starts fresh disconnect-phase listeners and prompts for HDMI removal.
+2. Disconnect HDMI and press Enter after completing the action.
+3. It captures three additional seconds, then stops those listeners.
+4. It starts fresh reconnect-phase listeners and prompts for HDMI insertion.
+5. Reconnect HDMI and press Enter after completing the action.
+6. It captures three additional seconds, stops the listeners, restores the
+   original DRM debug value, packages the run, and returns control.
+
+The controller refuses to run without an interactive terminal. This experiment
+must be run by the operator and must not be launched unattended.
+
+## Environment requirements
+
+Controller machine:
+
+- Windows with `python`, `ssh`, and `scp` available on `PATH`.
+- Working key-based SSH authentication to the Ubuntu target.
+- Populated ignored `config/connection.ini`.
+
+Ubuntu target laptop:
+
+- Running SSH server with the SFTP subsystem enabled.
+- Noninteractive `sudo` for the capture commands.
+- Bash, `journalctl`, `udevadm`, `lspci`, `lsmod`, `sha256sum`, and `tar`.
+- `/sys/module/drm/parameters/debug` readable and writable through
+  noninteractive `sudo`.
+- Dell U2414H connected directly over HDMI before capture begins.
+
+## Expected outputs
+
+```text
+artifacts/
+├── YYYY-MM-DD_HHMMSS_hdmi_disconnect_reconnect.tar.gz
+├── YYYY-MM-DD_HHMMSS_hdmi_disconnect_reconnect.tar.gz.sha256
+└── YYYY-MM-DD_HHMMSS_hdmi_disconnect_reconnect/
+    ├── README.md
+    ├── environment.txt
+    ├── disconnect/
+    │   ├── kernel-live.log
+    │   ├── drm-udev.log
+    │   └── timing.txt
+    ├── reconnect/
+    │   ├── kernel-live.log
+    │   ├── drm-udev.log
+    │   └── timing.txt
+    └── kernel-boot.log
+```
+
+The archive and checksum remain local but are ignored by the experiment-local
+`.gitignore`. The extracted files remain available for manual review and
+version control.
