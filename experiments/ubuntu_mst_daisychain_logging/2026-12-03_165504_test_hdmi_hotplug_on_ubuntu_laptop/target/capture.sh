@@ -259,6 +259,9 @@ run_session() {
 
     local command phase extra
     while IFS=' ' read -r command phase extra; do
+        command="${command%$'\r'}"
+        phase="${phase%$'\r'}"
+        extra="${extra%$'\r'}"
         [[ -z "${extra:-}" ]] || protocol_error "too many fields"
         case "$command" in
             START)

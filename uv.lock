@@ -1,0 +1,8 @@
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[[package]]
+name = "dellu2414h-daisychain-flicker-debug"
+version = "0.1.0"
+source = { virtual = "." }
