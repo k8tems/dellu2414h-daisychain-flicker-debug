@@ -1,2 +1,3 @@
 /artifacts/*.tar.gz
 /artifacts/*.tar.gz.sha256
+/config/connection.ini

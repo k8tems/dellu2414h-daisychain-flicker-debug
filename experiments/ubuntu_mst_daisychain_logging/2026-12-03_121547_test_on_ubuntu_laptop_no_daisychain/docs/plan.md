@@ -44,7 +44,7 @@ experiment artifacts, or other application-level behavior.
 ## Canonical inputs
 
 - Machine-local connection configuration derived from
-  `../../config/connection.example.ini`.
+  `../config/connection.example.ini`.
 - OpenSSH host alias and credentials managed outside the repository through
   the controller user's `~/.ssh/config` and key storage.
 - Ubuntu laptop used only to test workflow mechanics; no MST daisy chain is
@@ -69,7 +69,7 @@ files and keep them ignored.
 Copy the group-level example without committing the populated file:
 
 ```powershell
-Copy-Item ..\..\config\connection.example.ini ..\..\config\connection.ini
+Copy-Item config\connection.example.ini config\connection.ini
 ```
 
 Edit `connection.ini` with the OpenSSH host alias and absolute remote group
@@ -113,7 +113,7 @@ Controller machine:
 
 - Windows with `python`, `ssh`, and `scp` available on `PATH`.
 - A working Host entry in `~/.ssh/config` using key-based authentication.
-- Populated ignored `../../config/connection.ini`.
+- Populated ignored `../config/connection.ini`.
 
 Ubuntu target laptop:
 

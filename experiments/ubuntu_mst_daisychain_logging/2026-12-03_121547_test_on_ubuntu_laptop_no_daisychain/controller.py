@@ -17,8 +17,7 @@ from pathlib import Path, PurePosixPath
 
 
 EXPERIMENT_DIR = Path(__file__).resolve().parent
-GROUP_DIR = EXPERIMENT_DIR.parent
-DEFAULT_CONFIG = GROUP_DIR / "config" / "connection.ini"
+DEFAULT_CONFIG = EXPERIMENT_DIR / "config" / "connection.ini"
 
 
 @dataclass(frozen=True)
@@ -41,7 +40,7 @@ class Settings:
 def load_settings(path: Path) -> Settings:
     parser = configparser.ConfigParser()
     if not parser.read(path, encoding="utf-8"):
-        example = GROUP_DIR / "config" / "connection.example.ini"
+        example = EXPERIMENT_DIR / "config" / "connection.example.ini"
         raise FileNotFoundError(
             f"Missing configuration: {path}\n"
             f"Copy {example} to {path} and edit the machine-local values."

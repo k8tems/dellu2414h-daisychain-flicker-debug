@@ -24,8 +24,8 @@ Get-Content "$env:USERPROFILE\.ssh\u2414h_ubuntu.pub" |
   ssh ubuntu@IP_ADDRESS "umask 077; mkdir -p ~/.ssh; cat >> ~/.ssh/authorized_keys"
 ```
 
-Set the same target in the ignored group configuration file,
-`../../config/connection.ini`:
+Set the same target in the ignored experiment configuration file,
+`../config/connection.ini`:
 
 ```ini
 [ssh]
