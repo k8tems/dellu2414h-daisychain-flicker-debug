@@ -66,7 +66,7 @@ files and keep them ignored.
 
 ### Configuration
 
-Copy the group-level example without committing the populated file:
+Copy the experiment-local example without committing the populated file:
 
 ```powershell
 Copy-Item config\connection.example.ini config\connection.ini
@@ -106,6 +106,20 @@ python controller.py run-end-to-end
 The controller deploys `target/capture.sh`, executes the timed run, downloads
 the tarball and SHA-256 sidecar, verifies the archive, and extracts it. The
 user then manually opens and reviews the timestamped artifact directory.
+
+### Create a successor experiment
+
+Create a fresh timestamped experiment in this group while copying the current
+controller, target scripts, local ignore rules, configuration, and successor
+generator:
+
+```powershell
+python create_successor.py new_experiment_name
+```
+
+The repository initializer creates fresh `docs/` and `artifacts/` directories;
+their contents are not copied from this experiment. Review the copied populated
+`config/connection.ini` and the new plan before running the successor.
 
 ## Environment requirements
 
