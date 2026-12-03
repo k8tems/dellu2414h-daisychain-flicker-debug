@@ -1,0 +1,15 @@
+monitor will print the received events for:
+KERNEL - the kernel uevent
+
+KERNEL[7237.135561] change   /devices/pci0000:00/0000:00:02.0/drm/card1 (drm)
+ACTION=change
+DEVPATH=/devices/pci0000:00/0000:00:02.0/drm/card1
+SUBSYSTEM=drm
+HOTPLUG=1
+CONNECTOR=596
+DEVNAME=/dev/dri/card1
+DEVTYPE=drm_minor
+SEQNUM=5443
+MAJOR=226
+MINOR=1
+
