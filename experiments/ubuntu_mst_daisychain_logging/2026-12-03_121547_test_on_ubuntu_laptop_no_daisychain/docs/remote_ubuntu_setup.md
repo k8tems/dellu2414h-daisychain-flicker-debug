@@ -32,6 +32,18 @@ Set the same target in the ignored group configuration file,
 host_alias = ubuntu@IP_ADDRESS
 ```
 
+The automated capture also requires noninteractive `sudo`. Run these commands
+on Ubuntu, not in Windows PowerShell:
+
+```bash
+echo 'ubuntu ALL=(ALL) NOPASSWD: ALL' |
+  sudo tee /etc/sudoers.d/99-u2414h-experiment
+sudo chmod 440 /etc/sudoers.d/99-u2414h-experiment
+sudo visudo -cf /etc/sudoers.d/99-u2414h-experiment
+```
+
+The final command must report that the sudoers file parsed successfully.
+
 SCP requires the SFTP subsystem. The live Ubuntu SSH configuration used for
 this experiment did not enable it, so append it to the main configuration,
 validate the result, and restart SSH:
