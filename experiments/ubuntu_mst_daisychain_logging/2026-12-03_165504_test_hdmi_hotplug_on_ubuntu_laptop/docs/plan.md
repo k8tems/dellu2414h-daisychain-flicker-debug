@@ -37,9 +37,11 @@ topology discovery, an MST branch device, or the reported U2414H flicker.
 
 ## Copied implementation
 
-The source experiment's `controller.py`, `target/`, `.gitignore`, and `config/`
-were copied, then tailored for this HDMI hotplug test. The populated
-`config/connection.ini` remains machine-local and ignored.
+The source experiment's controller, target scripts, ignore rules, and
+configuration were copied, then tailored for this HDMI hotplug test. Shared
+controller and transport functionality is in `common.py`; network-only checks
+are in `transport_tests.py`. The populated `config/connection.ini` remains
+machine-local and ignored.
 
 ## Scripts and execution order
 
@@ -51,6 +53,15 @@ terminal, start the end-to-end controller from this experiment directory:
 
 ```powershell
 python controller.py run-end-to-end
+```
+
+The independent SSH/SCP checks are kept outside the controller:
+
+```powershell
+python transport_tests.py login
+python transport_tests.py upload
+python transport_tests.py download
+python transport_tests.py all
 ```
 
 The target enables DRM debugging once and then runs two separate phases:

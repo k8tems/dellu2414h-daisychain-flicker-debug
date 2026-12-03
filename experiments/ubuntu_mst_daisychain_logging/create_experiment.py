@@ -19,7 +19,9 @@ TIMESTAMPED_EXPERIMENT = re.compile(
 
 COPY_FILES = (
     ".gitignore",
+    "common.py",
     "controller.py",
+    "transport_tests.py",
 )
 COPY_DIRECTORIES = (
     "config",
@@ -84,9 +86,10 @@ def update_plan(source: Path, destination: Path) -> None:
         "INI files are intentionally not copied; create them from the adjacent example\n"
         "files and keep them ignored.",
         "## Copied implementation\n\n"
-        "The latest experiment's `controller.py`, `target/`, `.gitignore`, and\n"
-        "`config/` were copied. The populated `config/connection.ini` remains\n"
-        "machine-local and ignored; review its values before running this experiment.",
+        "The latest experiment's `common.py`, `controller.py`,\n"
+        "`transport_tests.py`, `target/`, `.gitignore`, and `config/` were copied.\n"
+        "The populated `config/connection.ini` remains machine-local and ignored;\n"
+        "review its values before running this experiment.",
         1,
     )
     plan = plan.replace(
