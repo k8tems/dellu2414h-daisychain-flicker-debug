@@ -41,6 +41,7 @@ docs/
    │  └─ hypotheses.md
    ├─ dell_u2414h/
    │  ├─ hardware.md
+   │  ├─ displayport_1_2_blank_screen_recovery.md
    │  └─ firmware/
    │     └─ a25l040a/
    │        ├─ firmware.md
@@ -83,6 +84,7 @@ clear subject grouping improves navigation.
 | Reuse the verified CH341A SPI capture configuration | `logic_analyzer/CH341A_logic_analyzer_test.md` | The technical documentation for the device being observed |
 | Reproduce or characterize flickering | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant parts of `hypotheses.md` |
 | Collect or interpret DisplayPort MST evidence | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant experiment README |
+| Recover a U2414H after DP 1.2 causes a blank screen | `dell_u2414h/displayport_1_2_blank_screen_recovery.md` | The relevant DisplayPort experiment record |
 | Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
 | Identify Dell U2414H board devices or reference designators | `dell_u2414h/hardware.md` | The firmware overview for the relevant flash device, when applicable |
 | Analyze the processor that executes the Dell firmware | `dell_u2414h/firmware/a25l040a/firmware.md` | `dell_u2414h/firmware/a25l040a/processor.md` |
