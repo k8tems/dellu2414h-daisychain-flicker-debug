@@ -109,11 +109,12 @@ user then manually opens and reviews the timestamped artifact directory.
 
 ### Create a successor experiment
 
-Create a fresh timestamped experiment from the latest experiment in this group,
-copying its controller, target scripts, local ignore rules, and configuration:
+Create a fresh timestamped successor from this experiment, copying its
+controller, target scripts, local ignore rules, configuration, and successor
+generator:
 
 ```powershell
-python ..\create_experiment.py new_experiment_name
+python create_successor.py new_experiment_name
 ```
 
 The repository initializer creates fresh `docs/` and `artifacts/` directories;

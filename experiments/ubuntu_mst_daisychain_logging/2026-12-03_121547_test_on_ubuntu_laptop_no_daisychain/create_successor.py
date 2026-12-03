@@ -1,43 +1,28 @@
-"""Create a timestamped experiment from the latest experiment in this group."""
+"""Create a timestamped successor from this experiment."""
 
 from __future__ import annotations
 
 import argparse
-import re
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 
-GROUP_DIR = Path(__file__).resolve().parent
+SOURCE_EXPERIMENT = Path(__file__).resolve().parent
+GROUP_DIR = SOURCE_EXPERIMENT.parent
 EXPERIMENTS_DIR = GROUP_DIR.parent
 INITIALIZER = EXPERIMENTS_DIR / "create_experiment.py"
-TIMESTAMPED_EXPERIMENT = re.compile(
-    r"^\d{4}-\d{2}-\d{2}_\d{6}_[a-z][a-z0-9]*(?:_[a-z0-9]+)*$"
-)
 
 COPY_FILES = (
     ".gitignore",
-    "common.py",
     "controller.py",
-    "transport_tests.py",
+    "create_successor.py",
 )
 COPY_DIRECTORIES = (
     "config",
     "target",
 )
-
-
-def latest_source_experiment() -> Path:
-    candidates = sorted(
-        path
-        for path in GROUP_DIR.iterdir()
-        if path.is_dir() and TIMESTAMPED_EXPERIMENT.fullmatch(path.name)
-    )
-    if not candidates:
-        raise FileNotFoundError(f"no source experiment exists in {GROUP_DIR}")
-    return candidates[-1]
 
 
 def create_scaffold(experiment_name: str) -> Path:
@@ -62,17 +47,17 @@ def create_scaffold(experiment_name: str) -> Path:
     return destination
 
 
-def copy_implementation(source: Path, destination: Path) -> None:
+def copy_implementation(destination: Path) -> None:
     for name in COPY_FILES:
-        shutil.copy2(source / name, destination / name)
+        shutil.copy2(SOURCE_EXPERIMENT / name, destination / name)
     for name in COPY_DIRECTORIES:
-        shutil.copytree(source / name, destination / name)
+        shutil.copytree(SOURCE_EXPERIMENT / name, destination / name)
 
 
-def update_plan(source: Path, destination: Path) -> None:
+def update_plan(destination: Path) -> None:
     plan_path = destination / "docs" / "plan.md"
     plan = plan_path.read_text(encoding="utf-8")
-    source_name = source.relative_to(EXPERIMENTS_DIR).as_posix()
+    source_name = SOURCE_EXPERIMENT.relative_to(EXPERIMENTS_DIR).as_posix()
 
     plan = plan.replace(
         "## Source experiment\n\nNone.",
@@ -86,10 +71,10 @@ def update_plan(source: Path, destination: Path) -> None:
         "INI files are intentionally not copied; create them from the adjacent example\n"
         "files and keep them ignored.",
         "## Copied implementation\n\n"
-        "The latest experiment's `common.py`, `controller.py`,\n"
-        "`transport_tests.py`, `target/`, `.gitignore`, and `config/` were copied.\n"
-        "The populated `config/connection.ini` remains machine-local and ignored;\n"
-        "review its values before running this experiment.",
+        "The source experiment's `controller.py`, `create_successor.py`, `target/`,\n"
+        "`.gitignore`, and `config/` were copied. The populated\n"
+        "`config/connection.ini` remains machine-local and ignored; review its values\n"
+        "before running this experiment.",
         1,
     )
     plan = plan.replace(
@@ -110,11 +95,10 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    source = latest_source_experiment()
     destination = create_scaffold(args.experiment_name)
     try:
-        copy_implementation(source, destination)
-        update_plan(source, destination)
+        copy_implementation(destination)
+        update_plan(destination)
     except Exception:
         shutil.rmtree(destination)
         raise

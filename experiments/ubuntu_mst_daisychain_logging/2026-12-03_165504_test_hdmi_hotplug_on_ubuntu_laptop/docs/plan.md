@@ -40,7 +40,8 @@ topology discovery, an MST branch device, or the reported U2414H flicker.
 The source experiment's controller, target scripts, ignore rules, and
 configuration were copied, then tailored for this HDMI hotplug test. Shared
 controller and transport functionality is in `common.py`; network-only checks
-are in `transport_tests.py`. The populated `config/connection.ini` remains
+are in `transport_tests.py`. This experiment's versioned successor generator is
+`create_successor.py`. The populated `config/connection.ini` remains
 machine-local and ignored.
 
 ## Scripts and execution order
@@ -63,6 +64,16 @@ python transport_tests.py upload
 python transport_tests.py download
 python transport_tests.py all
 ```
+
+Create a fresh timestamped successor from this experiment with:
+
+```powershell
+python create_successor.py new_experiment_name
+```
+
+The repository initializer creates fresh `docs/` and `artifacts/` directories.
+The implementation, experiment-local configuration, ignore rules, and this
+version of the successor generator are copied.
 
 The target enables DRM debugging once and then runs two separate phases:
 
