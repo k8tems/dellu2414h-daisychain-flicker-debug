@@ -1,0 +1,1799 @@
+[   11.780740] ubuntu kernel: Linux version 7.0.0-30-generic (buildd@lcy02-amd64-048) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #30-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 18:22:54 UTC 2026 (Ubuntu 7.0.0-30.30-generic 7.0.12)
+[   11.780784] ubuntu kernel: Command line: BOOT_IMAGE=/casper/vmlinuz --- quiet splash
+[   11.780799] ubuntu kernel: KERNEL supported cpus:
+[   11.780815] ubuntu kernel:   Intel GenuineIntel
+[   11.780833] ubuntu kernel:   AMD AuthenticAMD
+[   11.780844] ubuntu kernel:   Hygon HygonGenuine
+[   11.780855] ubuntu kernel:   Centaur CentaurHauls
+[   11.780861] ubuntu kernel:   zhaoxin   Shanghai  
+[   11.780870] ubuntu kernel: x86/split lock detection: #AC: crashing the kernel on kernel split_locks and warning on user-space split_locks
+[   11.780878] ubuntu kernel: BIOS-provided physical RAM map:
+[   11.780887] ubuntu kernel: BIOS-e820: [mem 0x0000000000000000-0x000000000009efff]  System RAM
+[   11.780895] ubuntu kernel: BIOS-e820: [mem 0x000000000009f000-0x00000000000fffff]  device reserved
+[   11.780901] ubuntu kernel: BIOS-e820: [mem 0x0000000000100000-0x000000006da09fff]  System RAM
+[   11.780910] ubuntu kernel: BIOS-e820: [mem 0x000000006da0a000-0x0000000070b09fff]  device reserved
+[   11.780922] ubuntu kernel: BIOS-e820: [mem 0x0000000070b0a000-0x0000000070bd5fff]  ACPI data
+[   11.780930] ubuntu kernel: BIOS-e820: [mem 0x0000000070bd6000-0x0000000070ceefff]  ACPI NVS
+[   11.780939] ubuntu kernel: BIOS-e820: [mem 0x0000000070cef000-0x0000000073efefff]  device reserved
+[   11.780947] ubuntu kernel: BIOS-e820: [mem 0x0000000073eff000-0x0000000073efffff]  System RAM
+[   11.780956] ubuntu kernel: BIOS-e820: [mem 0x0000000073f00000-0x0000000079ffffff]  device reserved
+[   11.780964] ubuntu kernel: BIOS-e820: [gap 0x000000007a000000-0x000000007a9fffff]
+[   11.780972] ubuntu kernel: BIOS-e820: [mem 0x000000007aa00000-0x000000007abfffff]  device reserved
+[   11.780981] ubuntu kernel: BIOS-e820: [gap 0x000000007ac00000-0x000000007affffff]
+[   11.780990] ubuntu kernel: BIOS-e820: [mem 0x000000007b000000-0x00000000803fffff]  device reserved
+[   11.780999] ubuntu kernel: BIOS-e820: [gap 0x0000000080400000-0x00000000bfffffff]
+[   11.781016] ubuntu kernel: BIOS-e820: [mem 0x00000000c0000000-0x00000000cfffffff]  device reserved
+[   11.781025] ubuntu kernel: BIOS-e820: [gap 0x00000000d0000000-0x00000000fdffffff]
+[   11.781033] ubuntu kernel: BIOS-e820: [mem 0x00000000fe000000-0x00000000fe010fff]  device reserved
+[   11.781041] ubuntu kernel: BIOS-e820: [gap 0x00000000fe011000-0x00000000febfffff]
+[   11.781050] ubuntu kernel: BIOS-e820: [mem 0x00000000fec00000-0x00000000fec00fff]  device reserved
+[   11.781059] ubuntu kernel: BIOS-e820: [gap 0x00000000fec01000-0x00000000fecfffff]
+[   11.781066] ubuntu kernel: BIOS-e820: [mem 0x00000000fed00000-0x00000000fed00fff]  device reserved
+[   11.781074] ubuntu kernel: BIOS-e820: [gap 0x00000000fed01000-0x00000000fed1ffff]
+[   11.781083] ubuntu kernel: BIOS-e820: [mem 0x00000000fed20000-0x00000000fed7ffff]  device reserved
+[   11.781091] ubuntu kernel: BIOS-e820: [gap 0x00000000fed80000-0x00000000fedfffff]
+[   11.781105] ubuntu kernel: BIOS-e820: [mem 0x00000000fee00000-0x00000000fee00fff]  device reserved
+[   11.781121] ubuntu kernel: BIOS-e820: [gap 0x00000000fee01000-0x00000000feffffff]
+[   11.781129] ubuntu kernel: BIOS-e820: [mem 0x00000000ff000000-0x00000000ffffffff]  device reserved
+[   11.781138] ubuntu kernel: BIOS-e820: [mem 0x0000000100000000-0x000000047fbfffff]  System RAM
+[   11.781147] ubuntu kernel: NX (Execute Disable) protection: active
+[   11.781154] ubuntu kernel: APIC: Static calls initialized
+[   11.781167] ubuntu kernel: efi: EFI v2.7 by American Megatrends
+[   11.781175] ubuntu kernel: efi: ACPI=0x70bd5000 ACPI 2.0=0x70bd5014 TPMFinalLog=0x70c5c000 SMBIOS=0x73caa000 SMBIOS 3.0=0x73ca9000 MEMATTR=0x67c09018 ESRT=0x6b8c3218 MOKvar=0x73c85000 INITRD=0x67c02c18 RNG=0x70b45018 TPMEventLog=0x70b39018 
+[   11.781184] ubuntu kernel: random: crng init done
+[   11.781193] ubuntu kernel: efi: Remove mem72: MMIO range=[0xc0000000-0xcfffffff] (256MB) from e820 map
+[   11.781202] ubuntu kernel: e820: remove [mem 0xc0000000-0xcfffffff] device reserved
+[   11.781209] ubuntu kernel: efi: Not removing mem73: MMIO range=[0xfe000000-0xfe010fff] (68KB) from e820 map
+[   11.781218] ubuntu kernel: efi: Not removing mem74: MMIO range=[0xfec00000-0xfec00fff] (4KB) from e820 map
+[   11.781229] ubuntu kernel: efi: Not removing mem75: MMIO range=[0xfed00000-0xfed00fff] (4KB) from e820 map
+[   11.781237] ubuntu kernel: efi: Not removing mem77: MMIO range=[0xfee00000-0xfee00fff] (4KB) from e820 map
+[   11.781246] ubuntu kernel: efi: Remove mem78: MMIO range=[0xff000000-0xffffffff] (16MB) from e820 map
+[   11.781255] ubuntu kernel: e820: remove [mem 0xff000000-0xffffffff] device reserved
+[   11.781264] ubuntu kernel: SMBIOS 3.3.0 present.
+[   11.781275] ubuntu kernel: DMI: Micro-Star International Co., Ltd. GF63 Thin 11UC/MS-16R6, BIOS E16R6IMS.10E 09/21/2022
+[   11.781284] ubuntu kernel: DMI: Memory slots populated: 2/2
+[   11.781291] ubuntu kernel: secureboot: Secure boot enabled
+[   11.781300] ubuntu kernel: Kernel is locked down from EFI Secure Boot mode; see man kernel_lockdown.7
+[   11.781308] ubuntu kernel: tsc: Detected 2700.000 MHz processor
+[   11.781317] ubuntu kernel: tsc: Detected 2688.000 MHz TSC
+[   11.781328] ubuntu kernel: e820: update [mem 0x00000000-0x00000fff] System RAM ==> device reserved
+[   11.781335] ubuntu kernel: e820: remove [mem 0x000a0000-0x000fffff] System RAM
+[   11.781345] ubuntu kernel: last_pfn = 0x47fc00 max_arch_pfn = 0x400000000
+[   11.781355] ubuntu kernel: MTRR map: 5 entries (3 fixed + 2 variable; max 23), built from 10 variable MTRRs
+[   11.781366] ubuntu kernel: x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[   11.781378] ubuntu kernel: last_pfn = 0x73f00 max_arch_pfn = 0x400000000
+[   11.781391] ubuntu kernel: esrt: Reserving ESRT space from 0x000000006b8c3218 to 0x000000006b8c32a0.
+[   11.781401] ubuntu kernel: e820: update [mem 0x6b8c3000-0x6b8c3fff] System RAM ==> device reserved
+[   11.781408] ubuntu kernel: Using GB pages for direct mapping
+[   11.781421] ubuntu kernel: secureboot: Secure boot enabled
+[   11.781430] ubuntu kernel: RAMDISK: [mem 0x5f93d000-0x6544dfff]
+[   11.781439] ubuntu kernel: ACPI: Early table checksum verification disabled
+[   11.781450] ubuntu kernel: ACPI: RSDP 0x0000000070BD5014 000024 (v02 MSI_NB)
+[   11.781461] ubuntu kernel: ACPI: XSDT 0x0000000070BD4728 0000FC (v01 MSI_NB MEGABOOK 01072009 AMI  01000013)
+[   11.781470] ubuntu kernel: ACPI: FACP 0x0000000070BCF000 000114 (v06 MSI_NB MEGABOOK 01072009 AMI  01000013)
+[   11.781481] ubuntu kernel: ACPI: DSDT 0x0000000070B73000 05B07C (v02 MSI_NB MEGABOOK 01072009 INTL 20191018)
+[   11.781491] ubuntu kernel: ACPI: FACS 0x0000000070CED000 000040
+[   11.781500] ubuntu kernel: ACPI: MCFG 0x0000000070BD3000 00003C (v01 MSI_NB MEGABOOK 01072009 MSFT 00000097)
+[   11.781509] ubuntu kernel: ACPI: SSDT 0x0000000070BD0000 00255D (v02 CpuRef CpuSsdt  00003000 INTL 20191018)
+[   11.781518] ubuntu kernel: ACPI: FIDT 0x0000000070B72000 00009C (v01 MSI_NB MEGABOOK 01072009 AMI  00010013)
+[   11.781525] ubuntu kernel: ACPI: MSDM 0x0000000070B71000 000055 (v03 MSI_NB MEGABOOK 01072009 AMI  01000013)
+[   11.781537] ubuntu kernel: ACPI: SLIC 0x0000000070B70000 000176 (v01 MSI_NB MEGABOOK 01072009 AMI  01000013)
+[   11.781548] ubuntu kernel: ACPI: SSDT 0x0000000070B6D000 002EC4 (v02 SaSsdt SaSsdt   00003000 INTL 20191018)
+[   11.781555] ubuntu kernel: ACPI: SSDT 0x0000000070B69000 003378 (v02 INTEL  IgfxSsdt 00003000 INTL 20191018)
+[   11.781563] ubuntu kernel: ACPI: SSDT 0x0000000070B5D000 00B27A (v02 INTEL  TcssSsdt 00001000 INTL 20191018)
+[   11.781570] ubuntu kernel: ACPI: HPET 0x0000000070B5C000 000038 (v01 MSI_NB MEGABOOK 01072009 AMI  01000013)
+[   11.781581] ubuntu kernel: ACPI: APIC 0x0000000070B5B000 00012C (v04 MSI_NB MEGABOOK 01072009 AMI  01000013)
+[   11.781594] ubuntu kernel: ACPI: NHLT 0x0000000070B59000 001B50 (v00 MSI_NB MEGABOOK 01072009 AMI  01000013)
+[   11.781603] ubuntu kernel: ACPI: LPIT 0x0000000070B58000 0000CC (v01 MSI_NB MEGABOOK 01072009 AMI  01000013)
+[   11.781612] ubuntu kernel: ACPI: SSDT 0x0000000070B54000 002720 (v02 MSI_NB PtidDevc 00001000 INTL 20191018)
+[   11.781619] ubuntu kernel: ACPI: SSDT 0x0000000070B53000 00012A (v02 MSI_NB TbtTypeC 00000000 INTL 20191018)
+[   11.781628] ubuntu kernel: ACPI: DBGP 0x0000000070B52000 000034 (v01 MSI_NB MEGABOOK 01072009 AMI  01000013)
+[   11.781635] ubuntu kernel: ACPI: DBG2 0x0000000070B51000 000054 (v00 MSI_NB MEGABOOK 01072009 AMI  01000013)
+[   11.781642] ubuntu kernel: ACPI: DMAR 0x0000000070B50000 000088 (v02 INTEL  EDK2     00000002      01000013)
+[   11.781649] ubuntu kernel: ACPI: SSDT 0x0000000070B4F000 000A9D (v02 INTEL  xh_thdd4 00000000 INTL 20191018)
+[   11.781658] ubuntu kernel: ACPI: SSDT 0x0000000070B4E000 0000AE (v02 HgRef  HgPeg    00001000 INTL 20191018)
+[   11.781668] ubuntu kernel: ACPI: SSDT 0x0000000070B4D000 000144 (v02 Intel  ADebTabl 00001000 INTL 20191018)
+[   11.781675] ubuntu kernel: ACPI: TPM2 0x0000000070B4B000 00004C (v04 MSI_NB MEGABOOK 00000001 AMI  00000000)
+[   11.781682] ubuntu kernel: ACPI: BGRT 0x0000000070B4C000 000038 (v01 MSI_NB MEGABOOK 01072009 AMI  00010013)
+[   11.781690] ubuntu kernel: ACPI: SSDT 0x0000000070B48000 002C7D (v01 OptRf2 Opt2Tabl 00001000 INTL 20191018)
+[   11.781699] ubuntu kernel: ACPI: PTDT 0x0000000070B47000 000CFE (v00 MSI_NB MEGABOOK 00000005 MSFT 0100000D)
+[   11.781708] ubuntu kernel: ACPI: WSMT 0x0000000070B57000 000028 (v01 MSI_NB MEGABOOK 01072009 AMI  00010013)
+[   11.781717] ubuntu kernel: ACPI: FPDT 0x0000000070B46000 000044 (v01 MSI_NB A M I    01072009 AMI  01000013)
+[   11.781724] ubuntu kernel: ACPI: Reserving FACP table memory at [mem 0x70bcf000-0x70bcf113]
+[   11.781735] ubuntu kernel: ACPI: Reserving DSDT table memory at [mem 0x70b73000-0x70bce07b]
+[   11.781744] ubuntu kernel: ACPI: Reserving FACS table memory at [mem 0x70ced000-0x70ced03f]
+[   11.781751] ubuntu kernel: ACPI: Reserving MCFG table memory at [mem 0x70bd3000-0x70bd303b]
+[   11.781759] ubuntu kernel: ACPI: Reserving SSDT table memory at [mem 0x70bd0000-0x70bd255c]
+[   11.781766] ubuntu kernel: ACPI: Reserving FIDT table memory at [mem 0x70b72000-0x70b7209b]
+[   11.781775] ubuntu kernel: ACPI: Reserving MSDM table memory at [mem 0x70b71000-0x70b71054]
+[   11.781782] ubuntu kernel: ACPI: Reserving SLIC table memory at [mem 0x70b70000-0x70b70175]
+[   11.781789] ubuntu kernel: ACPI: Reserving SSDT table memory at [mem 0x70b6d000-0x70b6fec3]
+[   11.781796] ubuntu kernel: ACPI: Reserving SSDT table memory at [mem 0x70b69000-0x70b6c377]
+[   11.781805] ubuntu kernel: ACPI: Reserving SSDT table memory at [mem 0x70b5d000-0x70b68279]
+[   11.781813] ubuntu kernel: ACPI: Reserving HPET table memory at [mem 0x70b5c000-0x70b5c037]
+[   11.781820] ubuntu kernel: ACPI: Reserving APIC table memory at [mem 0x70b5b000-0x70b5b12b]
+[   11.781827] ubuntu kernel: ACPI: Reserving NHLT table memory at [mem 0x70b59000-0x70b5ab4f]
+[   11.781839] ubuntu kernel: ACPI: Reserving LPIT table memory at [mem 0x70b58000-0x70b580cb]
+[   11.781846] ubuntu kernel: ACPI: Reserving SSDT table memory at [mem 0x70b54000-0x70b5671f]
+[   11.781854] ubuntu kernel: ACPI: Reserving SSDT table memory at [mem 0x70b53000-0x70b53129]
+[   11.781867] ubuntu kernel: ACPI: Reserving DBGP table memory at [mem 0x70b52000-0x70b52033]
+[   11.781875] ubuntu kernel: ACPI: Reserving DBG2 table memory at [mem 0x70b51000-0x70b51053]
+[   11.781882] ubuntu kernel: ACPI: Reserving DMAR table memory at [mem 0x70b50000-0x70b50087]
+[   11.781890] ubuntu kernel: ACPI: Reserving SSDT table memory at [mem 0x70b4f000-0x70b4fa9c]
+[   11.781897] ubuntu kernel: ACPI: Reserving SSDT table memory at [mem 0x70b4e000-0x70b4e0ad]
+[   11.781905] ubuntu kernel: ACPI: Reserving SSDT table memory at [mem 0x70b4d000-0x70b4d143]
+[   11.781912] ubuntu kernel: ACPI: Reserving TPM2 table memory at [mem 0x70b4b000-0x70b4b04b]
+[   11.781924] ubuntu kernel: ACPI: Reserving BGRT table memory at [mem 0x70b4c000-0x70b4c037]
+[   11.781931] ubuntu kernel: ACPI: Reserving SSDT table memory at [mem 0x70b48000-0x70b4ac7c]
+[   11.781938] ubuntu kernel: ACPI: Reserving PTDT table memory at [mem 0x70b47000-0x70b47cfd]
+[   11.781948] ubuntu kernel: ACPI: Reserving WSMT table memory at [mem 0x70b57000-0x70b57027]
+[   11.781955] ubuntu kernel: ACPI: Reserving FPDT table memory at [mem 0x70b46000-0x70b46043]
+[   11.781964] ubuntu kernel: No NUMA configuration found
+[   11.781971] ubuntu kernel: Faking a node at [mem 0x0000000000000000-0x000000047fbfffff]
+[   11.781981] ubuntu kernel: NODE_DATA(0) allocated [mem 0x47fbd5280-0x47fbfffff]
+[   11.781988] ubuntu kernel: Reserving Intel graphics memory at [mem 0x7c800000-0x803fffff]
+[   11.781996] ubuntu kernel: ACPI: PM-Timer IO Port: 0x1808
+[   11.782013] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x01] high edge lint[0x1])
+[   11.782024] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x02] high edge lint[0x1])
+[   11.782033] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x03] high edge lint[0x1])
+[   11.782044] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x04] high edge lint[0x1])
+[   11.782055] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x05] high edge lint[0x1])
+[   11.782067] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x06] high edge lint[0x1])
+[   11.782074] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x07] high edge lint[0x1])
+[   11.782084] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x08] high edge lint[0x1])
+[   11.782093] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x09] high edge lint[0x1])
+[   11.782101] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x0a] high edge lint[0x1])
+[   11.782110] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x0b] high edge lint[0x1])
+[   11.782117] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x0c] high edge lint[0x1])
+[   11.782125] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x0d] high edge lint[0x1])
+[   11.782134] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x0e] high edge lint[0x1])
+[   11.782144] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x0f] high edge lint[0x1])
+[   11.782151] ubuntu kernel: ACPI: LAPIC_NMI (acpi_id[0x10] high edge lint[0x1])
+[   11.782159] ubuntu kernel: IOAPIC[0]: apic_id 2, version 32, address 0xfec00000, GSI 0-119
+[   11.782166] ubuntu kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[   11.782175] ubuntu kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[   11.782182] ubuntu kernel: ACPI: Using ACPI (MADT) for SMP configuration information
+[   11.782190] ubuntu kernel: ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[   11.782199] ubuntu kernel: e820: update [mem 0x681e0000-0x682d3fff] System RAM ==> device reserved
+[   11.782207] ubuntu kernel: TSC deadline timer available
+[   11.782214] ubuntu kernel: CPU topo: Max. logical packages:   1
+[   11.782224] ubuntu kernel: CPU topo: Max. logical nodes:      1
+[   11.782233] ubuntu kernel: CPU topo: Num. nodes per package:  1
+[   11.782244] ubuntu kernel: CPU topo: Max. logical dies:       1
+[   11.782252] ubuntu kernel: CPU topo: Max. dies per package:   1
+[   11.782259] ubuntu kernel: CPU topo: Max. threads per core:   2
+[   11.782267] ubuntu kernel: CPU topo: Num. cores per package:     6
+[   11.782274] ubuntu kernel: CPU topo: Num. threads per package:  12
+[   11.782281] ubuntu kernel: CPU topo: Allowing 12 present CPUs plus 0 hotplug CPUs
+[   11.782291] ubuntu kernel: PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[   11.782300] ubuntu kernel: PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+[   11.782308] ubuntu kernel: PM: hibernation: Registered nosave memory: [mem 0x681e0000-0x682d3fff]
+[   11.782316] ubuntu kernel: PM: hibernation: Registered nosave memory: [mem 0x6b8c3000-0x6b8c3fff]
+[   11.782323] ubuntu kernel: PM: hibernation: Registered nosave memory: [mem 0x6da0a000-0x73efefff]
+[   11.782335] ubuntu kernel: PM: hibernation: Registered nosave memory: [mem 0x73f00000-0xffffffff]
+[   11.782342] ubuntu kernel: [gap 0x80400000-0xfdffffff] available for PCI devices
+[   11.782352] ubuntu kernel: Booting paravirtualized kernel on bare hardware
+[   11.782361] ubuntu kernel: clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+[   11.782369] ubuntu kernel: Zone ranges:
+[   11.782376] ubuntu kernel:   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[   11.782386] ubuntu kernel:   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]
+[   11.782394] ubuntu kernel:   Normal   [mem 0x0000000100000000-0x000000047fbfffff]
+[   11.782401] ubuntu kernel:   Device   empty
+[   11.782409] ubuntu kernel: Movable zone start for each node
+[   11.782416] ubuntu kernel: Early memory node ranges
+[   11.782425] ubuntu kernel:   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[   11.782435] ubuntu kernel:   node   0: [mem 0x0000000000100000-0x000000006da09fff]
+[   11.782442] ubuntu kernel:   node   0: [mem 0x0000000073eff000-0x0000000073efffff]
+[   11.782450] ubuntu kernel:   node   0: [mem 0x0000000100000000-0x000000047fbfffff]
+[   11.782457] ubuntu kernel: Initmem setup node 0 [mem 0x0000000000001000-0x000000047fbfffff]
+[   11.782465] ubuntu kernel: On node 0, zone DMA: 1 pages in unavailable ranges
+[   11.782472] ubuntu kernel: On node 0, zone DMA: 97 pages in unavailable ranges
+[   11.782481] ubuntu kernel: On node 0, zone DMA32: 25845 pages in unavailable ranges
+[   11.782489] ubuntu kernel: On node 0, zone Normal: 16640 pages in unavailable ranges
+[   11.782496] ubuntu kernel: On node 0, zone Normal: 1024 pages in unavailable ranges
+[   11.782506] ubuntu kernel: setup_percpu: NR_CPUS:8192 nr_cpumask_bits:12 nr_cpu_ids:12 nr_node_ids:1
+[   11.782514] ubuntu kernel: percpu: Embedded 85 pages/cpu s225280 r8192 d114688 u524288
+[   11.782521] ubuntu kernel: pcpu-alloc: s225280 r8192 d114688 u524288 alloc=1*2097152
+[   11.782529] ubuntu kernel: pcpu-alloc: [0] 00 01 02 03 [0] 04 05 06 07 
+[   11.782536] ubuntu kernel: pcpu-alloc: [0] 08 09 10 11 
+[   11.782547] ubuntu kernel: Kernel command line: BOOT_IMAGE=/casper/vmlinuz --- quiet splash
+[   11.782555] ubuntu kernel: Unknown kernel command line parameters "--- splash", will be passed to user space.
+[   11.782562] ubuntu kernel: printk: log buffer data + meta data: 262144 + 1114112 = 1376256 bytes
+[   11.782572] ubuntu kernel: Dentry cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+[   11.782579] ubuntu kernel: Inode-cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[   11.782587] ubuntu kernel: software IO TLB: area num 16.
+[   11.782597] ubuntu kernel: Fallback order for Node 0: 0 
+[   11.782606] ubuntu kernel: Built 1 zonelists, mobility grouping on.  Total pages: 4117929
+[   11.782613] ubuntu kernel: Policy zone: Normal
+[   11.782623] ubuntu kernel: mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[   11.782630] ubuntu kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=12, Nodes=1
+[   11.782638] ubuntu kernel: ftrace: allocating 63941 entries in 252 pages
+[   11.782645] ubuntu kernel: ftrace: allocated 252 pages with 6 groups
+[   11.782657] ubuntu kernel: Dynamic Preempt: lazy
+[   11.782667] ubuntu kernel: rcu: Preemptible hierarchical RCU implementation.
+[   11.782675] ubuntu kernel: rcu:         RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=12.
+[   11.782683] ubuntu kernel:         Trampoline variant of Tasks RCU enabled.
+[   11.782690] ubuntu kernel:         Rude variant of Tasks RCU enabled.
+[   11.782698] ubuntu kernel:         Tracing variant of Tasks RCU enabled.
+[   11.782705] ubuntu kernel: rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+[   11.782713] ubuntu kernel: rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=12
+[   11.782722] ubuntu kernel: RCU Tasks: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=12.
+[   11.782730] ubuntu kernel: RCU Tasks Rude: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=12.
+[   11.782739] ubuntu kernel: NR_IRQS: 524544, nr_irqs: 2152, preallocated irqs: 16
+[   11.782747] ubuntu kernel: rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[   11.782754] ubuntu kernel: Console: colour dummy device 80x25
+[   11.782762] ubuntu kernel: printk: legacy console [tty0] enabled
+[   11.782770] ubuntu kernel: ACPI: Core revision 20251212
+[   11.782777] ubuntu kernel: clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 99544814920 ns
+[   11.782786] ubuntu kernel: APIC: Switch to symmetric I/O mode setup
+[   11.782794] ubuntu kernel: DMAR: Host address width 39
+[   11.782802] ubuntu kernel: DMAR: DRHD base: 0x000000fed90000 flags: 0x0
+[   11.782809] ubuntu kernel: DMAR: dmar0: reg_base_addr fed90000 ver 4:0 cap 1c0000c40660462 ecap 29a00f0505e
+[   11.782817] ubuntu kernel: DMAR: DRHD base: 0x000000fed91000 flags: 0x1
+[   11.782824] ubuntu kernel: DMAR: dmar1: reg_base_addr fed91000 ver 1:0 cap d2008c40660462 ecap f050da
+[   11.782832] ubuntu kernel: DMAR: RMRR base: 0x0000007c000000 end: 0x000000803fffff
+[   11.782841] ubuntu kernel: DMAR-IR: IOAPIC id 2 under DRHD base  0xfed91000 IOMMU 1
+[   11.782849] ubuntu kernel: DMAR-IR: HPET id 0 under DRHD base 0xfed91000
+[   11.782857] ubuntu kernel: DMAR-IR: Queued invalidation will be enabled to support x2apic and Intr-remapping.
+[   11.782864] ubuntu kernel: DMAR-IR: Enabled IRQ remapping in x2apic mode
+[   11.782871] ubuntu kernel: x2apic enabled
+[   11.782880] ubuntu kernel: APIC: Switched APIC routing to: cluster x2apic
+[   11.782887] ubuntu kernel: ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[   11.782897] ubuntu kernel: clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x26bef67878b, max_idle_ns: 440795293631 ns
+[   11.782905] ubuntu kernel: Calibrating delay loop (skipped), value calculated using timer frequency.. 5376.00 BogoMIPS (lpj=2688000)
+[   11.782913] ubuntu kernel: CPU0: Thermal monitoring enabled (TM1)
+[   11.782920] ubuntu kernel: x86/cpu: User Mode Instruction Prevention (UMIP) activated
+[   11.782928] ubuntu kernel: Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+[   11.782935] ubuntu kernel: Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
+[   11.782943] ubuntu kernel: process: using mwait in idle threads
+[   11.782952] ubuntu kernel: mitigations: Enabled attack vectors: user_kernel, user_user, guest_host, guest_guest, SMT mitigations: auto
+[   11.782960] ubuntu kernel: Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl
+[   11.782967] ubuntu kernel: Spectre V2 : Mitigation: Enhanced / Automatic IBRS
+[   11.782975] ubuntu kernel: ITS: Mitigation: Aligned branch/return thunks
+[   11.782983] ubuntu kernel: Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[   11.782990] ubuntu kernel: Spectre V2 : Spectre v2 / PBRSB-eIBRS: Retire a single CALL on VMEXIT
+[   11.782998] ubuntu kernel: Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+[   11.783016] ubuntu kernel: GDS: Vulnerable
+[   11.783024] ubuntu kernel: active return thunk: its_return_thunk
+[   11.783032] ubuntu kernel: Spectre V2 : Spectre BHI mitigation: SW BHB clearing on syscall and VM exit
+[   11.783039] ubuntu kernel: x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[   11.783047] ubuntu kernel: x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[   11.783055] ubuntu kernel: x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[   11.783063] ubuntu kernel: x86/fpu: Supporting XSAVE feature 0x020: 'AVX-512 opmask'
+[   11.783070] ubuntu kernel: x86/fpu: Supporting XSAVE feature 0x040: 'AVX-512 Hi256'
+[   11.783079] ubuntu kernel: x86/fpu: Supporting XSAVE feature 0x080: 'AVX-512 ZMM_Hi256'
+[   11.783086] ubuntu kernel: x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'
+[   11.783094] ubuntu kernel: x86/fpu: Supporting XSAVE feature 0x800: 'Control-flow User registers'
+[   11.783101] ubuntu kernel: x86/fpu: Supporting XSAVE feature 0x1000: 'Control-flow Kernel registers (KVM only)'
+[   11.783109] ubuntu kernel: x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[   11.783117] ubuntu kernel: x86/fpu: xstate_offset[5]:  832, xstate_sizes[5]:   64
+[   11.783124] ubuntu kernel: x86/fpu: xstate_offset[6]:  896, xstate_sizes[6]:  512
+[   11.783133] ubuntu kernel: x86/fpu: xstate_offset[7]: 1408, xstate_sizes[7]: 1024
+[   11.783141] ubuntu kernel: x86/fpu: xstate_offset[9]: 2432, xstate_sizes[9]:    8
+[   11.783148] ubuntu kernel: x86/fpu: xstate_offset[11]: 2440, xstate_sizes[11]:   16
+[   11.783156] ubuntu kernel: x86/fpu: xstate_offset[12]: 2456, xstate_sizes[12]:   24
+[   11.783163] ubuntu kernel: x86/fpu: Enabled xstate features 0x1ae7, context size is 2480 bytes, using 'compacted' format.
+[   11.783171] ubuntu kernel: Freeing SMP alternatives memory: 56K
+[   11.783178] ubuntu kernel: pid_max: default: 32768 minimum: 301
+[   11.783187] ubuntu kernel: landlock: Up and running.
+[   11.783195] ubuntu kernel: Yama: becoming mindful.
+[   11.783202] ubuntu kernel: AppArmor: AppArmor initialized
+[   11.783210] ubuntu kernel: AppArmor: AppArmor secmark mediation reserved: ready to be enabled
+[   11.783217] ubuntu kernel: Mount-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[   11.783225] ubuntu kernel: Mountpoint-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[   11.783232] ubuntu kernel: VFS: Finished mounting rootfs on nullfs
+[   11.783240] ubuntu kernel: smpboot: CPU0: 11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz (family: 0x6, model: 0x8d, stepping: 0x1)
+[   11.783249] ubuntu kernel: Performance Events: PEBS fmt4+-baseline,  AnyThread deprecated, Icelake events, 32-deep LBR, full-width counters, Intel PMU driver.
+[   11.783256] ubuntu kernel: ... version:                   5
+[   11.783264] ubuntu kernel: ... bit width:                 48
+[   11.783271] ubuntu kernel: ... generic counters:          8
+[   11.783281] ubuntu kernel: ... generic bitmap:            00000000000000ff
+[   11.783288] ubuntu kernel: ... fixed-purpose counters:    4
+[   11.783296] ubuntu kernel: ... fixed-purpose bitmap:      000000000000000f
+[   11.783305] ubuntu kernel: ... value mask:                0000ffffffffffff
+[   11.783312] ubuntu kernel: ... max period:                00007fffffffffff
+[   11.783320] ubuntu kernel: ... global_ctrl mask:          0001000f000000ff
+[   11.783327] ubuntu kernel: signal: max sigframe size: 3632
+[   11.783335] ubuntu kernel: Estimated ratio of average max frequency by base frequency (times 1024): 1630
+[   11.783342] ubuntu kernel: rcu: Hierarchical SRCU implementation.
+[   11.783350] ubuntu kernel: rcu:         Max phase no-delay instances is 400.
+[   11.783359] ubuntu kernel: Timer migration: 2 hierarchy levels; 8 children per group; 2 crossnode level
+[   11.783367] ubuntu kernel: NMI watchdog: Enabled. Permanently consumes one hw-PMU counter.
+[   11.783374] ubuntu kernel: smp: Bringing up secondary CPUs ...
+[   11.783382] ubuntu kernel: smpboot: x86: Booting SMP configuration:
+[   11.783389] ubuntu kernel: .... node  #0, CPUs:        #1  #2  #3  #4  #5  #6  #7  #8  #9 #10 #11
+[   11.783397] ubuntu kernel: smp: Brought up 1 node, 12 CPUs
+[   11.783405] ubuntu kernel: smpboot: Total of 12 processors activated (64512.00 BogoMIPS)
+[   11.783412] ubuntu kernel: Memory: 13988292K/16471716K available (23799K kernel code, 4952K rwdata, 16764K rodata, 5292K init, 5856K bss, 2453176K reserved, 0K cma-reserved)
+[   11.783421] ubuntu kernel: devtmpfs: initialized
+[   11.783429] ubuntu kernel: x86/mm: Memory block size: 128MB
+[   11.783436] ubuntu kernel: ACPI: PM: Registering ACPI NVS region [mem 0x70bd6000-0x70ceefff] (1150976 bytes)
+[   11.783446] ubuntu kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[   11.783454] ubuntu kernel: posixtimers hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[   11.783461] ubuntu kernel: futex hash table entries: 4096 (262144 bytes on 1 NUMA nodes, total 256 KiB, linear).
+[   11.783468] ubuntu kernel: PM: RTC time: 06:45:29, date: 2026-12-03
+[   11.783476] ubuntu kernel: NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[   11.783485] ubuntu kernel: DMA: preallocated 2048 KiB GFP_KERNEL pool for atomic allocations
+[   11.783492] ubuntu kernel: DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[   11.783500] ubuntu kernel: DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[   11.783508] ubuntu kernel: audit: initializing netlink subsys (disabled)
+[   11.783515] ubuntu kernel: audit: type=2000 audit(1796280329.046:1): state=initialized audit_enabled=0 res=1
+[   11.783523] ubuntu kernel: thermal_sys: Registered thermal governor 'fair_share'
+[   11.783530] ubuntu kernel: thermal_sys: Registered thermal governor 'bang_bang'
+[   11.783539] ubuntu kernel: thermal_sys: Registered thermal governor 'step_wise'
+[   11.783546] ubuntu kernel: thermal_sys: Registered thermal governor 'user_space'
+[   11.783553] ubuntu kernel: thermal_sys: Registered thermal governor 'power_allocator'
+[   11.783560] ubuntu kernel: cpuidle: using governor ladder
+[   11.783568] ubuntu kernel: cpuidle: using governor menu
+[   11.783575] ubuntu kernel: efi: Freeing EFI boot services memory: 90000K
+[   11.783583] ubuntu kernel: ACPI FADT declares the system doesn't support PCIe ASPM, so disable it
+[   11.783591] ubuntu kernel: acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[   11.783599] ubuntu kernel: PCI: ECAM [mem 0xc0000000-0xcfffffff] (base 0xc0000000) for domain 0000 [bus 00-ff]
+[   11.783608] ubuntu kernel: PCI: Using configuration type 1 for base access
+[   11.783616] ubuntu kernel: kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+[   11.783623] ubuntu kernel: HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[   11.783631] ubuntu kernel: HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+[   11.783638] ubuntu kernel: HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[   11.783645] ubuntu kernel: HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+[   11.783653] ubuntu kernel: ACPI: Added _OSI(Module Device)
+[   11.783663] ubuntu kernel: ACPI: Added _OSI(Processor Device)
+[   11.783671] ubuntu kernel: ACPI: Added _OSI(Processor Aggregator Device)
+[   11.783678] ubuntu kernel: ACPI: 11 ACPI AML tables successfully acquired and loaded
+[   11.783686] ubuntu kernel: ACPI: \_SB_: platform _OSC: OS support mask [006e7eff]
+[   11.783693] ubuntu kernel: ACPI: \_SB_: platform _OSC: OS control mask [006e7eff]
+[   11.783701] ubuntu kernel: ACPI: Dynamic OEM Table Load:
+[   11.783708] ubuntu kernel: ACPI: SSDT 0xFFFF8C5882368400 000394 (v02 PmRef  Cpu0Cst  00003001 INTL 20191018)
+[   11.783716] ubuntu kernel: ACPI: Dynamic OEM Table Load:
+[   11.783724] ubuntu kernel: ACPI: SSDT 0xFFFF8C5880990800 0005A2 (v02 PmRef  Cpu0Ist  00003000 INTL 20191018)
+[   11.783731] ubuntu kernel: ACPI: Dynamic OEM Table Load:
+[   11.783739] ubuntu kernel: ACPI: SSDT 0xFFFF8C5881B9A800 0001CB (v02 PmRef  Cpu0Psd  00003000 INTL 20191018)
+[   11.783746] ubuntu kernel: ACPI: Dynamic OEM Table Load:
+[   11.783753] ubuntu kernel: ACPI: SSDT 0xFFFF8C588236F800 00028B (v02 PmRef  Cpu0Hwp  00003000 INTL 20191018)
+[   11.783761] ubuntu kernel: ACPI: Dynamic OEM Table Load:
+[   11.783778] ubuntu kernel: ACPI: SSDT 0xFFFF8C5882DAB000 0008E7 (v02 PmRef  ApIst    00003000 INTL 20191018)
+[   11.783788] ubuntu kernel: ACPI: Dynamic OEM Table Load:
+[   11.783796] ubuntu kernel: ACPI: SSDT 0xFFFF8C5880996800 00048A (v02 PmRef  ApHwp    00003000 INTL 20191018)
+[   11.783804] ubuntu kernel: ACPI: Dynamic OEM Table Load:
+[   11.783811] ubuntu kernel: ACPI: SSDT 0xFFFF8C5882DB1000 0004D4 (v02 PmRef  ApPsd    00003000 INTL 20191018)
+[   11.783819] ubuntu kernel: ACPI: Dynamic OEM Table Load:
+[   11.783827] ubuntu kernel: ACPI: SSDT 0xFFFF8C5882DB5800 00048A (v02 PmRef  ApCst    00003000 INTL 20191018)
+[   11.783834] ubuntu kernel: ACPI: EC: EC started
+[   11.783842] ubuntu kernel: ACPI: EC: interrupt blocked
+[   11.783851] ubuntu kernel: ACPI: EC: EC_CMD/EC_SC=0x66, EC_DATA=0x62
+[   11.783859] ubuntu kernel: ACPI: \_SB_.PC00.LPCB.EC__: Boot DSDT EC used to handle transactions
+[   11.783867] ubuntu kernel: ACPI: Interpreter enabled
+[   11.783875] ubuntu kernel: ACPI: PM: (supports S0 S3 S4 S5)
+[   11.783882] ubuntu kernel: ACPI: Using IOAPIC for interrupt routing
+[   11.783890] ubuntu kernel: PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[   11.783898] ubuntu kernel: PCI: Using E820 reservations for host bridge windows
+[   11.783907] ubuntu kernel: ACPI: Enabled 7 GPEs in block 00 to 7F
+[   11.783915] ubuntu kernel: ACPI: \_SB_.PC00.PEG1.PG00: New power resource
+[   11.783923] ubuntu kernel: ACPI: \_SB_.PC00.PEG2.PG02: New power resource
+[   11.783931] ubuntu kernel: ACPI: \_SB_.PC00.PEG3.PG03: New power resource
+[   11.783941] ubuntu kernel: ACPI: \_SB_.PC00.PEG0.PG00: New power resource
+[   11.783949] ubuntu kernel: ACPI: \_SB_.PC00.XHCI.RHUB.HS14.BTRT: New power resource
+[   11.783957] ubuntu kernel: ACPI: \_SB_.PC00.SAT0.VOL0.V0PR: New power resource
+[   11.783965] ubuntu kernel: ACPI: \_SB_.PC00.SAT0.VOL1.V1PR: New power resource
+[   11.783974] ubuntu kernel: ACPI: \_SB_.PC00.SAT0.VOL2.V2PR: New power resource
+[   11.783982] ubuntu kernel: ACPI: \_SB_.PC00.CNVW.WRST: New power resource
+[   11.783989] ubuntu kernel: ACPI: \_SB_.PC00.TBT0: New power resource
+[   11.783998] ubuntu kernel: ACPI: \_SB_.PC00.TBT1: New power resource
+[   11.784010] ubuntu kernel: ACPI: \PIN_: New power resource
+[   11.784018] ubuntu kernel: ACPI: PCI Root Bridge [PC00] (domain 0000 [bus 00-fe])
+[   11.784203] ubuntu kernel: acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+[   11.784325] ubuntu kernel: acpi PNP0A08:00: _OSC: platform does not support [AER]
+[   11.784451] ubuntu kernel: acpi PNP0A08:00: _OSC: OS now controls [PCIeHotplug SHPCHotplug PME PCIeCapability LTR DPC]
+[   11.784615] ubuntu kernel: acpi PNP0A08:00: FADT indicates ASPM is unsupported, using BIOS configuration
+[   11.784634] ubuntu kernel: PCI host bridge to bus 0000:00
+[   11.784754] ubuntu kernel: pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[   11.784857] ubuntu kernel: pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[   11.784956] ubuntu kernel: pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[   11.785067] ubuntu kernel: pci_bus 0000:00: root bus resource [mem 0x000e0000-0x000fffff window]
+[   11.785169] ubuntu kernel: pci_bus 0000:00: root bus resource [mem 0x80400000-0xbfffffff window]
+[   11.785268] ubuntu kernel: pci_bus 0000:00: root bus resource [mem 0x4000000000-0x7fffffffff window]
+[   11.785367] ubuntu kernel: pci_bus 0000:00: root bus resource [bus 00-fe]
+[   11.785508] ubuntu kernel: pci 0000:00:00.0: [8086:9a26] type 00 class 0x060000 conventional PCI endpoint
+[   11.785650] ubuntu kernel: pci 0000:00:01.0: [8086:9a01] type 01 class 0x060400 PCIe Root Port
+[   11.785784] ubuntu kernel: pci 0000:00:01.0: PCI bridge to [bus 01]
+[   11.785909] ubuntu kernel: pci 0000:00:01.0:   bridge window [io  0x4000-0x4fff]
+[   11.786040] ubuntu kernel: pci 0000:00:01.0:   bridge window [mem 0x81000000-0x820fffff]
+[   11.786165] ubuntu kernel: pci 0000:00:01.0:   bridge window [mem 0x6000000000-0x6101ffffff 64bit pref]
+[   11.786286] ubuntu kernel: pci 0000:00:01.0: PME# supported from D0 D3hot D3cold
+[   11.786405] ubuntu kernel: pci 0000:00:01.0: PTM enabled (root), 4ns granularity
+[   11.786528] ubuntu kernel: pci 0000:00:02.0: [8086:9a68] type 00 class 0x030000 PCIe Root Complex Integrated Endpoint
+[   11.786648] ubuntu kernel: pci 0000:00:02.0: BAR 0 [mem 0x6102000000-0x6102ffffff 64bit]
+[   11.786776] ubuntu kernel: pci 0000:00:02.0: BAR 2 [mem 0x4000000000-0x400fffffff 64bit pref]
+[   11.786897] ubuntu kernel: pci 0000:00:02.0: BAR 4 [io  0x5000-0x503f]
+[   11.787027] ubuntu kernel: pci 0000:00:02.0: DMAR: Skip IOMMU disabling for graphics
+[   11.787169] ubuntu kernel: pci 0000:00:02.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+[   11.787299] ubuntu kernel: pci 0000:00:02.0: VF BAR 0 [mem 0x00000000-0x00ffffff 64bit]
+[   11.787425] ubuntu kernel: pci 0000:00:02.0: VF BAR 0 [mem 0x00000000-0x06ffffff 64bit]: contains BAR 0 for 7 VFs
+[   11.787552] ubuntu kernel: pci 0000:00:02.0: VF BAR 2 [mem 0x00000000-0x1fffffff 64bit pref]
+[   11.787677] ubuntu kernel: pci 0000:00:02.0: VF BAR 2 [mem 0x00000000-0xdfffffff 64bit pref]: contains BAR 2 for 7 VFs
+[   11.787824] ubuntu kernel: pci 0000:00:06.0: [8086:9a0f] type 01 class 0x060400 PCIe Root Port
+[   11.787952] ubuntu kernel: pci 0000:00:06.0: PCI bridge to [bus 02]
+[   11.788086] ubuntu kernel: pci 0000:00:06.0:   bridge window [mem 0x82200000-0x822fffff]
+[   11.788214] ubuntu kernel: pci 0000:00:06.0: PME# supported from D0 D3hot D3cold
+[   11.788341] ubuntu kernel: pci 0000:00:06.0: PTM enabled (root), 4ns granularity
+[   11.788466] ubuntu kernel: pci 0000:00:08.0: [8086:9a11] type 00 class 0x088000 conventional PCI endpoint
+[   11.788590] ubuntu kernel: pci 0000:00:08.0: BAR 0 [mem 0x6103138000-0x6103138fff 64bit]
+[   11.788719] ubuntu kernel: pci 0000:00:0a.0: [8086:9a0d] type 00 class 0x118000 PCIe Root Complex Integrated Endpoint
+[   11.788840] ubuntu kernel: pci 0000:00:0a.0: BAR 0 [mem 0x6103120000-0x6103127fff 64bit]
+[   11.788959] ubuntu kernel: pci 0000:00:0a.0: enabling Extended Tags
+[   11.789090] ubuntu kernel: pci 0000:00:0d.0: [8086:9a17] type 00 class 0x0c0330 conventional PCI endpoint
+[   11.789212] ubuntu kernel: pci 0000:00:0d.0: BAR 0 [mem 0x6103110000-0x610311ffff 64bit]
+[   11.789339] ubuntu kernel: pci 0000:00:0d.0: PME# supported from D3hot D3cold
+[   11.789466] ubuntu kernel: pci 0000:00:14.0: [8086:43ed] type 00 class 0x0c0330 conventional PCI endpoint
+[   11.789589] ubuntu kernel: pci 0000:00:14.0: BAR 0 [mem 0x6103100000-0x610310ffff 64bit]
+[   11.789713] ubuntu kernel: pci 0000:00:14.0: PME# supported from D3hot D3cold
+[   11.789836] ubuntu kernel: pci 0000:00:14.2: [8086:43ef] type 00 class 0x050000 conventional PCI endpoint
+[   11.789955] ubuntu kernel: pci 0000:00:14.2: BAR 0 [mem 0x6103130000-0x6103133fff 64bit]
+[   11.790088] ubuntu kernel: pci 0000:00:14.2: BAR 2 [mem 0x6103137000-0x6103137fff 64bit]
+[   11.790211] ubuntu kernel: pci 0000:00:14.3: [8086:43f0] type 00 class 0x028000 PCIe Root Complex Integrated Endpoint
+[   11.790330] ubuntu kernel: pci 0000:00:14.3: BAR 0 [mem 0x610312c000-0x610312ffff 64bit]
+[   11.790447] ubuntu kernel: pci 0000:00:14.3: PME# supported from D0 D3hot D3cold
+[   11.790570] ubuntu kernel: pci 0000:00:15.0: [8086:43e8] type 00 class 0x0c8000 conventional PCI endpoint
+[   11.790692] ubuntu kernel: pci 0000:00:15.0: BAR 0 [mem 0x00000000-0x00000fff 64bit]
+[   11.790814] ubuntu kernel: pci 0000:00:16.0: [8086:43e0] type 00 class 0x078000 conventional PCI endpoint
+[   11.790945] ubuntu kernel: pci 0000:00:16.0: BAR 0 [mem 0x6103135000-0x6103135fff 64bit]
+[   11.791087] ubuntu kernel: pci 0000:00:16.0: PME# supported from D3hot
+[   11.791213] ubuntu kernel: pci 0000:00:17.0: [8086:43d3] type 00 class 0x010601 conventional PCI endpoint
+[   11.791335] ubuntu kernel: pci 0000:00:17.0: BAR 0 [mem 0x82300000-0x82301fff]
+[   11.791461] ubuntu kernel: pci 0000:00:17.0: BAR 1 [mem 0x82303000-0x823030ff]
+[   11.791601] ubuntu kernel: pci 0000:00:17.0: BAR 2 [io  0x5090-0x5097]
+[   11.791725] ubuntu kernel: pci 0000:00:17.0: BAR 3 [io  0x5080-0x5083]
+[   11.791848] ubuntu kernel: pci 0000:00:17.0: BAR 4 [io  0x5060-0x507f]
+[   11.791971] ubuntu kernel: pci 0000:00:17.0: BAR 5 [mem 0x82302000-0x823027ff]
+[   11.792105] ubuntu kernel: pci 0000:00:17.0: PME# supported from D3hot
+[   11.792261] ubuntu kernel: pci 0000:00:1d.0: [8086:43b4] type 01 class 0x060400 PCIe Root Port
+[   11.792407] ubuntu kernel: pci 0000:00:1d.0: PCI bridge to [bus 03]
+[   11.792537] ubuntu kernel: pci 0000:00:1d.0:   bridge window [io  0x3000-0x3fff]
+[   11.792675] ubuntu kernel: pci 0000:00:1d.0:   bridge window [mem 0x82100000-0x821fffff]
+[   11.792806] ubuntu kernel: pci 0000:00:1d.0: PME# supported from D0 D3hot D3cold
+[   11.792931] ubuntu kernel: pci 0000:00:1d.0: PTM enabled (root), 4ns granularity
+[   11.793072] ubuntu kernel: pci 0000:00:1f.0: [8086:438b] type 00 class 0x060100 conventional PCI endpoint
+[   11.793202] ubuntu kernel: pci 0000:00:1f.3: [8086:43c8] type 00 class 0x040100 conventional PCI endpoint
+[   11.793353] ubuntu kernel: pci 0000:00:1f.3: BAR 0 [mem 0x6103128000-0x610312bfff 64bit]
+[   11.793480] ubuntu kernel: pci 0000:00:1f.3: BAR 4 [mem 0x6103000000-0x61030fffff 64bit]
+[   11.793614] ubuntu kernel: pci 0000:00:1f.3: PME# supported from D3hot D3cold
+[   11.793751] ubuntu kernel: pci 0000:00:1f.4: [8086:43a3] type 00 class 0x0c0500 conventional PCI endpoint
+[   11.793876] ubuntu kernel: pci 0000:00:1f.4: BAR 0 [mem 0x6103134000-0x61031340ff 64bit]
+[   11.793999] ubuntu kernel: pci 0000:00:1f.4: BAR 4 [io  0xefa0-0xefbf]
+[   11.794138] ubuntu kernel: pci 0000:00:1f.5: [8086:43a4] type 00 class 0x0c8000 conventional PCI endpoint
+[   11.794262] ubuntu kernel: pci 0000:00:1f.5: BAR 0 [mem 0xfe010000-0xfe010fff]
+[   11.794403] ubuntu kernel: pci 0000:01:00.0: [10de:25a2] type 00 class 0x030200 PCIe Endpoint
+[   11.794545] ubuntu kernel: pci 0000:01:00.0: BAR 0 [mem 0x81000000-0x81ffffff]
+[   11.794673] ubuntu kernel: pci 0000:01:00.0: BAR 1 [mem 0x6000000000-0x60ffffffff 64bit pref]
+[   11.794823] ubuntu kernel: pci 0000:01:00.0: BAR 3 [mem 0x6100000000-0x6101ffffff 64bit pref]
+[   11.794949] ubuntu kernel: pci 0000:01:00.0: BAR 5 [io  0x4000-0x407f]
+[   11.795083] ubuntu kernel: pci 0000:01:00.0: ROM [mem 0x82000000-0x8207ffff pref]
+[   11.795209] ubuntu kernel: pci 0000:01:00.0: PME# supported from D0 D3hot
+[   11.795334] ubuntu kernel: pci 0000:01:00.0: 126.024 Gb/s available PCIe bandwidth, limited by 16.0 GT/s PCIe x8 link at 0000:00:01.0 (capable of 252.048 Gb/s with 16.0 GT/s PCIe x16 link)
+[   11.795472] ubuntu kernel: pci 0000:00:01.0: PCI bridge to [bus 01]
+[   11.795618] ubuntu kernel: pci 0000:02:00.0: [1344:5413] type 00 class 0x010802 PCIe Endpoint
+[   11.795748] ubuntu kernel: pci 0000:02:00.0: BAR 0 [mem 0x82200000-0x82203fff 64bit]
+[   11.795874] ubuntu kernel: pci 0000:00:06.0: PCI bridge to [bus 02]
+[   11.796047] ubuntu kernel: pci 0000:03:00.0: [10ec:8168] type 00 class 0x020000 PCIe Endpoint
+[   11.796179] ubuntu kernel: pci 0000:03:00.0: BAR 0 [io  0x3000-0x30ff]
+[   11.796305] ubuntu kernel: pci 0000:03:00.0: BAR 2 [mem 0x82104000-0x82104fff 64bit]
+[   11.796434] ubuntu kernel: pci 0000:03:00.0: BAR 4 [mem 0x82100000-0x82103fff 64bit]
+[   11.796560] ubuntu kernel: pci 0000:03:00.0: supports D1 D2
+[   11.796689] ubuntu kernel: pci 0000:03:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+[   11.796812] ubuntu kernel: pci 0000:00:1d.0: PCI bridge to [bus 03]
+[   11.796823] ubuntu kernel: ACPI: PCI: Interrupt link LNKA configured for IRQ 0
+[   11.796832] ubuntu kernel: ACPI: PCI: Interrupt link LNKB configured for IRQ 1
+[   11.796840] ubuntu kernel: ACPI: PCI: Interrupt link LNKC configured for IRQ 0
+[   11.796848] ubuntu kernel: ACPI: PCI: Interrupt link LNKD configured for IRQ 0
+[   11.796856] ubuntu kernel: ACPI: PCI: Interrupt link LNKE configured for IRQ 0
+[   11.796864] ubuntu kernel: ACPI: PCI: Interrupt link LNKF configured for IRQ 0
+[   11.796874] ubuntu kernel: ACPI: PCI: Interrupt link LNKG configured for IRQ 0
+[   11.796881] ubuntu kernel: ACPI: PCI: Interrupt link LNKH configured for IRQ 0
+[   11.796889] ubuntu kernel: ACPI: EC: interrupt unblocked
+[   11.796897] ubuntu kernel: ACPI: EC: event unblocked
+[   11.796904] ubuntu kernel: ACPI: EC: EC_CMD/EC_SC=0x66, EC_DATA=0x62
+[   11.796912] ubuntu kernel: ACPI: EC: GPE=0x6e
+[   11.796921] ubuntu kernel: ACPI: \_SB_.PC00.LPCB.EC__: Boot DSDT EC initialization complete
+[   11.796931] ubuntu kernel: ACPI: \_SB_.PC00.LPCB.EC__: EC: Used to handle transactions and events
+[   11.796939] ubuntu kernel: iommu: Default domain type: Translated
+[   11.796947] ubuntu kernel: iommu: DMA domain TLB invalidation policy: lazy mode
+[   11.796954] ubuntu kernel: SCSI subsystem initialized
+[   11.796962] ubuntu kernel: libata version 3.00 loaded.
+[   11.796971] ubuntu kernel: ACPI: bus type USB registered
+[   11.796978] ubuntu kernel: usbcore: registered new interface driver usbfs
+[   11.796986] ubuntu kernel: usbcore: registered new interface driver hub
+[   11.796993] ubuntu kernel: usbcore: registered new device driver usb
+[   11.797008] ubuntu kernel: pps_core: LinuxPPS API ver. 1 registered
+[   11.797019] ubuntu kernel: pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[   11.797026] ubuntu kernel: PTP clock support registered
+[   11.797034] ubuntu kernel: EDAC MC: Ver: 3.0.0
+[   11.797044] ubuntu kernel: efivars: Registered efivars operations
+[   11.797051] ubuntu kernel: NetLabel: Initializing
+[   11.797059] ubuntu kernel: NetLabel:  domain hash size = 128
+[   11.797067] ubuntu kernel: NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[   11.797075] ubuntu kernel: NetLabel:  unlabeled traffic allowed by default
+[   11.797084] ubuntu kernel: mctp: management component transport protocol core
+[   11.797092] ubuntu kernel: NET: Registered PF_MCTP protocol family
+[   11.797100] ubuntu kernel: PCI: Using ACPI for IRQ routing
+[   11.797107] ubuntu kernel: PCI: pci_cache_line_size set to 64 bytes
+[   11.797228] ubuntu kernel: pci 0000:00:1f.5: BAR 0 [mem 0xfe010000-0xfe010fff]: can't claim; no compatible bridge window
+[   11.797238] ubuntu kernel: e820: register RAM buffer resource [mem 0x0009f000-0x0009ffff]
+[   11.797246] ubuntu kernel: e820: register RAM buffer resource [mem 0x681e0000-0x6bffffff]
+[   11.797256] ubuntu kernel: e820: register RAM buffer resource [mem 0x6b8c3000-0x6bffffff]
+[   11.797264] ubuntu kernel: e820: register RAM buffer resource [mem 0x6da0a000-0x6fffffff]
+[   11.797272] ubuntu kernel: e820: register RAM buffer resource [mem 0x73f00000-0x73ffffff]
+[   11.797280] ubuntu kernel: e820: register RAM buffer resource [mem 0x47fc00000-0x47fffffff]
+[   11.797397] ubuntu kernel: pci 0000:00:02.0: vgaarb: setting as boot VGA device
+[   11.797513] ubuntu kernel: pci 0000:00:02.0: vgaarb: bridge control possible
+[   11.797627] ubuntu kernel: pci 0000:00:02.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+[   11.797637] ubuntu kernel: vgaarb: loaded
+[   11.797647] ubuntu kernel: Monitor-Mwait will be used to enter C-1 state
+[   11.797654] ubuntu kernel: Monitor-Mwait will be used to enter C-2 state
+[   11.797662] ubuntu kernel: Monitor-Mwait will be used to enter C-3 state
+[   11.797670] ubuntu kernel: hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0, 0, 0, 0, 0, 0
+[   11.797678] ubuntu kernel: hpet0: 8 comparators, 64-bit 19.200000 MHz counter
+[   11.797686] ubuntu kernel: clocksource: Switched to clocksource tsc-early
+[   11.797695] ubuntu kernel: VFS: Disk quotas dquot_6.6.0
+[   11.797703] ubuntu kernel: VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[   11.797712] ubuntu kernel: AppArmor: AppArmor Filesystem Enabled
+[   11.797836] ubuntu kernel: acpi PNP0C02:00: Skipped [io  0x002e-0x002f]
+[   11.797956] ubuntu kernel: acpi PNP0C02:00: Skipped [io  0x004e-0x004f]
+[   11.798127] ubuntu kernel: acpi PNP0C02:00: Skipped [io  0x0061]
+[   11.798337] ubuntu kernel: acpi PNP0C02:00: Skipped [io  0x0063]
+[   11.798470] ubuntu kernel: acpi PNP0C02:00: Skipped [io  0x0065]
+[   11.798596] ubuntu kernel: acpi PNP0C02:00: Skipped [io  0x0067]
+[   11.798737] ubuntu kernel: acpi PNP0C02:00: Skipped [io  0x0070]
+[   11.798866] ubuntu kernel: acpi PNP0C02:00: Skipped [io  0x0080]
+[   11.798988] ubuntu kernel: acpi PNP0C02:00: Skipped [io  0x0092]
+[   11.799117] ubuntu kernel: acpi PNP0C02:00: Skipped [io  0x00b2-0x00b3]
+[   11.799240] ubuntu kernel: acpi PNP0C02:00: Reserved [io  0x0680-0x069f]
+[   11.799383] ubuntu kernel: acpi PNP0C02:00: Reserved [io  0x164e-0x164f]
+[   11.799512] ubuntu kernel: acpi PNP0C02:01: Reserved [mem 0xfedc0000-0xfedc7fff]
+[   11.799632] ubuntu kernel: acpi PNP0C02:01: Reserved [mem 0xfeda0000-0xfeda0fff]
+[   11.799753] ubuntu kernel: acpi PNP0C02:01: Reserved [mem 0xfeda1000-0xfeda1fff]
+[   11.799870] ubuntu kernel: acpi PNP0C02:01: Reserved [mem 0xc0000000-0xcfffffff]
+[   11.799992] ubuntu kernel: acpi PNP0C02:01: Could not reserve [mem 0xfed20000-0xfed7ffff]
+[   11.800159] ubuntu kernel: acpi PNP0C02:01: Could not reserve [mem 0xfed90000-0xfed93fff]
+[   11.800275] ubuntu kernel: acpi PNP0C02:01: Could not reserve [mem 0xfed45000-0xfed8ffff]
+[   11.800388] ubuntu kernel: acpi PNP0C02:01: Could not reserve [mem 0xfee00000-0xfeefffff]
+[   11.800505] ubuntu kernel: acpi PNP0C02:02: Could not reserve [mem 0xfe000000-0xfe01ffff]
+[   11.800617] ubuntu kernel: acpi PNP0C02:02: Reserved [mem 0xfe04c000-0xfe04ffff]
+[   11.800730] ubuntu kernel: acpi PNP0C02:02: Reserved [mem 0xfe050000-0xfe0affff]
+[   11.800839] ubuntu kernel: acpi PNP0C02:02: Reserved [mem 0xfe0d0000-0xfe0fffff]
+[   11.800949] ubuntu kernel: acpi PNP0C02:02: Reserved [mem 0xfe200000-0xfe7fffff]
+[   11.801066] ubuntu kernel: acpi PNP0C02:02: Reserved [mem 0xff000000-0xffffffff]
+[   11.801218] ubuntu kernel: acpi PNP0C02:02: Could not reserve [io  0x1800-0x18fe]
+[   11.801385] ubuntu kernel: acpi PNP0C02:02: Reserved [mem 0xfd000000-0xfd68ffff]
+[   11.801539] ubuntu kernel: acpi PNP0C02:02: Reserved [mem 0xfd6c0000-0xfd6cffff]
+[   11.801679] ubuntu kernel: acpi PNP0C02:02: Reserved [mem 0xfd6f0000-0xfdffffff]
+[   11.801796] ubuntu kernel: acpi PNP0C02:03: Reserved [io  0x2000-0x20fe]
+[   11.801807] ubuntu kernel: pnp: PnP ACPI init
+[   11.801817] ubuntu kernel: pnp: PnP ACPI: found 2 devices
+[   11.801831] ubuntu kernel: clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[   11.801839] ubuntu kernel: NET: Registered PF_INET protocol family
+[   11.801850] ubuntu kernel: IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[   11.801858] ubuntu kernel: tcp_listen_portaddr_hash hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[   11.801867] ubuntu kernel: Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[   11.801876] ubuntu kernel: TCP established hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[   11.801885] ubuntu kernel: TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[   11.801894] ubuntu kernel: TCP: Hash tables configured (established 131072 bind 65536)
+[   11.801902] ubuntu kernel: MPTCP token hash table entries: 16384 (order: 7, 393216 bytes, linear)
+[   11.801912] ubuntu kernel: UDP hash table entries: 8192 (order: 7, 524288 bytes, linear)
+[   11.801920] ubuntu kernel: UDP-Lite hash table entries: 8192 (order: 7, 524288 bytes, linear)
+[   11.801929] ubuntu kernel: NET: Registered PF_UNIX/PF_LOCAL protocol family
+[   11.801938] ubuntu kernel: NET: Registered PF_XDP protocol family
+[   11.802049] ubuntu kernel: pci_bus 0000:00: max bus depth: 1 pci_try_num: 2
+[   11.802252] ubuntu kernel: pci 0000:00:02.0: VF BAR 2 [mem 0x4020000000-0x40ffffffff 64bit pref]: assigned
+[   11.802475] ubuntu kernel: pci 0000:00:02.0: VF BAR 0 [mem 0x4010000000-0x4016ffffff 64bit]: assigned
+[   11.802686] ubuntu kernel: pci 0000:00:15.0: BAR 0 [mem 0x4017000000-0x4017000fff 64bit]: assigned
+[   11.802705] ubuntu kernel: resource: avoiding allocation from e820 entry [mem 0x0009f000-0x000fffff]
+[   11.802720] ubuntu kernel: resource: avoiding allocation from e820 entry [mem 0x0009f000-0x000fffff]
+[   11.802856] ubuntu kernel: pci 0000:00:1f.5: BAR 0 [mem 0x80400000-0x80400fff]: assigned
+[   11.802990] ubuntu kernel: pci 0000:00:01.0: PCI bridge to [bus 01]
+[   11.803127] ubuntu kernel: pci 0000:00:01.0:   bridge window [io  0x4000-0x4fff]
+[   11.803260] ubuntu kernel: pci 0000:00:01.0:   bridge window [mem 0x81000000-0x820fffff]
+[   11.803391] ubuntu kernel: pci 0000:00:01.0:   bridge window [mem 0x6000000000-0x6101ffffff 64bit pref]
+[   11.803525] ubuntu kernel: pci 0000:00:06.0: PCI bridge to [bus 02]
+[   11.803655] ubuntu kernel: pci 0000:00:06.0:   bridge window [mem 0x82200000-0x822fffff]
+[   11.803799] ubuntu kernel: pci 0000:00:1d.0: PCI bridge to [bus 03]
+[   11.803928] ubuntu kernel: pci 0000:00:1d.0:   bridge window [io  0x3000-0x3fff]
+[   11.804073] ubuntu kernel: pci 0000:00:1d.0:   bridge window [mem 0x82100000-0x821fffff]
+[   11.804182] ubuntu kernel: pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+[   11.804281] ubuntu kernel: pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+[   11.804378] ubuntu kernel: pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+[   11.804474] ubuntu kernel: pci_bus 0000:00: resource 7 [mem 0x000e0000-0x000fffff window]
+[   11.804569] ubuntu kernel: pci_bus 0000:00: resource 8 [mem 0x80400000-0xbfffffff window]
+[   11.804676] ubuntu kernel: pci_bus 0000:00: resource 9 [mem 0x4000000000-0x7fffffffff window]
+[   11.804788] ubuntu kernel: pci_bus 0000:01: resource 0 [io  0x4000-0x4fff]
+[   11.804910] ubuntu kernel: pci_bus 0000:01: resource 1 [mem 0x81000000-0x820fffff]
+[   11.805017] ubuntu kernel: pci_bus 0000:01: resource 2 [mem 0x6000000000-0x6101ffffff 64bit pref]
+[   11.805124] ubuntu kernel: pci_bus 0000:02: resource 1 [mem 0x82200000-0x822fffff]
+[   11.805241] ubuntu kernel: pci_bus 0000:03: resource 0 [io  0x3000-0x3fff]
+[   11.805345] ubuntu kernel: pci_bus 0000:03: resource 1 [mem 0x82100000-0x821fffff]
+[   11.805355] ubuntu kernel: PCI: CLS 64 bytes, default 64
+[   11.805364] ubuntu kernel: DMAR: No ATSR found
+[   11.805374] ubuntu kernel: DMAR: No SATC found
+[   11.805388] ubuntu kernel: DMAR: dmar0: Using Queued invalidation
+[   11.805398] ubuntu kernel: DMAR: dmar1: Using Queued invalidation
+[   11.805411] ubuntu kernel: Trying to unpack rootfs image as initramfs...
+[   11.805539] ubuntu kernel: pci 0000:00:02.0: Adding to iommu group 0
+[   11.805666] ubuntu kernel: pci 0000:00:00.0: Adding to iommu group 1
+[   11.805804] ubuntu kernel: pci 0000:00:01.0: Adding to iommu group 2
+[   11.805940] ubuntu kernel: pci 0000:00:06.0: Adding to iommu group 3
+[   11.806088] ubuntu kernel: pci 0000:00:08.0: Adding to iommu group 4
+[   11.806211] ubuntu kernel: pci 0000:00:0a.0: Adding to iommu group 5
+[   11.806348] ubuntu kernel: pci 0000:00:0d.0: Adding to iommu group 6
+[   11.806482] ubuntu kernel: pci 0000:00:14.0: Adding to iommu group 7
+[   11.806608] ubuntu kernel: pci 0000:00:14.2: Adding to iommu group 7
+[   11.806733] ubuntu kernel: pci 0000:00:14.3: Adding to iommu group 8
+[   11.806856] ubuntu kernel: pci 0000:00:15.0: Adding to iommu group 9
+[   11.806979] ubuntu kernel: pci 0000:00:16.0: Adding to iommu group 10
+[   11.807120] ubuntu kernel: pci 0000:00:17.0: Adding to iommu group 11
+[   11.807246] ubuntu kernel: pci 0000:00:1d.0: Adding to iommu group 12
+[   11.807371] ubuntu kernel: pci 0000:00:1f.0: Adding to iommu group 13
+[   11.807506] ubuntu kernel: pci 0000:00:1f.3: Adding to iommu group 13
+[   11.807628] ubuntu kernel: pci 0000:00:1f.4: Adding to iommu group 13
+[   11.807750] ubuntu kernel: pci 0000:00:1f.5: Adding to iommu group 13
+[   11.807876] ubuntu kernel: pci 0000:01:00.0: Adding to iommu group 14
+[   11.808032] ubuntu kernel: pci 0000:02:00.0: Adding to iommu group 15
+[   11.808163] ubuntu kernel: pci 0000:03:00.0: Adding to iommu group 16
+[   11.808175] ubuntu kernel: DMAR: Intel(R) Virtualization Technology for Directed I/O
+[   11.808183] ubuntu kernel: PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+[   11.808192] ubuntu kernel: software IO TLB: mapped [mem 0x000000005b93d000-0x000000005f93d000] (64MB)
+[   11.808203] ubuntu kernel: resource: resource sanity check: requesting [mem 0x00000000fedc0000-0x00000000fedcdfff], which spans more than PNP0C02:01 [mem 0xfedc0000-0xfedc7fff]
+[   11.808212] ubuntu kernel: caller uncore_get_box_mmio_addr+0xe2/0x150 mapping multiple BARs
+[   11.808220] ubuntu kernel: clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x26bef67878b, max_idle_ns: 440795293631 ns
+[   11.808229] ubuntu kernel: clocksource: Switched to clocksource tsc
+[   11.808347] ubuntu kernel: platform rtc_cmos: registered platform RTC device (no PNP device found)
+[   11.808359] ubuntu kernel: Initialise system trusted keyrings
+[   11.808370] ubuntu kernel: Key type blacklist registered
+[   11.808378] ubuntu kernel: workingset: timestamp_bits=36 max_order=22 bucket_order=0
+[   11.808386] ubuntu kernel: squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[   11.808394] ubuntu kernel: fuse: init (API version 7.45)
+[   11.808402] ubuntu kernel: integrity: Platform Keyring initialized
+[   11.808410] ubuntu kernel: integrity: Machine keyring initialized
+[   11.808417] ubuntu kernel: Key type asymmetric registered
+[   11.808427] ubuntu kernel: Asymmetric key parser 'x509' registered
+[   11.808436] ubuntu kernel: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 242)
+[   11.808444] ubuntu kernel: io scheduler mq-deadline registered
+[   11.808453] ubuntu kernel: ledtrig-cpu: registered to indicate activity on CPUs
+[   11.808575] ubuntu kernel: pcieport 0000:00:01.0: PME: Signaling with IRQ 122
+[   11.808700] ubuntu kernel: pcieport 0000:00:06.0: PME: Signaling with IRQ 123
+[   11.808845] ubuntu kernel: pcieport 0000:00:1d.0: PME: Signaling with IRQ 124
+[   11.808855] ubuntu kernel: ACPI: AC: AC Adapter [ADP1] (off-line)
+[   11.808863] ubuntu kernel: input: Lid Switch as /devices/pci0000:00/0000:00:1f.0/PNP0C09:00/PNP0C0D:00/input/input0
+[   11.808871] ubuntu kernel: ACPI: button: Lid Switch [LID0]
+[   11.808879] ubuntu kernel: input: Sleep Button as /devices/platform/PNP0C0E:00/input/input1
+[   11.808887] ubuntu kernel: ACPI: button: Sleep Button [SLPB]
+[   11.808895] ubuntu kernel: input: Power Button as /devices/platform/PNP0C0C:00/input/input2
+[   11.808905] ubuntu kernel: ACPI: button: Power Button [PWRB]
+[   11.808913] ubuntu kernel: input: Power Button as /devices/platform/LNXPWRBN:00/input/input3
+[   11.808921] ubuntu kernel: ACPI: button: Power Button [PWRF]
+[   11.809048] ubuntu kernel: acpi LNXTHERM:00: registered as thermal_zone0
+[   11.809059] ubuntu kernel: ACPI: thermal: Thermal Zone [THRM] (55 C)
+[   11.809067] ubuntu kernel: Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+[   11.809074] ubuntu kernel: Linux agpgart interface v0.103
+[   11.809084] ubuntu kernel: loop: module loaded
+[   11.809092] ubuntu kernel: ACPI: bus type drm_connector registered
+[   11.809100] ubuntu kernel: tun: Universal TUN/TAP device driver, 1.6
+[   11.809108] ubuntu kernel: PPP generic driver version 2.4.2
+[   11.809224] ubuntu kernel: xhci_hcd 0000:00:0d.0: xHCI Host Controller
+[   11.809342] ubuntu kernel: xhci_hcd 0000:00:0d.0: new USB bus registered, assigned bus number 1
+[   11.809457] ubuntu kernel: xhci_hcd 0000:00:0d.0: hcc params 0x20007fc1 hci version 0x120 quirks 0x0000000200009810
+[   11.809580] ubuntu kernel: xhci_hcd 0000:00:0d.0: xHCI Host Controller
+[   11.809705] ubuntu kernel: xhci_hcd 0000:00:0d.0: new USB bus registered, assigned bus number 2
+[   11.809827] ubuntu kernel: xhci_hcd 0000:00:0d.0: Host supports USB 3.1 Enhanced SuperSpeed
+[   11.809996] ubuntu kernel: usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.00
+[   11.810159] ubuntu kernel: usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   11.810312] ubuntu kernel: usb usb1: Product: xHCI Host Controller
+[   11.810458] ubuntu kernel: usb usb1: Manufacturer: Linux 7.0.0-30-generic xhci-hcd
+[   11.810608] ubuntu kernel: usb usb1: SerialNumber: 0000:00:0d.0
+[   11.810756] ubuntu kernel: hub 1-0:1.0: USB hub found
+[   11.810899] ubuntu kernel: hub 1-0:1.0: 1 port detected
+[   11.811057] ubuntu kernel: usb usb2: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.00
+[   11.811209] ubuntu kernel: usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   11.811357] ubuntu kernel: usb usb2: Product: xHCI Host Controller
+[   11.811505] ubuntu kernel: usb usb2: Manufacturer: Linux 7.0.0-30-generic xhci-hcd
+[   11.811653] ubuntu kernel: usb usb2: SerialNumber: 0000:00:0d.0
+[   11.811795] ubuntu kernel: hub 2-0:1.0: USB hub found
+[   11.811931] ubuntu kernel: hub 2-0:1.0: 4 ports detected
+[   11.812066] ubuntu kernel: xhci_hcd 0000:00:14.0: xHCI Host Controller
+[   11.812189] ubuntu kernel: xhci_hcd 0000:00:14.0: new USB bus registered, assigned bus number 3
+[   11.812314] ubuntu kernel: xhci_hcd 0000:00:14.0: hcc params 0x20007fc1 hci version 0x120 quirks 0x0000000200009810
+[   11.812436] ubuntu kernel: xhci_hcd 0000:00:14.0: xHCI Host Controller
+[   11.812560] ubuntu kernel: xhci_hcd 0000:00:14.0: new USB bus registered, assigned bus number 4
+[   11.812684] ubuntu kernel: xhci_hcd 0000:00:14.0: Host supports USB 3.2 Enhanced SuperSpeed
+[   11.812838] ubuntu kernel: usb usb3: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.00
+[   11.812988] ubuntu kernel: usb usb3: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   11.813144] ubuntu kernel: usb usb3: Product: xHCI Host Controller
+[   11.813292] ubuntu kernel: usb usb3: Manufacturer: Linux 7.0.0-30-generic xhci-hcd
+[   11.813436] ubuntu kernel: usb usb3: SerialNumber: 0000:00:14.0
+[   11.813582] ubuntu kernel: hub 3-0:1.0: USB hub found
+[   11.813718] ubuntu kernel: hub 3-0:1.0: 16 ports detected
+[   11.813867] ubuntu kernel: usb usb4: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.00
+[   11.814021] ubuntu kernel: usb usb4: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   11.814171] ubuntu kernel: usb usb4: Product: xHCI Host Controller
+[   11.814315] ubuntu kernel: usb usb4: Manufacturer: Linux 7.0.0-30-generic xhci-hcd
+[   11.814462] ubuntu kernel: usb usb4: SerialNumber: 0000:00:14.0
+[   11.814598] ubuntu kernel: hub 4-0:1.0: USB hub found
+[   11.814741] ubuntu kernel: hub 4-0:1.0: 8 ports detected
+[   11.814753] ubuntu kernel: i8042: PNP: PS/2 Controller [PNP0303:PS2K,PNP0f13:PS2M] at 0x60,0x64 irq 1,12
+[   11.814763] ubuntu kernel: serio: i8042 KBD port at 0x60,0x64 irq 1
+[   11.814774] ubuntu kernel: serio: i8042 AUX port at 0x60,0x64 irq 12
+[   11.814782] ubuntu kernel: mousedev: PS/2 mouse device common for all mice
+[   11.814896] ubuntu kernel: rtc_cmos rtc_cmos: RTC can wake from S4
+[   11.815012] ubuntu kernel: rtc_cmos rtc_cmos: registered as rtc0
+[   11.815125] ubuntu kernel: rtc_cmos rtc_cmos: setting system clock to 2026-12-03T06:45:29 UTC (1796280329)
+[   11.815235] ubuntu kernel: rtc_cmos rtc_cmos: alarms up to one month, y3k, 114 bytes nvram
+[   11.815246] ubuntu kernel: i2c_dev: i2c /dev entries driver
+[   11.815257] ubuntu kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+[   11.815266] ubuntu kernel: device-mapper: uevent: version 1.0.3
+[   11.815275] ubuntu kernel: device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+[   11.815283] ubuntu kernel: intel_pstate: Intel P-state driver initializing
+[   11.815292] ubuntu kernel: intel_pstate: HWP enabled
+[   11.815412] ubuntu kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+[   11.815426] ubuntu kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+[   11.815434] ubuntu kernel: fbcon: Deferring console take-over
+[   11.815550] ubuntu kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+[   11.815562] ubuntu kernel: drop_monitor: Initializing network drop monitor service
+[   11.815570] ubuntu kernel: NET: Registered PF_INET6 protocol family
+[   11.815579] ubuntu kernel: Segment Routing with IPv6
+[   11.815587] ubuntu kernel: In-situ OAM (IOAM) with IPv6
+[   11.815602] ubuntu kernel: NET: Registered PF_PACKET protocol family
+[   11.815610] ubuntu kernel: Key type dns_resolver registered
+[   11.815619] ubuntu kernel: input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input4
+[   11.815627] ubuntu kernel: ENERGY_PERF_BIAS: Set to 'normal', was 'performance'
+[   11.815635] ubuntu kernel: microcode: Current revision: 0x00000058
+[   11.815644] ubuntu kernel: microcode: Updated early from: 0x00000034
+[   11.815652] ubuntu kernel: resctrl: L2 allocation detected
+[   11.815662] ubuntu kernel: IPI shorthand broadcast: enabled
+[   11.815670] ubuntu kernel: sched_clock: Marking stable (462001009, 4640279)->(479038481, -12397193)
+[   11.815678] ubuntu kernel: registered taskstats version 1
+[   11.815686] ubuntu kernel: Loading compiled-in X.509 certificates
+[   11.815694] ubuntu kernel: Loaded X.509 cert 'Build time autogenerated kernel key: 95e77db4b9be914d2003459bdb9ea78076958bbb'
+[   11.815702] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Live Patch Signing 2025 Kmod: d541cef61dc7e793b7eb7e899970a2eef0b5dc8c'
+[   11.815711] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+[   11.815720] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing 2025 Kmod: 4627603d2357a2a3f81006370894c221175893e9'
+[   11.815728] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+[   11.815736] ubuntu kernel: blacklist: Loading compiled-in revocation X.509 certificates
+[   11.815744] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+[   11.815753] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+[   11.815762] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+[   11.815770] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+[   11.815779] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+[   11.815787] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+[   11.815796] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+[   11.815804] ubuntu kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+[   11.815812] ubuntu kernel: Demotion targets for Node 0: null
+[   11.815820] ubuntu kernel: Key type .fscrypt registered
+[   11.815828] ubuntu kernel: Key type fscrypt-provisioning registered
+[   11.815837] ubuntu kernel: Key type big_key registered
+[   11.815845] ubuntu kernel: Key type trusted registered
+[   11.815853] ubuntu kernel: Freeing initrd memory: 93252K
+[   11.815861] ubuntu kernel: ACPI: battery: Slot [BAT1] (battery present)
+[   11.815869] ubuntu kernel: Key type encrypted registered
+[   11.815877] ubuntu kernel: AppArmor: AppArmor sha256 policy hashing enabled
+[   11.815885] ubuntu kernel: Loading compiled-in module X.509 certificates
+[   11.815895] ubuntu kernel: Loaded X.509 cert 'Build time autogenerated kernel key: 95e77db4b9be914d2003459bdb9ea78076958bbb'
+[   11.815903] ubuntu kernel: ima: Allocated hash algorithm: sha256
+[   11.815911] ubuntu kernel: evm: Initialising EVM extended attributes:
+[   11.815919] ubuntu kernel: evm: security.selinux
+[   11.815927] ubuntu kernel: evm: security.SMACK64
+[   11.815935] ubuntu kernel: evm: security.SMACK64EXEC
+[   11.815943] ubuntu kernel: evm: security.SMACK64TRANSMUTE
+[   11.815951] ubuntu kernel: evm: security.SMACK64MMAP
+[   11.815960] ubuntu kernel: evm: security.apparmor
+[   11.815968] ubuntu kernel: evm: security.ima
+[   11.815976] ubuntu kernel: evm: security.capability
+[   11.815984] ubuntu kernel: evm: HMAC attrs: 0x1
+[   11.815992] ubuntu kernel: audit: type=1807 audit(1796280329.638:2): action=measure func=KEXEC_KERNEL_CHECK res=1
+[   11.816005] ubuntu kernel: audit: type=1807 audit(1796280329.638:3): action=measure func=MODULE_CHECK res=1
+[   11.816014] ubuntu kernel: integrity: Loading X.509 certificate: UEFI:db
+[   11.816023] ubuntu kernel: integrity: Loaded X.509 cert 'Microsoft Corporation UEFI CA 2011: 13adbf4309bd82709c8cd54f316ed522988a1bd4'
+[   11.816032] ubuntu kernel: integrity: Loading X.509 certificate: UEFI:db
+[   11.816040] ubuntu kernel: integrity: Loaded X.509 cert 'Microsoft Windows Production PCA 2011: a92902398e16c49778cd90f99e4f9ae17c55af53'
+[   11.816048] ubuntu kernel: integrity: Loading X.509 certificate: UEFI:db
+[   11.816056] ubuntu kernel: integrity: Loaded X.509 cert 'Microsoft Corporation: Windows UEFI CA 2023: aefc5fbbbe055d8f8daa585473499417ab5a5272'
+[   11.816064] ubuntu kernel: integrity: Loading X.509 certificate: UEFI:db
+[   11.816074] ubuntu kernel: integrity: Loaded X.509 cert 'Microsoft Option ROM UEFI CA 2023: 514fbf937fa46fb57bf07af8bed84b3b864b1711'
+[   11.816082] ubuntu kernel: integrity: Loading X.509 certificate: UEFI:db
+[   11.816090] ubuntu kernel: integrity: Loaded X.509 cert 'Microsoft UEFI CA 2023: 81aa6b3244c935bce0d6628af39827421e32497d'
+[   11.816099] ubuntu kernel: integrity: Loading X.509 certificate: UEFI:MokListRT (MOKvar table)
+[   11.816107] ubuntu kernel: integrity: Loaded X.509 cert 'Canonical Ltd. Master Certificate Authority: ad91990bc22ab1f517048c23b6655a268e345a63'
+[   11.816115] ubuntu kernel: PM:   Magic number: 6:133:771
+[   11.816123] ubuntu kernel: RAS: Correctable Errors collector initialized.
+[   11.816133] ubuntu kernel: Lockdown: swapper/0: hibernation is restricted; see man kernel_lockdown.7
+[   11.816141] ubuntu kernel: clk: Disabling unused clocks
+[   11.816149] ubuntu kernel: PM: genpd: Disabling unused power domains
+[   11.816158] ubuntu kernel: Freeing unused decrypted memory: 2028K
+[   11.816166] ubuntu kernel: Freeing unused kernel image (initmem) memory: 5292K
+[   11.816174] ubuntu kernel: Write protecting the kernel read-only data: 43008k
+[   11.816182] ubuntu kernel: Freeing unused kernel image (text/rodata gap) memory: 776K
+[   11.816192] ubuntu kernel: Freeing unused kernel image (rodata/data gap) memory: 1668K
+[   11.816200] ubuntu kernel: x86/mm: Checked W+X mappings: passed, no W+X pages found.
+[   11.816208] ubuntu kernel: Run /init as init process
+[   11.816216] ubuntu kernel:   with arguments:
+[   11.816225] ubuntu kernel:     /init
+[   11.816233] ubuntu kernel:     ---
+[   11.816240] ubuntu kernel:     splash
+[   11.816248] ubuntu kernel:   with environment:
+[   11.816257] ubuntu kernel:     HOME=/
+[   11.816265] ubuntu kernel:     TERM=linux
+[   11.816461] ubuntu kernel: usb 3-10: new high-speed USB device number 2 using xhci_hcd
+[   11.816591] ubuntu kernel: wmi_bus wmi_bus-PNP0C14:00: [Firmware Bug]: WQAK data block query control method not found
+[   11.816707] ubuntu kernel: wmi_bus wmi_bus-PNP0C14:00: [Firmware Bug]: WQAL data block query control method not found
+[   11.816820] ubuntu kernel: wmi_bus wmi_bus-PNP0C14:00: [Firmware Bug]: WMAJ method block execution control method not found
+[   11.816832] ubuntu kernel: hid: raw HID events driver (C) Jiri Kosina
+[   11.816985] ubuntu kernel: usb 3-10: New USB device found, idVendor=5986, idProduct=211b, bcdDevice= 3.14
+[   11.817140] ubuntu kernel: usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[   11.817279] ubuntu kernel: usb 3-10: Product: HD Webcam
+[   11.817420] ubuntu kernel: usb 3-10: Manufacturer: SunplusIT Inc
+[   11.817546] ubuntu kernel: ahci 0000:00:17.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+[   11.817673] ubuntu kernel: ahci 0000:00:17.0: 1/1 ports implemented (port mask 0x4)
+[   11.817794] ubuntu kernel: ahci 0000:00:17.0: flags: 64bit ncq sntf pm clo only pio slum part ems deso sadm sds 
+[   11.817918] ubuntu kernel: scsi host0: ahci
+[   11.818041] ubuntu kernel: scsi host1: ahci
+[   11.818156] ubuntu kernel: scsi host2: ahci
+[   11.818169] ubuntu kernel: ata1: DUMMY
+[   11.818178] ubuntu kernel: ata2: DUMMY
+[   11.818187] ubuntu kernel: ata3: SATA max UDMA/133 abar m2048@0x82302000 port 0x82302200 irq 141 lpm-pol 3
+[   11.818195] ubuntu kernel: Key type psk registered
+[   11.818326] ubuntu kernel: intel-lpss 0000:00:15.0: enabling device (0004 -> 0006)
+[   11.818449] ubuntu kernel: idma64 idma64.0: Found Intel integrated DMA 64-bit
+[   11.818585] ubuntu kernel: r8169 0000:03:00.0: can't disable ASPM; OS doesn't have ASPM control
+[   11.818720] ubuntu kernel: r8169 0000:03:00.0 eth0: RTL8168h/8111h, 04:7c:16:a2:c5:96, XID 541, IRQ 142
+[   11.818877] ubuntu kernel: r8169 0000:03:00.0 eth0: jumbo features [frames: 9194 bytes, tx checksumming: ko]
+[   11.819078] ubuntu kernel: usb 4-4: new SuperSpeed USB device number 2 using xhci_hcd
+[   11.819242] ubuntu kernel: usb 4-4: New USB device found, idVendor=30de, idProduct=6544, bcdDevice= 0.01
+[   11.819410] ubuntu kernel: usb 4-4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[   11.819570] ubuntu kernel: usb 4-4: Product: TransMemory
+[   11.819728] ubuntu kernel: usb 4-4: Manufacturer: KIOXIA
+[   11.819881] ubuntu kernel: usb 4-4: SerialNumber: 0022CFF6B899CA215A0E3740
+[   11.820024] ubuntu kernel: usb-storage 4-4:1.0: USB Mass Storage device detected
+[   11.820157] ubuntu kernel: scsi host3: usb-storage 4-4:1.0
+[   11.820171] ubuntu kernel: usbcore: registered new interface driver usb-storage
+[   11.820343] ubuntu kernel: usb 3-14: new full-speed USB device number 3 using xhci_hcd
+[   11.820355] ubuntu kernel: ata3: SATA link down (SStatus 4 SControl 300)
+[   11.820483] ubuntu kernel: r8169 0000:03:00.0 enp3s0: renamed from eth0
+[   11.820494] ubuntu kernel: usbcore: registered new interface driver uas
+[   11.820615] ubuntu kernel: psmouse serio1: elantech: assuming hardware version 4 (with firmware version 0x4d5f01)
+[   11.820747] ubuntu kernel: psmouse serio1: elantech: Synaptics capabilities query result 0x11, 0x15, 0x0d.
+[   11.820897] ubuntu kernel: usb 3-14: New USB device found, idVendor=8087, idProduct=0026, bcdDevice= 0.02
+[   11.821048] ubuntu kernel: usb 3-14: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+[   11.821167] ubuntu kernel: psmouse serio1: elantech: Elan sample query result 03, c0, 76
+[   11.821177] ubuntu kernel: input: ETPS/2 Elantech Touchpad as /devices/platform/i8042/serio1/input/input6
+[   11.821275] ubuntu kernel: nvme nvme0: pci function 0000:02:00.0
+[   11.821290] ubuntu kernel: input: PNP0C50:00 04F3:30AA Mouse as /devices/pci0000:00/0000:00:15.0/i2c_designware.0/i2c-0/i2c-PNP0C50:00/0018:04F3:30AA.0001/input/input7
+[   11.821298] ubuntu kernel: input: PNP0C50:00 04F3:30AA Touchpad as /devices/pci0000:00/0000:00:15.0/i2c_designware.0/i2c-0/i2c-PNP0C50:00/0018:04F3:30AA.0001/input/input9
+[   11.821453] ubuntu kernel: hid-generic 0018:04F3:30AA.0001: input,hidraw0: I2C HID v1.00 Mouse [PNP0C50:00 04F3:30AA] on i2c-PNP0C50:00
+[   11.821552] ubuntu kernel: nvme nvme0: allocated 64 MiB host memory buffer (1 segment).
+[   11.821650] ubuntu kernel: nvme nvme0: 12/0/0 default/read/poll queues
+[   11.821663] ubuntu kernel:  nvme0n1: p1 p2 p3 p4 p5
+[   11.821672] ubuntu kernel: input: PNP0C50:00 04F3:30AA Mouse as /devices/pci0000:00/0000:00:15.0/i2c_designware.0/i2c-0/i2c-PNP0C50:00/0018:04F3:30AA.0001/input/input10
+[   11.821681] ubuntu kernel: input: PNP0C50:00 04F3:30AA Touchpad as /devices/pci0000:00/0000:00:15.0/i2c_designware.0/i2c-0/i2c-PNP0C50:00/0018:04F3:30AA.0001/input/input12
+[   11.821809] ubuntu kernel: hid-multitouch 0018:04F3:30AA.0001: input,hidraw0: I2C HID v1.00 Mouse [PNP0C50:00 04F3:30AA] on i2c-PNP0C50:00
+[   11.821820] ubuntu kernel: raid6: avx512x4 gen() 53140 MB/s
+[   11.821829] ubuntu kernel: raid6: avx512x2 gen() 58495 MB/s
+[   11.821839] ubuntu kernel: raid6: avx512x1 gen() 53997 MB/s
+[   11.821848] ubuntu kernel: raid6: avx2x4   gen() 44825 MB/s
+[   11.821856] ubuntu kernel: raid6: avx2x2   gen() 44513 MB/s
+[   11.821865] ubuntu kernel: raid6: avx2x1   gen() 35529 MB/s
+[   11.821873] ubuntu kernel: raid6: using algorithm avx512x2 gen() 58495 MB/s
+[   11.821883] ubuntu kernel: raid6: .... xor() 33437 MB/s, rmw enabled
+[   11.821892] ubuntu kernel: raid6: using avx512x2 recovery algorithm
+[   11.821902] ubuntu kernel: xor: automatically using best checksumming function   avx       
+[   11.821910] ubuntu kernel: async_tx: api initialized (async)
+[   11.822061] ubuntu kernel: scsi 3:0:0:0: Direct-Access     KIOXIA   TransMemory           PQ: 0 ANSI: 6
+[   11.822196] ubuntu kernel: sd 3:0:0:0: Attached scsi generic sg0 type 0
+[   11.822322] ubuntu kernel: sd 3:0:0:0: [sda] 60549120 512-byte logical blocks: (31.0 GB/28.9 GiB)
+[   11.822447] ubuntu kernel: sd 3:0:0:0: [sda] Write Protect is off
+[   11.822574] ubuntu kernel: sd 3:0:0:0: [sda] Mode Sense: 4f 00 00 00
+[   11.822701] ubuntu kernel: sd 3:0:0:0: [sda] Write cache: disabled, read cache: enabled, doesn't support DPO or FUA
+[   11.822711] ubuntu kernel:  sda: sda1 sda2 sda3 sda4
+[   11.822844] ubuntu kernel: sd 3:0:0:0: [sda] Attached SCSI removable disk
+[   11.822855] ubuntu kernel: ISO 9660 Extensions: Microsoft Joliet Level 3
+[   11.822863] ubuntu kernel: ISO 9660 Extensions: RRIP_1991A
+[   11.822872] ubuntu kernel: ISO 9660 Extensions: Microsoft Joliet Level 3
+[   11.822882] ubuntu kernel: ISO 9660 Extensions: RRIP_1991A
+[   11.822891] ubuntu kernel: loop0: detected capacity change from 0 to 6703392
+[   11.822900] ubuntu kernel: loop1: detected capacity change from 0 to 1152448
+[   11.822909] ubuntu kernel: loop2: detected capacity change from 0 to 1549048
+[   11.822917] ubuntu kernel: overlayfs: null uuid in non-single lower fs '/', falling back to xino=off,index=off,nfs_export=off.
+[   11.822926] ubuntu kernel: EXT4-fs (sda4): recovery complete
+[   11.822935] ubuntu kernel: EXT4-fs (sda4): mounted filesystem 284c585b-0fda-41ea-af3e-3b65259ca937 r/w with ordered data mode. Quota mode: none.
+[   11.822945] ubuntu kernel: evm: overlay not supported
+[   11.822956] ubuntu systemd[1]: Inserted module 'autofs4'
+[   11.822967] ubuntu systemd[1]: systemd 259.5-0ubuntu3.4 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF -XKBCOMMON -UTMP +SYSVINIT +LIBARCHIVE)
+[   11.822977] ubuntu systemd[1]: Detected architecture x86-64.
+[   11.822987] ubuntu systemd[1]: Initializing machine ID from random generator.
+[   11.822996] ubuntu systemd[1]: Hostname set to <ubuntu>.
+[   11.823011] ubuntu systemd[1]: bpf-restrict-fs: BPF LSM hook not enabled in the kernel, BPF LSM not supported.
+[   11.823021] ubuntu systemd[1]: /usr/lib/systemd/system/xfs_scrub_all.service:26: Support for option CPUAccounting= has been removed and it is ignored
+[   11.823030] ubuntu systemd[1]: /usr/lib/systemd/system/system-xfs_scrub.slice:15: Support for option CPUAccounting= has been removed and it is ignored
+[   11.823039] ubuntu systemd[1]: Queued start job for default target graphical.target.
+[   11.823048] ubuntu systemd[1]: Created slice system-cups.slice - CUPS Slice.
+[   11.823057] ubuntu systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+[   11.823068] ubuntu systemd[1]: Created slice system-xfs_scrub.slice - xfs_scrub background service slice.
+[   11.823076] ubuntu systemd[1]: Created slice user.slice - User and Session Slice.
+[   11.823085] ubuntu systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+[   11.823094] ubuntu systemd[1]: Set up automount proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point.
+[   11.823104] ubuntu systemd[1]: Reached target imports.target - Image Downloads.
+[   11.823113] ubuntu systemd[1]: Reached target integritysetup.target - Local Integrity Protected Volumes.
+[   11.823124] ubuntu systemd[1]: Reached target remote-fs.target - Remote File Systems.
+[   11.823133] ubuntu systemd[1]: Reached target slices.target - Slice Units.
+[   11.823141] ubuntu systemd[1]: Reached target swap.target - Swaps.
+[   11.823151] ubuntu systemd[1]: Reached target time-set.target - System Time Set.
+[   11.823159] ubuntu systemd[1]: Reached target veritysetup.target - Local Verity Protected Volumes.
+[   11.823168] ubuntu systemd[1]: Listening on dm-event.socket - Device-mapper event daemon FIFOs.
+[   11.823177] ubuntu systemd[1]: Listening on lvm2-lvmpolld.socket - LVM2 poll daemon socket.
+[   11.823188] ubuntu systemd[1]: Listening on syslog.socket - Syslog Socket.
+[   11.823197] ubuntu systemd[1]: Listening on systemd-ask-password.socket - Query the User Interactively for a Password.
+[   11.823206] ubuntu systemd[1]: Listening on systemd-creds.socket - Credential Encryption/Decryption.
+[   11.823215] ubuntu systemd[1]: Listening on systemd-factory-reset.socket - Factory Reset Management.
+[   11.823224] ubuntu systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[   11.823233] ubuntu systemd[1]: Listening on systemd-journald.socket - Journal Sockets.
+[   11.823244] ubuntu systemd[1]: Listening on systemd-mute-console.socket - Console Output Muting Service Socket.
+[   11.823253] ubuntu systemd[1]: Listening on systemd-oomd.socket - Userspace Out-Of-Memory (OOM) Killer Socket.
+[   11.823262] ubuntu systemd[1]: systemd-pcrextend.socket - TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-uki
+[   11.823272] ubuntu systemd[1]: systemd-pcrlock.socket - Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+[   11.823281] ubuntu systemd[1]: Listening on systemd-resolved-monitor.socket - Resolve Monitor Varlink Socket.
+[   11.823290] ubuntu systemd[1]: Listening on systemd-resolved-varlink.socket - Resolve Service Varlink Socket.
+[   11.823299] ubuntu systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+[   11.823310] ubuntu systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[   11.823319] ubuntu systemd[1]: Listening on systemd-udevd-varlink.socket - udev Varlink Socket.
+[   11.823328] ubuntu systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+[   11.823338] ubuntu systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+[   11.823348] ubuntu systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+[   11.823357] ubuntu systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+[   11.823366] ubuntu systemd[1]: Starting systemd-journald.service - Journal Service...
+[   11.823375] ubuntu systemd[1]: Starting blk-availability.service - Availability of block devices...
+[   11.823384] ubuntu systemd[1]: Starting keyboard-setup.service - Set the console keyboard layout...
+[   11.823393] ubuntu systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+[   11.823404] ubuntu systemd[1]: Starting lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+[   11.823413] ubuntu systemd[1]: modprobe@configfs.service - Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+[   11.823422] ubuntu systemd[1]: Mounting sys-kernel-config.mount - Kernel Configuration File System...
+[   11.823432] ubuntu systemd[1]: modprobe@drm.service - Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+[   11.823441] ubuntu systemd[1]: Starting modprobe@efi_pstore.service - Load Kernel Module efi_pstore...
+[   11.823450] ubuntu systemd[1]: modprobe@fuse.service - Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+[   11.823459] ubuntu systemd[1]: Mounting sys-fs-fuse-connections.mount - FUSE Control File System...
+[   11.823471] ubuntu systemd[1]: systemd-hibernate-clear.service - Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+[   11.823480] ubuntu systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+[   11.823489] ubuntu systemd[1]: systemd-pcrmachine.service - TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+[   11.823499] ubuntu systemd[1]: systemd-pcrproduct.service - TPM NvPCR Product ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+[   11.823508] ubuntu systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+[   11.823525] ubuntu systemd[1]: systemd-tpm2-setup-early.service - Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+[   11.823535] ubuntu systemd[1]: Starting systemd-udev-load-credentials.service - Load udev Rules from Credentials...
+[   11.823544] ubuntu systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+[   11.823553] ubuntu systemd[1]: Finished blk-availability.service - Availability of block devices.
+[   11.823562] ubuntu systemd[1]: Finished kmod-static-nodes.service - Create List of Static Device Nodes.
+[   11.823571] ubuntu systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+[   11.823580] ubuntu systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+[   11.823589] ubuntu systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+[   11.823599] ubuntu systemd[1]: Mounted sys-kernel-debug.mount - Kernel Debug File System.
+[   11.823608] ubuntu systemd[1]: Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+[   11.823617] ubuntu systemd[1]: Mounted sys-kernel-config.mount - Kernel Configuration File System.
+[   11.823625] ubuntu systemd[1]: Mounted sys-fs-fuse-connections.mount - FUSE Control File System.
+[   11.823634] ubuntu systemd[1]: Finished systemd-remount-fs.service - Remount Root and Kernel File Systems.
+[   11.823643] ubuntu systemd[1]: Starting cloud-init-main.service - Cloud-init: Single Process...
+[   11.823652] ubuntu systemd[1]: systemd-hwdb-update.service - Rebuild Hardware Database skipped, no trigger condition checks were met.
+[   11.823663] ubuntu systemd[1]: Starting systemd-random-seed.service - Load/Save OS Random Seed...
+[   11.823672] ubuntu systemd[1]: systemd-tpm2-setup.service - TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+[   11.823681] ubuntu systemd[1]: systemd-pcrnvdone.service - TPM PCR NvPCR Initialization Separator skipped, unmet condition check ConditionSecurity=measured-uki
+[   11.823690] ubuntu kernel: pstore: Using crash dump compression: deflate
+[   11.823698] ubuntu kernel: pstore: Registered efi_pstore as persistent store backend
+[   11.823707] ubuntu systemd[1]: Finished systemd-udev-load-credentials.service - Load udev Rules from Credentials.
+[   11.823717] ubuntu systemd[1]: modprobe@efi_pstore.service: Deactivated successfully.
+[   11.823726] ubuntu systemd[1]: Finished modprobe@efi_pstore.service - Load Kernel Module efi_pstore.
+[   11.823734] ubuntu systemd[1]: systemd-pstore.service - Platform Persistent Storage Archival skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/fs/pstore
+[   11.823771] ubuntu systemd-journald[1187]: Collecting audit messages is disabled.
+[   11.823793] ubuntu systemd[1]: Finished systemd-random-seed.service - Load/Save OS Random Seed.
+[   11.824104] ubuntu systemd[1]: Started systemd-journald.service - Journal Service.
+[   12.106573] ubuntu kernel: ppdev: user-space parallel port driver
+[   12.106707] ubuntu systemd-journald[1187]: Received client request to flush runtime journal.
+[   12.106833] ubuntu kernel: lp: driver loaded but no devices found
+[   12.633020] ubuntu kernel: mei_me 0000:00:16.0: enabling device (0000 -> 0002)
+[   12.658024] ubuntu kernel: intel_pmc_core INT33A1:00:  initialized
+[   12.712080] ubuntu kernel: i801_smbus 0000:00:1f.4: SPD Write Disable is set
+[   12.717803] ubuntu kernel: i801_smbus 0000:00:1f.4: SMBus using PCI interrupt
+[   12.721812] ubuntu kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[   12.721834] ubuntu kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[   12.721860] ubuntu kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[   12.727015] ubuntu kernel: RAPL PMU: API unit is 2^-32 Joules, 3 fixed counters, 655360 ms ovfl timer
+[   12.727062] ubuntu kernel: RAPL PMU: hw unit of domain pp0-core 2^-14 Joules
+[   12.727078] ubuntu kernel: RAPL PMU: hw unit of domain package 2^-14 Joules
+[   12.727091] ubuntu kernel: RAPL PMU: hw unit of domain pp1-gpu 2^-14 Joules
+[   12.732017] ubuntu kernel: i2c i2c-1: Successfully instantiated SPD at 0x50
+[   12.796029] ubuntu kernel: iwlwifi 0000:00:14.3: enabling device (0000 -> 0002)
+[   12.866019] ubuntu kernel: iwlwifi 0000:00:14.3: Detected crf-id 0x3617, cnv-id 0x20000302 wfpm id 0x80000000
+[   12.868172] ubuntu kernel: iwlwifi 0000:00:14.3: PCI dev 43f0/0074, rev=0x351, rfid=0x10a100
+[   12.873858] ubuntu kernel: iwlwifi 0000:00:14.3: Detected Intel(R) Wi-Fi 6 AX201 160MHz
+[   12.946020] ubuntu kernel: input: MSI WMI hotkeys as /devices/virtual/input/input13
+[   13.001022] ubuntu kernel: iwlwifi 0000:00:14.3: loaded firmware version 77.f39cc7f9.0 QuZ-a0-hr-b0-77.ucode op_mode iwlmvm
+[   13.015032] ubuntu kernel: Bluetooth: Core ver 2.22
+[   13.016016] ubuntu kernel: NET: Registered PF_BLUETOOTH protocol family
+[   13.016077] ubuntu kernel: Bluetooth: HCI device and connection manager initialized
+[   13.016100] ubuntu kernel: Bluetooth: HCI socket layer initialized
+[   13.016124] ubuntu kernel: Bluetooth: L2CAP socket layer initialized
+[   13.016154] ubuntu kernel: Bluetooth: SCO socket layer initialized
+[   13.093024] ubuntu kernel: mc: Linux media interface: v0.10
+[   13.106014] ubuntu kernel: ee1004 1-0050: 512 byte EE1004-compliant SPD EEPROM, read-only
+[   13.127024] ubuntu kernel: videodev: Linux video capture interface: v2.00
+[   13.128159] ubuntu kernel: ACPI: battery: new hook: msi-ec
+[   13.132070] ubuntu kernel: input: gpio-keys as /devices/platform/ACPI0011:00/gpio-keys.1.auto/input/input14
+[   13.135011] ubuntu kernel: usbcore: registered new interface driver btusb
+[   13.137020] ubuntu kernel: Bluetooth: hci0: Bootloader revision 0.4 build 0 week 30 2018
+[   13.138009] ubuntu kernel: Bluetooth: hci0: Device revision is 2
+[   13.138050] ubuntu kernel: Bluetooth: hci0: Secure boot is enabled
+[   13.138069] ubuntu kernel: Bluetooth: hci0: OTP lock is enabled
+[   13.138088] ubuntu kernel: Bluetooth: hci0: API lock is enabled
+[   13.138105] ubuntu kernel: Bluetooth: hci0: Debug lock is disabled
+[   13.138121] ubuntu kernel: Bluetooth: hci0: Minimum firmware build 1 week 10 2014
+[   13.204017] ubuntu kernel: Bluetooth: hci0: Found device firmware: intel/ibt-19-0-4.sfi
+[   13.204099] ubuntu kernel: Bluetooth: hci0: Boot Address: 0x24800
+[   13.204123] ubuntu kernel: Bluetooth: hci0: Firmware Version: 83-7.26
+[   13.598047] ubuntu kernel: i915 0000:00:02.0: [drm] Found tigerlake (device ID 9a68) integrated display version 12.00 stepping D0
+[   13.598427] ubuntu kernel: i915 0000:00:02.0: [drm] VT-d active for gfx access
+[   13.756275] ubuntu kernel: spi-nor spi0.0: supply vcc not found, using dummy regulator
+[   13.758038] ubuntu kernel: pci 0000:01:00.0: optimus capabilities: enabled, status dynamic power, hda bios codec supported
+[   13.758266] ubuntu kernel: VGA switcheroo: detected Optimus DSM method \_SB_.PC00.PEG1.PEGP handle
+[   13.758289] ubuntu kernel: nouveau: detected PR support, will not use DSM
+[   13.758300] ubuntu kernel: nouveau 0000:01:00.0: enabling device (0000 -> 0003)
+[   13.758450] ubuntu kernel: nouveau 0000:01:00.0: NVIDIA GA107 (b77000a1)
+[   13.761015] ubuntu kernel: i915 0000:00:02.0: vgaarb: deactivate vga console
+[   13.761245] ubuntu kernel: i915 0000:00:02.0: [drm] Using Transparent Hugepages
+[   13.764009] ubuntu kernel: i915 0000:00:02.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=io+mem:owns=io+mem
+[   13.777016] ubuntu kernel: mei_pxp 0000:00:16.0-fbf6fcf1-96cf-4e2e-a6a6-1bab8cbe36b1: bound 0000:00:02.0 (ops i915_pxp_tee_component_ops [i915])
+[   13.777137] ubuntu kernel: i915 0000:00:02.0: [drm] Protected Xe Path (PXP) protected content support initialized
+[   13.777299] ubuntu kernel: mei_hdcp 0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: bound 0000:00:02.0 (ops i915_hdcp_ops [i915])
+[   13.786205] ubuntu kernel: i915 0000:00:02.0: [drm] Finished loading DMC firmware i915/tgl_dmc_ver2_12.bin (v2.12)
+[   13.789055] ubuntu kernel: intel_tcc_cooling: TCC Offset locked
+[   13.789105] ubuntu kernel: uvcvideo 3-10:1.0: Found UVC 1.00 device HD Webcam (5986:211b)
+[   13.792019] ubuntu kernel: i915 0000:00:02.0: [drm] Registered 4 planes with drm panic
+[   13.799018] ubuntu kernel: Creating 1 MTD partitions on "0000:00:1f.5":
+[   13.799054] ubuntu kernel: 0x000000000000-0x000002000000 : "BIOS"
+[   13.803021] ubuntu kernel: [drm] Initialized i915 1.6.0 for 0000:00:02.0 on minor 1
+[   13.805008] ubuntu kernel: ACPI: video: Video Device [PEGP] (multi-head: no  rom: yes  post: no)
+[   13.805040] ubuntu kernel: input: Video Bus as /devices/pci0000:00/0000:00:01.0/acpi.video_bus.0/input/input15
+[   13.806006] ubuntu kernel: ACPI: video: Video Device [GFX0] (multi-head: yes  rom: no  post: no)
+[   13.806039] ubuntu kernel: input: Video Bus as /devices/pci0000:00/acpi.video_bus.1/input/input16
+[   13.807015] ubuntu kernel: usbcore: registered new interface driver uvcvideo
+[   13.811024] ubuntu kernel: fbcon: i915drmfb (fb0) is primary device
+[   13.811079] ubuntu kernel: fbcon: Deferring console take-over
+[   13.811109] ubuntu kernel: i915 0000:00:02.0: [drm] fb0: i915drmfb frame buffer device
+[   14.020078] ubuntu kernel: snd_soc_avs 0000:00:1f.3: Digital mics found on Skylake+ platform, using SOF driver
+[   14.051036] ubuntu kernel: iwlwifi 0000:00:14.3: Detected RF HR B5, rfid=0x10a100
+[   14.080016] ubuntu kernel: intel_rapl_common: Found RAPL domain package
+[   14.080109] ubuntu kernel: intel_rapl_common: Found RAPL domain core
+[   14.080136] ubuntu kernel: intel_rapl_common: Found RAPL domain uncore
+[   14.117037] ubuntu kernel: iwlwifi 0000:00:14.3: base HW address: d4:d8:53:2b:43:c8
+[   14.304065] ubuntu kernel: iwlwifi 0000:00:14.3 wlo1: renamed from wlan0
+[   14.486024] ubuntu kernel: nouveau 0000:01:00.0: gsp: RM version: 570.144
+[   14.572054] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: enabling device (0000 -> 0002)
+[   14.572318] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: DSP detected with PCI class/subclass/prog-if 0x040100
+[   14.572470] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [i915])
+[   14.579014] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: use msi interrupt mode
+[   14.588015] ubuntu kernel: nouveau 0000:01:00.0: bios: version 94.07.4e.00.4b
+[   14.622024] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: hda codecs found, mask 5
+[   14.622349] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: using HDA machine driver skl_hda_dsp_generic now
+[   14.622588] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: NHLT device BT(0) detected, ssp_mask 0x4
+[   14.622835] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: BT link detected in NHLT tables: 0x4
+[   14.623077] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: DMICs detected in NHLT tables: 2
+[   14.645017] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: Firmware paths/files for ipc type 0:
+[   14.645538] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3:  Firmware file:     intel/sof/sof-tgl-h.ri
+[   14.645758] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3:  Topology file:     intel/sof-tplg/sof-hda-generic-2ch.tplg
+[   14.645894] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: Firmware info: version 2:2:0-57864
+[   14.646034] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: Firmware: ABI 3:22:1 Kernel ABI 3:23:1
+[   14.730012] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: Firmware info: version 2:2:0-57864
+[   14.730238] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: Firmware: ABI 3:22:1 Kernel ABI 3:23:1
+[   14.767018] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: loading topology: intel/sof-tplg/sof-hda-generic-2ch.tplg
+[   14.767309] ubuntu kernel: sof-audio-pci-intel-tgl 0000:00:1f.3: Topology: ABI 3:22:1 Kernel ABI 3:23:1
+[   14.767517] ubuntu kernel: skl_hda_dsp_generic skl_hda_dsp_generic: ASoC: Parent card not yet available, widget card binding deferred
+[   14.792011] ubuntu kernel: snd_hda_codec_alc662 ehdaudio0D0: autoconfig for ALC897: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[   14.792277] ubuntu kernel: snd_hda_codec_alc662 ehdaudio0D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[   14.792420] ubuntu kernel: snd_hda_codec_alc662 ehdaudio0D0:    hp_outs=1 (0x1b/0x0/0x0/0x0/0x0)
+[   14.792558] ubuntu kernel: snd_hda_codec_alc662 ehdaudio0D0:    mono: mono_out=0x0
+[   14.792694] ubuntu kernel: snd_hda_codec_alc662 ehdaudio0D0:    inputs:
+[   14.792835] ubuntu kernel: snd_hda_codec_alc662 ehdaudio0D0:      Mic=0x19
+[   14.805026] ubuntu kernel: skl_hda_dsp_generic skl_hda_dsp_generic: hda_dsp_hdmi_build_controls: no PCM in topology for HDMI converter 3
+[   14.821017] ubuntu kernel: input: sof-hda-dsp Mic as /devices/pci0000:00/0000:00:1f.3/skl_hda_dsp_generic/sound/card0/input17
+[   14.821085] ubuntu kernel: input: sof-hda-dsp Headphone as /devices/pci0000:00/0000:00:1f.3/skl_hda_dsp_generic/sound/card0/input18
+[   14.821104] ubuntu kernel: input: sof-hda-dsp HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:1f.3/skl_hda_dsp_generic/sound/card0/input19
+[   14.821124] ubuntu kernel: input: sof-hda-dsp HDMI/DP,pcm=4 as /devices/pci0000:00/0000:00:1f.3/skl_hda_dsp_generic/sound/card0/input20
+[   14.821148] ubuntu kernel: input: sof-hda-dsp HDMI/DP,pcm=5 as /devices/pci0000:00/0000:00:1f.3/skl_hda_dsp_generic/sound/card0/input21
+[   14.837052] ubuntu kernel: Bluetooth: hci0: Waiting for firmware download to complete
+[   14.837108] ubuntu kernel: Bluetooth: hci0: Firmware loaded in 1594764 usecs
+[   14.837129] ubuntu kernel: Bluetooth: hci0: Waiting for device to boot
+[   14.852017] ubuntu kernel: Bluetooth: hci0: Device booted in 14624 usecs
+[   14.869009] ubuntu kernel: Bluetooth: hci0: Found Intel DDC parameters: intel/ibt-19-0-4.ddc
+[   14.871015] ubuntu kernel: Bluetooth: hci0: Applying Intel DDC parameters completed
+[   14.872011] ubuntu kernel: Bluetooth: hci0: Firmware revision 0.4 build 83 week 7 2026
+[   14.874055] ubuntu kernel: Bluetooth: hci0: HCI LE Coded PHY feature bit is set, but its usage is not supported.
+[   16.138091] ubuntu kernel: vga_switcheroo: enabled
+[   16.138205] ubuntu kernel: nouveau 0000:01:00.0: drm: VRAM: 4096 MiB
+[   16.138726] ubuntu kernel: nouveau 0000:01:00.0: drm: GART: 536870912 MiB
+[   16.167088] ubuntu kernel: nouveau 0000:01:00.0: drm: MM: using COPY for buffer copies
+[   16.167645] ubuntu kernel: [drm] Initialized nouveau 1.4.2 for 0000:01:00.0 on minor 0
+[   16.169011] ubuntu kernel: nouveau 0000:01:00.0: [drm] No compatible format found
+[   16.169230] ubuntu kernel: nouveau 0000:01:00.0: [drm] Cannot find any crtc or sizes
+[   16.251013] ubuntu kernel: spl: loading out-of-tree module taints kernel.
+[   16.354088] ubuntu kernel: zfs: module license 'CDDL' taints kernel.
+[   16.354198] ubuntu kernel: Disabling lock debugging due to kernel taint
+[   16.354228] ubuntu kernel: zfs: module license taints kernel.
+[   16.849026] ubuntu kernel: ZFS: Loaded module v2.4.1-1ubuntu5, ZFS pool version 5000, ZFS filesystem version 5
+[   16.849177] ubuntu kernel: ZFS: Using ZFS with kernel 7.0.0-30-generic is EXPERIMENTAL and SERIOUS DATA LOSS may occur!
+[   16.849243] ubuntu kernel: ZFS: Please report your results at: https://github.com/openzfs/zfs/issues/new
+[   16.881014] ubuntu kernel: loop3: detected capacity change from 0 to 40880
+[   16.881059] ubuntu kernel: loop4: detected capacity change from 0 to 533120
+[   16.881079] ubuntu kernel: loop5: detected capacity change from 0 to 136816
+[   16.881104] ubuntu kernel: loop6: detected capacity change from 0 to 8
+[   16.882058] ubuntu kernel: loop7: detected capacity change from 0 to 33792
+[   16.916021] ubuntu kernel: loop8: detected capacity change from 0 to 1258560
+[   16.934013] ubuntu kernel: loop9: detected capacity change from 0 to 187776
+[   16.934062] ubuntu kernel: loop10: detected capacity change from 0 to 3088
+[   16.934074] ubuntu kernel: loop12: detected capacity change from 0 to 823256
+[   16.934091] ubuntu kernel: loop11: detected capacity change from 0 to 38568
+[   18.582088] ubuntu kernel: audit: type=1400 audit(1796280347.632:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap-update-ns.mesa-2404" pid=2072 comm="apparmor_parser"
+[   18.582192] ubuntu kernel: audit: type=1400 audit(1796280347.633:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap-update-ns.hwctl" pid=2071 comm="apparmor_parser"
+[   18.584031] ubuntu kernel: audit: type=1400 audit(1796280347.634:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap-update-ns.ubuntu-desktop-bootstrap" pid=2077 comm="apparmor_parser"
+[   18.718265] ubuntu kernel: audit: type=1400 audit(1796280347.767:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/snap/snapd/27710/usr/lib/snapd/snap-confine" pid=2067 comm="apparmor_parser"
+[   18.967075] ubuntu kernel: audit: type=1400 audit(1796280348.016:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap.desktop-security-center.hook.configure" pid=2079 comm="apparmor_parser"
+[   19.061127] ubuntu kernel: audit: type=1400 audit(1796280348.111:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap.firefox.hook.configure" pid=2082 comm="apparmor_parser"
+[   19.303073] ubuntu kernel: audit: type=1400 audit(1796280348.353:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap.firefox.hook.disconnect-plug-host-hunspell" pid=2083 comm="apparmor_parser"
+[   19.437080] ubuntu kernel: audit: type=1400 audit(1796280348.486:11): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap.firefox.hook.install" pid=2084 comm="apparmor_parser"
+[   19.562020] ubuntu kernel: audit: type=1400 audit(1796280348.611:12): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap-update-ns.snap-store" pid=2074 comm="apparmor_parser"
+[   19.578035] ubuntu kernel: audit: type=1400 audit(1796280348.628:13): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap-update-ns.thunderbird" pid=2076 comm="apparmor_parser"
+[   28.482412] ubuntu kernel: kauditd_printk_skb: 43 callbacks suppressed
+[   28.482464] ubuntu kernel: audit: type=1400 audit(1796280357.530:57): apparmor="STATUS" operation="profile_load" profile="unconfined" name="rsyslogd" pid=2199 comm="apparmor_parser"
+[   30.106666] ubuntu kernel: Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+[   30.106697] ubuntu kernel: Bluetooth: BNEP filters: protocol multicast
+[   30.106716] ubuntu kernel: Bluetooth: BNEP socket layer initialized
+[   30.108088] ubuntu kernel: Bluetooth: MGMT ver 1.23
+[   30.244010] ubuntu kernel: NET: Registered PF_ALG protocol family
+[   30.747017] ubuntu kernel: nvme nvme0: using unchecked data buffer
+[   30.796054] ubuntu kernel: block nvme0n1: No UUID available providing old NGUID
+[   30.935020] ubuntu kernel: Generic FE-GE Realtek PHY r8169-0-300:00: attached PHY driver (mii_bus:phy_addr=r8169-0-300:00, irq=MAC)
+[   31.049058] ubuntu kernel: NET: Registered PF_QIPCRTR protocol family
+[   31.072033] ubuntu kernel: set_capacity_and_notify: 5 callbacks suppressed
+[   31.072084] ubuntu kernel: loop18: detected capacity change from 0 to 8
+[   31.104034] ubuntu kernel: r8169 0000:03:00.0 enp3s0: Link is Down
+[   31.280141] ubuntu kernel: audit: type=1400 audit(1796280360.330:58): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=2474 comm="apparmor_parser"
+[   31.637123] ubuntu kernel: audit: type=1400 audit(1796280360.687:59): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="/snap/snapd/27710/usr/lib/snapd/snap-confine" pid=2517 comm="apparmor_parser"
+[   31.867143] ubuntu kernel: audit: type=1400 audit(1796280360.917:60): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.thunderbird.hook.post-refresh" pid=2527 comm="apparmor_parser"
+[   31.868057] ubuntu kernel: audit: type=1400 audit(1796280360.918:61): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.thunderbird.hook.install" pid=2526 comm="apparmor_parser"
+[   31.951127] ubuntu kernel: audit: type=1400 audit(1796280361.001:62): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.thunderbird.hook.configure" pid=2525 comm="apparmor_parser"
+[   31.998714] ubuntu kernel: audit: type=1400 audit(1796280361.048:63): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.snap-store.hook.configure" pid=2520 comm="apparmor_parser"
+[   32.276160] ubuntu kernel: audit: type=1400 audit(1796280361.326:64): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.snap-store.show-updates" pid=2522 comm="apparmor_parser"
+[   32.289132] ubuntu kernel: audit: type=1400 audit(1796280361.338:65): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap-update-ns.thunderbird" pid=2524 comm="apparmor_parser"
+[   32.308106] ubuntu kernel: audit: type=1400 audit(1796280361.358:66): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.firefox.hook.configure" pid=2532 comm="apparmor_parser"
+[   33.498020] ubuntu kernel: kauditd_printk_skb: 20 callbacks suppressed
+[   33.498114] ubuntu kernel: audit: type=1400 audit(1796280362.547:87): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.firefox.geckodriver" pid=2531 comm="apparmor_parser"
+[   33.538103] ubuntu kernel: audit: type=1400 audit(1796280362.588:88): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.prompting-client.hook.configure" pid=2551 comm="apparmor_parser"
+[   33.544812] ubuntu kernel: audit: type=1400 audit(1796280362.594:89): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap-update-ns.desktop-security-center" pid=2545 comm="apparmor_parser"
+[   33.557039] ubuntu kernel: audit: type=1400 audit(1796280362.607:90): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap-update-ns.ubuntu-desktop-bootstrap" pid=2557 comm="apparmor_parser"
+[   33.557125] ubuntu kernel: audit: type=1400 audit(1796280362.607:91): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap-update-ns.mesa-2404" pid=2558 comm="apparmor_parser"
+[   33.640611] ubuntu kernel: audit: type=1400 audit(1796280362.689:92): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.snapd-desktop-integration.hook.configure" pid=2555 comm="apparmor_parser"
+[   33.706035] ubuntu kernel: audit: type=1400 audit(1796280362.756:93): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap-update-ns.prompting-client" pid=2548 comm="apparmor_parser"
+[   33.716045] ubuntu kernel: audit: type=1400 audit(1796280362.766:94): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.prompting-client.daemon" pid=2549 comm="apparmor_parser"
+[   33.742117] ubuntu kernel: audit: type=1400 audit(1796280362.792:95): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.mesa-2404.component-monitor" pid=2559 comm="apparmor_parser"
+[   33.744062] ubuntu kernel: audit: type=1400 audit(1796280362.794:96): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.mesa-2404.hook.connect-plug-kernel-gpu-2404" pid=2560 comm="apparmor_parser"
+[   64.951031] ubuntu kernel: kauditd_printk_skb: 15 callbacks suppressed
+[   64.951108] ubuntu kernel: audit: type=1400 audit(1796280394.001:112): apparmor="DENIED" operation="open" class="file" profile="snap.thunderbird.hook.install" name="/var/lib/snapd/hostfs/usr/share/hunspell/" pid=3350 comm="find" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+[   69.163033] ubuntu kernel: Bluetooth: RFCOMM TTY layer initialized
+[   69.163131] ubuntu kernel: Bluetooth: RFCOMM socket layer initialized
+[   69.163167] ubuntu kernel: Bluetooth: RFCOMM ver 1.11
+[   85.192066] ubuntu kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+[   86.935091] ubuntu kernel: rfkill: input handler disabled
+[  108.404106] ubuntu kernel: SGI XFS with ACLs, security attributes, realtime, quota, no debug enabled
+[  108.504052] ubuntu kernel: JFS: nTxBlock = 8192, nTxLock = 65536
+[  108.621025] ubuntu kernel: QNX4 filesystem 0.2.3 registered.
+[  108.893030] ubuntu kernel: Btrfs loaded, zoned=yes, fsverity=yes
+[  108.935055] ubuntu kernel: block nvme0n1: the capability attribute has been deprecated.
+[  143.702921] ubuntu kernel: wlo1: authenticate with d4:c1:c8:61:ec:ae (local address=d4:d8:53:2b:43:c8)
+[  143.703741] ubuntu kernel: wlo1: send auth to d4:c1:c8:61:ec:ae (try 1/3)
+[  143.704037] ubuntu kernel: wlo1: authenticated
+[  143.704294] ubuntu kernel: wlo1: associate with d4:c1:c8:61:ec:ae (try 1/3)
+[  143.704555] ubuntu kernel: wlo1: RX AssocResp from d4:c1:c8:61:ec:ae (capab=0x431 status=0 aid=3)
+[  143.704719] ubuntu kernel: wlo1: associated
+[  145.970058] ubuntu kernel: wlo1: disassociated from d4:c1:c8:61:ec:ae (Reason: 2=PREV_AUTH_NOT_VALID)
+[  153.645494] ubuntu kernel: wlo1: authenticate with d4:c1:c8:61:ec:ae (local address=d4:d8:53:2b:43:c8)
+[  153.647902] ubuntu kernel: wlo1: send auth to d4:c1:c8:61:ec:ae (try 1/3)
+[  153.648653] ubuntu kernel: wlo1: authenticated
+[  153.663564] ubuntu kernel: wlo1: associate with d4:c1:c8:61:ec:ae (try 1/3)
+[  153.664507] ubuntu kernel: wlo1: RX AssocResp from d4:c1:c8:61:ec:ae (capab=0x431 status=0 aid=3)
+[  153.665197] ubuntu kernel: wlo1: associated
+[  191.082119] ubuntu kernel: audit: type=1400 audit(1796280520.132:113): apparmor="DENIED" operation="change_onexec" class="file" info="label not found" error=-2 profile="unconfined" name="ubuntu_pro_apt_news" pid=7663 comm="(python3)"
+[  191.085028] ubuntu kernel: audit: type=1400 audit(1796280520.135:114): apparmor="DENIED" operation="change_onexec" class="file" info="label not found" error=-2 profile="unconfined" name="ubuntu_pro_esm_cache" pid=7664 comm="(python3)"
+[ 3068.799245] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3068.800298] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3068.800821] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3068.801353] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_QUERY
+[ 3068.801826] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3068.802312] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis", pid=7588, ret=-62
+[ 3068.802796] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3068.803263] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.803739] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3068.804213] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3068.804652] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.805106] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3068.805548] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3068.805984] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3068.806443] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3068.806891] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3068.807343] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3068.807730] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3068.807852] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3068.807970] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3068.808092] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GEM_EXECBUFFER2_WR
+[ 3068.808209] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3068.808325] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3068.808441] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3068.808560] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3068.808678] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3068.808795] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.808911] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.809032] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.809149] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3068.809314] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_EVENTFD
+[ 3068.809557] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3068.809744] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3068.809931] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.810062] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3068.810188] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_EXECBUFFER2_WR
+[ 3068.810306] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3068.810421] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3068.810537] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3068.810649] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3068.810763] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3068.810875] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3068.810994] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3068.811118] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_ADDFB2
+[ 3068.811232] ubuntu kernel: i915 0000:00:02.0: [drm:drm_mode_addfb2] [FB:588]
+[ 3068.811347] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_WAIT_VBLANK
+[ 3068.811462] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 181 us > 20 us [3 reps].
+[ 3068.811576] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3068.802602394 -> 3068.802596212 [e 181 us, 3 rep]
+[ 3068.811690] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 85 vblanks in 586104026 ns, frame duration=6924235 ns, hw_diff=-3
+[ 3068.811805] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3068.811984] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 169 us > 20 us [3 reps].
+[ 3068.812449] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3068.803143397 -> 3068.803137215 [e 169 us, 3 rep]
+[ 3068.812883] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441303, diff=85, hw=0 hw_last=4294967211
+[ 3068.813346] ubuntu kernel: i915 0000:00:02.0: [drm:drm_wait_vblank_ioctl] crtc 0 returning 441388 to client
+[ 3068.813790] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3068.807407552 -> 3068.807605387 [e 0 us, 0 rep]
+[ 3068.814248] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441388, diff=1, hw=1 hw_last=0
+[ 3068.814829] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3068.815317] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-23)@ 3068.807464744 -> 3068.807606938 [e 0 us, 0 rep]
+[ 3068.815752] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441389, diff=0, hw=1 hw_last=1
+[ 3068.816211] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_CREATEPROPBLOB
+[ 3068.816658] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_ATOMIC
+[ 3068.817113] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_init] Allocated atomic state 000000008599503c
+[ 3068.817556] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (3)
+[ 3068.817602] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (4)
+[ 3068.817648] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_plane_state] Added [PLANE:34:plane 1A] 00000000762bf1bf state to 000000008599503c
+[ 3068.818102] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 609 (1)
+[ 3068.818146] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (3)
+[ 3068.818191] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (4)
+[ 3068.818227] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (5)
+[ 3068.818272] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_crtc_state] Added [CRTC:170:pipe A] 00000000ebfa48a9 state to 000000008599503c
+[ 3068.818707] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_set_fb_for_plane] Set [FB:588] for [PLANE:34:plane 1A] state 00000000762bf1bf
+[ 3068.819158] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (3)
+[ 3068.819216] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (5)
+[ 3068.819262] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (4)
+[ 3068.819304] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (3)
+[ 3068.819349] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 608 (3)
+[ 3068.819389] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (4)
+[ 3068.819434] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3068.819480] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_check_only] checking 000000008599503c
+[ 3068.819913] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (4)
+[ 3068.819962] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (2)
+[ 3068.820049] ubuntu kernel: i915 0000:00:02.0: [drm:intel_plane_atomic_calc_changes [i915]] [CRTC:170:pipe A] with [PLANE:34:plane 1A] visible 1 -> 1, off 0, on 0, ms 0
+[ 3068.820504] ubuntu kernel: i915 0000:00:02.0: [drm:intel_atomic_get_global_obj_state [i915]] Added new global object 00000000a47f199e state 000000004b0548c8 to 000000008599503c
+[ 3068.820935] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_nonblocking_commit] committing 000000008599503c nonblocking
+[ 3068.821395] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,254)@ 3068.809172011 -> 3068.807601694 [e 0 us, 0 rep]
+[ 3068.821836] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 0 vblanks in -3693 ns, frame duration=6924235 ns, hw_diff=0
+[ 3068.822294] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3068.822732] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,256)@ 3068.809188626 -> 3068.807605944 [e 0 us, 0 rep]
+[ 3068.823187] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441389, diff=0, hw=1 hw_last=1
+[ 3068.823613] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_DESTROYPROPBLOB
+[ 3068.824061] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3068.824100] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (2)
+[ 3068.824146] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_enable [i915]] enabling DC_off
+[ 3068.824576] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 02 to 00
+[ 3068.825017] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,361)@ 3068.809835503 -> 3068.807603674 [e 0 us, 0 rep]
+[ 3068.825463] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441389, diff=0, hw=1 hw_last=1
+[ 3068.825897] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3068.814332942 -> 3068.814530777 [e 0 us, 0 rep]
+[ 3068.826349] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441389, diff=1, hw=2 hw_last=1
+[ 3068.826785] ubuntu kernel: i915 0000:00:02.0: [drm:drm_handle_vblank_events] vblank event on 441390, current 441390
+[ 3068.827237] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_default_clear] Clearing atomic state 000000008599503c
+[ 3068.827675] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 609 (2)
+[ 3068.827714] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (6)
+[ 3068.827760] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (5)
+[ 3068.827806] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (4)
+[ 3068.827843] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (3)
+[ 3068.827879] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (1)
+[ 3068.827920] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3068.827961] ubuntu kernel: i915 0000:00:02.0: [drm:__drm_atomic_state_free] Freeing atomic state 000000008599503c
+[ 3068.828413] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_CLOSEFB
+[ 3068.828853] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3068.828896] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (1)
+[ 3068.828941] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3068.821256193 -> 3068.821454028 [e 0 us, 0 rep]
+[ 3068.829392] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441390, diff=1, hw=3 hw_last=2
+[ 3068.829827] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3068.830274] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-23)@ 3068.821313395 -> 3068.821455589 [e 0 us, 0 rep]
+[ 3068.830709] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441391, diff=0, hw=3 hw_last=3
+[ 3068.906551] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_disable [i915]] disabling DC_off
+[ 3068.907471] ubuntu kernel: i915 0000:00:02.0: [drm:skl_enable_dc6 [i915]] Enabling DC6
+[ 3068.907978] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 00 to 02
+[ 3069.399120] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3069.400056] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3069.400585] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3069.401083] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_QUERY
+[ 3069.401531] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3069.401984] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis", pid=7588, ret=-62
+[ 3069.402469] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3069.402980] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.403430] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3069.403903] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3069.404360] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.404800] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3069.405240] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3069.405677] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3069.406130] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3069.406570] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3069.407019] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3069.407467] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3069.407906] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3069.408418] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3069.408864] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GEM_EXECBUFFER2_WR
+[ 3069.409357] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3069.409805] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3069.410245] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3069.410773] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3069.411582] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3069.412357] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.413039] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.413518] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.413963] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3069.414423] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_EVENTFD
+[ 3069.414970] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3069.415479] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3069.415930] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.416390] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3069.416826] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_EXECBUFFER2_WR
+[ 3069.417294] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3069.417738] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3069.418199] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3069.418640] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3069.419089] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3069.419523] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3069.419954] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3069.420400] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_ADDFB2
+[ 3069.420837] ubuntu kernel: i915 0000:00:02.0: [drm:drm_mode_addfb2] [FB:604]
+[ 3069.421292] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_WAIT_VBLANK
+[ 3069.421733] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 185 us > 20 us [3 reps].
+[ 3069.422180] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3069.402850461 -> 3069.402844279 [e 185 us, 3 rep]
+[ 3069.422605] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 84 vblanks in 581390251 ns, frame duration=6924235 ns, hw_diff=-3
+[ 3069.423052] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3069.423488] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 155 us > 20 us [3 reps].
+[ 3069.423926] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3069.403377134 -> 3069.403370952 [e 155 us, 3 rep]
+[ 3069.424377] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441391, diff=84, hw=0 hw_last=4294967212
+[ 3069.424816] ubuntu kernel: i915 0000:00:02.0: [drm:drm_wait_vblank_ioctl] crtc 0 returning 441475 to client
+[ 3069.425261] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3069.407693274 -> 3069.407891109 [e 0 us, 0 rep]
+[ 3069.425702] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441475, diff=1, hw=1 hw_last=0
+[ 3069.426163] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3069.426612] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-22)@ 3069.407750888 -> 3069.407886899 [e 0 us, 0 rep]
+[ 3069.427059] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441476, diff=0, hw=1 hw_last=1
+[ 3069.427495] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_CREATEPROPBLOB
+[ 3069.427970] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_ATOMIC
+[ 3069.428423] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_init] Allocated atomic state 000000006e3ac721
+[ 3069.428858] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (3)
+[ 3069.428900] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (4)
+[ 3069.428938] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_plane_state] Added [PLANE:34:plane 1A] 000000005d91e957 state to 000000006e3ac721
+[ 3069.429386] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 609 (1)
+[ 3069.429425] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (3)
+[ 3069.429462] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (4)
+[ 3069.429498] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (5)
+[ 3069.429535] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_crtc_state] Added [CRTC:170:pipe A] 00000000cc275d55 state to 000000006e3ac721
+[ 3069.429966] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_set_fb_for_plane] Set [FB:604] for [PLANE:34:plane 1A] state 000000005d91e957
+[ 3069.430418] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (3)
+[ 3069.430469] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (5)
+[ 3069.430506] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (4)
+[ 3069.430546] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (3)
+[ 3069.430577] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 607 (3)
+[ 3069.430628] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (4)
+[ 3069.430665] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (3)
+[ 3069.430711] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_check_only] checking 000000006e3ac721
+[ 3069.431157] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (4)
+[ 3069.431196] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (2)
+[ 3069.431232] ubuntu kernel: i915 0000:00:02.0: [drm:intel_plane_atomic_calc_changes [i915]] [CRTC:170:pipe A] with [PLANE:34:plane 1A] visible 1 -> 1, off 0, on 0, ms 0
+[ 3069.431662] ubuntu kernel: i915 0000:00:02.0: [drm:intel_atomic_get_global_obj_state [i915]] Added new global object 00000000a47f199e state 0000000040f9f237 to 000000006e3ac721
+[ 3069.432110] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_nonblocking_commit] committing 000000006e3ac721 nonblocking
+[ 3069.432553] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,419)@ 3069.410478021 -> 3069.407887616 [e 0 us, 0 rep]
+[ 3069.432979] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 0 vblanks in -3493 ns, frame duration=6924235 ns, hw_diff=0
+[ 3069.433429] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3069.433857] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,425)@ 3069.410517610 -> 3069.407890110 [e 0 us, 0 rep]
+[ 3069.434308] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441476, diff=0, hw=1 hw_last=1
+[ 3069.434729] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_DESTROYPROPBLOB
+[ 3069.435180] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (3)
+[ 3069.435224] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (2)
+[ 3069.435265] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_enable [i915]] enabling DC_off
+[ 3069.435689] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 02 to 00
+[ 3069.436137] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,765)@ 3069.412619382 -> 3069.407889882 [e 0 us, 0 rep]
+[ 3069.436573] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441476, diff=0, hw=1 hw_last=1
+[ 3069.437014] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3069.414618988 -> 3069.414816823 [e 0 us, 0 rep]
+[ 3069.437458] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441476, diff=1, hw=2 hw_last=1
+[ 3069.437897] ubuntu kernel: i915 0000:00:02.0: [drm:drm_handle_vblank_events] vblank event on 441477, current 441477
+[ 3069.438354] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_default_clear] Clearing atomic state 000000006e3ac721
+[ 3069.438779] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 609 (2)
+[ 3069.438822] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (6)
+[ 3069.438860] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (5)
+[ 3069.438897] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (4)
+[ 3069.438929] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (3)
+[ 3069.438968] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (1)
+[ 3069.439020] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (2)
+[ 3069.439063] ubuntu kernel: i915 0000:00:02.0: [drm:__drm_atomic_state_free] Freeing atomic state 000000006e3ac721
+[ 3069.439497] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_CLOSEFB
+[ 3069.439927] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (2)
+[ 3069.439966] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (1)
+[ 3069.440012] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3069.421543112 -> 3069.421740947 [e 0 us, 0 rep]
+[ 3069.440445] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441477, diff=1, hw=3 hw_last=2
+[ 3069.440883] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3069.441320] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-22)@ 3069.421599292 -> 3069.421735303 [e 0 us, 0 rep]
+[ 3069.441758] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441478, diff=0, hw=3 hw_last=3
+[ 3069.506612] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_disable [i915]] disabling DC_off
+[ 3069.507567] ubuntu kernel: i915 0000:00:02.0: [drm:skl_enable_dc6 [i915]] Enabling DC6
+[ 3069.508100] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 00 to 02
+[ 3070.000120] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.001100] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.001672] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.002159] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_QUERY
+[ 3070.002675] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.003409] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis", pid=7588, ret=-62
+[ 3070.003949] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.004418] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.004856] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.005301] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.005725] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.006185] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.006612] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.007059] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3070.007500] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.007939] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.008387] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.008896] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3070.009386] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.009815] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.010181] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GEM_EXECBUFFER2_WR
+[ 3070.010326] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.010452] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.010573] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3070.010693] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.010815] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.010938] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.011069] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.011189] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.011303] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.011413] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_EVENTFD
+[ 3070.011525] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.011635] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3070.011744] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.011856] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.011969] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_EXECBUFFER2_WR
+[ 3070.012082] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3070.012194] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.012309] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3070.012419] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.012527] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.012638] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3070.012748] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3070.012861] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_ADDFB2
+[ 3070.012971] ubuntu kernel: i915 0000:00:02.0: [drm:drm_mode_addfb2] [FB:588]
+[ 3070.013090] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_WAIT_VBLANK
+[ 3070.013201] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 156 us > 20 us [3 reps].
+[ 3070.013314] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3070.003741454 -> 3070.003735272 [e 156 us, 3 rep]
+[ 3070.013427] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 84 vblanks in 581994325 ns, frame duration=6924235 ns, hw_diff=-3
+[ 3070.013540] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3070.013661] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 170 us > 20 us [3 reps].
+[ 3070.013774] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3070.004278694 -> 3070.004272512 [e 170 us, 3 rep]
+[ 3070.013883] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441478, diff=84, hw=0 hw_last=4294967212
+[ 3070.013996] ubuntu kernel: i915 0000:00:02.0: [drm:drm_wait_vblank_ioctl] crtc 0 returning 441562 to client
+[ 3070.014127] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_CREATEPROPBLOB
+[ 3070.014246] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_ATOMIC
+[ 3070.014363] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_init] Allocated atomic state 00000000bd32cd4b
+[ 3070.014478] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (3)
+[ 3070.014488] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (4)
+[ 3070.014497] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_plane_state] Added [PLANE:34:plane 1A] 000000009a95998e state to 00000000bd32cd4b
+[ 3070.014607] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 609 (1)
+[ 3070.014619] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (3)
+[ 3070.014628] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (4)
+[ 3070.014639] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (5)
+[ 3070.014647] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_crtc_state] Added [CRTC:170:pipe A] 000000001e417dab state to 00000000bd32cd4b
+[ 3070.014771] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_set_fb_for_plane] Set [FB:588] for [PLANE:34:plane 1A] state 000000009a95998e
+[ 3070.014884] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (3)
+[ 3070.014894] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (5)
+[ 3070.014905] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (4)
+[ 3070.014917] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (3)
+[ 3070.014929] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 608 (3)
+[ 3070.014939] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (4)
+[ 3070.014951] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3070.014961] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_check_only] checking 00000000bd32cd4b
+[ 3070.015081] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (4)
+[ 3070.015092] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (2)
+[ 3070.015101] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-38)@ 3070.008553632 -> 3070.008788561 [e 0 us, 0 rep]
+[ 3070.015212] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441562, diff=1, hw=1 hw_last=0
+[ 3070.015324] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3070.015439] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-25)@ 3070.008631601 -> 3070.008786159 [e 0 us, 0 rep]
+[ 3070.015575] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441563, diff=0, hw=1 hw_last=1
+[ 3070.015690] ubuntu kernel: i915 0000:00:02.0: [drm:intel_plane_atomic_calc_changes [i915]] [CRTC:170:pipe A] with [PLANE:34:plane 1A] visible 1 -> 1, off 0, on 0, ms 0
+[ 3070.015804] ubuntu kernel: i915 0000:00:02.0: [drm:intel_atomic_get_global_obj_state [i915]] Added new global object 00000000a47f199e state 00000000113abe06 to 00000000bd32cd4b
+[ 3070.015920] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_nonblocking_commit] committing 00000000bd32cd4b nonblocking
+[ 3070.016053] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,172)@ 3070.009849904 -> 3070.008786540 [e 0 us, 0 rep]
+[ 3070.016167] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 0 vblanks in -2021 ns, frame duration=6924235 ns, hw_diff=0
+[ 3070.016282] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3070.016397] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,178)@ 3070.009889676 -> 3070.008789218 [e 0 us, 0 rep]
+[ 3070.016507] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441563, diff=0, hw=1 hw_last=1
+[ 3070.016616] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_DESTROYPROPBLOB
+[ 3070.016725] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3070.016737] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (2)
+[ 3070.016748] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_enable [i915]] enabling DC_off
+[ 3070.016856] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 02 to 00
+[ 3070.016967] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,296)@ 3070.010615824 -> 3070.008785848 [e 0 us, 0 rep]
+[ 3070.017085] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441563, diff=0, hw=1 hw_last=1
+[ 3070.017199] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-39)@ 3070.015468249 -> 3070.015709360 [e 0 us, 0 rep]
+[ 3070.017311] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441563, diff=1, hw=2 hw_last=1
+[ 3070.017421] ubuntu kernel: i915 0000:00:02.0: [drm:drm_handle_vblank_events] vblank event on 441564, current 441564
+[ 3070.017532] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_default_clear] Clearing atomic state 00000000bd32cd4b
+[ 3070.017644] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 609 (2)
+[ 3070.017654] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (6)
+[ 3070.017663] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (5)
+[ 3070.017673] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (4)
+[ 3070.017689] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (3)
+[ 3070.017699] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (1)
+[ 3070.017708] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3070.017719] ubuntu kernel: i915 0000:00:02.0: [drm:__drm_atomic_state_free] Freeing atomic state 00000000bd32cd4b
+[ 3070.017829] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_CLOSEFB
+[ 3070.017939] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3070.017952] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (1)
+[ 3070.022493] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-37)@ 3070.022410783 -> 3070.022639530 [e 0 us, 0 rep]
+[ 3070.022918] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441564, diff=1, hw=3 hw_last=2
+[ 3070.023124] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3070.023287] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-31)@ 3070.022442378 -> 3070.022634030 [e 0 us, 0 rep]
+[ 3070.023434] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441565, diff=0, hw=3 hw_last=3
+[ 3070.106607] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_disable [i915]] disabling DC_off
+[ 3070.107544] ubuntu kernel: i915 0000:00:02.0: [drm:skl_enable_dc6 [i915]] Enabling DC6
+[ 3070.108067] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 00 to 02
+[ 3070.601118] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.602790] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.603545] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.604124] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_QUERY
+[ 3070.604707] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.605194] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis", pid=7588, ret=-62
+[ 3070.605635] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.606097] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.606549] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.606987] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.607442] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.607879] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.608316] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.608739] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3070.609174] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.609677] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.610149] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.610582] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3070.611030] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.611472] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.611907] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GEM_EXECBUFFER2_WR
+[ 3070.612363] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.612788] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.613262] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3070.613700] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.614166] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.614598] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.615037] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.615465] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.615910] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.616367] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_EVENTFD
+[ 3070.616876] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.617351] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3070.617784] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.618239] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.618668] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_EXECBUFFER2_WR
+[ 3070.619113] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3070.619546] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.619972] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3070.620405] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.620840] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.621288] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3070.621729] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3070.622166] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_ADDFB2
+[ 3070.622601] ubuntu kernel: i915 0000:00:02.0: [drm:drm_mode_addfb2] [FB:604]
+[ 3070.623040] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_WAIT_VBLANK
+[ 3070.623521] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 170 us > 20 us [3 reps].
+[ 3070.623965] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3070.604678200 -> 3070.604672018 [e 170 us, 3 rep]
+[ 3070.625456] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 84 vblanks in 582032488 ns, frame duration=6924235 ns, hw_diff=-3
+[ 3070.626023] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3070.626488] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 155 us > 20 us [3 reps].
+[ 3070.626925] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3070.605205944 -> 3070.605199762 [e 155 us, 3 rep]
+[ 3070.627387] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441565, diff=84, hw=0 hw_last=4294967212
+[ 3070.627831] ubuntu kernel: i915 0000:00:02.0: [drm:drm_wait_vblank_ioctl] crtc 0 returning 441649 to client
+[ 3070.628277] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_CREATEPROPBLOB
+[ 3070.628719] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_ATOMIC
+[ 3070.629184] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_init] Allocated atomic state 0000000031acfa73
+[ 3070.629633] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (3)
+[ 3070.629676] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (4)
+[ 3070.629710] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_plane_state] Added [PLANE:34:plane 1A] 0000000075736128 state to 0000000031acfa73
+[ 3070.630141] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 609 (1)
+[ 3070.630191] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (3)
+[ 3070.630230] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (4)
+[ 3070.630262] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (5)
+[ 3070.630305] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_crtc_state] Added [CRTC:170:pipe A] 00000000bdc144b4 state to 0000000031acfa73
+[ 3070.630758] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_set_fb_for_plane] Set [FB:604] for [PLANE:34:plane 1A] state 0000000075736128
+[ 3070.631205] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (3)
+[ 3070.631239] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (5)
+[ 3070.631280] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (4)
+[ 3070.631317] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (3)
+[ 3070.631348] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 607 (3)
+[ 3070.631393] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (4)
+[ 3070.631430] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (3)
+[ 3070.631467] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_check_only] checking 0000000031acfa73
+[ 3070.631887] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (4)
+[ 3070.631927] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (2)
+[ 3070.631976] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-38)@ 3070.609484719 -> 3070.609719648 [e 0 us, 0 rep]
+[ 3070.632429] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441649, diff=1, hw=1 hw_last=0
+[ 3070.632861] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3070.633314] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-25)@ 3070.609564085 -> 3070.609718643 [e 0 us, 0 rep]
+[ 3070.633758] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441650, diff=0, hw=1 hw_last=1
+[ 3070.634208] ubuntu kernel: i915 0000:00:02.0: [drm:intel_plane_atomic_calc_changes [i915]] [CRTC:170:pipe A] with [PLANE:34:plane 1A] visible 1 -> 1, off 0, on 0, ms 0
+[ 3070.634650] ubuntu kernel: i915 0000:00:02.0: [drm:intel_atomic_get_global_obj_state [i915]] Added new global object 00000000a47f199e state 0000000021fbd730 to 0000000031acfa73
+[ 3070.635108] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_nonblocking_commit] committing 0000000031acfa73 nonblocking
+[ 3070.635553] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,185)@ 3070.610864578 -> 3070.609720843 [e 0 us, 0 rep]
+[ 3070.636017] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 0 vblanks in 1195 ns, frame duration=6924235 ns, hw_diff=0
+[ 3070.636455] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3070.636894] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,192)@ 3070.610903868 -> 3070.609716857 [e 0 us, 0 rep]
+[ 3070.637342] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441650, diff=0, hw=1 hw_last=1
+[ 3070.637776] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_DESTROYPROPBLOB
+[ 3070.638224] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (3)
+[ 3070.638263] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (2)
+[ 3070.638308] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_enable [i915]] enabling DC_off
+[ 3070.638744] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 02 to 00
+[ 3070.639180] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,436)@ 3070.612413824 -> 3070.609718319 [e 0 us, 0 rep]
+[ 3070.639617] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441650, diff=0, hw=1 hw_last=1
+[ 3070.640054] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-38)@ 3070.616406156 -> 3070.616641085 [e 0 us, 0 rep]
+[ 3070.640489] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441650, diff=1, hw=2 hw_last=1
+[ 3070.640917] ubuntu kernel: i915 0000:00:02.0: [drm:drm_handle_vblank_events] vblank event on 441651, current 441651
+[ 3070.641372] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_default_clear] Clearing atomic state 0000000031acfa73
+[ 3070.641807] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 609 (2)
+[ 3070.641847] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (6)
+[ 3070.641879] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (5)
+[ 3070.641910] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (4)
+[ 3070.641947] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (3)
+[ 3070.641983] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (1)
+[ 3070.642029] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (2)
+[ 3070.642073] ubuntu kernel: i915 0000:00:02.0: [drm:__drm_atomic_state_free] Freeing atomic state 0000000031acfa73
+[ 3070.642511] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_CLOSEFB
+[ 3070.642944] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (2)
+[ 3070.642982] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (1)
+[ 3070.643033] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-39)@ 3070.623330002 -> 3070.623571113 [e 0 us, 0 rep]
+[ 3070.643487] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441651, diff=1, hw=3 hw_last=2
+[ 3070.643925] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3070.644376] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-29)@ 3070.623390419 -> 3070.623569707 [e 0 us, 0 rep]
+[ 3070.644808] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441652, diff=0, hw=3 hw_last=3
+[ 3070.706499] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_disable [i915]] disabling DC_off
+[ 3070.707467] ubuntu kernel: i915 0000:00:02.0: [drm:skl_enable_dc6 [i915]] Enabling DC6
+[ 3070.707971] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 00 to 02
+[ 3071.202117] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3071.203066] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3071.203584] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3071.204150] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_QUERY
+[ 3071.204613] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3071.205078] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis", pid=7588, ret=-62
+[ 3071.205514] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3071.205952] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.206449] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3071.206891] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3071.207365] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.207806] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3071.208365] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3071.208822] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3071.209278] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3071.209726] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3071.210220] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3071.210684] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3071.211134] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3071.211576] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3071.212026] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GEM_EXECBUFFER2_WR
+[ 3071.212484] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3071.212909] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3071.213358] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3071.213780] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3071.214231] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3071.214671] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.215115] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.215544] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.216009] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3071.216433] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_EVENTFD
+[ 3071.216878] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3071.217400] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3071.217844] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.218299] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3071.218738] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_EXECBUFFER2_WR
+[ 3071.219185] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3071.219616] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3071.220044] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3071.220467] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3071.220901] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3071.221345] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3071.221778] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3071.222229] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_ADDFB2
+[ 3071.222650] ubuntu kernel: i915 0000:00:02.0: [drm:drm_mode_addfb2] [FB:588]
+[ 3071.223080] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_WAIT_VBLANK
+[ 3071.223516] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 181 us > 20 us [3 reps].
+[ 3071.223967] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3071.205289711 -> 3071.205283529 [e 181 us, 3 rep]
+[ 3071.224460] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 84 vblanks in 581712416 ns, frame duration=6924235 ns, hw_diff=-3
+[ 3071.224890] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3071.225400] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 155 us > 20 us [3 reps].
+[ 3071.225837] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3071.205814051 -> 3071.205807869 [e 155 us, 3 rep]
+[ 3071.226285] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441652, diff=84, hw=0 hw_last=4294967212
+[ 3071.226723] ubuntu kernel: i915 0000:00:02.0: [drm:drm_wait_vblank_ioctl] crtc 0 returning 441736 to client
+[ 3071.227161] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_CREATEPROPBLOB
+[ 3071.227595] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_ATOMIC
+[ 3071.228034] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_init] Allocated atomic state 00000000dd8c6296
+[ 3071.228477] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (3)
+[ 3071.228514] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (4)
+[ 3071.228552] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_plane_state] Added [PLANE:34:plane 1A] 00000000f37761e5 state to 00000000dd8c6296
+[ 3071.228986] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 609 (1)
+[ 3071.229042] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (3)
+[ 3071.229076] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (4)
+[ 3071.229113] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (5)
+[ 3071.229145] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_crtc_state] Added [CRTC:170:pipe A] 000000007c77c151 state to 00000000dd8c6296
+[ 3071.229585] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_set_fb_for_plane] Set [FB:588] for [PLANE:34:plane 1A] state 00000000f37761e5
+[ 3071.230030] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (3)
+[ 3071.230065] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (5)
+[ 3071.230096] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (4)
+[ 3071.230130] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (3)
+[ 3071.230161] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 608 (3)
+[ 3071.230193] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (4)
+[ 3071.230224] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3071.230265] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-38)@ 3071.210087743 -> 3071.210322672 [e 0 us, 0 rep]
+[ 3071.230716] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441736, diff=1, hw=1 hw_last=0
+[ 3071.231158] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3071.231579] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_check_only] checking 00000000dd8c6296
+[ 3071.232010] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-25)@ 3071.210166386 -> 3071.210320944 [e 0 us, 0 rep]
+[ 3071.232432] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441737, diff=0, hw=1 hw_last=1
+[ 3071.232852] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (4)
+[ 3071.232914] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (2)
+[ 3071.232947] ubuntu kernel: i915 0000:00:02.0: [drm:intel_plane_atomic_calc_changes [i915]] [CRTC:170:pipe A] with [PLANE:34:plane 1A] visible 1 -> 1, off 0, on 0, ms 0
+[ 3071.233386] ubuntu kernel: i915 0000:00:02.0: [drm:intel_atomic_get_global_obj_state [i915]] Added new global object 00000000a47f199e state 00000000dfc4a693 to 00000000dd8c6296
+[ 3071.233829] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_nonblocking_commit] committing 00000000dd8c6296 nonblocking
+[ 3071.234276] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,204)@ 3071.211587410 -> 3071.210326210 [e 0 us, 0 rep]
+[ 3071.234710] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 0 vblanks in 3538 ns, frame duration=6924235 ns, hw_diff=0
+[ 3071.235153] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3071.235583] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,211)@ 3071.211627026 -> 3071.210322550 [e 0 us, 0 rep]
+[ 3071.236015] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441737, diff=0, hw=1 hw_last=1
+[ 3071.236445] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_DESTROYPROPBLOB
+[ 3071.236873] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3071.236917] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (2)
+[ 3071.236949] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_enable [i915]] enabling DC_off
+[ 3071.237395] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 02 to 00
+[ 3071.237844] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,467)@ 3071.213213159 -> 3071.210326001 [e 0 us, 0 rep]
+[ 3071.238304] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441737, diff=0, hw=1 hw_last=1
+[ 3071.238729] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-38)@ 3071.217009981 -> 3071.217244910 [e 0 us, 0 rep]
+[ 3071.239169] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441737, diff=1, hw=2 hw_last=1
+[ 3071.239600] ubuntu kernel: i915 0000:00:02.0: [drm:drm_handle_vblank_events] vblank event on 441738, current 441738
+[ 3071.240040] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_default_clear] Clearing atomic state 00000000dd8c6296
+[ 3071.240497] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 609 (2)
+[ 3071.240544] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (6)
+[ 3071.240588] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (5)
+[ 3071.240621] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (4)
+[ 3071.240657] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (3)
+[ 3071.240707] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (1)
+[ 3071.240739] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3071.240771] ubuntu kernel: i915 0000:00:02.0: [drm:__drm_atomic_state_free] Freeing atomic state 00000000dd8c6296
+[ 3071.241224] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_CLOSEFB
+[ 3071.241662] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3071.241702] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (1)
+[ 3071.241738] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-39)@ 3071.223933518 -> 3071.224174629 [e 0 us, 0 rep]
+[ 3071.242183] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441738, diff=1, hw=3 hw_last=2
+[ 3071.242615] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3071.243043] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-30)@ 3071.223989159 -> 3071.224174629 [e 0 us, 0 rep]
+[ 3071.243479] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441739, diff=0, hw=3 hw_last=3
+[ 3071.314612] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_disable [i915]] disabling DC_off
+[ 3071.315536] ubuntu kernel: i915 0000:00:02.0: [drm:skl_enable_dc6 [i915]] Enabling DC6
+[ 3071.316028] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 00 to 02

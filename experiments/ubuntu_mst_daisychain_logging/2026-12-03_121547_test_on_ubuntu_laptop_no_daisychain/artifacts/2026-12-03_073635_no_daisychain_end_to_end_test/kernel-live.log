@@ -1,0 +1,605 @@
+[  143.704719] ubuntu kernel: wlo1: associated
+[  145.970058] ubuntu kernel: wlo1: disassociated from d4:c1:c8:61:ec:ae (Reason: 2=PREV_AUTH_NOT_VALID)
+[  153.645494] ubuntu kernel: wlo1: authenticate with d4:c1:c8:61:ec:ae (local address=d4:d8:53:2b:43:c8)
+[  153.647902] ubuntu kernel: wlo1: send auth to d4:c1:c8:61:ec:ae (try 1/3)
+[  153.648653] ubuntu kernel: wlo1: authenticated
+[  153.663564] ubuntu kernel: wlo1: associate with d4:c1:c8:61:ec:ae (try 1/3)
+[  153.664507] ubuntu kernel: wlo1: RX AssocResp from d4:c1:c8:61:ec:ae (capab=0x431 status=0 aid=3)
+[  153.665197] ubuntu kernel: wlo1: associated
+[  191.082119] ubuntu kernel: audit: type=1400 audit(1796280520.132:113): apparmor="DENIED" operation="change_onexec" class="file" info="label not found" error=-2 profile="unconfined" name="ubuntu_pro_apt_news" pid=7663 comm="(python3)"
+[  191.085028] ubuntu kernel: audit: type=1400 audit(1796280520.135:114): apparmor="DENIED" operation="change_onexec" class="file" info="label not found" error=-2 profile="unconfined" name="ubuntu_pro_esm_cache" pid=7664 comm="(python3)"
+[ 3068.799245] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3068.800298] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3068.800821] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3068.801353] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_QUERY
+[ 3068.801826] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3068.802312] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis", pid=7588, ret=-62
+[ 3068.802796] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3068.803263] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.803739] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3068.804213] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3068.804652] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.805106] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3068.805548] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3068.805984] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3068.806443] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3068.806891] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3068.807343] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3068.807730] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3068.807852] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3068.807970] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3068.808092] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GEM_EXECBUFFER2_WR
+[ 3068.808209] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3068.808325] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3068.808441] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3068.808560] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3068.808678] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3068.808795] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.808911] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.809032] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.809149] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3068.809314] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_EVENTFD
+[ 3068.809557] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3068.809744] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3068.809931] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3068.810062] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3068.810188] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_EXECBUFFER2_WR
+[ 3068.810306] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3068.810421] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3068.810537] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3068.810649] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3068.810763] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3068.810875] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3068.810994] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3068.811118] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_ADDFB2
+[ 3068.811232] ubuntu kernel: i915 0000:00:02.0: [drm:drm_mode_addfb2] [FB:588]
+[ 3068.811347] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_WAIT_VBLANK
+[ 3068.811462] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 181 us > 20 us [3 reps].
+[ 3068.811576] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3068.802602394 -> 3068.802596212 [e 181 us, 3 rep]
+[ 3068.811690] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 85 vblanks in 586104026 ns, frame duration=6924235 ns, hw_diff=-3
+[ 3068.811805] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3068.811984] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 169 us > 20 us [3 reps].
+[ 3068.812449] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3068.803143397 -> 3068.803137215 [e 169 us, 3 rep]
+[ 3068.812883] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441303, diff=85, hw=0 hw_last=4294967211
+[ 3068.813346] ubuntu kernel: i915 0000:00:02.0: [drm:drm_wait_vblank_ioctl] crtc 0 returning 441388 to client
+[ 3068.813790] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3068.807407552 -> 3068.807605387 [e 0 us, 0 rep]
+[ 3068.814248] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441388, diff=1, hw=1 hw_last=0
+[ 3068.814829] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3068.815317] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-23)@ 3068.807464744 -> 3068.807606938 [e 0 us, 0 rep]
+[ 3068.815752] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441389, diff=0, hw=1 hw_last=1
+[ 3068.816211] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_CREATEPROPBLOB
+[ 3068.816658] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_ATOMIC
+[ 3068.817113] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_init] Allocated atomic state 000000008599503c
+[ 3068.817556] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (3)
+[ 3068.817602] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (4)
+[ 3068.817648] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_plane_state] Added [PLANE:34:plane 1A] 00000000762bf1bf state to 000000008599503c
+[ 3068.818102] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 609 (1)
+[ 3068.818146] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (3)
+[ 3068.818191] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (4)
+[ 3068.818227] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (5)
+[ 3068.818272] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_crtc_state] Added [CRTC:170:pipe A] 00000000ebfa48a9 state to 000000008599503c
+[ 3068.818707] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_set_fb_for_plane] Set [FB:588] for [PLANE:34:plane 1A] state 00000000762bf1bf
+[ 3068.819158] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (3)
+[ 3068.819216] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (5)
+[ 3068.819262] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (4)
+[ 3068.819304] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (3)
+[ 3068.819349] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 608 (3)
+[ 3068.819389] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (4)
+[ 3068.819434] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3068.819480] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_check_only] checking 000000008599503c
+[ 3068.819913] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (4)
+[ 3068.819962] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (2)
+[ 3068.820049] ubuntu kernel: i915 0000:00:02.0: [drm:intel_plane_atomic_calc_changes [i915]] [CRTC:170:pipe A] with [PLANE:34:plane 1A] visible 1 -> 1, off 0, on 0, ms 0
+[ 3068.820504] ubuntu kernel: i915 0000:00:02.0: [drm:intel_atomic_get_global_obj_state [i915]] Added new global object 00000000a47f199e state 000000004b0548c8 to 000000008599503c
+[ 3068.820935] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_nonblocking_commit] committing 000000008599503c nonblocking
+[ 3068.821395] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,254)@ 3068.809172011 -> 3068.807601694 [e 0 us, 0 rep]
+[ 3068.821836] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 0 vblanks in -3693 ns, frame duration=6924235 ns, hw_diff=0
+[ 3068.822294] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3068.822732] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,256)@ 3068.809188626 -> 3068.807605944 [e 0 us, 0 rep]
+[ 3068.823187] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441389, diff=0, hw=1 hw_last=1
+[ 3068.823613] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_DESTROYPROPBLOB
+[ 3068.824061] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3068.824100] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (2)
+[ 3068.824146] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_enable [i915]] enabling DC_off
+[ 3068.824576] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 02 to 00
+[ 3068.825017] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,361)@ 3068.809835503 -> 3068.807603674 [e 0 us, 0 rep]
+[ 3068.825463] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441389, diff=0, hw=1 hw_last=1
+[ 3068.825897] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3068.814332942 -> 3068.814530777 [e 0 us, 0 rep]
+[ 3068.826349] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441389, diff=1, hw=2 hw_last=1
+[ 3068.826785] ubuntu kernel: i915 0000:00:02.0: [drm:drm_handle_vblank_events] vblank event on 441390, current 441390
+[ 3068.827237] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_default_clear] Clearing atomic state 000000008599503c
+[ 3068.827675] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 609 (2)
+[ 3068.827714] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (6)
+[ 3068.827760] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (5)
+[ 3068.827806] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (4)
+[ 3068.827843] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (3)
+[ 3068.827879] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (1)
+[ 3068.827920] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3068.827961] ubuntu kernel: i915 0000:00:02.0: [drm:__drm_atomic_state_free] Freeing atomic state 000000008599503c
+[ 3068.828413] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_CLOSEFB
+[ 3068.828853] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3068.828896] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (1)
+[ 3068.828941] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3068.821256193 -> 3068.821454028 [e 0 us, 0 rep]
+[ 3068.829392] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441390, diff=1, hw=3 hw_last=2
+[ 3068.829827] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3068.830274] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-23)@ 3068.821313395 -> 3068.821455589 [e 0 us, 0 rep]
+[ 3068.830709] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441391, diff=0, hw=3 hw_last=3
+[ 3068.906551] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_disable [i915]] disabling DC_off
+[ 3068.907471] ubuntu kernel: i915 0000:00:02.0: [drm:skl_enable_dc6 [i915]] Enabling DC6
+[ 3068.907978] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 00 to 02
+[ 3069.399120] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3069.400056] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3069.400585] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3069.401083] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_QUERY
+[ 3069.401531] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3069.401984] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis", pid=7588, ret=-62
+[ 3069.402469] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3069.402980] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.403430] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3069.403903] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3069.404360] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.404800] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3069.405240] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3069.405677] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3069.406130] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3069.406570] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3069.407019] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3069.407467] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3069.407906] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3069.408418] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3069.408864] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GEM_EXECBUFFER2_WR
+[ 3069.409357] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3069.409805] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3069.410245] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3069.410773] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3069.411582] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3069.412357] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.413039] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.413518] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.413963] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3069.414423] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_EVENTFD
+[ 3069.414970] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3069.415479] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3069.415930] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3069.416390] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3069.416826] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_EXECBUFFER2_WR
+[ 3069.417294] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3069.417738] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3069.418199] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3069.418640] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3069.419089] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3069.419523] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3069.419954] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3069.420400] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_ADDFB2
+[ 3069.420837] ubuntu kernel: i915 0000:00:02.0: [drm:drm_mode_addfb2] [FB:604]
+[ 3069.421292] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_WAIT_VBLANK
+[ 3069.421733] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 185 us > 20 us [3 reps].
+[ 3069.422180] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3069.402850461 -> 3069.402844279 [e 185 us, 3 rep]
+[ 3069.422605] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 84 vblanks in 581390251 ns, frame duration=6924235 ns, hw_diff=-3
+[ 3069.423052] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3069.423488] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 155 us > 20 us [3 reps].
+[ 3069.423926] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3069.403377134 -> 3069.403370952 [e 155 us, 3 rep]
+[ 3069.424377] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441391, diff=84, hw=0 hw_last=4294967212
+[ 3069.424816] ubuntu kernel: i915 0000:00:02.0: [drm:drm_wait_vblank_ioctl] crtc 0 returning 441475 to client
+[ 3069.425261] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3069.407693274 -> 3069.407891109 [e 0 us, 0 rep]
+[ 3069.425702] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441475, diff=1, hw=1 hw_last=0
+[ 3069.426163] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3069.426612] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-22)@ 3069.407750888 -> 3069.407886899 [e 0 us, 0 rep]
+[ 3069.427059] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441476, diff=0, hw=1 hw_last=1
+[ 3069.427495] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_CREATEPROPBLOB
+[ 3069.427970] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_ATOMIC
+[ 3069.428423] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_init] Allocated atomic state 000000006e3ac721
+[ 3069.428858] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (3)
+[ 3069.428900] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (4)
+[ 3069.428938] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_plane_state] Added [PLANE:34:plane 1A] 000000005d91e957 state to 000000006e3ac721
+[ 3069.429386] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 609 (1)
+[ 3069.429425] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (3)
+[ 3069.429462] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (4)
+[ 3069.429498] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (5)
+[ 3069.429535] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_crtc_state] Added [CRTC:170:pipe A] 00000000cc275d55 state to 000000006e3ac721
+[ 3069.429966] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_set_fb_for_plane] Set [FB:604] for [PLANE:34:plane 1A] state 000000005d91e957
+[ 3069.430418] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (3)
+[ 3069.430469] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (5)
+[ 3069.430506] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (4)
+[ 3069.430546] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (3)
+[ 3069.430577] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 607 (3)
+[ 3069.430628] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (4)
+[ 3069.430665] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (3)
+[ 3069.430711] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_check_only] checking 000000006e3ac721
+[ 3069.431157] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (4)
+[ 3069.431196] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (2)
+[ 3069.431232] ubuntu kernel: i915 0000:00:02.0: [drm:intel_plane_atomic_calc_changes [i915]] [CRTC:170:pipe A] with [PLANE:34:plane 1A] visible 1 -> 1, off 0, on 0, ms 0
+[ 3069.431662] ubuntu kernel: i915 0000:00:02.0: [drm:intel_atomic_get_global_obj_state [i915]] Added new global object 00000000a47f199e state 0000000040f9f237 to 000000006e3ac721
+[ 3069.432110] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_nonblocking_commit] committing 000000006e3ac721 nonblocking
+[ 3069.432553] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,419)@ 3069.410478021 -> 3069.407887616 [e 0 us, 0 rep]
+[ 3069.432979] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 0 vblanks in -3493 ns, frame duration=6924235 ns, hw_diff=0
+[ 3069.433429] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3069.433857] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,425)@ 3069.410517610 -> 3069.407890110 [e 0 us, 0 rep]
+[ 3069.434308] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441476, diff=0, hw=1 hw_last=1
+[ 3069.434729] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_DESTROYPROPBLOB
+[ 3069.435180] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (3)
+[ 3069.435224] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (2)
+[ 3069.435265] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_enable [i915]] enabling DC_off
+[ 3069.435689] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 02 to 00
+[ 3069.436137] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,765)@ 3069.412619382 -> 3069.407889882 [e 0 us, 0 rep]
+[ 3069.436573] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441476, diff=0, hw=1 hw_last=1
+[ 3069.437014] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3069.414618988 -> 3069.414816823 [e 0 us, 0 rep]
+[ 3069.437458] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441476, diff=1, hw=2 hw_last=1
+[ 3069.437897] ubuntu kernel: i915 0000:00:02.0: [drm:drm_handle_vblank_events] vblank event on 441477, current 441477
+[ 3069.438354] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_default_clear] Clearing atomic state 000000006e3ac721
+[ 3069.438779] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 609 (2)
+[ 3069.438822] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (6)
+[ 3069.438860] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (5)
+[ 3069.438897] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (4)
+[ 3069.438929] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (3)
+[ 3069.438968] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (1)
+[ 3069.439020] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (2)
+[ 3069.439063] ubuntu kernel: i915 0000:00:02.0: [drm:__drm_atomic_state_free] Freeing atomic state 000000006e3ac721
+[ 3069.439497] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_CLOSEFB
+[ 3069.439927] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (2)
+[ 3069.439966] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (1)
+[ 3069.440012] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-32)@ 3069.421543112 -> 3069.421740947 [e 0 us, 0 rep]
+[ 3069.440445] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441477, diff=1, hw=3 hw_last=2
+[ 3069.440883] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3069.441320] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-22)@ 3069.421599292 -> 3069.421735303 [e 0 us, 0 rep]
+[ 3069.441758] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441478, diff=0, hw=3 hw_last=3
+[ 3069.506612] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_disable [i915]] disabling DC_off
+[ 3069.507567] ubuntu kernel: i915 0000:00:02.0: [drm:skl_enable_dc6 [i915]] Enabling DC6
+[ 3069.508100] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 00 to 02
+[ 3070.000120] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.001100] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.001672] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.002159] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_QUERY
+[ 3070.002675] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.003409] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis", pid=7588, ret=-62
+[ 3070.003949] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.004418] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.004856] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.005301] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.005725] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.006185] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.006612] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.007059] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3070.007500] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.007939] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.008387] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.008896] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3070.009386] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.009815] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.010181] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GEM_EXECBUFFER2_WR
+[ 3070.010326] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.010452] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.010573] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3070.010693] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.010815] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.010938] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.011069] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.011189] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.011303] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.011413] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_EVENTFD
+[ 3070.011525] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.011635] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3070.011744] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.011856] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.011969] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_EXECBUFFER2_WR
+[ 3070.012082] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3070.012194] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.012309] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3070.012419] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.012527] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.012638] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3070.012748] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3070.012861] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_ADDFB2
+[ 3070.012971] ubuntu kernel: i915 0000:00:02.0: [drm:drm_mode_addfb2] [FB:588]
+[ 3070.013090] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_WAIT_VBLANK
+[ 3070.013201] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 156 us > 20 us [3 reps].
+[ 3070.013314] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3070.003741454 -> 3070.003735272 [e 156 us, 3 rep]
+[ 3070.013427] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 84 vblanks in 581994325 ns, frame duration=6924235 ns, hw_diff=-3
+[ 3070.013540] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3070.013661] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 170 us > 20 us [3 reps].
+[ 3070.013774] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3070.004278694 -> 3070.004272512 [e 170 us, 3 rep]
+[ 3070.013883] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441478, diff=84, hw=0 hw_last=4294967212
+[ 3070.013996] ubuntu kernel: i915 0000:00:02.0: [drm:drm_wait_vblank_ioctl] crtc 0 returning 441562 to client
+[ 3070.014127] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_CREATEPROPBLOB
+[ 3070.014246] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_ATOMIC
+[ 3070.014363] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_init] Allocated atomic state 00000000bd32cd4b
+[ 3070.014478] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (3)
+[ 3070.014488] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (4)
+[ 3070.014497] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_plane_state] Added [PLANE:34:plane 1A] 000000009a95998e state to 00000000bd32cd4b
+[ 3070.014607] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 609 (1)
+[ 3070.014619] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (3)
+[ 3070.014628] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (4)
+[ 3070.014639] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (5)
+[ 3070.014647] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_crtc_state] Added [CRTC:170:pipe A] 000000001e417dab state to 00000000bd32cd4b
+[ 3070.014771] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_set_fb_for_plane] Set [FB:588] for [PLANE:34:plane 1A] state 000000009a95998e
+[ 3070.014884] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (3)
+[ 3070.014894] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (5)
+[ 3070.014905] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (4)
+[ 3070.014917] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (3)
+[ 3070.014929] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 608 (3)
+[ 3070.014939] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (4)
+[ 3070.014951] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3070.014961] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_check_only] checking 00000000bd32cd4b
+[ 3070.015081] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (4)
+[ 3070.015092] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (2)
+[ 3070.015101] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-38)@ 3070.008553632 -> 3070.008788561 [e 0 us, 0 rep]
+[ 3070.015212] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441562, diff=1, hw=1 hw_last=0
+[ 3070.015324] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3070.015439] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-25)@ 3070.008631601 -> 3070.008786159 [e 0 us, 0 rep]
+[ 3070.015575] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441563, diff=0, hw=1 hw_last=1
+[ 3070.015690] ubuntu kernel: i915 0000:00:02.0: [drm:intel_plane_atomic_calc_changes [i915]] [CRTC:170:pipe A] with [PLANE:34:plane 1A] visible 1 -> 1, off 0, on 0, ms 0
+[ 3070.015804] ubuntu kernel: i915 0000:00:02.0: [drm:intel_atomic_get_global_obj_state [i915]] Added new global object 00000000a47f199e state 00000000113abe06 to 00000000bd32cd4b
+[ 3070.015920] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_nonblocking_commit] committing 00000000bd32cd4b nonblocking
+[ 3070.016053] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,172)@ 3070.009849904 -> 3070.008786540 [e 0 us, 0 rep]
+[ 3070.016167] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 0 vblanks in -2021 ns, frame duration=6924235 ns, hw_diff=0
+[ 3070.016282] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3070.016397] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,178)@ 3070.009889676 -> 3070.008789218 [e 0 us, 0 rep]
+[ 3070.016507] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441563, diff=0, hw=1 hw_last=1
+[ 3070.016616] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_DESTROYPROPBLOB
+[ 3070.016725] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3070.016737] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (2)
+[ 3070.016748] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_enable [i915]] enabling DC_off
+[ 3070.016856] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 02 to 00
+[ 3070.016967] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,296)@ 3070.010615824 -> 3070.008785848 [e 0 us, 0 rep]
+[ 3070.017085] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441563, diff=0, hw=1 hw_last=1
+[ 3070.017199] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-39)@ 3070.015468249 -> 3070.015709360 [e 0 us, 0 rep]
+[ 3070.017311] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441563, diff=1, hw=2 hw_last=1
+[ 3070.017421] ubuntu kernel: i915 0000:00:02.0: [drm:drm_handle_vblank_events] vblank event on 441564, current 441564
+[ 3070.017532] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_default_clear] Clearing atomic state 00000000bd32cd4b
+[ 3070.017644] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 609 (2)
+[ 3070.017654] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (6)
+[ 3070.017663] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (5)
+[ 3070.017673] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (4)
+[ 3070.017689] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (3)
+[ 3070.017699] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (1)
+[ 3070.017708] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3070.017719] ubuntu kernel: i915 0000:00:02.0: [drm:__drm_atomic_state_free] Freeing atomic state 00000000bd32cd4b
+[ 3070.017829] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_CLOSEFB
+[ 3070.017939] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3070.017952] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (1)
+[ 3070.022493] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-37)@ 3070.022410783 -> 3070.022639530 [e 0 us, 0 rep]
+[ 3070.022918] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441564, diff=1, hw=3 hw_last=2
+[ 3070.023124] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3070.023287] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-31)@ 3070.022442378 -> 3070.022634030 [e 0 us, 0 rep]
+[ 3070.023434] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441565, diff=0, hw=3 hw_last=3
+[ 3070.106607] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_disable [i915]] disabling DC_off
+[ 3070.107544] ubuntu kernel: i915 0000:00:02.0: [drm:skl_enable_dc6 [i915]] Enabling DC6
+[ 3070.108067] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 00 to 02
+[ 3070.601118] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.602790] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.603545] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.604124] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_QUERY
+[ 3070.604707] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.605194] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis", pid=7588, ret=-62
+[ 3070.605635] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.606097] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.606549] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.606987] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.607442] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.607879] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.608316] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.608739] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3070.609174] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.609677] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.610149] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.610582] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3070.611030] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.611472] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.611907] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GEM_EXECBUFFER2_WR
+[ 3070.612363] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.612788] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.613262] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3070.613700] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.614166] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3070.614598] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.615037] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.615465] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.615910] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3070.616367] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_EVENTFD
+[ 3070.616876] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.617351] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3070.617784] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3070.618239] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3070.618668] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_EXECBUFFER2_WR
+[ 3070.619113] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3070.619546] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3070.619972] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3070.620405] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3070.620840] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3070.621288] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3070.621729] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3070.622166] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_ADDFB2
+[ 3070.622601] ubuntu kernel: i915 0000:00:02.0: [drm:drm_mode_addfb2] [FB:604]
+[ 3070.623040] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_WAIT_VBLANK
+[ 3070.623521] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 170 us > 20 us [3 reps].
+[ 3070.623965] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3070.604678200 -> 3070.604672018 [e 170 us, 3 rep]
+[ 3070.625456] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 84 vblanks in 582032488 ns, frame duration=6924235 ns, hw_diff=-3
+[ 3070.626023] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3070.626488] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 155 us > 20 us [3 reps].
+[ 3070.626925] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3070.605205944 -> 3070.605199762 [e 155 us, 3 rep]
+[ 3070.627387] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441565, diff=84, hw=0 hw_last=4294967212
+[ 3070.627831] ubuntu kernel: i915 0000:00:02.0: [drm:drm_wait_vblank_ioctl] crtc 0 returning 441649 to client
+[ 3070.628277] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_CREATEPROPBLOB
+[ 3070.628719] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_ATOMIC
+[ 3070.629184] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_init] Allocated atomic state 0000000031acfa73
+[ 3070.629633] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (3)
+[ 3070.629676] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (4)
+[ 3070.629710] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_plane_state] Added [PLANE:34:plane 1A] 0000000075736128 state to 0000000031acfa73
+[ 3070.630141] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 609 (1)
+[ 3070.630191] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (3)
+[ 3070.630230] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (4)
+[ 3070.630262] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (5)
+[ 3070.630305] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_crtc_state] Added [CRTC:170:pipe A] 00000000bdc144b4 state to 0000000031acfa73
+[ 3070.630758] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_set_fb_for_plane] Set [FB:604] for [PLANE:34:plane 1A] state 0000000075736128
+[ 3070.631205] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (3)
+[ 3070.631239] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (5)
+[ 3070.631280] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (4)
+[ 3070.631317] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (3)
+[ 3070.631348] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 607 (3)
+[ 3070.631393] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (4)
+[ 3070.631430] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (3)
+[ 3070.631467] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_check_only] checking 0000000031acfa73
+[ 3070.631887] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (4)
+[ 3070.631927] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (2)
+[ 3070.631976] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-38)@ 3070.609484719 -> 3070.609719648 [e 0 us, 0 rep]
+[ 3070.632429] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441649, diff=1, hw=1 hw_last=0
+[ 3070.632861] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3070.633314] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-25)@ 3070.609564085 -> 3070.609718643 [e 0 us, 0 rep]
+[ 3070.633758] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441650, diff=0, hw=1 hw_last=1
+[ 3070.634208] ubuntu kernel: i915 0000:00:02.0: [drm:intel_plane_atomic_calc_changes [i915]] [CRTC:170:pipe A] with [PLANE:34:plane 1A] visible 1 -> 1, off 0, on 0, ms 0
+[ 3070.634650] ubuntu kernel: i915 0000:00:02.0: [drm:intel_atomic_get_global_obj_state [i915]] Added new global object 00000000a47f199e state 0000000021fbd730 to 0000000031acfa73
+[ 3070.635108] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_nonblocking_commit] committing 0000000031acfa73 nonblocking
+[ 3070.635553] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,185)@ 3070.610864578 -> 3070.609720843 [e 0 us, 0 rep]
+[ 3070.636017] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 0 vblanks in 1195 ns, frame duration=6924235 ns, hw_diff=0
+[ 3070.636455] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3070.636894] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,192)@ 3070.610903868 -> 3070.609716857 [e 0 us, 0 rep]
+[ 3070.637342] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441650, diff=0, hw=1 hw_last=1
+[ 3070.637776] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_DESTROYPROPBLOB
+[ 3070.638224] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (3)
+[ 3070.638263] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (2)
+[ 3070.638308] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_enable [i915]] enabling DC_off
+[ 3070.638744] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 02 to 00
+[ 3070.639180] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,436)@ 3070.612413824 -> 3070.609718319 [e 0 us, 0 rep]
+[ 3070.639617] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441650, diff=0, hw=1 hw_last=1
+[ 3070.640054] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-38)@ 3070.616406156 -> 3070.616641085 [e 0 us, 0 rep]
+[ 3070.640489] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441650, diff=1, hw=2 hw_last=1
+[ 3070.640917] ubuntu kernel: i915 0000:00:02.0: [drm:drm_handle_vblank_events] vblank event on 441651, current 441651
+[ 3070.641372] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_default_clear] Clearing atomic state 0000000031acfa73
+[ 3070.641807] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 609 (2)
+[ 3070.641847] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (6)
+[ 3070.641879] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (5)
+[ 3070.641910] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (4)
+[ 3070.641947] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (3)
+[ 3070.641983] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (1)
+[ 3070.642029] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (2)
+[ 3070.642073] ubuntu kernel: i915 0000:00:02.0: [drm:__drm_atomic_state_free] Freeing atomic state 0000000031acfa73
+[ 3070.642511] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_CLOSEFB
+[ 3070.642944] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (2)
+[ 3070.642982] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (1)
+[ 3070.643033] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-39)@ 3070.623330002 -> 3070.623571113 [e 0 us, 0 rep]
+[ 3070.643487] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441651, diff=1, hw=3 hw_last=2
+[ 3070.643925] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3070.644376] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-29)@ 3070.623390419 -> 3070.623569707 [e 0 us, 0 rep]
+[ 3070.644808] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441652, diff=0, hw=3 hw_last=3
+[ 3070.706499] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_disable [i915]] disabling DC_off
+[ 3070.707467] ubuntu kernel: i915 0000:00:02.0: [drm:skl_enable_dc6 [i915]] Enabling DC6
+[ 3070.707971] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 00 to 02
+[ 3071.202117] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3071.203066] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3071.203584] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3071.204150] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_QUERY
+[ 3071.204613] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3071.205078] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis", pid=7588, ret=-62
+[ 3071.205514] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3071.205952] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.206449] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3071.206891] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3071.207365] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.207806] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3071.208365] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3071.208822] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3071.209278] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3071.209726] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3071.210220] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3071.210684] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3071.211134] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3071.211576] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3071.212026] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GEM_EXECBUFFER2_WR
+[ 3071.212484] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3071.212909] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3071.213358] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, I915_GET_RESET_STATS
+[ 3071.213780] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3071.214231] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TIMELINE_WAIT
+[ 3071.214671] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.215115] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.215544] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.216009] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="ptyxis" pid=7588, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_RESET
+[ 3071.216433] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_EVENTFD
+[ 3071.216878] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3071.217400] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_FD_TO_HANDLE
+[ 3071.217844] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_TRANSFER
+[ 3071.218299] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe280, auth=0, DRM_IOCTL_SYNCOBJ_DESTROY
+[ 3071.218738] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_EXECBUFFER2_WR
+[ 3071.219185] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3071.219616] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_WAIT
+[ 3071.220044] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_MADVISE
+[ 3071.220467] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_CREATE
+[ 3071.220901] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_SYNCOBJ_HANDLE_TO_FD
+[ 3071.221345] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3071.221778] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, I915_GEM_SET_TILING
+[ 3071.222229] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_ADDFB2
+[ 3071.222650] ubuntu kernel: i915 0000:00:02.0: [drm:drm_mode_addfb2] [FB:588]
+[ 3071.223080] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_WAIT_VBLANK
+[ 3071.223516] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 181 us > 20 us [3 reps].
+[ 3071.223967] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3071.205289711 -> 3071.205283529 [e 181 us, 3 rep]
+[ 3071.224460] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 84 vblanks in 581712416 ns, frame duration=6924235 ns, hw_diff=-3
+[ 3071.224890] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3071.225400] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0: Noisy timestamp 155 us > 20 us [3 reps].
+[ 3071.225837] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,1)@ 3071.205814051 -> 3071.205807869 [e 155 us, 3 rep]
+[ 3071.226285] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441652, diff=84, hw=0 hw_last=4294967212
+[ 3071.226723] ubuntu kernel: i915 0000:00:02.0: [drm:drm_wait_vblank_ioctl] crtc 0 returning 441736 to client
+[ 3071.227161] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_CREATEPROPBLOB
+[ 3071.227595] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_ATOMIC
+[ 3071.228034] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_init] Allocated atomic state 00000000dd8c6296
+[ 3071.228477] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (3)
+[ 3071.228514] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 604 (4)
+[ 3071.228552] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_plane_state] Added [PLANE:34:plane 1A] 00000000f37761e5 state to 00000000dd8c6296
+[ 3071.228986] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 609 (1)
+[ 3071.229042] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (3)
+[ 3071.229076] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (4)
+[ 3071.229113] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 610 (5)
+[ 3071.229145] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_get_crtc_state] Added [CRTC:170:pipe A] 000000007c77c151 state to 00000000dd8c6296
+[ 3071.229585] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_set_fb_for_plane] Set [FB:588] for [PLANE:34:plane 1A] state 00000000f37761e5
+[ 3071.230030] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (3)
+[ 3071.230065] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (5)
+[ 3071.230096] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (4)
+[ 3071.230130] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 588 (3)
+[ 3071.230161] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 608 (3)
+[ 3071.230193] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (4)
+[ 3071.230224] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3071.230265] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-38)@ 3071.210087743 -> 3071.210322672 [e 0 us, 0 rep]
+[ 3071.230716] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441736, diff=1, hw=1 hw_last=0
+[ 3071.231158] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3071.231579] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_check_only] checking 00000000dd8c6296
+[ 3071.232010] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-25)@ 3071.210166386 -> 3071.210320944 [e 0 us, 0 rep]
+[ 3071.232432] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441737, diff=0, hw=1 hw_last=1
+[ 3071.232852] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (4)
+[ 3071.232914] ubuntu kernel: [drm:drm_mode_object_get] OBJ ID: 588 (2)
+[ 3071.232947] ubuntu kernel: i915 0000:00:02.0: [drm:intel_plane_atomic_calc_changes [i915]] [CRTC:170:pipe A] with [PLANE:34:plane 1A] visible 1 -> 1, off 0, on 0, ms 0
+[ 3071.233386] ubuntu kernel: i915 0000:00:02.0: [drm:intel_atomic_get_global_obj_state [i915]] Added new global object 00000000a47f199e state 00000000dfc4a693 to 00000000dd8c6296
+[ 3071.233829] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_nonblocking_commit] committing 00000000dd8c6296 nonblocking
+[ 3071.234276] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,204)@ 3071.211587410 -> 3071.210326210 [e 0 us, 0 rep]
+[ 3071.234710] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_restore] missed 0 vblanks in 3538 ns, frame duration=6924235 ns, hw_diff=0
+[ 3071.235153] ubuntu kernel: i915 0000:00:02.0: [drm:drm_vblank_enable] enabling vblank on crtc 0, ret: 0
+[ 3071.235583] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,211)@ 3071.211627026 -> 3071.210322550 [e 0 us, 0 rep]
+[ 3071.236015] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441737, diff=0, hw=1 hw_last=1
+[ 3071.236445] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="KMS thread" pid=4280, dev=0xe201, auth=1, DRM_IOCTL_MODE_DESTROYPROPBLOB
+[ 3071.236873] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (3)
+[ 3071.236917] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 608 (2)
+[ 3071.236949] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_enable [i915]] enabling DC_off
+[ 3071.237395] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 02 to 00
+[ 3071.237844] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,467)@ 3071.213213159 -> 3071.210326001 [e 0 us, 0 rep]
+[ 3071.238304] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441737, diff=0, hw=1 hw_last=1
+[ 3071.238729] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-38)@ 3071.217009981 -> 3071.217244910 [e 0 us, 0 rep]
+[ 3071.239169] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441737, diff=1, hw=2 hw_last=1
+[ 3071.239600] ubuntu kernel: i915 0000:00:02.0: [drm:drm_handle_vblank_events] vblank event on 441738, current 441738
+[ 3071.240040] ubuntu kernel: i915 0000:00:02.0: [drm:drm_atomic_state_default_clear] Clearing atomic state 00000000dd8c6296
+[ 3071.240497] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 609 (2)
+[ 3071.240544] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (6)
+[ 3071.240588] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (5)
+[ 3071.240621] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 610 (4)
+[ 3071.240657] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (3)
+[ 3071.240707] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 607 (1)
+[ 3071.240739] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3071.240771] ubuntu kernel: i915 0000:00:02.0: [drm:__drm_atomic_state_free] Freeing atomic state 00000000dd8c6296
+[ 3071.241224] ubuntu kernel: i915 0000:00:02.0: [drm:drm_ioctl] comm="gnome-shell" pid=4162, dev=0xe201, auth=1, DRM_IOCTL_MODE_CLOSEFB
+[ 3071.241662] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (2)
+[ 3071.241702] ubuntu kernel: [drm:drm_mode_object_put.part.0] OBJ ID: 604 (1)
+[ 3071.241738] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-39)@ 3071.223933518 -> 3071.224174629 [e 0 us, 0 rep]
+[ 3071.242183] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441738, diff=1, hw=3 hw_last=2
+[ 3071.242615] ubuntu kernel: i915 0000:00:02.0: [drm:vblank_disable_fn] disabling vblank on crtc 0
+[ 3071.243043] ubuntu kernel: i915 0000:00:02.0: [drm:drm_crtc_vblank_helper_get_vblank_timestamp_internal] crtc 0 : v p(0,-30)@ 3071.223989159 -> 3071.224174629 [e 0 us, 0 rep]
+[ 3071.243479] ubuntu kernel: i915 0000:00:02.0: [drm:drm_update_vblank_count] updating vblank count on crtc 0: current=441739, diff=0, hw=3 hw_last=3
+[ 3071.314612] ubuntu kernel: i915 0000:00:02.0: [drm:intel_power_well_disable [i915]] disabling DC_off
+[ 3071.315536] ubuntu kernel: i915 0000:00:02.0: [drm:skl_enable_dc6 [i915]] Enabling DC6
+[ 3071.316028] ubuntu kernel: i915 0000:00:02.0: [drm:gen9_set_dc_state.part.0 [i915]] Setting DC state from 00 to 02
