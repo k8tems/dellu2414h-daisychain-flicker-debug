@@ -75,76 +75,54 @@ comparison if useful.
 
 ## Prepare the capture
 
-Create a directory in persistent storage:
+Before creating the real daisy-chain experiment, validate remote transport and
+the complete logging workflow using the Ubuntu laptop experiment:
 
-```sh
-mkdir -p ~/hpd-logs
+```text
+experiments/ubuntu_mst_daisychain_logging/
+└── 2026-12-03_121547_test_on_ubuntu_laptop_no_daisychain/
 ```
 
-Connect the monitors in the normal daisy-chain topology. Confirm that both
-monitors work and that the flicker can be reproduced under Linux before
-starting the formal capture.
+That experiment first tests only SSH login, hash-verified upload, and hash-
+verified download. Its end-to-end command then deploys and runs a short timed
+capture without a daisy chain, packages the remote result, downloads and
+verifies the tarball, extracts it locally, and stops for manual artifact
+review. See its `docs/plan.md` for the commands and acceptance criteria.
 
-Save the environment details:
+After the network-only and end-to-end tests pass, create a new experiment whose
+name describes the actual daisy-chain context. Copy the validated scripts into
+that experiment so its historical behavior does not depend on later changes to
+the laptop-validation experiment.
 
-```sh
-{
-  date --iso-8601=seconds
-  uname -a
-  lspci -nnk | grep -A3 -E 'VGA|3D|Display'
-  nvidia-smi
-  lsmod | grep -E 'nvidia|nouveau'
-  modinfo nvidia | grep '^license'
-} | sudo tee ~/hpd-logs/environment.txt
-```
-
-Enable verbose DRM logging:
-
-```sh
-sudo sh -c 'echo 0x1ff > /sys/module/drm/parameters/debug'
-```
+Connect the monitors in the normal daisy-chain topology and confirm that both
+work and that the flicker can be reproduced under Linux before starting that
+formal capture.
 
 ## Capture
 
-In the first terminal, save the live kernel stream:
+Each execution produces the same remote and local artifact layout:
 
-```sh
-sudo journalctl -kf -o short-monotonic \
-  | sudo tee ~/hpd-logs/hpd-test.log
+```text
+artifacts/
+├── YYYY-MM-DD_HHMMSS_short_description.tar.gz
+├── YYYY-MM-DD_HHMMSS_short_description.tar.gz.sha256
+└── YYYY-MM-DD_HHMMSS_short_description/
+    ├── README.md
+    ├── environment.txt
+    ├── kernel-live.log
+    ├── drm-udev.log
+    └── kernel-boot.log
 ```
 
-In a second terminal, save DRM kernel notifications:
+The raw remote files are stored directly inside the timestamped directory. The
+same-named tarball and checksum sit beside it. After download, checksum
+verification, and extraction, the local structure matches the remote one. The
+tarballs are retained until the user manually deletes them.
 
-```sh
-sudo udevadm monitor --kernel --property --subsystem-match=drm \
-  | sudo tee ~/hpd-logs/drm-udev.log
-```
-
-Reproduce the flicker and record its approximate time and what each monitor
-did. Let both commands continue for several seconds afterward, then stop them
-with `Ctrl+C`.
-
-Save the full kernel log for the current boot as additional context:
-
-```sh
-sudo journalctl -k -b -o short-monotonic \
-  | sudo tee ~/hpd-logs/full-kernel-log.txt
-```
-
-Flush pending writes:
-
-```sh
-sync
-```
-
-Confirm that the four expected files exist and are nonempty:
-
-```sh
-ls -lh ~/hpd-logs
-```
-
-Reboot once more and confirm that `~/hpd-logs` and its contents survived
-before relying on the USB as the only copy of the evidence.
+Open the extracted run's `README.md`, fill in the operator-observation fields,
+and manually inspect the artifacts. Do not overwrite or reuse an earlier run
+directory. After review, preserve accepted canonical evidence under
+`datasets/mst/` without silently changing the raw logs.
 
 ## Interpretation limits
 
