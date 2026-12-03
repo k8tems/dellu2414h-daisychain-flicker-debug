@@ -6,12 +6,18 @@ usage() {
     cat <<'EOF'
 Usage:
   capture.sh preflight
-  capture.sh run --description DESCRIPTION --artifacts-root PATH \
-    --settle-seconds SECONDS --result-file PATH
+  capture.sh session --description DESCRIPTION --artifacts-root PATH \
+    --result-file PATH
 
-The run command interactively captures separate HDMI disconnect and reconnect
-phases, packages the files beside the run directory, and writes a SHA-256
-sidecar for the tarball.
+The session command accepts a line-oriented control protocol on standard input:
+
+  START disconnect
+  STOP disconnect
+  START reconnect
+  STOP reconnect
+  FINALIZE
+
+ABORT ends an incomplete session through the normal cleanup path.
 EOF
 }
 
@@ -82,15 +88,15 @@ U2414H MST flicker.
 ## Operator observations
 
 - Initial state: HDMI connected
-- Disconnect action: operator-confirmed; see \`disconnect/timing.txt\`
-- Reconnect action: operator-confirmed; see \`reconnect/timing.txt\`
+- Disconnect phase: controlled by the local controller
+- Reconnect phase: controlled by the local controller
 - Unexpected behavior: TODO
 
 ## Files
 
 - \`environment.txt\`: system, GPU, driver, and DRM-debug context
-- \`disconnect/\`: logs and timing for the HDMI disconnect
-- \`reconnect/\`: fresh logs and timing for the HDMI reconnect
+- \`disconnect/\`: logs and remote timing for the HDMI disconnect
+- \`reconnect/\`: fresh logs and remote timing for the HDMI reconnect
 - \`kernel-boot.log\`: boot-wide kernel journal saved at finalization
 EOF
 }
@@ -100,7 +106,7 @@ collect_environment() {
     printf '%s\n' "$original_drm_debug" >"${state_dir}/original_drm_debug"
 
     {
-        printf 'capture_started=%s\n' "$(date '+%Y-%m-%d %H:%M:%S %z')"
+        printf 'capture_initialized=%s\n' "$(date '+%Y-%m-%d %H:%M:%S %z')"
         printf 'run_id=%s\n' "$run_id"
         printf 'hostname=%s\n' "$(hostname)"
         printf 'original_drm_debug=%s\n' "$original_drm_debug"
@@ -122,10 +128,11 @@ enable_drm_debug() {
 }
 
 start_capture() {
-    active_phase="$1"
-    phase_dir="${run_dir}/${active_phase}"
-    timing_file="${phase_dir}/timing.txt"
-    printf 'capture_started=%s\n' "$(date '+%Y-%m-%d %H:%M:%S.%N %z')" >"$timing_file"
+    local phase="$1"
+    active_phase="$phase"
+    phase_dir="${run_dir}/${phase}"
+    printf 'capture_started=%s\n' "$(date '+%Y-%m-%d %H:%M:%S.%N %z')" \
+        >"${phase_dir}/timing.txt"
 
     sudo -n journalctl -kf -o short-monotonic >"${phase_dir}/kernel-live.log" &
     journal_pid=$!
@@ -150,22 +157,6 @@ stop_capture() {
     active_phase=""
 }
 
-capture_phase() {
-    local phase="$1"
-    local instruction="$2"
-    start_capture "$phase"
-    printf 'prompt_shown=%s\n' "$(date '+%Y-%m-%d %H:%M:%S.%N %z')" \
-        >>"${run_dir}/${phase}/timing.txt"
-    printf '\n%s\n' "$instruction"
-    printf 'Press Enter after completing the action: '
-    IFS= read -r
-    printf 'operator_confirmed=%s\n' "$(date '+%Y-%m-%d %H:%M:%S.%N %z')" \
-        >>"${run_dir}/${phase}/timing.txt"
-    printf 'Continuing capture for %s seconds...\n' "$settle_seconds"
-    sleep "$settle_seconds"
-    stop_capture
-}
-
 restore_drm_debug() {
     if [[ -f "${state_dir}/original_drm_debug" ]]; then
         original_drm_debug="$(<"${state_dir}/original_drm_debug")"
@@ -182,7 +173,6 @@ finalize_run() {
 ## Completion
 
 - Ended: $(date '+%Y-%m-%d %H:%M:%S %z')
-- Post-confirmation settle time: ${settle_seconds} seconds per phase
 - Previous \`drm.debug\` value restored: \`$(<"${state_dir}/original_drm_debug")\`
 EOF
     rm -rf -- "$state_dir"
@@ -246,29 +236,87 @@ cleanup_on_error() {
     exit "$exit_code"
 }
 
-run_capture() {
+protocol_error() {
+    echo "Protocol error: $1" >&2
+    return 2
+}
+
+run_session() {
     preflight
-    [[ -t 0 && -t 1 ]] || {
-        echo "This capture requires an interactive operator terminal." >&2
-        return 1
-    }
     create_run
     write_initial_readme
     collect_environment
 
+    disconnect_done=0
+    reconnect_done=0
+    active_phase=""
+    journal_pid=""
+    udev_pid=""
+
     trap cleanup_on_error EXIT INT TERM
     enable_drm_debug
-    capture_phase disconnect "Disconnect the HDMI cable now."
-    capture_phase reconnect "Reconnect the HDMI cable now."
-    restore_drm_debug
-    finalize_run
-    validate_run
-    package_run
-    write_result
-    trap - EXIT INT TERM
+    printf 'READY %s\n' "$run_id"
 
-    printf '\nCapture complete.\n'
-    printf 'RUN_ID=%s\n' "$run_id"
+    local command phase extra
+    while IFS=' ' read -r command phase extra; do
+        [[ -z "${extra:-}" ]] || protocol_error "too many fields"
+        case "$command" in
+            START)
+                [[ -z "$active_phase" ]] || protocol_error "a phase is already active"
+                case "$phase" in
+                    disconnect)
+                        ((disconnect_done == 0 && reconnect_done == 0)) \
+                            || protocol_error "disconnect phase is out of order"
+                        ;;
+                    reconnect)
+                        ((disconnect_done == 1 && reconnect_done == 0)) \
+                            || protocol_error "reconnect phase is out of order"
+                        ;;
+                    *)
+                        protocol_error "unknown phase: $phase"
+                        ;;
+                esac
+                start_capture "$phase"
+                printf 'OK START %s\n' "$phase"
+                ;;
+            STOP)
+                [[ -n "$active_phase" ]] || protocol_error "no phase is active"
+                [[ "$phase" == "$active_phase" ]] \
+                    || protocol_error "attempted to stop the wrong phase"
+                stop_capture
+                if [[ "$phase" == disconnect ]]; then
+                    disconnect_done=1
+                else
+                    reconnect_done=1
+                fi
+                printf 'OK STOP %s\n' "$phase"
+                ;;
+            FINALIZE)
+                [[ -z "${phase:-}" ]] || protocol_error "FINALIZE takes no arguments"
+                [[ -z "$active_phase" ]] || protocol_error "a phase is still active"
+                ((disconnect_done == 1 && reconnect_done == 1)) \
+                    || protocol_error "both phases must complete before finalization"
+                restore_drm_debug
+                finalize_run
+                validate_run
+                package_run
+                write_result
+                trap - EXIT INT TERM
+                printf 'OK FINALIZE\n'
+                return 0
+                ;;
+            ABORT)
+                [[ -z "${phase:-}" ]] || protocol_error "ABORT takes no arguments"
+                return 130
+                ;;
+            *)
+                protocol_error "unknown command: $command"
+                ;;
+        esac
+    done
+
+    echo "Control channel closed before FINALIZE" >&2
+    return 1
 }
 
 command_name="${1:-}"
@@ -279,10 +327,9 @@ case "$command_name" in
         (($# == 0)) || { usage >&2; exit 2; }
         preflight
         ;;
-    run)
+    session)
         description=""
         artifacts_root=""
-        settle_seconds=""
         result_file=""
         while (($#)); do
             case "$1" in
@@ -292,10 +339,6 @@ case "$command_name" in
                     ;;
                 --artifacts-root)
                     artifacts_root="${2:-}"
-                    shift 2
-                    ;;
-                --settle-seconds)
-                    settle_seconds="${2:-}"
                     shift 2
                     ;;
                 --result-file)
@@ -318,17 +361,13 @@ case "$command_name" in
             echo "--artifacts-root must be an absolute path" >&2
             exit 2
         }
-        [[ "$settle_seconds" =~ ^[1-9][0-9]*$ ]] || {
-            echo "--settle-seconds must be a positive integer" >&2
-            exit 2
-        }
         [[ "$result_file" = /* ]] || {
             echo "--result-file must be an absolute path" >&2
             exit 2
         }
         mkdir -p "$artifacts_root"
         rm -f -- "$result_file"
-        run_capture
+        run_session
         ;;
     -h|--help|"")
         usage

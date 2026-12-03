@@ -6,6 +6,7 @@ import shlex
 import subprocess
 import sys
 import tarfile
+import time
 import uuid
 from pathlib import Path
 
@@ -18,7 +19,6 @@ from common import (
     run,
     sha256_file,
     ssh,
-    ssh_interactive,
 )
 
 
@@ -91,6 +91,108 @@ def safe_extract(archive: Path, destination: Path) -> None:
         tar.extractall(destination)
 
 
+def read_remote_line(process: subprocess.Popen[str]) -> str:
+    assert process.stdout is not None
+    line = process.stdout.readline()
+    if line == "":
+        return_code = process.wait()
+        raise RuntimeError(
+            f"Remote capture session ended unexpectedly with exit code {return_code}"
+        )
+    line = line.rstrip("\r\n")
+    print(f"[remote] {line}")
+    return line
+
+
+def expect_remote(process: subprocess.Popen[str], expected: str) -> None:
+    actual = read_remote_line(process)
+    if actual != expected:
+        raise RuntimeError(
+            f"Unexpected remote response: expected {expected!r}, received {actual!r}"
+        )
+
+
+def send_remote(process: subprocess.Popen[str], command: str) -> None:
+    assert process.stdin is not None
+    process.stdin.write(f"{command}\n")
+    process.stdin.flush()
+
+
+def capture_phase(
+    process: subprocess.Popen[str],
+    phase: str,
+    instruction: str,
+    settle_seconds: int,
+) -> None:
+    send_remote(process, f"START {phase}")
+    expect_remote(process, f"OK START {phase}")
+
+    input(f"\n{instruction}\nPress Enter after completing the action: ")
+    print(f"Continuing {phase} logging for {settle_seconds} seconds...")
+    time.sleep(settle_seconds)
+
+    send_remote(process, f"STOP {phase}")
+    expect_remote(process, f"OK STOP {phase}")
+
+
+def run_remote_capture_session(settings: Settings, command: str) -> str:
+    ssh_command = ["ssh", "-T", settings.host_alias, command]
+    print(f"+ {subprocess.list2cmdline(ssh_command)}")
+    process = subprocess.Popen(
+        ssh_command,
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        text=True,
+        bufsize=1,
+    )
+
+    try:
+        ready = read_remote_line(process)
+        if not ready.startswith("READY "):
+            raise RuntimeError(f"Unexpected remote readiness response: {ready!r}")
+        run_id = ready.removeprefix("READY ")
+        if not run_id:
+            raise RuntimeError("Remote capture session returned an empty run ID")
+
+        capture_phase(
+            process,
+            "disconnect",
+            "Disconnect the HDMI cable now.",
+            settings.settle_seconds,
+        )
+        capture_phase(
+            process,
+            "reconnect",
+            "Reconnect the HDMI cable now.",
+            settings.settle_seconds,
+        )
+
+        send_remote(process, "FINALIZE")
+        expect_remote(process, "OK FINALIZE")
+        assert process.stdin is not None
+        process.stdin.close()
+        return_code = process.wait()
+        if return_code != 0:
+            raise RuntimeError(
+                f"Remote capture session exited with code {return_code}"
+            )
+        return run_id
+    except BaseException:
+        if process.poll() is None:
+            try:
+                send_remote(process, "ABORT")
+            except (BrokenPipeError, OSError):
+                pass
+            if process.stdin is not None:
+                process.stdin.close()
+            try:
+                process.wait(timeout=10)
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.wait()
+        raise
+
+
 def run_end_to_end(settings: Settings) -> None:
     require_programs("ssh", "scp")
     if not sys.stdin.isatty() or not sys.stdout.isatty():
@@ -109,25 +211,27 @@ def run_end_to_end(settings: Settings) -> None:
         [
             "bash",
             shlex.quote(str(capture_script)),
-            "run",
+            "session",
             "--description",
             shlex.quote(settings.description),
             "--artifacts-root",
             shlex.quote(str(settings.remote_artifacts_dir)),
-            "--settle-seconds",
-            str(settings.settle_seconds),
             "--result-file",
             shlex.quote(str(result_file)),
         ]
     )
     try:
-        ssh_interactive(settings, command)
+        interactive_run_id = run_remote_capture_session(settings, command)
         result = ssh(
             settings,
             f"cat {shlex.quote(str(result_file))}",
             capture_output=True,
         )
         run_id = parse_run_id(result.stdout)
+        if run_id != interactive_run_id:
+            raise RuntimeError(
+                "Remote result file RUN_ID does not match the interactive session"
+            )
     finally:
         ssh(settings, f"rm -f -- {shlex.quote(str(result_file))}")
 
@@ -190,6 +294,9 @@ def main() -> int:
 if __name__ == "__main__":
     try:
         raise SystemExit(main())
+    except KeyboardInterrupt:
+        print("\nCancelled; remote cleanup was requested.", file=sys.stderr)
+        raise SystemExit(130)
     except (
         OSError,
         ValueError,

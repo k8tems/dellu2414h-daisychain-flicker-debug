@@ -19,8 +19,8 @@ topology discovery, an MST branch device, or the reported U2414H flicker.
   extraction workflow succeeds.
 - The disconnect and reconnect phases each produce their own kernel, DRM udev,
   and timing files.
-- Each phase records capture start, prompt, operator confirmation, and capture
-  stop times so its logs have explicit action context.
+- Each phase records remote capture start and stop times so its logs have
+  explicit action boundaries.
 - Results are described only as HDMI/DRM hotplug evidence and are not treated as
   evidence about DisplayPort MST behavior.
 
@@ -75,15 +75,20 @@ The repository initializer creates fresh `docs/` and `artifacts/` directories.
 The implementation, experiment-local configuration, ignore rules, and this
 version of the successor generator are copied.
 
-The target enables DRM debugging once and then runs two separate phases:
+The local controller opens one remote capture session, enables DRM debugging
+once, and then controls two separate phases:
 
-1. It starts fresh disconnect-phase listeners and prompts for HDMI removal.
-2. Disconnect HDMI and press Enter after completing the action.
-3. It captures three additional seconds, then stops those listeners.
-4. It starts fresh reconnect-phase listeners and prompts for HDMI insertion.
-5. Reconnect HDMI and press Enter after completing the action.
-6. It captures three additional seconds, stops the listeners, restores the
-   original DRM debug value, packages the run, and returns control.
+1. The controller remotely starts fresh disconnect-phase listeners.
+2. The local controller prompts for HDMI removal.
+3. Disconnect HDMI and press Enter after completing the action.
+4. The controller captures three additional seconds, then remotely stops those
+   listeners.
+5. The controller remotely starts fresh reconnect-phase listeners and locally
+   prompts for HDMI insertion.
+6. Reconnect HDMI and press Enter after completing the action.
+7. The controller captures three additional seconds, remotely stops the
+   listeners, restores the original DRM debug value, packages the run, and
+   returns control.
 
 The controller refuses to run without an interactive terminal. This experiment
 must be run by the operator and must not be launched unattended.

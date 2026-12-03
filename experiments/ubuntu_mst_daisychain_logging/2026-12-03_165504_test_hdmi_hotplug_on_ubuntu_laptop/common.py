@@ -97,10 +97,6 @@ def ssh(
     )
 
 
-def ssh_interactive(settings: Settings, remote_command: str) -> None:
-    run(["ssh", "-tt", settings.host_alias, remote_command])
-
-
 def sha256_file(path: Path) -> str:
     digest = hashlib.sha256()
     with path.open("rb") as stream:
