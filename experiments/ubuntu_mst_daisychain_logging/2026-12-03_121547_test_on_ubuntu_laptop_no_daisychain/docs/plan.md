@@ -122,6 +122,8 @@ Ubuntu target laptop:
 - Bash, `journalctl`, `udevadm`, `lspci`, `lsmod`, `sha256sum`, and `tar`.
 - Noninteractive `sudo` access for the automated DRM-debug and kernel-journal
   capture. The preflight fails rather than waiting for a password prompt.
+- `/sys/module/drm/parameters/debug` present and readable through
+  noninteractive `sudo`; ordinary-user read permission is not required.
 - No DisplayPort MST daisy chain is required.
 
 ## Expected outputs

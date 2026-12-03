@@ -27,12 +27,12 @@ require_commands() {
 
 preflight() {
     require_commands
-    [[ -r /sys/module/drm/parameters/debug ]] || {
-        echo "Cannot read /sys/module/drm/parameters/debug" >&2
-        return 1
-    }
     sudo -n -v || {
         echo "Noninteractive sudo is required for the automated capture" >&2
+        return 1
+    }
+    sudo -n test -r /sys/module/drm/parameters/debug || {
+        echo "Cannot read /sys/module/drm/parameters/debug with sudo" >&2
         return 1
     }
 }
@@ -87,7 +87,7 @@ EOF
 }
 
 collect_environment() {
-    original_drm_debug="$(cat /sys/module/drm/parameters/debug)"
+    original_drm_debug="$(sudo -n cat /sys/module/drm/parameters/debug)"
     printf '%s\n' "$original_drm_debug" >"${state_dir}/original_drm_debug"
 
     {
