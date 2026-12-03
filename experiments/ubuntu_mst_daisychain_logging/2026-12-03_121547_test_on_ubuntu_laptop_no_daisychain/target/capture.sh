@@ -27,7 +27,7 @@ require_commands() {
 
 preflight() {
     require_commands
-    sudo -n -v || {
+    sudo -n true || {
         echo "Noninteractive sudo is required for the automated capture" >&2
         return 1
     }
