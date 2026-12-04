@@ -1,0 +1,148 @@
+# Windows MST capture by action
+
+## Experiment identity
+
+- Group: `windows_mst_daisychain_etw_parse`
+- Name: `capture_display_actions`
+
+## Objective
+
+Capture the Windows display path around DP 1.2 enable, individual Netflix
+thumbnail hovers, and DP 1.2 disable on the Dell U2414H. Compare hovers with
+and without visible symptoms and align the first affected video frame with
+Windows graphics events and display-state samples.
+
+## Hypotheses and acceptance criteria
+
+Each action should have its own raw ETL, action marker, polling timeline,
+and capture status. Verify that camera footage and Windows timestamps can
+be aligned, that polling holds its intended cadence under load, and that
+ETW loss counts are available. Use symptom-free hovers as comparisons.
+
+## Canonical inputs
+
+The primary input will be a new capture on the Windows NVIDIA test system.
+Start with DP 1.2 disabled and record the initial DP Out connection state,
+display modes, Windows build, and NVIDIA driver version.
+
+## Source experiment
+
+- [Previous Windows capture](E:/Projects/xtw100_mojibake/experiments/20261128_155914_displayport_mst_log_collection/artifacts/20261128_174002)
+  provides reference ETW settings and output sizes. Validate the settings
+  in the new pilot.
+- [Ubuntu nouveau display-state experiment](../../../ubuntu_mst_daisychain_logging/2026-12-04_143918_capture_display_state_commands/docs/result_interpretation.md)
+  provides the per-action collection and individual command-check pattern.
+
+## Planned modules and tests
+
+- `src/main.py` coordinates the run and exposes synchronous individual
+  collector commands.
+- `src/layout.py` creates run and step directories and passes the resolved
+  destination into each capture call. Capture functions return status.
+- `src/commands.py` defines external command arguments separately from
+  execution. Keep capture settings in TOML.
+- `src/etw.py`, `src/display_state.py`, `src/nvidia.py`, and
+  `src/polling.py` handle their respective collection responsibilities.
+  Shared timing and command execution utilities belong in `src/utils.py`.
+- `src/parquet_export.py` is a separate offline entry point. It reads a
+  finalized ETL and writes provider-specific Parquet files.
+- Put unit tests in `test/unit_*.py` and the separate benchmark in
+  `test/test_performance_polling.py`. Future test outputs go under
+  `test/artifacts/`. Run unit discovery from the experiment root with
+  `python -m unittest discover -s test -p "unit_*.py"`.
+
+## Copied helpers
+
+No helper packages were copied.
+
+## Planned command-line interface
+
+Run these commands from the experiment root. Brackets indicate optional
+arguments. Angle brackets indicate values supplied by the operator.
+
+```text
+python -m src.main capture --dpout <connected|disconnected>
+python -m src.main check display-state
+python -m src.main check nvidia
+python -m src.main check etw [--seconds <duration>]
+python -m src.main check event-logs --start-utc <timestamp> --end-utc <timestamp>
+python -m src.main validate-annotations <run-directory>
+python -m test.test_performance_polling
+python -m src.parquet_export <etl-file> --output-dir <directory>
+```
+
+- `capture` prompts the operator to enable DP 1.2, mark each hover, and
+  indicate when the hover series is finished. It then prompts for the
+  mandatory disable attempt. The `--dpout` value records the starting
+  topology. Raw captures go under `artifacts/`.
+- `check` runs one collector independently and saves its results under
+  `test/artifacts/`. Display-state and NVIDIA checks take one snapshot
+  each. The ETW check defaults to a five-second capture. The Event Log
+  check takes ISO 8601 UTC timestamps.
+- `validate-annotations` reads the selected run's `annotations.yaml` and
+  exits with a nonzero status for invalid step names or outcomes.
+- `test.test_performance_polling` runs the polling benchmark and saves
+  its timing results under `test/artifacts/`. Add `test/__init__.py` when
+  implementing the benchmark so it can be launched as a module.
+- `parquet_export` reads one finalized ETL and writes both provider
+  files and export statistics to the requested directory.
+
+Check elevation before `capture` and before standalone checks or benchmark
+cases that need it. Annotation validation and offline Parquet export can
+run without elevation when the caller can access their files.
+
+## Scripts and execution order
+
+1. Benchmark the Windows display-state and NVIDIA queries separately,
+   together, and with ETW active. Compare 50 ms and 100 ms scheduling.
+   Record call duration, actual spacing, stalls, errors, and any observable
+   evidence of telemetry refresh. Give each source its own worker and skip
+   missed deadlines without overlapping calls to the same source.
+2. Run the capture through `python -m src.main capture`. Check that the current
+   process has elevated administrator privileges before creating the run
+   directory or starting any collectors. If it does not, exit with a clear
+   message to rerun from an elevated terminal. Record DP 1.2 enable first.
+   Record each hover in its own step with a pre-hover baseline and enough
+   time to observe delayed flicker or recovery. Align external camera
+   footage of the panels with the action markers.
+3. Attempt DP 1.2 disable in the final step even if a hover capture fails
+   or the screen remains dark. Record confirmation of the setting change
+   and picture recovery separately.
+4. At run end, export Windows event logs for the run's UTC timestamp range
+   with a short margin. Save the export status and result count.
+5. Annotate steps manually in `annotations.yaml`. Validate step names and
+   accept `flicker`, `delayed_flicker`, `blackout`, `nothing`, or
+   `null` for unreviewed steps. Record observed delay when available.
+6. Run the separate Parquet exporter when needed. Read the ETL in batches
+   and preserve a common timestamp basis across the provider files. Save
+   export counts and trace-loss statistics.
+
+## Environment requirements
+
+Windows with the NVIDIA driver, an interactive display session, Python 3.12,
+and permission to control an ETW session. Verify the available Windows and
+NVIDIA APIs in the pilot. The offline exporter is planned to use PyArrow,
+with DuckDB for downstream analysis.
+
+## Expected outputs
+
+Create output directories when a run or test writes its first output.
+Run directories use local time and the starting DP Out state. Step indices
+are zero-padded to preserve chronological sorting.
+
+```text
+artifacts/
+  <YYYY-MM-DD_HHMMSS>_<dpout_connected|dpout_disconnected>/
+    000_dp12_enable/
+    001_thumbnail/
+    002_thumbnail/
+    ...
+    <next_index>_dp12_disable/
+    annotations.yaml
+    event_logs/
+```
+
+Each step holds the raw `graphics.etl`, timing and status metadata, and
+polling logs. The separate exporter can add `dwm_core.parquet` and
+`dxgkrnl.parquet` to the step directory.
+
