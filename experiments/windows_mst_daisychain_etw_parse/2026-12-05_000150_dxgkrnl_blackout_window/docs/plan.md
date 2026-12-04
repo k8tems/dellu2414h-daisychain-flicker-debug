@@ -18,8 +18,8 @@ timestamped payload matches so findings can be checked against the trace.
 
 ## Canonical inputs
 
-Query the shared `../etw/graphics.parquet` in place. Use the exported
-`EventTrace/Header` clock as the trace origin. The filename
+Query `../capture/2026_12_04_000000_old/graphics.parquet` in place. Use the
+exported `EventTrace/Header` clock as the trace origin. The filename
 `descriptions_14_16_secs.csv` suggests 14–16 seconds as a starting search
 window. Its alignment with the visible blackout remains unverified.
 

@@ -19,12 +19,14 @@ desktop flips. Record timing uncertainty and gaps in provider coverage.
 
 ## Canonical inputs
 
-Use `../etw/graphics.parquet` as the primary input, relative to the experiment
-root. Query it in place and select the columns and time window needed for each
-analysis. The shared `../etw/` directory also holds the original `graphics.etl`,
-the `graphics.csv` export, `providers.txt`, and `descriptions_14_16_secs.csv`
-for cross-checking. Capture settings and the blackout timestamp within the
-trace still need confirmation.
+Use `../capture/2026_12_04_000000_old/graphics.parquet` as the primary input,
+relative to the experiment root. Query it in place and select the columns and
+time window needed for each analysis. The same directory holds the original
+`graphics.etl`, the `graphics.csv` export, `providers.txt`, and
+`descriptions_14_16_secs.csv` for cross-checking. The directory timestamp is
+a migration label. The ETW header dates the capture to November 28, 2026 JST.
+Capture settings and the blackout timestamp within the trace still need
+confirmation.
 
 ## Source experiment
 

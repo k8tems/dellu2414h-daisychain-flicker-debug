@@ -9,7 +9,8 @@ import duckdb
 
 
 EXPERIMENT = Path(__file__).resolve().parent
-TRACE = EXPERIMENT.parent / "etw" / "graphics.parquet"
+TRACE_RELATIVE_PATH = "../capture/2026_12_04_000000_old/graphics.parquet"
+TRACE = (EXPERIMENT / TRACE_RELATIVE_PATH).resolve()
 ARTIFACTS = EXPERIMENT / "artifacts"
 TICKS_PER_SECOND = 10_000_000
 WINDOW_STARTS = (12, 14, 16)
@@ -85,7 +86,7 @@ def main() -> None:
         """).fetchall()
 
     summary = {
-        "input": "../etw/graphics.parquet",
+        "input": TRACE_RELATIVE_PATH,
         "duckdb_version": duckdb.__version__,
         "origin_filetime_ticks": str(origin),
         "window_seconds": WINDOW_SECONDS,

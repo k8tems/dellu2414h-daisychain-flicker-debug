@@ -8,7 +8,8 @@ import duckdb
 
 
 EXPERIMENT_DIR = Path(__file__).resolve().parent
-TRACE_PATH = EXPERIMENT_DIR.parent / "etw" / "graphics.parquet"
+TRACE_RELATIVE_PATH = "../capture/2026_12_04_000000_old/graphics.parquet"
+TRACE_PATH = (EXPERIMENT_DIR / TRACE_RELATIVE_PATH).resolve()
 REPORT_PATH = EXPERIMENT_DIR / "artifacts" / "trace_profile.json"
 FILETIME_EPOCH = datetime(1601, 1, 1, tzinfo=UTC)
 TICKS_PER_SECOND = 10_000_000
@@ -86,7 +87,7 @@ def main() -> None:
         raise ValueError("The exported ETW header does not match the expected layout.")
 
     report = {
-        "input": "../etw/graphics.parquet",
+        "input": TRACE_RELATIVE_PATH,
         "duckdb_version": duckdb.__version__,
         "file_bytes": TRACE_PATH.stat().st_size,
         "parquet_writer": writer,
