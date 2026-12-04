@@ -19,11 +19,12 @@ desktop flips. Record timing uncertainty and gaps in provider coverage.
 
 ## Canonical inputs
 
-Use `../etw/` from the experiment root, the shared input directory for this
-experiment group. It contains `graphics.etl`, `graphics.csv`,
-`graphics.parquet`, `providers.txt`, and `descriptions_14_16_secs.csv`.
-Reference these files in place. Capture settings and the blackout timestamp
-within the trace still need confirmation.
+Use `../etw/graphics.parquet` as the primary input, relative to the experiment
+root. Query it in place and select the columns and time window needed for each
+analysis. The shared `../etw/` directory also holds the original `graphics.etl`,
+the `graphics.csv` export, `providers.txt`, and `descriptions_14_16_secs.csv`
+for cross-checking. Capture settings and the blackout timestamp within the
+trace still need confirmation.
 
 ## Source experiment
 
@@ -35,13 +36,17 @@ No helper packages were copied.
 
 ## Scripts and execution order
 
-Confirm the input trace and align the blackout with its timeline. Inspect
-graphics events around that interval and compare them with nearby baseline
-activity. Script selection is pending trace inspection.
+Inspect the Parquet schema and timestamp range, then align the blackout with
+the trace timeline. Query graphics events around that interval and compare
+them with nearby baseline activity. Consult the original ETL if relevant
+events or fields are missing from the export.
 
 ## Environment requirements
 
-An ETW reader that can decode the graphics providers present in the capture.
+- Python 3.12 is available in the project virtual environment.
+- `duckdb` is the only additional Python dependency planned for the first pass.
+  It is absent from the current environment and can query Parquet directly.
+- An ETW reader is needed if the original ETL requires further decoding.
 
 ## Expected outputs
 
