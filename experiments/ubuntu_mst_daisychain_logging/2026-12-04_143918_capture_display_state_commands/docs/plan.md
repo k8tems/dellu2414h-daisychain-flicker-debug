@@ -41,9 +41,10 @@ the Dell U2414H failure.
 ## Objective
 
 Create and validate one shared Python collection interface for obtaining Ubuntu
-DisplayPort, DRM, EDID, debugfs, MST, GNOME, and driver state over SSH. Use the
-same interface to capture reviewable command samples and start/end state around
-operator-controlled experiment blocks.
+DisplayPort, DRM, EDID, debugfs, MST, GNOME, and driver state over SSH. For each
+DP Out cable condition, produce one state-identified artifact containing fixed
+DP 1.2 enable and hidden-disable phases. Each phase combines command snapshots
+taken before and after the action with continuous kernel and DRM-udev logs.
 
 ## Hypotheses and acceptance criteria
 
@@ -53,7 +54,13 @@ operator-controlled experiment blocks.
 - A nonzero exit, timeout, or local process-launch failure in one collector does
   not suppress the remaining collectors.
 - The command probe preserves a timestamped `results.json` under `artifacts/`.
-- The controller preserves start and end JSON snapshots for every named block.
+- Each controller run accepts exactly one DP Out cable state and produces one
+  artifact identified as `dp_out_connected` or `dp_out_disconnected`.
+- Every artifact contains the fixed `enable_dp12` and `disable_dp12_hidden`
+  phases in that order, with start/end snapshots, continuous kernel and DRM-udev
+  logs, logger stderr, and timing metadata for each phase.
+- The controller enables DRM debug logging for the run and restores the exact
+  prior `drm.debug` value even after cancellation or failure.
 - Unit tests cover successful output, nonzero exits, timeout serialization, and
   continuation across collector failures.
 - Captured outputs are evidence for later review; this experiment does not yet
@@ -97,18 +104,23 @@ probe, controller, and tests are experiment-local implementations.
    python test_collection_commands.py
    ```
 
-5. After reviewing the samples, capture start/end state around one or more
-   operator-controlled blocks:
+5. After reviewing the samples, run the same fixed DP 1.2 enable/hidden-disable
+   sequence once with DP Out connected and once with DP Out disconnected. Begin
+   each run with DP 1.2 disabled:
 
    ```powershell
-   python controller.py run --block enable_dp12 --block recovery
+   python controller.py run --dp-out-state connected
+   python controller.py run --dp-out-state disconnected
    ```
 
 `collection_commands.py` exposes the single public collection function used by
 both `test_collection_commands.py` and `controller.py`. Each collector runs
 through a separate SSH invocation so its stdout, stderr, exit status, and
-timeout remain independent. After the operator completes each action, the
-controller waits `controller.settle_seconds` before collecting the end state.
+timeout remain independent. A run's DP Out state remains fixed. The controller
+first captures the `enable_dp12` phase and then `disable_dp12_hidden`; for each
+phase it captures `start.json`, starts continuous `journalctl` and DRM `udevadm`
+streams, prompts for the action, continues logging for
+`controller.settle_seconds`, stops the streams, and captures `end.json`.
 
 `prepare_ssh.py` is intentionally limited to appending the controller's public
 key and installing the disposable live session's passwordless sudo rule. Live
@@ -120,8 +132,9 @@ connection and collector behavior are checked separately.
 - Key-based SSH authentication to the Ubuntu target.
 - Ubuntu commands used by the collectors: Bash, coreutils, `find`, `base64`,
   `sha256sum`, `lspci`, and optionally `gdctl`.
-- Noninteractive sudo for DRM debugfs collectors. Lack of permission is retained
-  as a nonzero result rather than aborting the collection.
+- Noninteractive sudo for DRM debugfs collectors, `journalctl`, `udevadm`, and
+  read/write access to `/sys/module/drm/parameters/debug`. A continuous-logging
+  preflight or setup failure aborts the run rather than producing a false gap.
 - The controller must be run in an interactive terminal.
 
 ## Expected outputs
@@ -130,13 +143,30 @@ connection and collector behavior are checked separately.
 artifacts/
 ├── YYYY-MM-DD_HHMMSS_microseconds_offset_test_collection_commands/
 │   └── results.json
-└── YYYY-MM-DD_HHMMSS_microseconds_offset_block_snapshots/
+├── YYYY-MM-DD_HHMMSS_microseconds_offset_dp_out_connected/
+    ├── run.json
     ├── enable_dp12/
     │   ├── start.json
+    │   ├── kernel-live.log
+    │   ├── kernel-live.stderr.log
+    │   ├── drm-udev.log
+    │   ├── drm-udev.stderr.log
+    │   ├── continuous_logging.json
     │   └── end.json
-    └── recovery/
+    └── disable_dp12_hidden/
         ├── start.json
+        ├── kernel-live.log
+        ├── kernel-live.stderr.log
+        ├── drm-udev.log
+        ├── drm-udev.stderr.log
+        ├── continuous_logging.json
         └── end.json
+└── YYYY-MM-DD_HHMMSS_microseconds_offset_dp_out_disconnected/
+    ├── run.json
+    ├── enable_dp12/
+    │   └── ...same phase files...
+    └── disable_dp12_hidden/
+        └── ...same phase files...
 ```
 
 The JSON embeds raw textual command output. EDID bytes are represented as
