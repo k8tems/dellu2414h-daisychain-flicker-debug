@@ -42,6 +42,8 @@ docs/
    ├─ dell_u2414h/
    │  ├─ hardware.md
    │  ├─ displayport_1_2_blank_screen_recovery.md
+   │  ├─ daisychain_experiments/
+   │  │  └─ ubuntu_nouveau.md
    │  └─ firmware/
    │     └─ a25l040a/
    │        ├─ firmware.md
@@ -85,6 +87,7 @@ clear subject grouping improves navigation.
 | Reproduce or characterize flickering | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant parts of `hypotheses.md` |
 | Collect or interpret DisplayPort MST evidence | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant experiment README |
 | Recover a U2414H after DP 1.2 causes a blank screen | `dell_u2414h/displayport_1_2_blank_screen_recovery.md` | The relevant DisplayPort experiment record |
+| Review Ubuntu/nouveau DP 1.2 MST initialization behavior | `dell_u2414h/daisychain_experiments/ubuntu_nouveau.md` | The linked experiment result interpretation and artifacts |
 | Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
 | Identify Dell U2414H board devices or reference designators | `dell_u2414h/hardware.md` | The firmware overview for the relevant flash device, when applicable |
 | Analyze the processor that executes the Dell firmware | `dell_u2414h/firmware/a25l040a/firmware.md` | `dell_u2414h/firmware/a25l040a/processor.md` |
