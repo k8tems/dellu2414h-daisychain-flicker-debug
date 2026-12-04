@@ -58,19 +58,13 @@ probe, controller, and tests are experiment-local implementations.
    python prepare_ssh.py
    ```
 
-4. Run deterministic local unit tests:
+4. Capture real, bounded remote command samples for review:
 
    ```powershell
-   python -m unittest test_collection_commands_unit.py
+   python test_collection_commands.py
    ```
 
-5. Capture real, bounded command samples for review:
-
-   ```powershell
-   python test_commands.py
-   ```
-
-6. After reviewing the samples, capture start/end state around one or more
+5. After reviewing the samples, capture start/end state around one or more
    operator-controlled blocks:
 
    ```powershell
@@ -78,10 +72,10 @@ probe, controller, and tests are experiment-local implementations.
    ```
 
 `collection_commands.py` exposes the single public collection function used by
-both `test_commands.py` and `controller.py`. Each collector runs through a
-separate SSH invocation so its stdout, stderr, exit status, and timeout remain
-independent. After the operator completes each action, the controller waits
-`controller.settle_seconds` before collecting the end state.
+both `test_collection_commands.py` and `controller.py`. Each collector runs
+through a separate SSH invocation so its stdout, stderr, exit status, and
+timeout remain independent. After the operator completes each action, the
+controller waits `controller.settle_seconds` before collecting the end state.
 
 `prepare_ssh.py` is intentionally limited to appending the controller's public
 key and installing the disposable live session's passwordless sudo rule. Live
@@ -101,7 +95,7 @@ connection and collector behavior are checked separately.
 
 ```text
 artifacts/
-├── test_commands/
+├── test_collection_commands/
 │   └── YYYY-MM-DD_HHMMSS_microseconds_offset/
 │       └── results.json
 └── YYYY-MM-DD_HHMMSS_microseconds_offset_block_snapshots/
