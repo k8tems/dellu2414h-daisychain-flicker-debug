@@ -4,9 +4,16 @@
 
 Reviewed for both DP Out cable conditions. This interpretation covers:
 
-`artifacts/2026-12-04_184548_171999+0900_dp_out_connected/`
+`artifacts/2026-12-04_184548_dp_out_connected/`
 
-`artifacts/2026-12-04_191408_265874+0900_dp_out_disconnected/`
+`artifacts/2026-12-04_191408_dp_out_disconnected/`
+
+These artifact directory names were shortened after capture so the experiment
+could be transferred and extracted on another PC without exceeding path-length
+limits. The removed suffixes were `_171999+0900` and `_265874+0900`,
+respectively. This was a transport-only rename: the artifact contents were not
+regenerated, and each `run.json` retains the original timezone-aware
+`started_at` timestamp and DP Out state.
 
 ## Environment and initial state
 
