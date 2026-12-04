@@ -95,9 +95,8 @@ connection and collector behavior are checked separately.
 
 ```text
 artifacts/
-├── test_collection_commands/
-│   └── YYYY-MM-DD_HHMMSS_microseconds_offset/
-│       └── results.json
+├── YYYY-MM-DD_HHMMSS_microseconds_offset_test_collection_commands/
+│   └── results.json
 └── YYYY-MM-DD_HHMMSS_microseconds_offset_block_snapshots/
     ├── enable_dp12/
     │   ├── start.json

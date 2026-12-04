@@ -29,7 +29,7 @@ def main() -> int:
     settings = load_settings(args.config.resolve())
     timestamp = datetime.now().astimezone().strftime("%Y-%m-%d_%H%M%S_%f%z")
     output_dir = (
-        EXPERIMENT_DIR / "artifacts" / "test_collection_commands" / timestamp
+        EXPERIMENT_DIR / "artifacts" / f"{timestamp}_test_collection_commands"
     )
     output_path = output_dir / "results.json"
     write_json(output_path, collect_command_outputs(settings))
