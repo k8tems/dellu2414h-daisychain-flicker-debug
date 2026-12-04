@@ -85,11 +85,36 @@ done
 [ "$found" -eq 1 ]
 '
 """.strip(),
-    "mst_debugfs_inventory": (
-        "sudo -n find /sys/kernel/debug/dri -type f "
-        "\\( -iname '*mst*' -o -iname '*topology*' \\) -printf '%p\\n'"
-    ),
-    "gnome_logical_displays": "gdctl show",
+    "i915_mst_state": r"""
+sudo -n bash -c '
+declare -A seen=()
+found=0
+failed=0
+for candidate in \
+    /sys/kernel/debug/dri/*/i915_dp_mst_info \
+    /sys/kernel/debug/dri/*/i915_params/enable_dp_mst
+do
+    [ -f "$candidate" ] || continue
+    file="$(readlink -f "$candidate")" || continue
+    [ -z "${seen[$file]+present}" ] || continue
+    seen["$file"]=1
+    found=1
+    printf "file=%s\n" "$file"
+    timeout 5 cat "$file" || failed=1
+    printf "%s\n" "--"
+done
+if [ "$found" -eq 0 ]; then
+    printf "no_matching_files\n"
+fi
+exit "$failed"
+'
+""".strip(),
+    "gnome_logical_displays": r"""
+user_id="$(id -u)"
+XDG_RUNTIME_DIR="/run/user/$user_id" \
+DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$user_id/bus" \
+gdctl show
+""".strip(),
     "display_driver": "lspci -nnk | grep -A3 -E 'VGA|3D|Display'",
 }
 
@@ -123,6 +148,8 @@ def _run_remote_command(
             ssh_command,
             check=False,
             text=True,
+            encoding="utf-8",
+            errors="replace",
             capture_output=True,
             timeout=settings.command_timeout_seconds,
         )
