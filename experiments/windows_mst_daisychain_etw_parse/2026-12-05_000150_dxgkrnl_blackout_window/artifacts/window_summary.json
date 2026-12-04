@@ -1,0 +1,31 @@
+{
+  "input": "../etw/graphics.parquet",
+  "duckdb_version": "2.0.1",
+  "origin_filetime_ticks": "134403288025952870",
+  "window_seconds": 2,
+  "candidate_start_seconds": 14,
+  "candidate_alignment": "Inferred from descriptions_14_16_secs.csv filename; unverified",
+  "windows": [
+    {
+      "start_seconds": 12,
+      "counts": {
+        "Microsoft-Windows-Dwm-Core": 3872,
+        "Microsoft-Windows-DxgKrnl": 14295
+      }
+    },
+    {
+      "start_seconds": 14,
+      "counts": {
+        "Microsoft-Windows-Dwm-Core": 3847,
+        "Microsoft-Windows-DxgKrnl": 13245
+      }
+    },
+    {
+      "start_seconds": 16,
+      "counts": {
+        "Microsoft-Windows-Dwm-Core": 166495,
+        "Microsoft-Windows-DxgKrnl": 170578
+      }
+    }
+  ]
+}
