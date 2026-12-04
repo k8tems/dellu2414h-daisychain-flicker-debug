@@ -2,10 +2,11 @@
 
 ## Review status
 
-Reviewed for the DP Out connected condition. The DP Out disconnected condition
-has not yet been captured. This interpretation covers:
+Reviewed for both DP Out cable conditions. This interpretation covers:
 
 `artifacts/2026-12-04_184548_171999+0900_dp_out_connected/`
+
+`artifacts/2026-12-04_191408_265874+0900_dp_out_disconnected/`
 
 ## Environment and initial state
 
@@ -99,6 +100,30 @@ link transition needed for host recovery.
    host/branch communication path, but does not yet isolate responsibility
    between the U2414H MST branch/firmware, nouveau, and the RTX 3060 firmware.
 
+## DP Out connected versus disconnected
+
+Both conditions produced the same high-level failure after DP 1.2 enable: the
+original `DP-1` connector became disconnected, the MST connector appeared, and
+the modes, EDID metadata, EDID bytes, DRM atomic-state, and GNOME collectors all
+timed out. Hidden-method DP 1.2 disable produced no DRM udev event or recovery
+in either condition.
+
+The discovered topology differed as expected. With DP Out connected, both
+`DP-3` and `DP-4` appeared connected and `DP-4` was enabled. With DP Out
+disconnected, only `DP-3` appeared connected and enabled; `DP-4` remained
+disconnected and disabled.
+
+The detailed enable-phase failures also differed. With DP Out connected, the
+kernel recorded two MST remote-I2C reply timeouts, four sideband-header failures,
+and one nouveau GSP control-command failure. None of those explicit failures
+appeared during DP 1.2 enable with DP Out disconnected, although the same five
+post-enable command collectors still timed out.
+
+Therefore, the downstream connection adds observable MST communication errors,
+but it is not required for the blackout and partial display-stack stall. The
+shared failure may occur earlier or elsewhere in the DP 1.2/MST transition,
+while the attached downstream endpoint creates additional failing traffic.
+
 ## Capture-quality notes
 
 The delayed command snapshots did eventually finish, including
@@ -108,7 +133,7 @@ process return codes are `1` because the controller intentionally terminated
 the two long-running SSH streams after each phase; both logger stderr files are
 empty, and the logs contain the expected capture data.
 
-The DP Out disconnected run is required before attributing the failures to the
-downstream cable or second monitor. Reproducing the same transition with the
-proprietary NVIDIA driver or another GPU would help separate nouveau/GPU effects
-from monitor branch behavior.
+Because the stall also occurs with DP Out disconnected, it cannot be attributed
+solely to the downstream cable or second monitor. Reproducing the same
+transition with the proprietary NVIDIA driver or another GPU would help
+separate nouveau/GPU effects from monitor branch behavior.
