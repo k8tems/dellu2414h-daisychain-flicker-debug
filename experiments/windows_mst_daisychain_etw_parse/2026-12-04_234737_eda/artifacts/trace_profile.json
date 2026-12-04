@@ -1,0 +1,174 @@
+{
+  "input": "../etw/graphics.parquet",
+  "duckdb_version": "2.0.1",
+  "file_bytes": 23662868,
+  "parquet_writer": "parquet-cpp-arrow version 26.0.1",
+  "row_groups": 25,
+  "row_count": 2465842,
+  "column_count": 20,
+  "etw_header_events_lost": 129304,
+  "columns": [
+    {
+      "name": "Event Name",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Type",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Event ID",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Version",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Channel",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Level",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Opcode",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Task",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Keyword",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "PID",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "TID",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Processor Number",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Instance ID",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Parent Instance ID",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Activity ID",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Related Activity ID",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Clock-Time",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "Kernel(ms)",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "User(ms)",
+      "type": "VARCHAR",
+      "nullable": true
+    },
+    {
+      "name": "User Data",
+      "type": "VARCHAR",
+      "nullable": true
+    }
+  ],
+  "clock_time": {
+    "column": "Clock-Time",
+    "encoding": "Windows FILETIME, 100-nanosecond ticks since 1601-01-01 UTC",
+    "missing_rows": 0,
+    "invalid_rows": 0,
+    "all_rows": {
+      "first": {
+        "filetime_ticks": "134403288025952870",
+        "utc": "2026-11-28T08:40:02.5952870Z",
+        "jst": "2026-11-28T17:40:02.5952870+09:00"
+      },
+      "last": {
+        "filetime_ticks": "134403288626120104",
+        "utc": "2026-11-28T08:41:02.6120104Z",
+        "jst": "2026-11-28T17:41:02.6120104+09:00"
+      },
+      "duration_seconds": 60.0167234
+    },
+    "excluding_eventtrace_metadata": {
+      "first": {
+        "filetime_ticks": "134403288025976030",
+        "utc": "2026-11-28T08:40:02.5976030Z",
+        "jst": "2026-11-28T17:40:02.5976030+09:00"
+      },
+      "last": {
+        "filetime_ticks": "134403288626120104",
+        "utc": "2026-11-28T08:41:02.6120104Z",
+        "jst": "2026-11-28T17:41:02.6120104+09:00"
+      },
+      "duration_seconds": 60.0144074
+    },
+    "etw_session_header": {
+      "first": {
+        "filetime_ticks": "134403288025952870",
+        "utc": "2026-11-28T08:40:02.5952870Z",
+        "jst": "2026-11-28T17:40:02.5952870+09:00"
+      },
+      "last": {
+        "filetime_ticks": "134403288626157340",
+        "utc": "2026-11-28T08:41:02.6157340Z",
+        "jst": "2026-11-28T17:41:02.6157340+09:00"
+      },
+      "duration_seconds": 60.020447
+    }
+  },
+  "event_name_counts": [
+    {
+      "name": "Microsoft-Windows-DxgKrnl",
+      "rows": 2102163,
+      "distinct_types": 4
+    },
+    {
+      "name": "Microsoft-Windows-Dwm-Core",
+      "rows": 363677,
+      "distinct_types": 1
+    },
+    {
+      "name": "EventTrace",
+      "rows": 2,
+      "distinct_types": 2
+    }
+  ]
+}

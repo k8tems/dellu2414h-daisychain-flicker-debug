@@ -36,16 +36,17 @@ No helper packages were copied.
 
 ## Scripts and execution order
 
-Inspect the Parquet schema and timestamp range, then align the blackout with
-the trace timeline. Query graphics events around that interval and compare
-them with nearby baseline activity. Consult the original ETL if relevant
-events or fields are missing from the export.
+Run `profile_trace.py` with the project Python environment to inspect the
+Parquet schema, row count, timestamp range, ETW session duration, and event
+counts. The script writes `artifacts/trace_profile.json`. Then align the
+blackout with the trace timeline and compare nearby graphics events with
+baseline activity. Consult the original ETL if relevant fields are missing
+from the export.
 
 ## Environment requirements
 
 - Python 3.12 is available in the project virtual environment.
-- `duckdb` is the only additional Python dependency planned for the first pass.
-  It is absent from the current environment and can query Parquet directly.
+- `duckdb` queries Parquet directly. The profiling run used DuckDB 2.0.1.
 - An ETW reader is needed if the original ETL requires further decoding.
 
 ## Expected outputs
