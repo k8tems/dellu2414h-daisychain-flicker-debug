@@ -51,19 +51,26 @@ probe, controller, and tests are experiment-local implementations.
    SSH configuration under the alias used by this experiment.
 2. Create `config/connection.ini` from the example and set that SSH alias, the
    per-command timeout, and settling interval.
-3. Run deterministic local unit tests:
+3. Prepare the disposable Ubuntu target. The command interactively requests the
+   initial SSH login password and the Ubuntu sudo password:
+
+   ```powershell
+   python prepare_ssh.py
+   ```
+
+4. Run deterministic local unit tests:
 
    ```powershell
    python -m unittest test_collection_commands_unit.py
    ```
 
-4. Capture real, bounded command samples for review:
+5. Capture real, bounded command samples for review:
 
    ```powershell
    python test_commands.py
    ```
 
-5. After reviewing the samples, capture start/end state around one or more
+6. After reviewing the samples, capture start/end state around one or more
    operator-controlled blocks:
 
    ```powershell
@@ -75,6 +82,10 @@ both `test_commands.py` and `controller.py`. Each collector runs through a
 separate SSH invocation so its stdout, stderr, exit status, and timeout remain
 independent. After the operator completes each action, the controller waits
 `controller.settle_seconds` before collecting the end state.
+
+`prepare_ssh.py` is intentionally limited to appending the controller's public
+key and installing the disposable live session's passwordless sudo rule. Live
+connection and collector behavior are checked separately.
 
 ## Environment requirements
 

@@ -34,18 +34,18 @@ Set the same alias in the ignored experiment configuration file,
 host_alias = u2414h-live
 ```
 
-On Windows PowerShell, copy the public key to Ubuntu
+From the experiment directory on Windows, prepare key-based SSH access and
+noninteractive `sudo`:
 
 ```powershell
-Get-Content "$env:USERPROFILE\.ssh\id_ed25519.pub" |
-  ssh ubuntu@IP_ADDRESS "umask 077; mkdir -p ~/.ssh; cat >> ~/.ssh/authorized_keys"
+python prepare_ssh.py
 ```
 
-The automated capture also requires noninteractive `sudo`. Run these commands
-on Ubuntu, not in Windows PowerShell:
+The script first appends `$env:USERPROFILE\.ssh\id_ed25519.pub` to the live
+Ubuntu user's `~/.ssh/authorized_keys`. Enter the Ubuntu login password when
+SSH prompts for it. It then runs the following commands on Ubuntu; enter the
+Ubuntu `sudo` password when prompted:
 
-TODO: can't we just make this part of an automated setup?
-If the password is prompted, relay it to the user.
 ```bash
 echo 'ubuntu ALL=(ALL) NOPASSWD: ALL' |
   sudo tee /etc/sudoers.d/99-u2414h-experiment
@@ -53,7 +53,13 @@ sudo chmod 440 /etc/sudoers.d/99-u2414h-experiment
 sudo visudo -cf /etc/sudoers.d/99-u2414h-experiment
 ```
 
-The final command must report that the sudoers file parsed successfully.
+The final command must report that the sudoers file parsed successfully. The
+script exits with an error if key installation or any sudo setup command fails.
+
+If the static IP was previously used by another live Ubuntu boot and SSH reports
+a changed host key, confirm that the OS was intentionally recreated, remove the
+stale entry with `ssh-keygen -R STATIC_IP_ADDRESS`, and run `prepare_ssh.py`
+again.
 
 SCP requires the SFTP subsystem. The live Ubuntu SSH configuration used for
 this experiment did not enable it, so append it to the main configuration,
