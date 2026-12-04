@@ -5,6 +5,39 @@
 - Group: `ubuntu_mst_daisychain_logging`
 - Name: `capture_display_state_commands`
 
+## Motivation and prior observation
+
+This experiment is motivated by a rough exploratory Ubuntu test conducted with
+ChatGPT outside this repository's controlled project and experiment workflow.
+That earlier activity was not run by this experiment, and its observations were
+not originally captured as repository artifacts. They are user-reported prior
+context, not evidence produced by this experiment.
+
+In that rough test, a single Dell U2414H was connected through DisplayPort with
+no downstream monitor attached. DisplayPort video worked with DP 1.2 disabled.
+Enabling DP 1.2 caused the DisplayPort image to disappear and the monitor to
+enter power-saving mode. After HDMI was connected to regain a visible desktop,
+GNOME represented the failed DisplayPort path as a 640x480 `Unknown Display`.
+That small logical display appeared as the primary display and displaced desktop
+UI elements. The DRM connector was later observed as connected without readable
+EDID data.
+
+The rough test did not cleanly establish when the phantom logical display was
+created because HDMI was attached before the sysfs and GNOME state were
+inspected. It therefore does not prove that HDMI was irrelevant to the observed
+final topology, nor does it establish whether the first failure occurred during
+MST discovery, AUX or EDID communication, link training, hotplug handling, or
+GNOME's interpretation of incomplete kernel state.
+
+The purpose of the present experiment is to make that transition observable in
+a controlled and reproducible way. State is collected remotely over SSH at the
+beginning and end of operator-controlled blocks, without introducing HDMI merely
+to inspect the desktop. The connector set, status, modes, EDID, DRM/debugfs and
+atomic state, driver-specific MST data, and GNOME logical-display state can then
+be compared across DP 1.2 activation and recovery. Preliminary runs on the MSI
+laptop validate the collection infrastructure only; they are not evidence about
+the Dell U2414H failure.
+
 ## Objective
 
 Create and validate one shared Python collection interface for obtaining Ubuntu
