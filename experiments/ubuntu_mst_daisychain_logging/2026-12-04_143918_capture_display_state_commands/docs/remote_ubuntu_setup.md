@@ -16,26 +16,25 @@ login that copies the controller's public key:
 passwd
 ```
 
-Set the same target in the ignored experiment configuration file,
+Add the static target to the global Windows SSH configuration at
+`$env:USERPROFILE\.ssh\config`:
+
+```sshconfig
+Host u2414h-live
+    HostName STATIC_IP_ADDRESS
+    User ubuntu
+    IdentityFile ~/.ssh/id_ed25519
+```
+
+Set the same alias in the ignored experiment configuration file,
 `../config/connection.ini`:
 
 ```ini
 [ssh]
-host_alias = ubuntu@IP_ADDRESS
+host_alias = u2414h-live
 ```
 
 On Windows PowerShell, copy the public key to Ubuntu
-
-TODO:
-When I run the following commands, if the same ip addr is in known_hosts, it gets flagged as suspicious activity. How do I configure this ssh session so that it doesn't get flagged?
-Also, I shoould create a wrapper script for the following command.
-I think I could just make it so that the user is prompted to modify known_hosts if we see the known_hosts errors. Then after he user modifies known_hosts, they could run the script again.
-Would probably be helpful if we specify which ip we need the user to delete from known_hosts.
-It's best if there's like a temporary bypass for this though since this OS will be deleted(no persistence).
-
-```
-notepad "$env:USERPROFILE\.ssh\known_hosts"   
-```
 
 ```powershell
 Get-Content "$env:USERPROFILE\.ssh\id_ed25519.pub" |

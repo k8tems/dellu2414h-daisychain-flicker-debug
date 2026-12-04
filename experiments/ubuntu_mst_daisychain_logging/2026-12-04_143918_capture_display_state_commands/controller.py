@@ -7,6 +7,7 @@ import configparser
 import json
 import re
 import sys
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -49,8 +50,14 @@ def run_blocks(settings, blocks: list[str]) -> Path:
         capture_snapshot(settings, block_dir / "start.json")
         input(
             f"\nPerform the {block!r} action. "
-            "Press Enter after the resulting state has settled: "
+            "Press Enter after completing the action: "
         )
+        if settings.settle_seconds:
+            print(
+                f"Waiting {settings.settle_seconds} seconds for the resulting "
+                "state to settle..."
+            )
+            time.sleep(settings.settle_seconds)
         capture_snapshot(settings, block_dir / "end.json")
 
     print(run_dir)

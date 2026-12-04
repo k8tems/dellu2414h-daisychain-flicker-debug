@@ -13,6 +13,7 @@ DEFAULT_CONFIG = EXPERIMENT_DIR / "config" / "connection.ini"
 class Settings:
     host_alias: str
     command_timeout_seconds: float
+    settle_seconds: int
 
 
 def load_settings(path: Path) -> Settings:
@@ -29,10 +30,13 @@ def load_settings(path: Path) -> Settings:
         command_timeout_seconds=parser.getfloat(
             "collection", "command_timeout_seconds"
         ),
+        settle_seconds=parser.getint("controller", "settle_seconds"),
     )
     if not settings.host_alias:
         raise ValueError("ssh.host_alias must not be empty")
     if settings.command_timeout_seconds <= 0:
         raise ValueError("collection.command_timeout_seconds must be positive")
+    if settings.settle_seconds < 0:
+        raise ValueError("controller.settle_seconds must not be negative")
     return settings
 

@@ -29,6 +29,7 @@ class CollectionCommandTests(unittest.TestCase):
         self.settings = Settings(
             host_alias="test-host",
             command_timeout_seconds=2,
+            settle_seconds=0,
         )
 
     @patch("collection_commands.subprocess.run")

@@ -47,21 +47,23 @@ probe, controller, and tests are experiment-local implementations.
 
 ## Scripts and execution order
 
-1. Create `config/connection.ini` from the example and set the SSH alias and
-   per-command timeout.
-2. Run deterministic local unit tests:
+1. Add the Ubuntu target's static IP and `ubuntu` username to the global Windows
+   SSH configuration under the alias used by this experiment.
+2. Create `config/connection.ini` from the example and set that SSH alias, the
+   per-command timeout, and settling interval.
+3. Run deterministic local unit tests:
 
    ```powershell
    python -m unittest test_collection_commands_unit.py
    ```
 
-3. Capture real, bounded command samples for review:
+4. Capture real, bounded command samples for review:
 
    ```powershell
    python test_commands.py
    ```
 
-4. After reviewing the samples, capture start/end state around one or more
+5. After reviewing the samples, capture start/end state around one or more
    operator-controlled blocks:
 
    ```powershell
@@ -71,7 +73,8 @@ probe, controller, and tests are experiment-local implementations.
 `collection_commands.py` exposes the single public collection function used by
 both `test_commands.py` and `controller.py`. Each collector runs through a
 separate SSH invocation so its stdout, stderr, exit status, and timeout remain
-independent.
+independent. After the operator completes each action, the controller waits
+`controller.settle_seconds` before collecting the end state.
 
 ## Environment requirements
 
