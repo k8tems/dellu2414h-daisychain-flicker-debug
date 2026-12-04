@@ -1,0 +1,6 @@
+config/connection.ini
+artifacts/*
+!artifacts/.gitkeep
+__pycache__/
+*.pyc
+
