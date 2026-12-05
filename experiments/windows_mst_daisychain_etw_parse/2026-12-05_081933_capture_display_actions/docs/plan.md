@@ -72,9 +72,10 @@ python -m test.test_performance_polling [--seconds <duration>] [--without-etw]
 python -m src.parquet_export <raw-run-directory> [--output-root <directory>]
 ```
 
-- `capture` prompts the operator to enable DP 1.2, mark each hover, and
-  indicate when the hover series is finished. Choosing `done` begins the
-  final step to disable DP 1.2. The `--dpout` value records the starting
+- `capture` prompts the operator to enable DP 1.2 and asks
+  `Capture another hover? [Y/n]` between steps. Enter or `y` starts the
+  next hover. `n` begins the final step to disable DP 1.2. The
+  `--dpout` value records the starting
   topology. Raw captures go under `artifacts/`. For each step, keep the
   camera on both panels and their LEDs. Say the step ID at the marker and
   press F8 immediately before the action. F8 works while the browser has

@@ -29,9 +29,9 @@ def wait_key(key):
         sleep(0.01)
 
 
-def ask(text, choices):
+def ask(text, choices, *, default=None):
     while True:
-        answer = input(text).strip().lower()
+        answer = input(text).strip().lower() or default
         if answer in choices:
             return answer
         print(f"Choose {' / '.join(choices)}.")
@@ -85,7 +85,7 @@ def capture_actions(run, entries, settings):
     if enable["status"] != "completed":
         return
 
-    while ask("Capture another hover or finish [hover/done]? ", ("hover", "done")) == "hover":
+    while ask("Capture another hover? [Y/n] ", ("y", "n"), default="y") == "y":
         hover = capture_step(run, entries, "thumbnail", "hover over the thumbnail", settings)
         if hover["status"] != "completed":
             return
