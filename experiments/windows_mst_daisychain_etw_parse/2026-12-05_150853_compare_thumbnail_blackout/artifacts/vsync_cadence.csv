@@ -1,0 +1,9 @@
+step,task_name,event_id,version,task,opcode,records,median_gap_ms,max_gap_ms,largest_gap_start_s
+000_dp12_enable,VSyncInterrupt,181,0,10,0,385,16.6697,1578.0428,1.2158936000000002
+000_dp12_enable,VSyncDPCMultiPlane,273,4,159,0,385,16.670949999999998,1578.035,1.2159204000000001
+002_thumbnail,VSyncInterrupt,181,0,10,0,480,16.6714,16.9062,7.931584099999999
+002_thumbnail,VSyncDPCMultiPlane,273,4,159,0,480,16.6725,16.9494,7.931602300000001
+003_thumbnail,VSyncInterrupt,181,0,10,0,480,16.6764,16.9165,4.7510652
+003_thumbnail,VSyncDPCMultiPlane,273,4,159,0,480,16.6839,17.2811,5.2844681
+005_thumbnail,VSyncInterrupt,181,0,10,0,480,16.6767,16.7905,6.3342472
+005_thumbnail,VSyncDPCMultiPlane,273,4,159,0,480,16.6811,16.9832,1.5011584999999998

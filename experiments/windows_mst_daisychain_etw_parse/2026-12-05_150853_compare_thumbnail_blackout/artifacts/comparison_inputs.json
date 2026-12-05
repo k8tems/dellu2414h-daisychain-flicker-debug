@@ -1,0 +1,118 @@
+{
+  "run_id": "2026-12-05_135649_682055_dpout_disconnected",
+  "duckdb_version": "2.0.1",
+  "steps": {
+    "002_thumbnail": {
+      "role": "primary comparison",
+      "marker": {
+        "marker": {
+          "monotonic_ns": 94002678096000,
+          "utc_unix_ns": 1796446658007380800,
+          "utc": "2026-12-05T04:57:38.007380800Z"
+        },
+        "source": "hover_cue"
+      },
+      "parquet_inputs": [
+        "../capture/2026-12-05_135649_682055_dpout_disconnected/002_thumbnail/dxgkrnl.parquet",
+        "../capture/2026-12-05_135649_682055_dpout_disconnected/002_thumbnail/dwm_core.parquet"
+      ],
+      "raw_marker": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_135649_682055_dpout_disconnected/002_thumbnail/action_marker.json",
+      "provider_rows": {
+        "Microsoft-Windows-DxgKrnl": 421567,
+        "Microsoft-Windows-Dwm-Core": 14838
+      },
+      "missing_timestamps": {
+        "Microsoft-Windows-DxgKrnl": 0,
+        "Microsoft-Windows-Dwm-Core": 0
+      },
+      "header_loss_fields": {
+        "EventsLost": 0,
+        "BuffersLost": 0
+      }
+    },
+    "003_thumbnail": {
+      "role": "second comparison",
+      "marker": {
+        "marker": {
+          "monotonic_ns": 94015008526200,
+          "utc_unix_ns": 1796446670337812500,
+          "utc": "2026-12-05T04:57:50.337812500Z"
+        },
+        "source": "hover_cue"
+      },
+      "parquet_inputs": [
+        "../capture/2026-12-05_135649_682055_dpout_disconnected/003_thumbnail/dxgkrnl.parquet",
+        "../capture/2026-12-05_135649_682055_dpout_disconnected/003_thumbnail/dwm_core.parquet"
+      ],
+      "raw_marker": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_135649_682055_dpout_disconnected/003_thumbnail/action_marker.json",
+      "provider_rows": {
+        "Microsoft-Windows-DxgKrnl": 459857,
+        "Microsoft-Windows-Dwm-Core": 15639
+      },
+      "missing_timestamps": {
+        "Microsoft-Windows-DxgKrnl": 0,
+        "Microsoft-Windows-Dwm-Core": 0
+      },
+      "header_loss_fields": {
+        "EventsLost": 0,
+        "BuffersLost": 0
+      }
+    },
+    "005_thumbnail": {
+      "role": "reported blackout",
+      "marker": {
+        "marker": {
+          "monotonic_ns": 94040008208400,
+          "utc_unix_ns": 1796446695337494500,
+          "utc": "2026-12-05T04:58:15.337494500Z"
+        },
+        "source": "hover_cue"
+      },
+      "parquet_inputs": [
+        "../capture/2026-12-05_135649_682055_dpout_disconnected/005_thumbnail/dxgkrnl.parquet",
+        "../capture/2026-12-05_135649_682055_dpout_disconnected/005_thumbnail/dwm_core.parquet"
+      ],
+      "raw_marker": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_135649_682055_dpout_disconnected/005_thumbnail/action_marker.json",
+      "provider_rows": {
+        "Microsoft-Windows-DxgKrnl": 394379,
+        "Microsoft-Windows-Dwm-Core": 8643
+      },
+      "missing_timestamps": {
+        "Microsoft-Windows-DxgKrnl": 0,
+        "Microsoft-Windows-Dwm-Core": 0
+      },
+      "header_loss_fields": {
+        "EventsLost": 0,
+        "BuffersLost": 0
+      }
+    },
+    "000_dp12_enable": {
+      "role": "display-path transition reference",
+      "marker": {
+        "marker": {
+          "monotonic_ns": 93971766301000,
+          "utc_unix_ns": 1796446627095582800,
+          "utc": "2026-12-05T04:57:07.095582800Z"
+        },
+        "source": "operator_f8"
+      },
+      "parquet_inputs": [
+        "../capture/2026-12-05_135649_682055_dpout_disconnected/000_dp12_enable/dxgkrnl.parquet",
+        "../capture/2026-12-05_135649_682055_dpout_disconnected/000_dp12_enable/dwm_core.parquet"
+      ],
+      "raw_marker": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_135649_682055_dpout_disconnected/000_dp12_enable/action_marker.json",
+      "provider_rows": {
+        "Microsoft-Windows-DxgKrnl": 748961,
+        "Microsoft-Windows-Dwm-Core": 27911
+      },
+      "missing_timestamps": {
+        "Microsoft-Windows-DxgKrnl": 0,
+        "Microsoft-Windows-Dwm-Core": 0
+      },
+      "header_loss_fields": {
+        "EventsLost": 0,
+        "BuffersLost": 0
+      }
+    }
+  }
+}

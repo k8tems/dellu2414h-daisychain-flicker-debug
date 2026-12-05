@@ -1,0 +1,2309 @@
+step,provider,seconds,event_id,version,task,opcode,task_name,process_id,thread_id,activity_id,related_activity_id,payload_xml
+000_dp12_enable,dxgkrnl,1.230271,111,0,72,0,InvalidateModeCache,4,7744,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceIdNotToInvalidate"">4294967293</ns0:Data>
+		<ns0:Data Name=""ClientType"">0</ns0:Data>
+		<ns0:Data Name=""VidPnChange"">0</ns0:Data>
+		<ns0:Data Name=""ReclaimClonedTarget"">false</ns0:Data>
+		<ns0:Data Name=""CleanupAfterFailedCommitVidPn"">false</ns0:Data>
+		<ns0:Data Name=""ForceAllActiveVidPnModeListInvalidation"">false</ns0:Data>
+		<ns0:Data Name=""ModeChangeRequestId"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>InvalidateModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,1.2315696,416,0,249,0,DisplayConfigPlaneChange,4,7744,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">false</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,1.5374698,430,0,258,0,SetTimingsFromVidPn,4,7744,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""CurrentUsingSource"">       1</ns0:Data>
+		<ns0:Data Name=""NewUsingSource"">       1</ns0:Data>
+		<ns0:Data Name=""ChangedSource"">       0</ns0:Data>
+		<ns0:Data Name=""RemovedSource"">       0</ns0:Data>
+		<ns0:Data Name=""NeedToActivateSource"">       0</ns0:Data>
+		<ns0:Data Name=""ActivityChangedSource"">       1</ns0:Data>
+		<ns0:Data Name=""TopologyChangeSource"">       0</ns0:Data>
+		<ns0:Data Name=""UpdatedSource"">       0</ns0:Data>
+		<ns0:Data Name=""RotatedSource"">       0</ns0:Data>
+		<ns0:Data Name=""PriorityChangeSource"">       0</ns0:Data>
+		<ns0:Data Name=""ReclaimSource"">       0</ns0:Data>
+		<ns0:Data Name=""RenewModeListSource"">       0</ns0:Data>
+		<ns0:Data Name=""MonitorChangedSource"">       0</ns0:Data>
+		<ns0:Data Name=""PowerOffSource"">       0</ns0:Data>
+		<ns0:Data Name=""HMDUsingSource"">       0</ns0:Data>
+		<ns0:Data Name=""HiddenSource"">       0</ns0:Data>
+		<ns0:Data Name=""VirtualRefreshRateChangeSources"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>SetTimingsFromVidPn</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,1.5374942,504,0,312,0,MonitorPowerStateTransition,4,7744,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Active"">false</ns0:Data>
+		<ns0:Data Name=""ScreenOnVSyncOnTimeMs"">61365380</ns0:Data>
+		<ns0:Data Name=""ScreenOnVSyncOffKeepPhaseTimeMs"">425238</ns0:Data>
+		<ns0:Data Name=""ScreenOnVSyncOffNoPhaseTimeMs"">409574</ns0:Data>
+		<ns0:Data Name=""ScreenOffVSyncOnTimeMs"">21726</ns0:Data>
+		<ns0:Data Name=""ScreenOffVSyncOffKeepPhaseTimeMs"">1070628</ns0:Data>
+		<ns0:Data Name=""ScreenOffVSyncOffNoPhaseTimeMs"">30610547</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>MonitorPowerStateTransition</ns0:Task>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,1.5376105,1092,0,1080,0,SetVidPnSourceVisibility,4,7744,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Visible"">false</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>SetVidPnSourceVisibility</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,1.537741,112,0,73,1,RebuildModeCache,17592,20580,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Status"">0x0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Start </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>RebuildModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,1.5378233,115,0,73,2,RebuildModeCache,17592,20580,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Status"">0xC01E0333</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Stop </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>RebuildModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,1.5379203,112,0,73,1,RebuildModeCache,17592,20580,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Status"">0x0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Start </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>RebuildModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,1.5381295,115,0,73,2,RebuildModeCache,17592,20580,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Status"">0xC01E0333</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Stop </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>RebuildModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,1.538258,112,0,73,1,RebuildModeCache,17592,20580,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Status"">0x0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Start </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>RebuildModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,1.5383094,115,0,73,2,RebuildModeCache,17592,20580,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Status"">0xC01E0333</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Stop </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>RebuildModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.49272,10000,0,10000,1,PerfTrack_DMM_Hotplug_Monitor_Set_VideoMode,4,2844,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""PerfTrack_Uniqueness_Id"">    4612</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Information </ns0:Level>
+		<ns0:Opcode>Start </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>DxgKrnl</ns0:Keyword>
+			<ns0:Keyword>Response Time </ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>PerfTrack_DMM_Hotplug_Monitor_Set_VideoMode</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.5125845,112,0,73,1,RebuildModeCache,17592,20580,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Status"">0x0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Start </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>RebuildModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.5772738,115,0,73,2,RebuildModeCache,17592,20580,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Status"">0x0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Stop </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>RebuildModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.5802637,1092,0,1080,0,SetVidPnSourceVisibility,3612,29964,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Visible"">false</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>SetVidPnSourceVisibility</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.5816905,430,0,258,0,SetTimingsFromVidPn,3612,29964,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""CurrentUsingSource"">       1</ns0:Data>
+		<ns0:Data Name=""NewUsingSource"">       1</ns0:Data>
+		<ns0:Data Name=""ChangedSource"">       1</ns0:Data>
+		<ns0:Data Name=""RemovedSource"">       0</ns0:Data>
+		<ns0:Data Name=""NeedToActivateSource"">       0</ns0:Data>
+		<ns0:Data Name=""ActivityChangedSource"">       0</ns0:Data>
+		<ns0:Data Name=""TopologyChangeSource"">       1</ns0:Data>
+		<ns0:Data Name=""UpdatedSource"">       0</ns0:Data>
+		<ns0:Data Name=""RotatedSource"">       0</ns0:Data>
+		<ns0:Data Name=""PriorityChangeSource"">       0</ns0:Data>
+		<ns0:Data Name=""ReclaimSource"">       1</ns0:Data>
+		<ns0:Data Name=""RenewModeListSource"">4294967295</ns0:Data>
+		<ns0:Data Name=""MonitorChangedSource"">       0</ns0:Data>
+		<ns0:Data Name=""PowerOffSource"">       0</ns0:Data>
+		<ns0:Data Name=""HMDUsingSource"">       0</ns0:Data>
+		<ns0:Data Name=""HiddenSource"">       0</ns0:Data>
+		<ns0:Data Name=""VirtualRefreshRateChangeSources"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>SetTimingsFromVidPn</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.581822,1092,0,1080,0,SetVidPnSourceVisibility,3612,29964,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Visible"">false</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>SetVidPnSourceVisibility</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.5818267,102,0,65,0,SetDisplayMode,3612,29964,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Width"">    1920</ns0:Data>
+		<ns0:Data Name=""Height"">    1080</ns0:Data>
+		<ns0:Data Name=""Format"">      21</ns0:Data>
+		<ns0:Data Name=""RefreshRate.Numerator"">      60</ns0:Data>
+		<ns0:Data Name=""RefreshRate.Denominator"">       1</ns0:Data>
+		<ns0:Data Name=""ScanLineOrdering"">       1</ns0:Data>
+		<ns0:Data Name=""Orientation"">       1</ns0:Data>
+		<ns0:Data Name=""DisplayFixedOutput"">       0</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""NumSamples"">       1</ns0:Data>
+		<ns0:Data Name=""NumQualityLevels"">       1</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+			<ns0:Keyword>Miracast</ns0:Keyword>
+			<ns0:Keyword>MixedReality</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>SetDisplayMode</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.5818381,111,0,72,0,InvalidateModeCache,3612,29964,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceIdNotToInvalidate"">2147483648</ns0:Data>
+		<ns0:Data Name=""ClientType"">0</ns0:Data>
+		<ns0:Data Name=""VidPnChange"">0</ns0:Data>
+		<ns0:Data Name=""ReclaimClonedTarget"">false</ns0:Data>
+		<ns0:Data Name=""CleanupAfterFailedCommitVidPn"">false</ns0:Data>
+		<ns0:Data Name=""ForceAllActiveVidPnModeListInvalidation"">false</ns0:Data>
+		<ns0:Data Name=""ModeChangeRequestId"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>InvalidateModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.7786538,430,0,258,0,SetTimingsFromVidPn,3612,29964,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""CurrentUsingSource"">       1</ns0:Data>
+		<ns0:Data Name=""NewUsingSource"">       1</ns0:Data>
+		<ns0:Data Name=""ChangedSource"">       0</ns0:Data>
+		<ns0:Data Name=""RemovedSource"">       0</ns0:Data>
+		<ns0:Data Name=""NeedToActivateSource"">       1</ns0:Data>
+		<ns0:Data Name=""ActivityChangedSource"">       1</ns0:Data>
+		<ns0:Data Name=""TopologyChangeSource"">       0</ns0:Data>
+		<ns0:Data Name=""UpdatedSource"">       0</ns0:Data>
+		<ns0:Data Name=""RotatedSource"">       0</ns0:Data>
+		<ns0:Data Name=""PriorityChangeSource"">       0</ns0:Data>
+		<ns0:Data Name=""ReclaimSource"">       0</ns0:Data>
+		<ns0:Data Name=""RenewModeListSource"">       0</ns0:Data>
+		<ns0:Data Name=""MonitorChangedSource"">       0</ns0:Data>
+		<ns0:Data Name=""PowerOffSource"">       0</ns0:Data>
+		<ns0:Data Name=""HMDUsingSource"">       0</ns0:Data>
+		<ns0:Data Name=""HiddenSource"">       0</ns0:Data>
+		<ns0:Data Name=""VirtualRefreshRateChangeSources"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>SetTimingsFromVidPn</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.7786689,504,0,312,0,MonitorPowerStateTransition,3612,29964,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Active"">true</ns0:Data>
+		<ns0:Data Name=""ScreenOnVSyncOnTimeMs"">61365380</ns0:Data>
+		<ns0:Data Name=""ScreenOnVSyncOffKeepPhaseTimeMs"">425238</ns0:Data>
+		<ns0:Data Name=""ScreenOnVSyncOffNoPhaseTimeMs"">409574</ns0:Data>
+		<ns0:Data Name=""ScreenOffVSyncOnTimeMs"">21726</ns0:Data>
+		<ns0:Data Name=""ScreenOffVSyncOffKeepPhaseTimeMs"">1070628</ns0:Data>
+		<ns0:Data Name=""ScreenOffVSyncOffNoPhaseTimeMs"">30610547</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>MonitorPowerStateTransition</ns0:Task>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.7868166,112,0,73,1,RebuildModeCache,17592,20580,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Status"">0x0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Start </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>RebuildModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.8641102,115,0,73,2,RebuildModeCache,17592,20580,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Status"">0x0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Stop </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>RebuildModeCache</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,2.9252441,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+000_dp12_enable,dxgkrnl,3.0106141,1092,0,1080,0,SetVidPnSourceVisibility,4,4752,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05F9B42460</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""Visible"">true</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>SetVidPnSourceVisibility</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,-1.397558,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,-1.3975567,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">false</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.2347315,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       1</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.2347319,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     406</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     228</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1445</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     284</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     512</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1446</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     284</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     512</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.2503423,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     418</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     236</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1431</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     271</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1849</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     507</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1432</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     271</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1849</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     507</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.2672247,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     430</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     242</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1421</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     260</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     502</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1421</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     260</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     502</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.2839538,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     438</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     248</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1412</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     251</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     498</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1412</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     251</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     498</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.3004832,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     446</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     252</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1405</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     245</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     496</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1405</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     245</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     496</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.3171499,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     450</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     254</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1399</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     239</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1849</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     493</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1400</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     239</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1849</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     493</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.3336909,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     456</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     256</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1395</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     235</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     491</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1395</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     235</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     491</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.3512708,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     460</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     258</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1391</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     231</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     489</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1392</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     231</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     489</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.3671216,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     462</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     260</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1389</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     228</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     488</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1389</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     228</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     488</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.3836952,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     464</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     262</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1386</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     226</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     487</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1387</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     226</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     487</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.4006721,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     466</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     262</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1385</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     225</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     487</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1385</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     225</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     487</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.4170103,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     466</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     264</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1384</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     224</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     487</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1384</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     224</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     487</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.4338553,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     468</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     264</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">    1383</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     223</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     486</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">    1384</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     223</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1850</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     486</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.7667397,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,1.7667401,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">false</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,4.7873003,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       1</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,4.7873012,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1396</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1017</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     523</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">      14</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1919</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     523</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">      15</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1919</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,6.9099521,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+002_thumbnail,dxgkrnl,6.9099546,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">false</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,-1.6660034,191,0,112,0,DiscardAllocation,4,1272,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""hGlobalAllocationHandle"">0xFFFFB9013D6731A0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DiscardAllocation</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,-1.6658453,191,0,112,0,DiscardAllocation,4,1272,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""hGlobalAllocationHandle"">0xFFFFB9010AC0FBE0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DiscardAllocation</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,-1.6657719,191,0,112,0,DiscardAllocation,4,1272,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""hGlobalAllocationHandle"">0xFFFFB9010AC0DE20</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DiscardAllocation</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,-1.6656885,191,0,112,0,DiscardAllocation,4,1272,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""hGlobalAllocationHandle"">0xFFFFB901074DDA20</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DiscardAllocation</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.2201571,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       1</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.2201578,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     438</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     248</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     571</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     520</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1009</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     767</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     572</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     520</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1009</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     767</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.2535181,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     450</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     254</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     571</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     507</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1021</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     761</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     572</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     507</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1021</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     761</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.2702078,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     456</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     256</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     571</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     502</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1026</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     758</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     572</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     502</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1026</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     758</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.3035977,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     462</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     260</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     571</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     495</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1032</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     755</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     572</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     495</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1032</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     755</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.3198945,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     464</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     262</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     571</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     493</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1035</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     754</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     572</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     493</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1035</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     754</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.3379417,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     466</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     262</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     571</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     491</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1036</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     753</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     572</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     491</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1036</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     753</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.3532062,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     466</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     264</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     571</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     490</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1037</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     753</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     572</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     490</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1037</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     753</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.3699453,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     468</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     264</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     571</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     489</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1038</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">     752</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     572</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     489</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1038</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">     752</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.4690908,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,1.4690912,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">false</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,2.1529551,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       1</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,2.1529555,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1032</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1032</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1032</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+003_thumbnail,dxgkrnl,3.937736,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1396</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1017</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     523</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">      14</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1919</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     523</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">      15</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1919</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,-2.4577438,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,-2.4577433,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">false</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,1.0626905,191,0,112,0,DiscardAllocation,4,1272,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""hGlobalAllocationHandle"">0xFFFFB9012ECB7E20</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DiscardAllocation</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,1.9197948,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       1</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,1.9197953,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     430</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     242</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     835</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     850</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1264</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1092</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     835</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     850</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1264</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,1.9363859,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     438</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     248</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     831</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     843</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1269</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1090</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     831</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     843</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1269</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,1.9528138,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     446</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     252</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     827</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     837</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1272</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1088</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     828</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     837</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1272</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,1.9704547,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     450</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     254</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     824</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     833</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1274</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1087</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     825</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     833</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1274</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,2.0035494,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     460</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     258</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     820</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     826</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1279</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1084</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     821</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     826</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1279</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,2.0206919,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     462</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     260</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     819</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     824</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1280</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1084</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     819</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     824</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1280</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,2.0365469,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     464</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     262</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     818</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     822</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1282</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1083</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     818</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     822</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1282</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,2.0533007,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     466</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     262</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     817</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     821</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1282</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1083</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     817</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     821</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1282</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,2.0699446,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     466</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     264</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     816</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     820</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1282</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1083</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     817</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     820</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1282</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,2.0871894,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">     468</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">     264</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     816</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">     819</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1283</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1082</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     817</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">     819</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1283</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       8</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,2.5527975,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,2.5527978,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">false</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,5.5724924,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       1</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,5.5724932,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1396</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1017</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">     523</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">      14</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1919</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">     523</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">      15</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1919</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1031</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,7.9570661,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       0</ns0:Data>
+		<ns0:Data Name=""Enabled"">true</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">    1920</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">    1080</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
+005_thumbnail,dxgkrnl,7.9570674,416,0,249,0,DisplayConfigPlaneChange,3612,15052,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""pDxgAdapter"">0xFFFFCA05FB00E000</ns0:Data>
+		<ns0:Data Name=""VidPnSourceId"">       0</ns0:Data>
+		<ns0:Data Name=""PlaneIndex"">       1</ns0:Data>
+		<ns0:Data Name=""Enabled"">false</ns0:Data>
+		<ns0:Data Name=""Flags"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""SrcRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""DstRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.left"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.top"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.right"">       0</ns0:Data>
+		<ns0:Data Name=""ClipRect.bottom"">       0</ns0:Data>
+		<ns0:Data Name=""Blend"">       0</ns0:Data>
+		<ns0:Data Name=""ColorSpace"">       0</ns0:Data>
+		<ns0:Data Name=""SDRWhiteLevel"">       0</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DisplayConfigPlaneChange</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
