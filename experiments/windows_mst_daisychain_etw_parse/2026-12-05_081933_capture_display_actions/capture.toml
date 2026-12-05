@@ -1,0 +1,14 @@
+[etw]
+buffer_kib = 128
+min_buffers = 128
+max_buffers = 256
+providers = ["Microsoft-Windows-DxgKrnl", "Microsoft-Windows-Dwm-Core"]
+keyword_mask = "0xFFFFFFFFFFFFFFFF"
+level = 4
+
+[timing]
+display_interval_ms = 100
+nvidia_interval_ms = 100
+pre_action_seconds = 3
+post_action_seconds = 8
+event_log_margin_seconds = 15

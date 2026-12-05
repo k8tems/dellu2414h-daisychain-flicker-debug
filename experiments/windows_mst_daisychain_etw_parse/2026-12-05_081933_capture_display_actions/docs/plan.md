@@ -33,7 +33,7 @@ display modes, Windows build, and NVIDIA driver version.
 - [Ubuntu nouveau display-state experiment](../../../ubuntu_mst_daisychain_logging/2026-12-04_143918_capture_display_state_commands/docs/result_interpretation.md)
   provides the per-action collection and individual command-check pattern.
 
-## Planned modules and tests
+## Modules and tests
 
 - `src/main.py` coordinates the run and exposes synchronous individual
   collector commands.
@@ -55,7 +55,7 @@ display modes, Windows build, and NVIDIA driver version.
 
 No helper packages were copied.
 
-## Planned command-line interface
+## Command-line interface
 
 Run these commands from the experiment root. Brackets indicate optional
 arguments. Angle brackets indicate values supplied by the operator.
@@ -67,14 +67,20 @@ python -m src.main check nvidia
 python -m src.main check etw [--seconds <duration>]
 python -m src.main check event-logs --start-utc <timestamp> --end-utc <timestamp>
 python -m src.main validate-annotations <run-directory>
-python -m test.test_performance_polling
-python -m src.parquet_export <etl-file> --output-dir <directory>
+python -m test.test_performance_polling [--seconds <duration>] [--without-etw]
+python -m src.parquet_export <raw-run-directory> [--output-root <directory>]
 ```
 
 - `capture` prompts the operator to enable DP 1.2, mark each hover, and
   indicate when the hover series is finished. It then prompts for the
   mandatory disable attempt. The `--dpout` value records the starting
-  topology. Raw captures go under `artifacts/`.
+  topology. Raw captures go under `artifacts/`. For each step, keep the
+  camera on both panels and their LEDs. Say the step ID at the marker and
+  press F8 immediately before the action. F8 works while the browser has
+  focus. After the observation period, press F9 to finish the step. If
+  the screen remains dark, keep capturing until you have recorded the
+  recovery attempt or decided to end the trial. The spoken cue and F8
+  press are operator markers with human timing uncertainty.
 - `check` runs one collector independently and saves its results under
   `test/artifacts/`. Display-state and NVIDIA checks take one snapshot
   each. The ETW check defaults to a five-second capture. The Event Log
@@ -82,10 +88,14 @@ python -m src.parquet_export <etl-file> --output-dir <directory>
 - `validate-annotations` reads the selected run's `annotations.yaml` and
   exits with a nonzero status for invalid step names or outcomes.
 - `test.test_performance_polling` runs the polling benchmark and saves
-  its timing results under `test/artifacts/`. Add `test/__init__.py` when
-  implementing the benchmark so it can be launched as a module.
-- `parquet_export` reads one finalized ETL and writes both provider
-  files and export statistics to the requested directory.
+  its timing results under `test/artifacts/`. Use `--without-etw` for
+  a polling-only check from a non-elevated terminal.
+- `parquet_export` converts every step's finalized `graphics.etl`. The
+  default output is the group's `capture/<run-id>/` directory. It keeps
+  the step names, writes `dwm_core.parquet` and `dxgkrnl.parquet` per step,
+  and records missing inputs and decoder failures in `export_summary.json`.
+  Windows `tracerpt` produces temporary XML during conversion, so allow
+  temporary disk space for one decoded step.
 
 Check elevation before `capture` and before standalone checks or benchmark
 cases that need it. Annotation validation and offline Parquet export can
@@ -120,9 +130,10 @@ run without elevation when the caller can access their files.
 ## Environment requirements
 
 Windows with the NVIDIA driver, an interactive display session, Python 3.12,
-and permission to control an ETW session. Verify the available Windows and
-NVIDIA APIs in the pilot. The offline exporter is planned to use PyArrow,
-with DuckDB for downstream analysis.
+and permission to control an ETW session. Install the packages pinned in
+`requirements.txt` into the project environment. PyYAML validates the
+annotations and PyArrow writes the offline exports. Verify the available
+Windows and NVIDIA APIs on the intended MST topology in the pilot.
 
 ## Expected outputs
 
@@ -132,17 +143,26 @@ are zero-padded to preserve chronological sorting.
 
 ```text
 artifacts/
-  <YYYY-MM-DD_HHMMSS>_<dpout_connected|dpout_disconnected>/
+  <YYYY-MM-DD_HHMMSS_ffffff>_<dpout_connected|dpout_disconnected>/
     000_dp12_enable/
     001_thumbnail/
     002_thumbnail/
     ...
     <next_index>_dp12_disable/
     annotations.yaml
+
+../capture/
+  <same-run-id>/
     event_logs/
+    000_dp12_enable/
+      dwm_core.parquet
+      dxgkrnl.parquet
+    001_thumbnail/
+      ...
+    export_summary.json
 ```
 
-Each step holds the raw `graphics.etl`, timing and status metadata, and
-polling logs. The separate exporter can add `dwm_core.parquet` and
-`dxgkrnl.parquet` to the step directory.
+Each raw step holds `graphics.etl`, timing and status metadata, and polling
+logs. Windows Event Logs are exported once per run under the shared capture
+directory. The offline exporter writes the derived files there by step.
 
