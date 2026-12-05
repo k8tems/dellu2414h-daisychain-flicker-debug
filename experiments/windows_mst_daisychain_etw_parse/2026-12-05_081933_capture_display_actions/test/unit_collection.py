@@ -1,6 +1,6 @@
 import json
 import unittest
-from contextlib import nullcontext
+from contextlib import contextmanager, nullcontext
 from datetime import UTC, datetime
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -95,19 +95,59 @@ class CollectionTests(unittest.TestCase):
                 "nvidia": settings["timing"]["nvidia_interval_ms"],
             })
 
+    def test_hover_waits_for_continue_or_finish_while_recording(self):
+        settings = load_config()
+        for decision in (main.F8, main.F9):
+            with self.subTest(decision=decision), TemporaryDirectory() as directory:
+                run = Path(directory)
+                events = []
+
+                @contextmanager
+                def recording(*args):
+                    events.append("recording started")
+                    yield
+                    events.append("recording saved")
+
+                def choose(*keys):
+                    self.assertEqual(keys, (main.F8, main.F9))
+                    marker = json.loads((run / "000_thumbnail" / "action_marker.json").read_text())
+                    self.assertEqual(marker["source"], "hover_cue")
+                    events.append("operator chose")
+                    return decision
+
+                with (
+                    patch.object(main, "step_recording", side_effect=recording),
+                    patch.object(main, "wait_key", side_effect=choose),
+                    patch.object(main, "sleep"),
+                ):
+                    result = main.capture_step(run, [], "thumbnail", None, settings)
+                self.assertEqual(events, ["recording started", "operator chose", "recording saved"])
+                self.assertEqual(result["status"], "completed")
+                self.assertEqual(result["next_hover"], decision == main.F8)
+
+    def test_dp12_observation_saves_without_waiting_for_f9(self):
+        settings = load_config()["timing"]
+        with TemporaryDirectory() as directory:
+            output = Path(directory)
+            with patch.object(main, "wait_key") as wait, patch.object(main, "sleep"):
+                main.observe(output, "change DP 1.2", settings)
+            wait.assert_called_once_with(main.F8)
+            marker = json.loads((output / "action_marker.json").read_text())
+            self.assertEqual(marker["source"], "operator_f8")
+
     def test_disable_runs_only_after_the_operator_finishes_the_hover_series(self):
         for hover_status in ("completed", "incomplete", "interrupted"):
             with self.subTest(hover_status=hover_status), TemporaryDirectory() as directory:
                 run = Path(directory)
                 calls = []
                 finished = hover_status == "completed"
-                answers = ["ready", "", "Y", "N"] if finished else ["ready", "y"]
-
                 def step(root, entries, action, instruction, settings):
                     calls.append(action)
                     output = main.layout.create_step(root, len(entries), action)
                     status = "incomplete" if action == "thumbnail" and not finished else "completed"
                     result = {"step": output.name, "status": status}
+                    if action == "thumbnail":
+                        result["next_hover"] = calls.count("thumbnail") == 1
                     entries.append(result)
                     if action == "thumbnail" and hover_status == "interrupted":
                         raise KeyboardInterrupt
@@ -119,13 +159,15 @@ class CollectionTests(unittest.TestCase):
                     patch.object(main.layout, "SHARED_CAPTURE", run / "derived"),
                     patch.object(main, "best_effort_snapshot", return_value={}),
                     patch.object(main, "capture_step", side_effect=step),
-                    patch("builtins.input", side_effect=answers) as read_input,
+                    patch("builtins.input", return_value="ready") as read_input,
+                    patch.object(main, "wait_key", return_value=main.F8) as wait,
                     patch.object(main, "sleep"),
                     patch.object(etw, "export_event_logs", return_value={"channels": {}}) as export,
                 ):
                     self.assertEqual(main.capture("connected", load_config()), 0 if finished else 1)
                     export.assert_called_once()
-                    self.assertEqual(read_input.call_count, len(answers))
+                    read_input.assert_called_once()
+                    wait.assert_called_once_with(main.F8, main.F9)
                 expected = ["dp12_enable", "thumbnail"]
                 if finished:
                     expected.extend(["thumbnail", "dp12_disable"])

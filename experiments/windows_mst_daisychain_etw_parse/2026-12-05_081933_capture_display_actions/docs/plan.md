@@ -72,17 +72,19 @@ python -m test.test_performance_polling [--seconds <duration>] [--without-etw]
 python -m src.parquet_export <raw-run-directory> [--output-root <directory>]
 ```
 
-- `capture` prompts the operator to enable DP 1.2 and asks
-  `Capture another hover? [Y/n]` between steps. Enter or `y` starts the
-  next hover. `n` begins the final step to disable DP 1.2. The
-  `--dpout` value records the starting
-  topology. Raw captures go under `artifacts/`. For each step, keep the
-  camera on both panels and their LEDs. Say the step ID at the marker and
-  press F8 immediately before the action. F8 works while the browser has
-  focus. After the observation period, press F9 to finish the step. If
-  the screen remains dark, keep capturing until you have recorded the
-  recovery attempt or decided to end the trial. The spoken cue and F8
-  press are operator markers with human timing uncertainty.
+- `capture` starts with DP 1.2 enable and ends with DP 1.2 disable.
+  For these steps, press F8 immediately before changing the setting.
+  Each step saves automatically after the observation period.
+- For hovers, press F8 to start recording and wait for `Hover now` before
+  moving the pointer onto a thumbnail. The collector timestamps that cue.
+  After the minimum observation period, recording continues while you
+  decide. F8 saves the current hover and starts the next baseline. F9 saves
+  the current hover and proceeds to DP 1.2 disable. Both keys work while
+  the browser has focus.
+- The `--dpout` value records the starting topology. Raw captures go
+  under `artifacts/`. Film the panels and their LEDs and match the video
+  to the numbered steps. The hover cue and DP 1.2 keypress mark approximate
+  action times.
 - `validate-annotations` reads the selected run's `annotations.yaml` and
   exits with a nonzero status for invalid step names or outcomes.
 - `test.test_live_collectors` runs one collector independently and saves its

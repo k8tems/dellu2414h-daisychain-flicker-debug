@@ -18,20 +18,23 @@ from .utils import ROOT, best_effort_snapshot, load_config, require_admin, stamp
 F8, F9 = 0x77, 0x78
 
 
-def wait_key(key):
-    """Require a fresh key press on the interactive Windows desktop."""
+def wait_key(*keys):
+    """Return the next fresh press of one of the given keys."""
     state = ctypes.windll.user32.GetAsyncKeyState
     state.argtypes = [ctypes.c_int]
     state.restype = ctypes.c_short
-    while state(key) & 0x8000:
+    while any(state(key) & 0x8000 for key in keys):
         sleep(0.01)
-    while not state(key) & 0x8000:
-        sleep(0.01)
-
-
-def ask(text, choices, *, default=None):
     while True:
-        answer = input(text).strip().lower() or default
+        for key in keys:
+            if state(key) & 0x8000:
+                return key
+        sleep(0.01)
+
+
+def ask(text, choices):
+    while True:
+        answer = input(text).strip().lower()
         if answer in choices:
             return answer
         print(f"Choose {' / '.join(choices)}.")
@@ -40,13 +43,19 @@ def ask(text, choices, *, default=None):
 def observe(output, instruction, settings):
     print("Recording baseline.", flush=True)
     sleep(settings["pre_action_seconds"])
-    print(f"Say the step ID for the camera and press F8 immediately before you {instruction}.", flush=True)
+    if instruction is None:
+        cue = stamp()
+        print("Hover now.", flush=True)
+        write_json(output / "action_marker.json", {"marker": cue, "source": "hover_cue"})
+        sleep(settings["post_action_seconds"])
+        print("F8: save and start another hover. F9: save and finish hovers.", flush=True)
+        return wait_key(F8, F9) == F8
+
+    print(f"Press F8 immediately before you {instruction}.", flush=True)
     wait_key(F8)
     write_json(output / "action_marker.json", {"marker": stamp(), "source": "operator_f8"})
-    print("Action marked. Keep recording through the observation window.", flush=True)
+    print("Action marked. The capture will save automatically.", flush=True)
     sleep(settings["post_action_seconds"])
-    print("Press F9 once observations or recovery are complete.", flush=True)
-    wait_key(F9)
 
 
 @contextmanager
@@ -72,7 +81,9 @@ def capture_step(run, entries, action, instruction, settings):
     entries.append(result)
     try:
         with step_recording(output, settings):
-            observe(output, instruction, settings["timing"])
+            next_hover = observe(output, instruction, settings["timing"])
+        if action == "thumbnail":
+            result["next_hover"] = next_hover
         result["status"] = "completed"
     except Exception as error:
         result["error"] = str(error)
@@ -88,10 +99,13 @@ def capture_actions(run, entries, settings):
     if enable["status"] != "completed":
         return
 
-    while ask("Capture another hover? [Y/n] ", ("y", "n"), default="y") == "y":
-        hover = capture_step(run, entries, "thumbnail", "hover over the thumbnail", settings)
+    print("F8: start the first hover. F9: skip to DP 1.2 disable.", flush=True)
+    next_hover = wait_key(F8, F9) == F8
+    while next_hover:
+        hover = capture_step(run, entries, "thumbnail", None, settings)
         if hover["status"] != "completed":
             return
+        next_hover = hover["next_hover"]
 
     capture_step(run, entries, "dp12_disable", "attempt DP 1.2 disable", settings)
 
