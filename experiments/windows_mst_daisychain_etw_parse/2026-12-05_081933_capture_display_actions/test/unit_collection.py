@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from src import annotations, commands, etw, main, polling
 from src.utils import load_config
+from test import test_live_collectors
 
 
 class CollectionTests(unittest.TestCase):
@@ -36,6 +37,39 @@ class CollectionTests(unittest.TestCase):
         self.assertIn("2026-12-05T00:00:00.000Z", args[4])
         self.assertIn("some path", args[3])
         self.assertEqual(args[-1], "/ow:false")
+
+    def test_live_etw_check_records_for_requested_duration(self):
+        output = Path("test output")
+        with (
+            patch.object(test_live_collectors, "require_admin"),
+            patch.object(test_live_collectors, "create_output", return_value=output) as create,
+            patch.object(test_live_collectors, "sleep") as sleep_mock,
+            patch.object(etw, "recording", return_value=nullcontext()) as record,
+            patch.object(etw, "export_event_logs") as export,
+        ):
+            self.assertEqual(test_live_collectors.main(["etw", "--seconds", "2"]), 0)
+        create.assert_called_once_with("etw")
+        record.assert_called_once_with(output, load_config()["etw"])
+        sleep_mock.assert_called_once_with(2)
+        export.assert_not_called()
+
+    def test_live_event_log_check_exports_requested_window(self):
+        output = Path("test output")
+        with (
+            patch.object(test_live_collectors, "require_admin"),
+            patch.object(test_live_collectors, "create_output", return_value=output) as create,
+            patch.object(etw, "recording") as record,
+            patch.object(etw, "export_event_logs", return_value={"channels": {"System": {"records": 0}}}) as export,
+        ):
+            self.assertEqual(test_live_collectors.main([
+                "event-logs", "--start-utc", "2026-12-05T00:00:00Z",
+                "--end-utc", "2026-12-05T00:01:00Z",
+            ]), 0)
+        create.assert_called_once_with("event-logs")
+        export.assert_called_once_with(
+            output, datetime(2026, 12, 5, tzinfo=UTC), datetime(2026, 12, 5, 0, 1, tzinfo=UTC)
+        )
+        record.assert_not_called()
 
     def test_elevation_failure_precedes_run_creation(self):
         with patch.object(main, "require_admin", side_effect=PermissionError("elevation needed")):

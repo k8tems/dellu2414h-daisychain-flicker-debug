@@ -35,8 +35,8 @@ display modes, Windows build, and NVIDIA driver version.
 
 ## Modules and tests
 
-- `src/main.py` coordinates the run and exposes synchronous individual
-  collector commands.
+- `src/main.py` coordinates the capture run and exposes annotation
+  validation.
 - `src/layout.py` creates run and step directories and passes the resolved
   destination into each capture call. Capture functions return status.
 - `src/commands.py` defines external command arguments separately from
@@ -47,7 +47,8 @@ display modes, Windows build, and NVIDIA driver version.
 - `src/parquet_export.py` is a separate offline entry point. It reads a
   finalized ETL and writes provider-specific Parquet files.
 - Put unit tests in `test/unit_*.py` and the separate benchmark in
-  `test/test_performance_polling.py`. Future test outputs go under
+  `test/test_performance_polling.py`. Run individual live collector checks
+  through `test/test_live_collectors.py`. Test outputs go under
   `test/artifacts/`. Run unit discovery from the experiment root with
   `python -m unittest discover -s test -p "unit_*.py"`.
 
@@ -62,11 +63,11 @@ arguments. Angle brackets indicate values supplied by the operator.
 
 ```text
 python -m src.main capture --dpout <connected|disconnected>
-python -m src.main check display-state
-python -m src.main check nvidia
-python -m src.main check etw [--seconds <duration>]
-python -m src.main check event-logs --start-utc <timestamp> --end-utc <timestamp>
 python -m src.main validate-annotations <run-directory>
+python -m test.test_live_collectors display-state
+python -m test.test_live_collectors nvidia
+python -m test.test_live_collectors etw [--seconds <duration>]
+python -m test.test_live_collectors event-logs --start-utc <timestamp> --end-utc <timestamp>
 python -m test.test_performance_polling [--seconds <duration>] [--without-etw]
 python -m src.parquet_export <raw-run-directory> [--output-root <directory>]
 ```
@@ -81,12 +82,13 @@ python -m src.parquet_export <raw-run-directory> [--output-root <directory>]
   the screen remains dark, keep capturing until you have recorded the
   recovery attempt or decided to end the trial. The spoken cue and F8
   press are operator markers with human timing uncertainty.
-- `check` runs one collector independently and saves its results under
-  `test/artifacts/`. Display-state and NVIDIA checks take one snapshot
-  each. The ETW check defaults to a five-second capture. The Event Log
-  check takes ISO 8601 UTC timestamps.
 - `validate-annotations` reads the selected run's `annotations.yaml` and
   exits with a nonzero status for invalid step names or outcomes.
+- `test.test_live_collectors` runs one collector independently and saves its
+  results under `test/artifacts/`. Display-state and NVIDIA checks take one
+  snapshot each. The ETW check starts and finalizes a trace, with a default
+  duration of five seconds. The Event Log check exports the requested
+  ISO 8601 UTC time range.
 - `test.test_performance_polling` runs the polling benchmark and saves
   its timing results under `test/artifacts/`. Use `--without-etw` for
   a polling-only check from a non-elevated terminal.
@@ -97,9 +99,10 @@ python -m src.parquet_export <raw-run-directory> [--output-root <directory>]
   Windows `tracerpt` produces temporary XML during conversion, so allow
   temporary disk space for one decoded step.
 
-Check elevation before `capture` and before standalone checks or benchmark
-cases that need it. Annotation validation and offline Parquet export can
-run without elevation when the caller can access their files.
+Run `capture`, the ETW and Event Log checks, and benchmarks with ETW from
+an elevated terminal. Display-state and NVIDIA checks, annotation validation,
+and offline Parquet export can run without elevation when the caller can
+access their inputs.
 
 ## Scripts and execution order
 

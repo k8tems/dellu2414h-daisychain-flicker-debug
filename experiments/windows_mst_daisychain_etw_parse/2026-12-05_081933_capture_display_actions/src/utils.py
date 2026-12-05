@@ -1,5 +1,6 @@
 """Shared timestamps, command execution, and capture configuration."""
 
+import argparse
 import ctypes
 import json
 import subprocess
@@ -46,6 +47,20 @@ def run_command(args, timeout=30):
 def require_admin():
     if not ctypes.windll.shell32.IsUserAnAdmin():
         raise PermissionError("Rerun this command from an elevated Windows terminal.")
+
+
+def positive_seconds(value):
+    result = float(value)
+    if not 0 < result < float("inf"):
+        raise argparse.ArgumentTypeError("Expected a finite positive duration.")
+    return result
+
+
+def best_effort_snapshot(read):
+    try:
+        return {"sample": read()}
+    except Exception as error:
+        return {"error": str(error)}
 
 
 def load_config(path=ROOT / "capture.toml"):

@@ -6,14 +6,14 @@ import platform
 import subprocess
 import sys
 from contextlib import contextmanager
-from datetime import UTC, datetime, timedelta
+from datetime import timedelta
 from pathlib import Path
 from time import sleep
 
 import yaml
 
 from . import annotations, display_state, etw, layout, nvidia, polling
-from .utils import ROOT, load_config, require_admin, stamp, utc_now, write_json
+from .utils import ROOT, best_effort_snapshot, load_config, require_admin, stamp, utc_now, write_json
 
 F8, F9 = 0x77, 0x78
 
@@ -80,21 +80,6 @@ def capture_step(run, entries, action, instruction, settings):
     return output, result
 
 
-def best_effort_snapshot(read):
-    try:
-        return {"sample": read()}
-    except Exception as error:
-        return {"error": str(error)}
-
-
-def read_nvidia(include_driver=False):
-    with nvidia.sampler() as instance:
-        data = instance.snapshot()
-        if include_driver:
-            data["driver"] = instance.driver()
-        return data
-
-
 def capture_actions(run, entries, settings):
     _, enable = capture_step(run, entries, "dp12_enable", "confirm DP 1.2 enable", settings)
     if enable["status"] != "completed":
@@ -127,7 +112,7 @@ def capture(dpout, settings):
     write_json(run / "run.json", metadata)
     try:
         write_json(run / "initial_display_state.json", best_effort_snapshot(display_state.snapshot))
-        write_json(run / "initial_nvidia.json", best_effort_snapshot(lambda: read_nvidia(True)))
+        write_json(run / "initial_nvidia.json", best_effort_snapshot(nvidia.snapshot_with_driver))
         capture_actions(run, entries, settings)
     except (KeyboardInterrupt, EOFError) as error:
         metadata["failures"].append(f"Capture interrupted: {type(error).__name__}")
@@ -147,59 +132,11 @@ def capture(dpout, settings):
     return int(any("error" in status for status in metadata["event_logs"]["channels"].values()))
 
 
-def parse_utc(value):
-    try:
-        result = datetime.fromisoformat(value)
-        if result.utcoffset() != timedelta(0):
-            raise ValueError
-        return result.astimezone(UTC)
-    except ValueError as error:
-        raise argparse.ArgumentTypeError("Expected an ISO 8601 UTC timestamp.") from error
-
-
-def positive_seconds(value):
-    result = float(value)
-    if not 0 < result < float("inf"):
-        raise argparse.ArgumentTypeError("Expected a finite positive duration.")
-    return result
-
-
-def check(args, settings):
-    if args.collector in ("etw", "event-logs"):
-        require_admin()
-    if args.collector == "event-logs" and args.start_utc >= args.end_utc:
-        raise ValueError("The Event Log start time must be earlier than the end time.")
-    output = layout.create_run(layout.TEST_OUTPUT, f"check_{args.collector}")
-    print(output)
-    if args.collector == "etw":
-        with etw.recording(output, settings["etw"]):
-            sleep(args.seconds)
-    elif args.collector == "event-logs":
-        result = etw.export_event_logs(output, args.start_utc, args.end_utc)
-        return int(any("error" in status for status in result["channels"].values()))
-    else:
-        callback = display_state.snapshot if args.collector == "display-state" else lambda: read_nvidia(True)
-        result = best_effort_snapshot(callback)
-        write_json(output / "snapshot.json", {"when": stamp(), **result})
-        if "error" in result:
-            print(result["error"], file=sys.stderr)
-            return 1
-    return 0
-
-
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     subs = parser.add_subparsers(dest="command", required=True)
     collect = subs.add_parser("capture")
     collect.add_argument("--dpout", required=True, choices=("connected", "disconnected"))
-    checks = subs.add_parser("check").add_subparsers(dest="collector", required=True)
-    checks.add_parser("display-state")
-    checks.add_parser("nvidia")
-    trace_check = checks.add_parser("etw")
-    trace_check.add_argument("--seconds", type=positive_seconds, default=5)
-    events = checks.add_parser("event-logs")
-    events.add_argument("--start-utc", type=parse_utc, required=True)
-    events.add_argument("--end-utc", type=parse_utc, required=True)
     validator = subs.add_parser("validate-annotations")
     validator.add_argument("run_directory", type=Path)
     args = parser.parse_args(argv)
@@ -208,8 +145,7 @@ def main(argv=None):
             count = annotations.validate(args.run_directory)
             print(f"Validated {count} step annotations.")
             return 0
-        settings = load_config()
-        return capture(args.dpout, settings) if args.command == "capture" else check(args, settings)
+        return capture(args.dpout, load_config())
     except (OSError, RuntimeError, ValueError, EOFError, subprocess.SubprocessError, yaml.YAMLError) as error:
         print(error, file=sys.stderr)
         return 1

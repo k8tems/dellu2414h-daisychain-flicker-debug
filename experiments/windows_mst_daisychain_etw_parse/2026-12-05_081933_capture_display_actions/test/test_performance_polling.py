@@ -7,8 +7,7 @@ from contextlib import nullcontext
 from time import sleep
 
 from src import etw, layout, polling
-from src.main import positive_seconds
-from src.utils import load_config, require_admin, write_json
+from src.utils import load_config, positive_seconds, require_admin, write_json
 
 
 def distribution(values):

@@ -165,3 +165,10 @@ def sampler():
         yield instance
     finally:
         instance.close()
+
+
+def snapshot_with_driver():
+    with sampler() as instance:
+        data = instance.snapshot()
+        data["driver"] = instance.driver()
+        return data
