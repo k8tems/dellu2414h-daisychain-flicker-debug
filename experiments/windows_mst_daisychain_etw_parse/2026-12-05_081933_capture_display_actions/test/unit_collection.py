@@ -83,7 +83,7 @@ class CollectionTests(unittest.TestCase):
                 run = Path(directory)
                 calls = []
                 finished = hover_status == "completed"
-                answers = ["ready", "hover", "hover", "done", "unknown", "no"] if finished else ["ready", "hover"]
+                answers = ["ready", "hover", "hover", "done"] if finished else ["ready", "hover"]
 
                 def step(root, entries, action, instruction, settings):
                     calls.append(action)
@@ -93,7 +93,7 @@ class CollectionTests(unittest.TestCase):
                     entries.append(result)
                     if action == "thumbnail" and hover_status == "interrupted":
                         raise KeyboardInterrupt
-                    return output, result
+                    return result
 
                 with (
                     patch.object(main, "require_admin"),
@@ -101,17 +101,16 @@ class CollectionTests(unittest.TestCase):
                     patch.object(main.layout, "SHARED_CAPTURE", run / "derived"),
                     patch.object(main, "best_effort_snapshot", return_value={}),
                     patch.object(main, "capture_step", side_effect=step),
-                    patch.object(main, "ask", side_effect=answers),
+                    patch.object(main, "ask", side_effect=answers) as ask,
                     patch.object(main, "sleep"),
                     patch.object(etw, "export_event_logs", return_value={"channels": {}}) as export,
                 ):
                     self.assertEqual(main.capture("connected", load_config()), 0 if finished else 1)
                     export.assert_called_once()
+                    self.assertEqual(ask.call_count, len(answers))
                 expected = ["dp12_enable", "thumbnail"]
                 if finished:
                     expected.extend(["thumbnail", "dp12_disable"])
-                    status = json.loads((run / "003_dp12_disable" / "step.json").read_text())
-                    self.assertEqual((status["disable_confirmed"], status["picture_returned"]), ("unknown", "no"))
                 self.assertEqual(calls, expected)
                 self.assertEqual(annotations.validate(run), len(expected))
 

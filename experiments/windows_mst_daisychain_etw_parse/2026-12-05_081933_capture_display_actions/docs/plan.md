@@ -119,9 +119,9 @@ access their inputs.
    time to observe delayed flicker or recovery. Align external camera
    footage of the panels with the action markers.
 3. After the operator finishes the hover series, capture the DP 1.2
-   disable attempt as the final step. Record confirmation of the setting
-   change and picture recovery separately. A failed or interrupted
-   capture ends the action sequence and saves the partial run.
+   disable attempt as the final step. Use the supplementary video to
+   annotate the outcome later if needed. A failed or interrupted capture
+   ends the action sequence and saves the partial run.
 4. At run end, export Windows event logs for the run's UTC timestamp range
    with a short margin. Save the export status and result count.
 5. Annotate steps manually in `annotations.yaml`. Validate step names and

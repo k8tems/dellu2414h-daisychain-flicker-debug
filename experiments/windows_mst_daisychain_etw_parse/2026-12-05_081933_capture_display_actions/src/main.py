@@ -77,24 +77,20 @@ def capture_step(run, entries, action, instruction, settings):
     finally:
         result["ended"] = stamp()
         write_json(output / "step.json", result)
-    return output, result
+    return result
 
 
 def capture_actions(run, entries, settings):
-    _, enable = capture_step(run, entries, "dp12_enable", "confirm DP 1.2 enable", settings)
+    enable = capture_step(run, entries, "dp12_enable", "confirm DP 1.2 enable", settings)
     if enable["status"] != "completed":
         return
 
     while ask("Capture another hover or finish [hover/done]? ", ("hover", "done")) == "hover":
-        _, hover = capture_step(run, entries, "thumbnail", "hover over the thumbnail", settings)
+        hover = capture_step(run, entries, "thumbnail", "hover over the thumbnail", settings)
         if hover["status"] != "completed":
             return
 
-    output, disable = capture_step(run, entries, "dp12_disable", "attempt DP 1.2 disable", settings)
-    if disable["status"] == "completed":
-        disable["disable_confirmed"] = ask("DP 1.2 disabled [yes/no/unknown]? ", ("yes", "no", "unknown"))
-        disable["picture_returned"] = ask("Picture returned [yes/no/unknown]? ", ("yes", "no", "unknown"))
-        write_json(output / "step.json", disable)
+    capture_step(run, entries, "dp12_disable", "attempt DP 1.2 disable", settings)
 
 
 def capture(dpout, settings):
