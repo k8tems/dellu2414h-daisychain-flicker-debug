@@ -95,6 +95,23 @@ def read_nvidia(include_driver=False):
         return data
 
 
+def capture_actions(run, entries, settings):
+    _, enable = capture_step(run, entries, "dp12_enable", "confirm DP 1.2 enable", settings)
+    if enable["status"] != "completed":
+        return
+
+    while ask("Capture another hover or finish [hover/done]? ", ("hover", "done")) == "hover":
+        _, hover = capture_step(run, entries, "thumbnail", "hover over the thumbnail", settings)
+        if hover["status"] != "completed":
+            return
+
+    output, disable = capture_step(run, entries, "dp12_disable", "attempt DP 1.2 disable", settings)
+    if disable["status"] == "completed":
+        disable["disable_confirmed"] = ask("DP 1.2 disabled [yes/no/unknown]? ", ("yes", "no", "unknown"))
+        disable["picture_returned"] = ask("Picture returned [yes/no/unknown]? ", ("yes", "no", "unknown"))
+        write_json(output / "step.json", disable)
+
+
 def capture(dpout, settings):
     require_admin()
     ask("Confirm DP 1.2 is disabled and the starting topology is ready [ready]: ", ("ready",))
@@ -111,37 +128,20 @@ def capture(dpout, settings):
     try:
         write_json(run / "initial_display_state.json", best_effort_snapshot(display_state.snapshot))
         write_json(run / "initial_nvidia.json", best_effort_snapshot(lambda: read_nvidia(True)))
-        _, enable = capture_step(run, entries, "dp12_enable", "confirm DP 1.2 enable", settings)
-        if enable["status"] == "completed":
-            while ask("Capture another hover or finish [hover/done]? ", ("hover", "done")) == "hover":
-                _, hover = capture_step(run, entries, "thumbnail", "hover over the thumbnail", settings)
-                if hover["status"] != "completed":
-                    break
+        capture_actions(run, entries, settings)
     except (KeyboardInterrupt, EOFError) as error:
         metadata["failures"].append(f"Capture interrupted: {type(error).__name__}")
     finally:
-        try:
-            output, disable = capture_step(
-                run, entries, "dp12_disable", "attempt DP 1.2 disable", settings
-            )
-            if disable["status"] != "completed" and not (output / "action_marker.json").exists():
-                print("The disable capture failed. Attempt DP 1.2 disable now.", flush=True)
-            disable["disable_confirmed"] = ask("DP 1.2 disabled [yes/no/unknown]? ", ("yes", "no", "unknown"))
-            disable["picture_returned"] = ask("Picture returned [yes/no/unknown]? ", ("yes", "no", "unknown"))
-            write_json(output / "step.json", disable)
-        except (Exception, KeyboardInterrupt) as error:
-            metadata["failures"].append(f"Disable phase: {str(error) or type(error).__name__}")
-        finally:
-            ended = utc_now()
-            margin = timedelta(seconds=settings["timing"]["event_log_margin_seconds"])
-            metadata["ended_utc"] = ended.isoformat()
-            write_json(run / "run.json", metadata)
-            annotations.create(run, (entry["step"] for entry in entries))
-            # Wait out the post-run margin so delayed Event Log entries can arrive before export.
-            sleep(margin.total_seconds())
-            event_dir = layout.SHARED_CAPTURE / run.name / "event_logs"
-            metadata["event_logs"] = etw.export_event_logs(event_dir, started - margin, ended + margin)
-            write_json(run / "run.json", metadata)
+        ended = utc_now()
+        margin = timedelta(seconds=settings["timing"]["event_log_margin_seconds"])
+        metadata["ended_utc"] = ended.isoformat()
+        write_json(run / "run.json", metadata)
+        annotations.create(run, (entry["step"] for entry in entries))
+        # Wait out the post-run margin so delayed Event Log entries can arrive before export.
+        sleep(margin.total_seconds())
+        event_dir = layout.SHARED_CAPTURE / run.name / "event_logs"
+        metadata["event_logs"] = etw.export_event_logs(event_dir, started - margin, ended + margin)
+        write_json(run / "run.json", metadata)
     if metadata["failures"] or any(entry["status"] != "completed" for entry in entries):
         return 1
     return int(any("error" in status for status in metadata["event_logs"]["channels"].values()))

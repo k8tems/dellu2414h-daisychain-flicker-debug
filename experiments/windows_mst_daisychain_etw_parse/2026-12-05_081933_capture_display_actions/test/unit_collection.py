@@ -43,37 +43,43 @@ class CollectionTests(unittest.TestCase):
                 self.assertEqual(main.main(["capture", "--dpout", "connected"]), 1)
                 create.assert_not_called()
 
-    def test_failed_hover_still_runs_disable_and_exports_event_logs(self):
-        with TemporaryDirectory() as directory:
-            run = Path(directory)
-            calls = []
+    def test_disable_runs_only_after_the_operator_finishes_the_hover_series(self):
+        for hover_status in ("completed", "incomplete", "interrupted"):
+            with self.subTest(hover_status=hover_status), TemporaryDirectory() as directory:
+                run = Path(directory)
+                calls = []
+                finished = hover_status == "completed"
+                answers = ["ready", "hover", "hover", "done", "unknown", "no"] if finished else ["ready", "hover"]
 
-            def step(root, entries, action, instruction, settings):
-                calls.append(action)
-                output = main.layout.create_step(root, len(entries), action)
-                result = {
-                    "step": output.name,
-                    "status": "incomplete" if action == "thumbnail" else "completed",
-                }
-                entries.append(result)
-                return output, result
+                def step(root, entries, action, instruction, settings):
+                    calls.append(action)
+                    output = main.layout.create_step(root, len(entries), action)
+                    status = "incomplete" if action == "thumbnail" and not finished else "completed"
+                    result = {"step": output.name, "status": status}
+                    entries.append(result)
+                    if action == "thumbnail" and hover_status == "interrupted":
+                        raise KeyboardInterrupt
+                    return output, result
 
-            with (
-                patch.object(main, "require_admin"),
-                patch.object(main.layout, "create_run", return_value=run),
-                patch.object(main.layout, "SHARED_CAPTURE", run / "derived"),
-                patch.object(main, "best_effort_snapshot", return_value={}),
-                patch.object(main, "capture_step", side_effect=step),
-                patch.object(main, "ask", side_effect=["ready", "hover", "unknown", "no"]),
-                patch.object(main, "sleep"),
-                patch.object(etw, "export_event_logs", return_value={"channels": {}}) as export,
-            ):
-                self.assertEqual(main.capture("connected", load_config()), 1)
-                export.assert_called_once()
-            self.assertEqual(calls, ["dp12_enable", "thumbnail", "dp12_disable"])
-            self.assertEqual(annotations.validate(run), 3)
-            status = json.loads((run / "002_dp12_disable" / "step.json").read_text())
-            self.assertEqual((status["disable_confirmed"], status["picture_returned"]), ("unknown", "no"))
+                with (
+                    patch.object(main, "require_admin"),
+                    patch.object(main.layout, "create_run", return_value=run),
+                    patch.object(main.layout, "SHARED_CAPTURE", run / "derived"),
+                    patch.object(main, "best_effort_snapshot", return_value={}),
+                    patch.object(main, "capture_step", side_effect=step),
+                    patch.object(main, "ask", side_effect=answers),
+                    patch.object(main, "sleep"),
+                    patch.object(etw, "export_event_logs", return_value={"channels": {}}) as export,
+                ):
+                    self.assertEqual(main.capture("connected", load_config()), 0 if finished else 1)
+                    export.assert_called_once()
+                expected = ["dp12_enable", "thumbnail"]
+                if finished:
+                    expected.extend(["thumbnail", "dp12_disable"])
+                    status = json.loads((run / "003_dp12_disable" / "step.json").read_text())
+                    self.assertEqual((status["disable_confirmed"], status["picture_returned"]), ("unknown", "no"))
+                self.assertEqual(calls, expected)
+                self.assertEqual(annotations.validate(run), len(expected))
 
     def test_nonnumeric_or_duplicate_yaml_outcomes_fail(self):
         with TemporaryDirectory() as directory:

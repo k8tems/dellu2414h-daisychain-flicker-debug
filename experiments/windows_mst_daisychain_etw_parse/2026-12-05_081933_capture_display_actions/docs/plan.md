@@ -72,8 +72,8 @@ python -m src.parquet_export <raw-run-directory> [--output-root <directory>]
 ```
 
 - `capture` prompts the operator to enable DP 1.2, mark each hover, and
-  indicate when the hover series is finished. It then prompts for the
-  mandatory disable attempt. The `--dpout` value records the starting
+  indicate when the hover series is finished. Choosing `done` begins the
+  final step to disable DP 1.2. The `--dpout` value records the starting
   topology. Raw captures go under `artifacts/`. For each step, keep the
   camera on both panels and their LEDs. Say the step ID at the marker and
   press F8 immediately before the action. F8 works while the browser has
@@ -115,9 +115,10 @@ run without elevation when the caller can access their files.
    Record each hover in its own step with a pre-hover baseline and enough
    time to observe delayed flicker or recovery. Align external camera
    footage of the panels with the action markers.
-3. Attempt DP 1.2 disable in the final step even if a hover capture fails
-   or the screen remains dark. Record confirmation of the setting change
-   and picture recovery separately.
+3. After the operator finishes the hover series, capture the DP 1.2
+   disable attempt as the final step. Record confirmation of the setting
+   change and picture recovery separately. A failed or interrupted
+   capture ends the action sequence and saves the partial run.
 4. At run end, export Windows event logs for the run's UTC timestamp range
    with a short margin. Save the export status and result count.
 5. Annotate steps manually in `annotations.yaml`. Validate step names and
