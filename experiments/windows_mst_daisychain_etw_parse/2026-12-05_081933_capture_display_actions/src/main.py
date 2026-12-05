@@ -137,7 +137,7 @@ def capture(dpout, settings):
         annotations.create(run, (entry["step"] for entry in entries))
         # Wait out the post-run margin so delayed Event Log entries can arrive before export.
         sleep(margin.total_seconds())
-        event_dir = layout.SHARED_CAPTURE / run.name / "event_logs"
+        event_dir = run / "event_logs"
         metadata["event_logs"] = etw.export_event_logs(event_dir, started - margin, ended + margin)
         write_json(run / "run.json", metadata)
     if metadata["failures"] or any(entry["status"] != "completed" for entry in entries):

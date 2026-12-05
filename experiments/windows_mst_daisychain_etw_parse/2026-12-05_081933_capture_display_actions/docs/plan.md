@@ -125,8 +125,9 @@ access their inputs.
    disable attempt as the final step. Use the supplementary video to
    annotate the outcome later if needed. A failed or interrupted capture
    ends the action sequence and saves the partial run.
-4. At run end, export Windows event logs for the run's UTC timestamp range
-   with a short margin. Save the export status and result count.
+4. At run end, export the System, Application, DxgKrnl Admin, and DxgKrnl
+   Operational event logs for the run's UTC timestamp range with a short
+   margin. Save each channel's export status and result count.
 5. Annotate steps manually in `annotations.yaml`. Validate step names and
    accept `flicker`, `delayed_flicker`, `blackout`, `nothing`, or
    `null` for unreviewed steps. Record observed delay when available.
@@ -157,10 +158,15 @@ artifacts/
     ...
     <next_index>_dp12_disable/
     annotations.yaml
+    event_logs/
+      System.evtx
+      Application.evtx
+      Microsoft-Windows-DxgKrnl-Admin.evtx
+      Microsoft-Windows-DxgKrnl-Operational.evtx
+      status.json
 
 ../capture/
   <same-run-id>/
-    event_logs/
     000_dp12_enable/
       dwm_core.parquet
       dxgkrnl.parquet
@@ -170,6 +176,7 @@ artifacts/
 ```
 
 Each raw step holds `graphics.etl`, timing and status metadata, and polling
-logs. Windows Event Logs are exported once per run under the shared capture
-directory. The offline exporter writes the derived files there by step.
+logs. Windows Event Logs are exported once per run under its `artifacts/`
+directory. The offline exporter writes derived Parquet files by step in the
+shared `capture/` directory.
 

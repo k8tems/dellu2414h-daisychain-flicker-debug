@@ -8,6 +8,13 @@ from xml.etree import ElementTree
 from . import commands
 from .utils import run_command, stamp, write_json
 
+EVENT_LOG_CHANNELS = (
+    "System",
+    "Application",
+    "Microsoft-Windows-DxgKrnl-Admin",
+    "Microsoft-Windows-DxgKrnl-Operational",
+)
+
 
 @contextmanager
 def recording(output, settings, runner=run_command):
@@ -61,7 +68,7 @@ def recording(output, settings, runner=run_command):
 def export_event_logs(output, start, end, runner=run_command):
     output.mkdir(parents=True, exist_ok=True)
     status = {"start_utc": start.isoformat(), "end_utc": end.isoformat(), "channels": {}}
-    for channel in ("System", "Application"):
+    for channel in EVENT_LOG_CHANNELS:
         path = output / f"{channel}.evtx"
         try:
             runner(commands.export_event_log(channel, path, start, end))

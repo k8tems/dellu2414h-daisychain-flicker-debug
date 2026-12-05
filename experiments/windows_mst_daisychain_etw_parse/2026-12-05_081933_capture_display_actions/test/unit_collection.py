@@ -38,6 +38,30 @@ class CollectionTests(unittest.TestCase):
         self.assertIn("some path", args[3])
         self.assertEqual(args[-1], "/ow:false")
 
+    def test_event_log_export_saves_four_channels_for_the_same_window(self):
+        start = datetime(2026, 12, 5, tzinfo=UTC)
+        end = datetime(2026, 12, 5, 0, 1, tzinfo=UTC)
+        expected = {
+            "System", "Application", "Microsoft-Windows-DxgKrnl-Admin",
+            "Microsoft-Windows-DxgKrnl-Operational",
+        }
+        filters = {}
+        with TemporaryDirectory() as directory:
+            output = Path(directory) / "event_logs"
+
+            def runner(args):
+                if args[1] == "epl":
+                    filters[args[2]] = args[4]
+                    Path(args[3]).touch()
+                    return ""
+                return "<Events><Event/></Events>"
+
+            status = etw.export_event_logs(output, start, end, runner)
+            self.assertEqual(filters.keys(), expected)
+            self.assertEqual(len(set(filters.values())), 1)
+            self.assertEqual({path.stem for path in output.glob("*.evtx")}, expected)
+            self.assertEqual(status["channels"], dict.fromkeys(expected, {"records": 1}))
+
     def test_live_etw_check_records_for_requested_duration(self):
         output = Path("test output")
         with (
@@ -156,7 +180,6 @@ class CollectionTests(unittest.TestCase):
                 with (
                     patch.object(main, "require_admin"),
                     patch.object(main.layout, "create_run", return_value=run),
-                    patch.object(main.layout, "SHARED_CAPTURE", run / "derived"),
                     patch.object(main, "best_effort_snapshot", return_value={}),
                     patch.object(main, "capture_step", side_effect=step),
                     patch("builtins.input", return_value="ready") as read_input,
@@ -166,6 +189,7 @@ class CollectionTests(unittest.TestCase):
                 ):
                     self.assertEqual(main.capture("connected", load_config()), 0 if finished else 1)
                     export.assert_called_once()
+                    self.assertEqual(export.call_args.args[0], run / "event_logs")
                     read_input.assert_called_once()
                     wait.assert_called_once_with(main.F8, main.F9)
                 expected = ["dp12_enable", "thumbnail"]
