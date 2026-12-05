@@ -35,8 +35,8 @@ display modes, Windows build, and NVIDIA driver version.
 
 ## Modules and tests
 
-- `src/main.py` coordinates the capture run and exposes annotation
-  validation.
+- `src/main.py` coordinates the capture run and writes a blank annotation
+  template.
 - `src/layout.py` creates run and step directories and passes the resolved
   destination into each capture call. Capture functions return status.
 - `src/commands.py` defines external command arguments separately from
@@ -63,7 +63,6 @@ arguments. Angle brackets indicate values supplied by the operator.
 
 ```text
 python -m src.main capture --dpout <connected|disconnected>
-python -m src.main validate-annotations <run-directory>
 python -m test.test_live_collectors display-state
 python -m test.test_live_collectors nvidia
 python -m test.test_live_collectors etw [--seconds <duration>]
@@ -85,8 +84,6 @@ python -m src.parquet_export <raw-run-directory> [--output-root <directory>]
   under `artifacts/`. Film the panels and their LEDs and match the video
   to the numbered steps. The hover cue and DP 1.2 keypress mark approximate
   action times.
-- `validate-annotations` reads the selected run's `annotations.yaml` and
-  exits with a nonzero status for invalid step names or outcomes.
 - `test.test_live_collectors` runs one collector independently and saves its
   results under `test/artifacts/`. Display-state and NVIDIA checks take one
   snapshot each. The ETW check starts and finalizes a trace, with a default
@@ -103,9 +100,8 @@ python -m src.parquet_export <raw-run-directory> [--output-root <directory>]
   temporary disk space for one decoded step.
 
 Run `capture`, the ETW and Event Log checks, and benchmarks with ETW from
-an elevated terminal. Display-state and NVIDIA checks, annotation validation,
-and offline Parquet export can run without elevation when the caller can
-access their inputs.
+an elevated terminal. Display-state and NVIDIA checks and offline Parquet
+export can run without elevation when the caller can access their inputs.
 
 ## Scripts and execution order
 
@@ -128,8 +124,7 @@ access their inputs.
 4. At run end, export the System, Application, DxgKrnl Admin, and DxgKrnl
    Operational event logs for the run's UTC timestamp range with a short
    margin. Save each channel's export status and result count.
-5. Annotate steps manually in `annotations.yaml`. Validate step names and
-   accept `flicker`, `delayed_flicker`, `blackout`, `nothing`, or
+5. Enter free-text observations in `outcome` in `annotations.yaml`. Use
    `null` for unreviewed steps. Record observed delay when available.
 6. Run the separate Parquet exporter when needed. Read the ETL in batches
    and preserve a common timestamp basis across the provider files. Save
@@ -139,8 +134,8 @@ access their inputs.
 
 Windows with the NVIDIA driver, an interactive display session, Python 3.12,
 and permission to control an ETW session. Install the packages pinned in
-`requirements.txt` into the project environment. PyYAML validates the
-annotations and PyArrow writes the offline exports. Verify the available
+`requirements.txt` into the project environment. PyYAML writes the annotation
+template and PyArrow writes the offline exports. Verify the available
 Windows and NVIDIA APIs on the intended MST topology in the pilot.
 
 ## Expected outputs

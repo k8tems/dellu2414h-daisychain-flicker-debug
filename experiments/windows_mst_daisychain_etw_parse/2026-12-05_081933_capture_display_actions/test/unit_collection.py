@@ -7,7 +7,9 @@ from tempfile import TemporaryDirectory
 from time import sleep
 from unittest.mock import patch
 
-from src import annotations, commands, etw, main, polling
+import yaml
+
+from src import commands, etw, main, polling
 from src.utils import load_config
 from test import test_live_collectors
 
@@ -196,22 +198,9 @@ class CollectionTests(unittest.TestCase):
                 if finished:
                     expected.extend(["thumbnail", "dp12_disable"])
                 self.assertEqual(calls, expected)
-                self.assertEqual(annotations.validate(run), len(expected))
-
-    def test_nonnumeric_or_duplicate_yaml_outcomes_fail(self):
-        with TemporaryDirectory() as directory:
-            run = Path(directory)
-            step = "001_thumbnail"
-            (run / step).mkdir()
-            annotations.create(run, [step])
-            self.assertEqual(annotations.validate(run), 1)
-            path = run / "annotations.yaml"
-            path.write_text(f"steps:\n  {step}: {{outcome: flicker, outcome: nothing}}\n")
-            with self.assertRaisesRegex(ValueError, "duplicate"):
-                annotations.validate(run)
-            path.write_text(f"steps:\n  {step}: {{outcome: delayed_flcker}}\n")
-            with self.assertRaisesRegex(ValueError, "invalid outcome"):
-                annotations.validate(run)
+                recorded_steps = [step.name for step in sorted(run.iterdir()) if step.is_dir()]
+                template = yaml.safe_load((run / "annotations.yaml").read_text(encoding="utf-8"))
+                self.assertEqual(template, {"steps": {step: {"outcome": None} for step in recorded_steps}})
 
     def test_poll_records_duration_and_does_not_catch_up_with_overlapping_calls(self):
         with TemporaryDirectory() as directory:

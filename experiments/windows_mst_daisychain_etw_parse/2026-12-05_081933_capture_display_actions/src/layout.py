@@ -1,11 +1,13 @@
 """Own run, action, and output directory naming."""
 
+import re
 from datetime import datetime
 
 from .utils import GROUP, ROOT
 
 TEST_OUTPUT = ROOT / "test" / "artifacts"
 SHARED_CAPTURE = GROUP / "capture"
+STEP_NAME = re.compile(r"\d{3,}_(dp12_enable|thumbnail|dp12_disable)\Z")
 
 
 def create_run(root, suffix):

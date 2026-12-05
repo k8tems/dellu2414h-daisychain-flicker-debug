@@ -14,7 +14,6 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 from . import commands, layout
-from .annotations import STEP
 from .utils import run_command, write_json
 
 PROVIDERS = {
@@ -202,7 +201,7 @@ def convert_step(source, target, runner=run_command):
 def convert_run(run, output_root):
     run = run.resolve(strict=True)
     steps = sorted(
-        (step for step in run.iterdir() if step.is_dir() and STEP.fullmatch(step.name)),
+        (step for step in run.iterdir() if step.is_dir() and layout.STEP_NAME.fullmatch(step.name)),
         key=lambda step: int(step.name.split("_", 1)[0]),
     )
     if not steps:

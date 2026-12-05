@@ -7,7 +7,6 @@ import subprocess
 import sys
 from contextlib import contextmanager
 from datetime import timedelta
-from pathlib import Path
 from time import sleep
 
 import yaml
@@ -150,14 +149,8 @@ def main(argv=None):
     subs = parser.add_subparsers(dest="command", required=True)
     collect = subs.add_parser("capture")
     collect.add_argument("--dpout", required=True, choices=("connected", "disconnected"))
-    validator = subs.add_parser("validate-annotations")
-    validator.add_argument("run_directory", type=Path)
     args = parser.parse_args(argv)
     try:
-        if args.command == "validate-annotations":
-            count = annotations.validate(args.run_directory)
-            print(f"Validated {count} step annotations.")
-            return 0
         return capture(args.dpout, load_config())
     except (OSError, RuntimeError, ValueError, EOFError, subprocess.SubprocessError, yaml.YAMLError) as error:
         print(error, file=sys.stderr)
