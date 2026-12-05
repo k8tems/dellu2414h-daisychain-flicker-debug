@@ -77,6 +77,24 @@ class CollectionTests(unittest.TestCase):
                 self.assertEqual(main.main(["capture", "--dpout", "connected"]), 1)
                 create.assert_not_called()
 
+    def test_step_starts_both_pollers_using_repository_config(self):
+        settings = load_config()
+        with TemporaryDirectory() as directory:
+            run = Path(directory)
+            output = run / "000_dp12_enable"
+            with (
+                patch.object(etw, "recording", return_value=nullcontext()) as record,
+                patch.object(polling, "workers", return_value=nullcontext({})) as poll,
+                patch.object(main, "observe"),
+            ):
+                result = main.capture_step(run, [], "dp12_enable", "enable DP 1.2", settings)
+            self.assertEqual(result["status"], "completed")
+            record.assert_called_once_with(output, settings["etw"])
+            poll.assert_called_once_with(output, {
+                "display_state": settings["timing"]["display_interval_ms"],
+                "nvidia": settings["timing"]["nvidia_interval_ms"],
+            })
+
     def test_disable_runs_only_after_the_operator_finishes_the_hover_series(self):
         for hover_status in ("completed", "incomplete", "interrupted"):
             with self.subTest(hover_status=hover_status), TemporaryDirectory() as directory:

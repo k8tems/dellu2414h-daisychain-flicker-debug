@@ -52,7 +52,10 @@ def observe(output, instruction, settings):
 @contextmanager
 def step_recording(output, settings):
     timing = settings["timing"]
-    intervals = {source: timing[f"{source}_interval_ms"] for source in polling.SOURCES}
+    intervals = {
+        "display_state": timing["display_interval_ms"],
+        "nvidia": timing["nvidia_interval_ms"],
+    }
     polling_status = {}
     try:
         with etw.recording(output, settings["etw"]):
