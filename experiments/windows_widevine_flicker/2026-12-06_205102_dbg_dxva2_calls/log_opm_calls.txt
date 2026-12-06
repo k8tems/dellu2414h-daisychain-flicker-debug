@@ -1,0 +1,316 @@
+// Run while paused in x64dbg after the probe prints its PID.
+// Covers all 39 named exports on the local x64 dxva2.dll.
+// Existing software breakpoints at these exports become logging breakpoints.
+// Keep fast resume off so x64dbg evaluates the log condition.
+
+bp dxva2.dll:GetPhysicalMonitorFromTarget
+SetBreakpointSingleshoot dxva2.dll:GetPhysicalMonitorFromTarget, 0
+SetBreakpointFastResume dxva2.dll:GetPhysicalMonitorFromTarget, 0
+SetBreakpointCommandCondition dxva2.dll:GetPhysicalMonitorFromTarget, 0
+SetBreakpointCondition dxva2.dll:GetPhysicalMonitorFromTarget, 0
+SetBreakpointLogCondition dxva2.dll:GetPhysicalMonitorFromTarget, 1
+SetBreakpointLog dxva2.dll:GetPhysicalMonitorFromTarget, "GetPhysicalMonitorFromTarget"
+
+bp dxva2.dll:CapabilitiesRequestAndCapabilitiesReply
+SetBreakpointSingleshoot dxva2.dll:CapabilitiesRequestAndCapabilitiesReply, 0
+SetBreakpointFastResume dxva2.dll:CapabilitiesRequestAndCapabilitiesReply, 0
+SetBreakpointCommandCondition dxva2.dll:CapabilitiesRequestAndCapabilitiesReply, 0
+SetBreakpointCondition dxva2.dll:CapabilitiesRequestAndCapabilitiesReply, 0
+SetBreakpointLogCondition dxva2.dll:CapabilitiesRequestAndCapabilitiesReply, 1
+SetBreakpointLog dxva2.dll:CapabilitiesRequestAndCapabilitiesReply, "CapabilitiesRequestAndCapabilitiesReply"
+
+bp dxva2.dll:DXVA2CreateDirect3DDeviceManager9
+SetBreakpointSingleshoot dxva2.dll:DXVA2CreateDirect3DDeviceManager9, 0
+SetBreakpointFastResume dxva2.dll:DXVA2CreateDirect3DDeviceManager9, 0
+SetBreakpointCommandCondition dxva2.dll:DXVA2CreateDirect3DDeviceManager9, 0
+SetBreakpointCondition dxva2.dll:DXVA2CreateDirect3DDeviceManager9, 0
+SetBreakpointLogCondition dxva2.dll:DXVA2CreateDirect3DDeviceManager9, 1
+SetBreakpointLog dxva2.dll:DXVA2CreateDirect3DDeviceManager9, "DXVA2CreateDirect3DDeviceManager9"
+
+bp dxva2.dll:DXVA2CreateVideoService
+SetBreakpointSingleshoot dxva2.dll:DXVA2CreateVideoService, 0
+SetBreakpointFastResume dxva2.dll:DXVA2CreateVideoService, 0
+SetBreakpointCommandCondition dxva2.dll:DXVA2CreateVideoService, 0
+SetBreakpointCondition dxva2.dll:DXVA2CreateVideoService, 0
+SetBreakpointLogCondition dxva2.dll:DXVA2CreateVideoService, 1
+SetBreakpointLog dxva2.dll:DXVA2CreateVideoService, "DXVA2CreateVideoService"
+
+bp dxva2.dll:DXVAHD_CreateDevice
+SetBreakpointSingleshoot dxva2.dll:DXVAHD_CreateDevice, 0
+SetBreakpointFastResume dxva2.dll:DXVAHD_CreateDevice, 0
+SetBreakpointCommandCondition dxva2.dll:DXVAHD_CreateDevice, 0
+SetBreakpointCondition dxva2.dll:DXVAHD_CreateDevice, 0
+SetBreakpointLogCondition dxva2.dll:DXVAHD_CreateDevice, 1
+SetBreakpointLog dxva2.dll:DXVAHD_CreateDevice, "DXVAHD_CreateDevice"
+
+bp dxva2.dll:DegaussMonitor
+SetBreakpointSingleshoot dxva2.dll:DegaussMonitor, 0
+SetBreakpointFastResume dxva2.dll:DegaussMonitor, 0
+SetBreakpointCommandCondition dxva2.dll:DegaussMonitor, 0
+SetBreakpointCondition dxva2.dll:DegaussMonitor, 0
+SetBreakpointLogCondition dxva2.dll:DegaussMonitor, 1
+SetBreakpointLog dxva2.dll:DegaussMonitor, "DegaussMonitor"
+
+bp dxva2.dll:DestroyPhysicalMonitor
+SetBreakpointSingleshoot dxva2.dll:DestroyPhysicalMonitor, 0
+SetBreakpointFastResume dxva2.dll:DestroyPhysicalMonitor, 0
+SetBreakpointCommandCondition dxva2.dll:DestroyPhysicalMonitor, 0
+SetBreakpointCondition dxva2.dll:DestroyPhysicalMonitor, 0
+SetBreakpointLogCondition dxva2.dll:DestroyPhysicalMonitor, 1
+SetBreakpointLog dxva2.dll:DestroyPhysicalMonitor, "DestroyPhysicalMonitor"
+
+bp dxva2.dll:DestroyPhysicalMonitors
+SetBreakpointSingleshoot dxva2.dll:DestroyPhysicalMonitors, 0
+SetBreakpointFastResume dxva2.dll:DestroyPhysicalMonitors, 0
+SetBreakpointCommandCondition dxva2.dll:DestroyPhysicalMonitors, 0
+SetBreakpointCondition dxva2.dll:DestroyPhysicalMonitors, 0
+SetBreakpointLogCondition dxva2.dll:DestroyPhysicalMonitors, 1
+SetBreakpointLog dxva2.dll:DestroyPhysicalMonitors, "DestroyPhysicalMonitors"
+
+bp dxva2.dll:GetCapabilitiesStringLength
+SetBreakpointSingleshoot dxva2.dll:GetCapabilitiesStringLength, 0
+SetBreakpointFastResume dxva2.dll:GetCapabilitiesStringLength, 0
+SetBreakpointCommandCondition dxva2.dll:GetCapabilitiesStringLength, 0
+SetBreakpointCondition dxva2.dll:GetCapabilitiesStringLength, 0
+SetBreakpointLogCondition dxva2.dll:GetCapabilitiesStringLength, 1
+SetBreakpointLog dxva2.dll:GetCapabilitiesStringLength, "GetCapabilitiesStringLength"
+
+bp dxva2.dll:GetMonitorBrightness
+SetBreakpointSingleshoot dxva2.dll:GetMonitorBrightness, 0
+SetBreakpointFastResume dxva2.dll:GetMonitorBrightness, 0
+SetBreakpointCommandCondition dxva2.dll:GetMonitorBrightness, 0
+SetBreakpointCondition dxva2.dll:GetMonitorBrightness, 0
+SetBreakpointLogCondition dxva2.dll:GetMonitorBrightness, 1
+SetBreakpointLog dxva2.dll:GetMonitorBrightness, "GetMonitorBrightness"
+
+bp dxva2.dll:GetMonitorCapabilities
+SetBreakpointSingleshoot dxva2.dll:GetMonitorCapabilities, 0
+SetBreakpointFastResume dxva2.dll:GetMonitorCapabilities, 0
+SetBreakpointCommandCondition dxva2.dll:GetMonitorCapabilities, 0
+SetBreakpointCondition dxva2.dll:GetMonitorCapabilities, 0
+SetBreakpointLogCondition dxva2.dll:GetMonitorCapabilities, 1
+SetBreakpointLog dxva2.dll:GetMonitorCapabilities, "GetMonitorCapabilities"
+
+bp dxva2.dll:GetMonitorColorTemperature
+SetBreakpointSingleshoot dxva2.dll:GetMonitorColorTemperature, 0
+SetBreakpointFastResume dxva2.dll:GetMonitorColorTemperature, 0
+SetBreakpointCommandCondition dxva2.dll:GetMonitorColorTemperature, 0
+SetBreakpointCondition dxva2.dll:GetMonitorColorTemperature, 0
+SetBreakpointLogCondition dxva2.dll:GetMonitorColorTemperature, 1
+SetBreakpointLog dxva2.dll:GetMonitorColorTemperature, "GetMonitorColorTemperature"
+
+bp dxva2.dll:GetMonitorContrast
+SetBreakpointSingleshoot dxva2.dll:GetMonitorContrast, 0
+SetBreakpointFastResume dxva2.dll:GetMonitorContrast, 0
+SetBreakpointCommandCondition dxva2.dll:GetMonitorContrast, 0
+SetBreakpointCondition dxva2.dll:GetMonitorContrast, 0
+SetBreakpointLogCondition dxva2.dll:GetMonitorContrast, 1
+SetBreakpointLog dxva2.dll:GetMonitorContrast, "GetMonitorContrast"
+
+bp dxva2.dll:GetMonitorDisplayAreaPosition
+SetBreakpointSingleshoot dxva2.dll:GetMonitorDisplayAreaPosition, 0
+SetBreakpointFastResume dxva2.dll:GetMonitorDisplayAreaPosition, 0
+SetBreakpointCommandCondition dxva2.dll:GetMonitorDisplayAreaPosition, 0
+SetBreakpointCondition dxva2.dll:GetMonitorDisplayAreaPosition, 0
+SetBreakpointLogCondition dxva2.dll:GetMonitorDisplayAreaPosition, 1
+SetBreakpointLog dxva2.dll:GetMonitorDisplayAreaPosition, "GetMonitorDisplayAreaPosition"
+
+bp dxva2.dll:GetMonitorDisplayAreaSize
+SetBreakpointSingleshoot dxva2.dll:GetMonitorDisplayAreaSize, 0
+SetBreakpointFastResume dxva2.dll:GetMonitorDisplayAreaSize, 0
+SetBreakpointCommandCondition dxva2.dll:GetMonitorDisplayAreaSize, 0
+SetBreakpointCondition dxva2.dll:GetMonitorDisplayAreaSize, 0
+SetBreakpointLogCondition dxva2.dll:GetMonitorDisplayAreaSize, 1
+SetBreakpointLog dxva2.dll:GetMonitorDisplayAreaSize, "GetMonitorDisplayAreaSize"
+
+bp dxva2.dll:GetMonitorRedGreenOrBlueDrive
+SetBreakpointSingleshoot dxva2.dll:GetMonitorRedGreenOrBlueDrive, 0
+SetBreakpointFastResume dxva2.dll:GetMonitorRedGreenOrBlueDrive, 0
+SetBreakpointCommandCondition dxva2.dll:GetMonitorRedGreenOrBlueDrive, 0
+SetBreakpointCondition dxva2.dll:GetMonitorRedGreenOrBlueDrive, 0
+SetBreakpointLogCondition dxva2.dll:GetMonitorRedGreenOrBlueDrive, 1
+SetBreakpointLog dxva2.dll:GetMonitorRedGreenOrBlueDrive, "GetMonitorRedGreenOrBlueDrive"
+
+bp dxva2.dll:GetMonitorRedGreenOrBlueGain
+SetBreakpointSingleshoot dxva2.dll:GetMonitorRedGreenOrBlueGain, 0
+SetBreakpointFastResume dxva2.dll:GetMonitorRedGreenOrBlueGain, 0
+SetBreakpointCommandCondition dxva2.dll:GetMonitorRedGreenOrBlueGain, 0
+SetBreakpointCondition dxva2.dll:GetMonitorRedGreenOrBlueGain, 0
+SetBreakpointLogCondition dxva2.dll:GetMonitorRedGreenOrBlueGain, 1
+SetBreakpointLog dxva2.dll:GetMonitorRedGreenOrBlueGain, "GetMonitorRedGreenOrBlueGain"
+
+bp dxva2.dll:GetMonitorTechnologyType
+SetBreakpointSingleshoot dxva2.dll:GetMonitorTechnologyType, 0
+SetBreakpointFastResume dxva2.dll:GetMonitorTechnologyType, 0
+SetBreakpointCommandCondition dxva2.dll:GetMonitorTechnologyType, 0
+SetBreakpointCondition dxva2.dll:GetMonitorTechnologyType, 0
+SetBreakpointLogCondition dxva2.dll:GetMonitorTechnologyType, 1
+SetBreakpointLog dxva2.dll:GetMonitorTechnologyType, "GetMonitorTechnologyType"
+
+bp dxva2.dll:GetNumberOfPhysicalMonitorsFromHMONITOR
+SetBreakpointSingleshoot dxva2.dll:GetNumberOfPhysicalMonitorsFromHMONITOR, 0
+SetBreakpointFastResume dxva2.dll:GetNumberOfPhysicalMonitorsFromHMONITOR, 0
+SetBreakpointCommandCondition dxva2.dll:GetNumberOfPhysicalMonitorsFromHMONITOR, 0
+SetBreakpointCondition dxva2.dll:GetNumberOfPhysicalMonitorsFromHMONITOR, 0
+SetBreakpointLogCondition dxva2.dll:GetNumberOfPhysicalMonitorsFromHMONITOR, 1
+SetBreakpointLog dxva2.dll:GetNumberOfPhysicalMonitorsFromHMONITOR, "GetNumberOfPhysicalMonitorsFromHMONITOR"
+
+bp dxva2.dll:GetNumberOfPhysicalMonitorsFromIDirect3DDevice9
+SetBreakpointSingleshoot dxva2.dll:GetNumberOfPhysicalMonitorsFromIDirect3DDevice9, 0
+SetBreakpointFastResume dxva2.dll:GetNumberOfPhysicalMonitorsFromIDirect3DDevice9, 0
+SetBreakpointCommandCondition dxva2.dll:GetNumberOfPhysicalMonitorsFromIDirect3DDevice9, 0
+SetBreakpointCondition dxva2.dll:GetNumberOfPhysicalMonitorsFromIDirect3DDevice9, 0
+SetBreakpointLogCondition dxva2.dll:GetNumberOfPhysicalMonitorsFromIDirect3DDevice9, 1
+SetBreakpointLog dxva2.dll:GetNumberOfPhysicalMonitorsFromIDirect3DDevice9, "GetNumberOfPhysicalMonitorsFromIDirect3DDevice9"
+
+bp dxva2.dll:GetPhysicalMonitorsFromHMONITOR
+SetBreakpointSingleshoot dxva2.dll:GetPhysicalMonitorsFromHMONITOR, 0
+SetBreakpointFastResume dxva2.dll:GetPhysicalMonitorsFromHMONITOR, 0
+SetBreakpointCommandCondition dxva2.dll:GetPhysicalMonitorsFromHMONITOR, 0
+SetBreakpointCondition dxva2.dll:GetPhysicalMonitorsFromHMONITOR, 0
+SetBreakpointLogCondition dxva2.dll:GetPhysicalMonitorsFromHMONITOR, 1
+SetBreakpointLog dxva2.dll:GetPhysicalMonitorsFromHMONITOR, "GetPhysicalMonitorsFromHMONITOR"
+
+bp dxva2.dll:GetPhysicalMonitorsFromIDirect3DDevice9
+SetBreakpointSingleshoot dxva2.dll:GetPhysicalMonitorsFromIDirect3DDevice9, 0
+SetBreakpointFastResume dxva2.dll:GetPhysicalMonitorsFromIDirect3DDevice9, 0
+SetBreakpointCommandCondition dxva2.dll:GetPhysicalMonitorsFromIDirect3DDevice9, 0
+SetBreakpointCondition dxva2.dll:GetPhysicalMonitorsFromIDirect3DDevice9, 0
+SetBreakpointLogCondition dxva2.dll:GetPhysicalMonitorsFromIDirect3DDevice9, 1
+SetBreakpointLog dxva2.dll:GetPhysicalMonitorsFromIDirect3DDevice9, "GetPhysicalMonitorsFromIDirect3DDevice9"
+
+bp dxva2.dll:GetTimingReport
+SetBreakpointSingleshoot dxva2.dll:GetTimingReport, 0
+SetBreakpointFastResume dxva2.dll:GetTimingReport, 0
+SetBreakpointCommandCondition dxva2.dll:GetTimingReport, 0
+SetBreakpointCondition dxva2.dll:GetTimingReport, 0
+SetBreakpointLogCondition dxva2.dll:GetTimingReport, 1
+SetBreakpointLog dxva2.dll:GetTimingReport, "GetTimingReport"
+
+bp dxva2.dll:GetVCPFeatureAndVCPFeatureReply
+SetBreakpointSingleshoot dxva2.dll:GetVCPFeatureAndVCPFeatureReply, 0
+SetBreakpointFastResume dxva2.dll:GetVCPFeatureAndVCPFeatureReply, 0
+SetBreakpointCommandCondition dxva2.dll:GetVCPFeatureAndVCPFeatureReply, 0
+SetBreakpointCondition dxva2.dll:GetVCPFeatureAndVCPFeatureReply, 0
+SetBreakpointLogCondition dxva2.dll:GetVCPFeatureAndVCPFeatureReply, 1
+SetBreakpointLog dxva2.dll:GetVCPFeatureAndVCPFeatureReply, "GetVCPFeatureAndVCPFeatureReply"
+
+bp dxva2.dll:OPMGetVideoOutputForTarget
+SetBreakpointSingleshoot dxva2.dll:OPMGetVideoOutputForTarget, 0
+SetBreakpointFastResume dxva2.dll:OPMGetVideoOutputForTarget, 0
+SetBreakpointCommandCondition dxva2.dll:OPMGetVideoOutputForTarget, 0
+SetBreakpointCondition dxva2.dll:OPMGetVideoOutputForTarget, 0
+SetBreakpointLogCondition dxva2.dll:OPMGetVideoOutputForTarget, 1
+SetBreakpointLog dxva2.dll:OPMGetVideoOutputForTarget, "OPMGetVideoOutputForTarget"
+
+bp dxva2.dll:OPMGetVideoOutputsFromHMONITOR
+SetBreakpointSingleshoot dxva2.dll:OPMGetVideoOutputsFromHMONITOR, 0
+SetBreakpointFastResume dxva2.dll:OPMGetVideoOutputsFromHMONITOR, 0
+SetBreakpointCommandCondition dxva2.dll:OPMGetVideoOutputsFromHMONITOR, 0
+SetBreakpointCondition dxva2.dll:OPMGetVideoOutputsFromHMONITOR, 0
+SetBreakpointLogCondition dxva2.dll:OPMGetVideoOutputsFromHMONITOR, 1
+SetBreakpointLog dxva2.dll:OPMGetVideoOutputsFromHMONITOR, "OPMGetVideoOutputsFromHMONITOR"
+
+bp dxva2.dll:OPMGetVideoOutputsFromIDirect3DDevice9Object
+SetBreakpointSingleshoot dxva2.dll:OPMGetVideoOutputsFromIDirect3DDevice9Object, 0
+SetBreakpointFastResume dxva2.dll:OPMGetVideoOutputsFromIDirect3DDevice9Object, 0
+SetBreakpointCommandCondition dxva2.dll:OPMGetVideoOutputsFromIDirect3DDevice9Object, 0
+SetBreakpointCondition dxva2.dll:OPMGetVideoOutputsFromIDirect3DDevice9Object, 0
+SetBreakpointLogCondition dxva2.dll:OPMGetVideoOutputsFromIDirect3DDevice9Object, 1
+SetBreakpointLog dxva2.dll:OPMGetVideoOutputsFromIDirect3DDevice9Object, "OPMGetVideoOutputsFromIDirect3DDevice9Object"
+
+bp dxva2.dll:RestoreMonitorFactoryColorDefaults
+SetBreakpointSingleshoot dxva2.dll:RestoreMonitorFactoryColorDefaults, 0
+SetBreakpointFastResume dxva2.dll:RestoreMonitorFactoryColorDefaults, 0
+SetBreakpointCommandCondition dxva2.dll:RestoreMonitorFactoryColorDefaults, 0
+SetBreakpointCondition dxva2.dll:RestoreMonitorFactoryColorDefaults, 0
+SetBreakpointLogCondition dxva2.dll:RestoreMonitorFactoryColorDefaults, 1
+SetBreakpointLog dxva2.dll:RestoreMonitorFactoryColorDefaults, "RestoreMonitorFactoryColorDefaults"
+
+bp dxva2.dll:RestoreMonitorFactoryDefaults
+SetBreakpointSingleshoot dxva2.dll:RestoreMonitorFactoryDefaults, 0
+SetBreakpointFastResume dxva2.dll:RestoreMonitorFactoryDefaults, 0
+SetBreakpointCommandCondition dxva2.dll:RestoreMonitorFactoryDefaults, 0
+SetBreakpointCondition dxva2.dll:RestoreMonitorFactoryDefaults, 0
+SetBreakpointLogCondition dxva2.dll:RestoreMonitorFactoryDefaults, 1
+SetBreakpointLog dxva2.dll:RestoreMonitorFactoryDefaults, "RestoreMonitorFactoryDefaults"
+
+bp dxva2.dll:SaveCurrentMonitorSettings
+SetBreakpointSingleshoot dxva2.dll:SaveCurrentMonitorSettings, 0
+SetBreakpointFastResume dxva2.dll:SaveCurrentMonitorSettings, 0
+SetBreakpointCommandCondition dxva2.dll:SaveCurrentMonitorSettings, 0
+SetBreakpointCondition dxva2.dll:SaveCurrentMonitorSettings, 0
+SetBreakpointLogCondition dxva2.dll:SaveCurrentMonitorSettings, 1
+SetBreakpointLog dxva2.dll:SaveCurrentMonitorSettings, "SaveCurrentMonitorSettings"
+
+bp dxva2.dll:SaveCurrentSettings
+SetBreakpointSingleshoot dxva2.dll:SaveCurrentSettings, 0
+SetBreakpointFastResume dxva2.dll:SaveCurrentSettings, 0
+SetBreakpointCommandCondition dxva2.dll:SaveCurrentSettings, 0
+SetBreakpointCondition dxva2.dll:SaveCurrentSettings, 0
+SetBreakpointLogCondition dxva2.dll:SaveCurrentSettings, 1
+SetBreakpointLog dxva2.dll:SaveCurrentSettings, "SaveCurrentSettings"
+
+bp dxva2.dll:SetMonitorBrightness
+SetBreakpointSingleshoot dxva2.dll:SetMonitorBrightness, 0
+SetBreakpointFastResume dxva2.dll:SetMonitorBrightness, 0
+SetBreakpointCommandCondition dxva2.dll:SetMonitorBrightness, 0
+SetBreakpointCondition dxva2.dll:SetMonitorBrightness, 0
+SetBreakpointLogCondition dxva2.dll:SetMonitorBrightness, 1
+SetBreakpointLog dxva2.dll:SetMonitorBrightness, "SetMonitorBrightness"
+
+bp dxva2.dll:SetMonitorColorTemperature
+SetBreakpointSingleshoot dxva2.dll:SetMonitorColorTemperature, 0
+SetBreakpointFastResume dxva2.dll:SetMonitorColorTemperature, 0
+SetBreakpointCommandCondition dxva2.dll:SetMonitorColorTemperature, 0
+SetBreakpointCondition dxva2.dll:SetMonitorColorTemperature, 0
+SetBreakpointLogCondition dxva2.dll:SetMonitorColorTemperature, 1
+SetBreakpointLog dxva2.dll:SetMonitorColorTemperature, "SetMonitorColorTemperature"
+
+bp dxva2.dll:SetMonitorContrast
+SetBreakpointSingleshoot dxva2.dll:SetMonitorContrast, 0
+SetBreakpointFastResume dxva2.dll:SetMonitorContrast, 0
+SetBreakpointCommandCondition dxva2.dll:SetMonitorContrast, 0
+SetBreakpointCondition dxva2.dll:SetMonitorContrast, 0
+SetBreakpointLogCondition dxva2.dll:SetMonitorContrast, 1
+SetBreakpointLog dxva2.dll:SetMonitorContrast, "SetMonitorContrast"
+
+bp dxva2.dll:SetMonitorDisplayAreaPosition
+SetBreakpointSingleshoot dxva2.dll:SetMonitorDisplayAreaPosition, 0
+SetBreakpointFastResume dxva2.dll:SetMonitorDisplayAreaPosition, 0
+SetBreakpointCommandCondition dxva2.dll:SetMonitorDisplayAreaPosition, 0
+SetBreakpointCondition dxva2.dll:SetMonitorDisplayAreaPosition, 0
+SetBreakpointLogCondition dxva2.dll:SetMonitorDisplayAreaPosition, 1
+SetBreakpointLog dxva2.dll:SetMonitorDisplayAreaPosition, "SetMonitorDisplayAreaPosition"
+
+bp dxva2.dll:SetMonitorDisplayAreaSize
+SetBreakpointSingleshoot dxva2.dll:SetMonitorDisplayAreaSize, 0
+SetBreakpointFastResume dxva2.dll:SetMonitorDisplayAreaSize, 0
+SetBreakpointCommandCondition dxva2.dll:SetMonitorDisplayAreaSize, 0
+SetBreakpointCondition dxva2.dll:SetMonitorDisplayAreaSize, 0
+SetBreakpointLogCondition dxva2.dll:SetMonitorDisplayAreaSize, 1
+SetBreakpointLog dxva2.dll:SetMonitorDisplayAreaSize, "SetMonitorDisplayAreaSize"
+
+bp dxva2.dll:SetMonitorRedGreenOrBlueDrive
+SetBreakpointSingleshoot dxva2.dll:SetMonitorRedGreenOrBlueDrive, 0
+SetBreakpointFastResume dxva2.dll:SetMonitorRedGreenOrBlueDrive, 0
+SetBreakpointCommandCondition dxva2.dll:SetMonitorRedGreenOrBlueDrive, 0
+SetBreakpointCondition dxva2.dll:SetMonitorRedGreenOrBlueDrive, 0
+SetBreakpointLogCondition dxva2.dll:SetMonitorRedGreenOrBlueDrive, 1
+SetBreakpointLog dxva2.dll:SetMonitorRedGreenOrBlueDrive, "SetMonitorRedGreenOrBlueDrive"
+
+bp dxva2.dll:SetMonitorRedGreenOrBlueGain
+SetBreakpointSingleshoot dxva2.dll:SetMonitorRedGreenOrBlueGain, 0
+SetBreakpointFastResume dxva2.dll:SetMonitorRedGreenOrBlueGain, 0
+SetBreakpointCommandCondition dxva2.dll:SetMonitorRedGreenOrBlueGain, 0
+SetBreakpointCondition dxva2.dll:SetMonitorRedGreenOrBlueGain, 0
+SetBreakpointLogCondition dxva2.dll:SetMonitorRedGreenOrBlueGain, 1
+SetBreakpointLog dxva2.dll:SetMonitorRedGreenOrBlueGain, "SetMonitorRedGreenOrBlueGain"
+
+bp dxva2.dll:SetVCPFeature
+SetBreakpointSingleshoot dxva2.dll:SetVCPFeature, 0
+SetBreakpointFastResume dxva2.dll:SetVCPFeature, 0
+SetBreakpointCommandCondition dxva2.dll:SetVCPFeature, 0
+SetBreakpointCondition dxva2.dll:SetVCPFeature, 0
+SetBreakpointLogCondition dxva2.dll:SetVCPFeature, 1
+SetBreakpointLog dxva2.dll:SetVCPFeature, "SetVCPFeature"
