@@ -31,8 +31,9 @@ Procmon's event coverage unresolved.
 ## Source experiment
 
 The [initialization experiment](../../2026-12-06_151939_initialize/docs/result_interpretation.md)
-reproduced the blackout and supplied the local copy of `initialize.py` and
-its project helper. The [DLL analysis](../../2026-12-06_161953_dll_eda/docs/result_interpretation.md)
+reproduced the blackout. This experiment adapted its `initialize.py` into
+`capture_widevinecdm_init.py` and copied its project helper.
+The [DLL analysis](../../2026-12-06_161953_dll_eda/docs/result_interpretation.md)
 identified the instance method and documented candidate APIs and imports.
 
 ## Copied helpers
@@ -44,25 +45,37 @@ The bundled `paths.example.ini` resolves the canonical DLL. A machine-local
 
 ## Scripts and execution order
 
-1. From an elevated PowerShell session at the repository root, run the
-   capture script. Close any existing Procmon session first. The script checks
-   for an existing session because Procmon's `/Terminate` command stops all
-   instances.
+1. From a regular PowerShell session at the repository root, run the
+   capture script and approve the UAC prompt for the Procmon helper. Close
+   any existing Procmon session first. The helper checks for an existing
+   session because Procmon's `/Terminate` command stops all instances.
 
    ```powershell
    & ./experiments/windows_widevine_flicker/2026-12-06_165429_procmon/capture.ps1 `
        -Procmon ./bin/procmon/Procmon64.exe -Python ./.venv/Scripts/python.exe -Mode test
    ```
 
-2. Observe both monitors during the probe. The script starts the native
-   capture, waits for Procmon to become ready, runs `initialize.py` with
-   interface 11 and its default observation pauses, stops the capture, and
-   prints the PML size in bytes.
+2. Observe both monitors during the probe. The Python capture context waits
+   until Procmon is ready, runs the interface 11 probe under the caller's
+   user privileges, then stops Procmon and prints the PML size in bytes.
+   Each native call has its own JSONL stage markers. The probe starts each
+   call as soon as it can and services immediate host responses. If it still
+   needs the initialization result, it waits up to five seconds for it.
 3. Use `-Mode real` for the real capture. Both modes use the same capture
    procedure and differ in output location.
+4. To export after the capture closes, add `-Export csv` or `-Export xml`
+   to the PowerShell command. When calling `capture_widevinecdm_init.py`
+   directly with `--procmon`, use `--export csv` or `--export xml`. CSV contains event
+   rows. XML uses Procmon's `/SaveAs1` to include call stacks.
 
-For a manual run, `initialize.py --wait-for-enter` displays the probe PID and
-pauses before Widevine loads. The capture script starts the probe directly.
+For a manual run, `capture_widevinecdm_init.py --wait-for-enter` displays the probe PID
+and pauses before Widevine loads. Automated capture starts the probe
+directly. Before starting Procmon, the runner writes a temporary PMC with
+an include rule for the Python probe's PID and enables **Drop Filtered
+Events**. The helper loads that configuration before capture. The PML contains
+events attributed to the probe PID, which is also recorded in the JSONL.
+Activity attributed to other processes, including system-wide driver loads,
+falls outside this capture.
 
 [Procmon documentation](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon)
 
@@ -74,9 +87,10 @@ Procmon version and display setup with the capture.
 
 ## Expected outputs
 
-Keep the original `.pml` and the probe's generated `*_initialize.jsonl` in
-`artifacts/test/<datetime>/` for test runs and directly in `artifacts/real/`
-for real runs. Retain the capture in native PML format and record its size
-before deciding whether to export it. After execution, record what the
-capture establishes in `docs/result_interpretation.md`.
+Keep the original `.pml`, probe's `*_initialize.jsonl`, and any requested
+export in `artifacts/test/<datetime>/` for test runs and directly in
+`artifacts/real/` for real runs. The default saves the native PML and stage
+log. An export uses the PML's base filename and the requested extension.
+After execution, record what the capture establishes in
+`docs/result_interpretation.md`.
 

@@ -1,13 +1,18 @@
-"""Probe Widevine's native initialization stages from an x64 Windows process."""
+"""Capture Procmon logs during widevinecdm.dll initialization on x64 Windows.
+
+Use --procmon to capture activity across the Widevine startup sequence.
+The JSONL stage log timestamps each native call, including the CDM
+instance's Initialize() call.
+"""
 
 import argparse
+from contextlib import contextmanager, nullcontext
 import ctypes as C
 from datetime import datetime, timezone
 import faulthandler
 import heapq
 from itertools import count
 import json
-import math
 import os
 from pathlib import Path
 import queue
@@ -17,6 +22,7 @@ from threading import Lock
 import time
 
 from helpers.project import artifacts_directory, widevine_dll_path
+from procmon_capture import capture
 
 
 KEY_SYSTEM = b"com.widevine.alpha"
@@ -33,6 +39,32 @@ QUERY_OUTPUT_PROTECTION_RESPONSE = 17
 STORAGE_ID_RESPONSE = 18
 DESTROY = 19
 QUERY_FAILED = 1
+INITIALIZATION_TIMEOUT_SECONDS = 5.0
+
+
+class StageLog:
+    def __init__(self, stream):
+        self.stream = stream
+        self.lock = Lock()
+
+    def record(self, event, **fields):
+        with self.lock:
+            line = json.dumps({"utc": datetime.now(timezone.utc).isoformat(),
+                               "event": event, **fields})
+            print(line, file=self.stream, flush=True)
+            print(line, flush=True)
+
+    @contextmanager
+    def stage(self, name, **fields):
+        self.record("begin", stage=name, **fields)
+        result = {}
+        try:
+            yield result
+        except BaseException as error:
+            self.record("error", stage=name, message=str(error))
+            raise
+        else:
+            self.record("end", stage=name, **result)
 
 
 class PlatformChallengeResponse(C.Structure):
@@ -59,9 +91,9 @@ class DiagnosticHost:
     for those interactions.
     """
 
-    def __init__(self, interface, record):
+    def __init__(self, interface, log):
         self.interface = interface
-        self.record = record
+        self.log = log
         self.initialized = None
         self.incoming = queue.SimpleQueue()
         self.pending = []
@@ -102,7 +134,7 @@ class DiagnosticHost:
 
     def _get_host(self, version, user_data):
         accepted = version == self.interface and user_data == self.address
-        self.record("GetCdmHost", version=version, accepted=accepted)
+        self.log.record("GetCdmHost", version=version, accepted=accepted)
         if accepted:
             return self.address
         return None
@@ -111,7 +143,7 @@ class DiagnosticHost:
         @C.CFUNCTYPE(result, PTR, *arguments)
         def invoke(_host, *values):
             if name != "GetCurrentWallTime":
-                self.record("host_callback", method=name, arguments=values)
+                self.log.record("host_callback", method=name, arguments=values)
             if handler is not None:
                 return handler(*values)
             return None
@@ -120,6 +152,7 @@ class DiagnosticHost:
 
     def _on_initialized(self, success):
         self.initialized = success
+        self.incoming.put(None)
 
     def _schedule(self, delay, slot, types, arguments):
         self.incoming.put((time.monotonic() + delay, slot, types, arguments))
@@ -138,28 +171,42 @@ class DiagnosticHost:
     def _report_storage_unavailable(self, version):
         self._schedule(0, STORAGE_ID_RESPONSE, (U32, PTR, U32), (version, None, 0))
 
-    def observe(self, instance, seconds):
-        deadline = time.monotonic() + seconds
-        while time.monotonic() < deadline:
-            while not self.incoming.empty():
-                due, slot, types, arguments = self.incoming.get_nowait()
+    def finish_initialization(self, instance):
+        deadline = time.monotonic() + INITIALIZATION_TIMEOUT_SECONDS
+
+        def schedule(item):
+            if item is not None:
+                due, slot, types, arguments = item
                 heapq.heappush(self.pending, (due, next(self.order), slot, types, arguments))
+
+        while True:
+            try:
+                while True:
+                    schedule(self.incoming.get_nowait())
+            except queue.Empty:
+                pass
             now = time.monotonic()
+            if self.initialized is False:
+                raise RuntimeError("CDM reported unsuccessful initialization")
+            if now >= deadline:
+                raise RuntimeError("Timed out servicing CDM initialization callbacks")
             if self.pending and self.pending[0][0] <= now:
                 _, _, slot, types, arguments = heapq.heappop(self.pending)
-                call_virtual(instance, slot, types, arguments)
+                with self.log.stage("CDM.HostResponse", slot=slot):
+                    call_virtual(instance, slot, types, arguments)
                 continue
-            wake = deadline
-            if self.pending:
-                wake = min(wake, self.pending[0][0])
-            time.sleep(max(0, min(0.02, wake - now)))
+            if self.initialized is True:
+                return
+            wake = min(deadline, self.pending[0][0]) if self.pending else deadline
+            try:
+                schedule(self.incoming.get(timeout=max(0, wake - now)))
+            except queue.Empty:
+                continue
 
 
-def probe(path, args, record):
-    record("begin", stage="LoadLibrary", dll=str(path))
-    dll = C.CDLL(str(path))
-    record("end", stage="LoadLibrary")
-    time.sleep(args.pause)
+def probe(path, interface, log):
+    with log.stage("LoadLibrary", dll=str(path)):
+        dll = C.CDLL(str(path))
 
     module_init = dll.InitializeCdmModule_4
     module_deinit = dll.DeinitializeCdmModule
@@ -171,88 +218,94 @@ def probe(path, args, record):
     create.argtypes = [C.c_int, C.c_char_p, U32, GET_HOST, PTR]
     create.restype = PTR
 
-    record("begin", stage="InitializeCdmModule_4")
-    module_init()
-    record("end", stage="InitializeCdmModule_4")
+    with log.stage("InitializeCdmModule_4"):
+        module_init()
     try:
-        time.sleep(args.pause)
-        dll_version = version()
-        record("cdm_version", version=dll_version.decode("ascii") if dll_version else None)
-        host = DiagnosticHost(args.interface, record)
-        record("begin", stage="CreateCdmInstance", interface=args.interface)
-        instance = create(args.interface, KEY_SYSTEM, len(KEY_SYSTEM), host.get_host, host.address)
-        record("end", stage="CreateCdmInstance", created=bool(instance))
-        if not instance:
-            raise RuntimeError("CreateCdmInstance returned NULL")
+        with log.stage("GetCdmVersion"):
+            dll_version = version()
+        log.record("cdm_version", version=dll_version.decode("ascii") if dll_version else None)
+        host = DiagnosticHost(interface, log)
+        with log.stage("CreateCdmInstance", interface=interface) as result:
+            instance = create(interface, KEY_SYSTEM, len(KEY_SYSTEM), host.get_host, host.address)
+            result["created"] = bool(instance)
+            if not instance:
+                raise RuntimeError("CreateCdmInstance returned NULL")
         try:
-            time.sleep(args.pause)
-            record("begin", stage="CDM.Initialize", distinctive_identifier=False,
-                   persistent_state=False, hardware_secure_codecs=False)
-            call_virtual(instance, INITIALIZE, (BOOL, BOOL, BOOL), (False, False, False))
-            record("end", stage="CDM.Initialize")
-            host.observe(instance, args.observe)
-            record("observation_end", initialized=host.initialized)
-            if host.initialized is not True:
-                raise RuntimeError("CDM initialization failed or gave no success callback")
+            with log.stage("CDM.Initialize", distinctive_identifier=False,
+                           persistent_state=False, hardware_secure_codecs=False):
+                call_virtual(instance, INITIALIZE, (BOOL, BOOL, BOOL), (False, False, False))
+            host.finish_initialization(instance)
         finally:
-            record("begin", stage="CDM.Destroy")
-            call_virtual(instance, DESTROY)
-            record("end", stage="CDM.Destroy")
+            with log.stage("CDM.Destroy"):
+                call_virtual(instance, DESTROY)
     finally:
-        record("begin", stage="DeinitializeCdmModule")
-        module_deinit()
-        record("end", stage="DeinitializeCdmModule")
+        with log.stage("DeinitializeCdmModule"):
+            module_deinit()
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--interface", choices=(10, 11), type=int, default=11,
                         help="native CDM and host interface version (default: 11)")
-    parser.add_argument("--pause", type=float, default=3.0,
-                        help="seconds between native startup stages (default: 3)")
-    parser.add_argument("--observe", type=float, default=5.0,
-                        help="seconds to service callbacks after Initialize (default: 5)")
     parser.add_argument("--output-dir", type=Path,
                         help="existing run directory under this experiment's artifacts")
+    parser.add_argument("--procmon", type=Path,
+                        help="Procmon executable for a native PML capture")
+    parser.add_argument("--export", choices=("none", "csv", "xml"), default="none",
+                        help="optional Procmon export alongside PML (XML includes call stacks)")
+    parser.add_argument("--mode", choices=("test", "real"), default="test",
+                        help="output layout for a Procmon capture (default: test)")
     parser.add_argument("--wait-for-enter", action="store_true",
                         help="show the probe PID and wait before loading Widevine")
     args = parser.parse_args()
-    if not math.isfinite(args.pause) or args.pause < 0:
-        parser.error("--pause must be finite and nonnegative")
-    if not math.isfinite(args.observe) or args.observe <= 0:
-        parser.error("--observe must be finite and positive")
+    if args.export != "none" and not args.procmon:
+        parser.error("--export requires --procmon")
     if sys.platform != "win32" or sys.version_info < (3, 10):
         parser.error("requires Windows and CPython 3.10 or newer")
     if sysconfig.get_platform() != "win-amd64" or sys.implementation.name != "cpython":
         parser.error("requires x64 CPython")
 
     artifacts = artifacts_directory()
+    run_id = datetime.now().strftime("%Y-%m-%d_%H%M%S_%f")
     output_dir = args.output_dir.resolve() if args.output_dir else artifacts
+    if args.procmon:
+        if args.output_dir:
+            parser.error("--output-dir cannot be combined with --procmon")
+        if not args.procmon.is_file():
+            parser.error("--procmon must point to the Procmon executable")
+        output_dir = artifacts / args.mode
+        if args.mode == "test":
+            output_dir /= run_id
+        output_dir.mkdir(parents=True, exist_ok=args.mode == "real")
     if not output_dir.is_relative_to(artifacts) or not output_dir.is_dir():
         parser.error("--output-dir must be an existing directory under artifacts")
     if args.wait_for_enter:
         input(f"Probe PID {os.getpid()}. Press Enter to start: ")
-    run_id = datetime.now().strftime("%Y-%m-%d_%H%M%S_%f")
     log_path = output_dir / f"{run_id}_{os.getpid()}_initialize.jsonl"
+    pml_path = output_dir / f"{run_id}_procmon.pml"
+    capture_context = (
+        capture(pml_path, executable=args.procmon, export_format=args.export)
+        if args.procmon else nullcontext()
+    )
     print(f"Log: {log_path}", flush=True)
-    with log_path.open("x", encoding="utf-8") as log:
-        write_lock = Lock()
-
-        def record(event, **fields):
-            with write_lock:
-                line = json.dumps({"utc": datetime.now(timezone.utc).isoformat(),
-                                   "event": event, **fields})
-                print(line, file=log, flush=True)
-                print(line, flush=True)
-
+    with log_path.open("x", encoding="utf-8") as stream:
+        log = StageLog(stream)
         faulthandler.enable()
         try:
-            probe(widevine_dll_path(), args, record)
+            path = widevine_dll_path()
+            with capture_context:
+                log.record("probe_start", pid=os.getpid(),
+                           elevated=bool(C.windll.shell32.IsUserAnAdmin()))
+                probe(path, args.interface, log)
         except (AttributeError, OSError, RuntimeError, ValueError) as error:
-            record("error", message=str(error))
+            log.record("error", message=str(error))
             return 1
         finally:
             faulthandler.disable()
+    if args.procmon:
+        print(f"PML: {pml_path}\nPML size: {pml_path.stat().st_size} bytes")
+    if args.export != "none":
+        print(f"Export: {pml_path.with_suffix('.' + args.export)}")
     return 0
 
 
