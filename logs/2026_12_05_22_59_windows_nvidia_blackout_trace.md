@@ -27,10 +27,15 @@ blackout has no exact timestamp to tie to that variation.
 
 **Host-side VSync interrupts continued at about 60 Hz throughout the
 blackout hover window.** Each hover recorded 480 `VSyncInterrupt` events in
-the eight seconds after the cue. The longest interval on `005` was 16.79 ms,
-compared with 16.91 ms on `002` and 16.92 ms on `003`. The blackout hover
-also lacked the VidPn timing and hotplug events recorded during DP 1.2
-enable. [VSync cadence](../experiments/windows_mst_daisychain_etw_parse/2026-12-05_150853_compare_thumbnail_blackout/artifacts/vsync_cadence.csv)
+the eight seconds after the cue. The longest interval was 16.79 ms on the
+blackout hover (`005`), 16.91 ms on `002`, and 16.92 ms on `003`. Neither
+`002` nor `003` had a reported symptom.
+[VSync cadence](../experiments/windows_mst_daisychain_etw_parse/2026-12-05_150853_compare_thumbnail_blackout/artifacts/vsync_cadence.csv)
+
+In a separate check, we used DP 1.2 enable as a reference for a known
+display-path change. The screen went black during hover `005`, and its
+trace contained none of the VidPn timing or hotplug events recorded during
+DP 1.2 enable.
 
 For future firmware reverse engineering, keep monitor-side handling of
 vertical sync timing in scope. One working hypothesis is that VSync
