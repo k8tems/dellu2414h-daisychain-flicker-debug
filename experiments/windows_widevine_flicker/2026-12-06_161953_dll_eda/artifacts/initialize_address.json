@@ -1,0 +1,174 @@
+{
+  "method": "Static inspection of the Windows x64 PE in Ghidra",
+  "dll_sha256": "7b44e84403fbb3faee15ca2d56eb8432fdf4eb68812c4460abdd20972528e825",
+  "ghidra_image_base": "0x180000000",
+  "cdm_interface_version": 11,
+  "initialize_vtable_slot": 0,
+  "factory_entry": "0x1801d4d90",
+  "factory_interface_check": [
+    {
+      "address": "1801d4dae",
+      "bytes": "83f90b",
+      "instruction": "CMP ECX,0xb",
+      "comment": null
+    },
+    {
+      "address": "1801d4db1",
+      "bytes": "0f841b010000",
+      "instruction": "JZ 0x1801d4ed2",
+      "comment": null
+    }
+  ],
+  "factory_branch_and_return": [
+    {
+      "address": "1801d4ed2",
+      "bytes": "b90b000000",
+      "instruction": "MOV ECX,0xb",
+      "comment": null
+    },
+    {
+      "address": "1801d4fd7",
+      "bytes": "4889f9",
+      "instruction": "MOV RCX,RDI",
+      "comment": null
+    },
+    {
+      "address": "1801d4fda",
+      "bytes": "e851370000",
+      "instruction": "CALL 0x1801d8730",
+      "comment": null
+    },
+    {
+      "address": "1801d4fdf",
+      "bytes": "488d7708",
+      "instruction": "LEA RSI,[RDI + 0x8]",
+      "comment": null
+    },
+    {
+      "address": "1801d4fe3",
+      "bytes": "4885ff",
+      "instruction": "TEST RDI,RDI",
+      "comment": null
+    },
+    {
+      "address": "1801d4fe6",
+      "bytes": "480f44f7",
+      "instruction": "CMOVZ RSI,RDI",
+      "comment": null
+    },
+    {
+      "address": "1801d5023",
+      "bytes": "4889f0",
+      "instruction": "MOV RAX,RSI",
+      "comment": null
+    },
+    {
+      "address": "1801d502d",
+      "bytes": "c3",
+      "instruction": "RET",
+      "comment": null
+    }
+  ],
+  "constructor_entry": "0x1801d8730",
+  "constructor_vtable_stores": [
+    {
+      "address": "1801d8756",
+      "bytes": "488d05034b5c00",
+      "instruction": "LEA RAX,[0x18079d260]",
+      "comment": null
+    },
+    {
+      "address": "1801d875d",
+      "bytes": "488901",
+      "instruction": "MOV qword ptr [RCX],RAX",
+      "comment": null
+    },
+    {
+      "address": "1801d8760",
+      "bytes": "488d05a94b5c00",
+      "instruction": "LEA RAX,[0x18079d310]",
+      "comment": null
+    },
+    {
+      "address": "1801d8767",
+      "bytes": "48894108",
+      "instruction": "MOV qword ptr [RCX + 0x8],RAX",
+      "comment": null
+    }
+  ],
+  "vtable_memory": {
+    "address": "18079d310",
+    "length": 32,
+    "hex": "60 88 1d 80 01 00 00 00 80 88 1d 80 01 00 00 00 70 89 1d 80 01 00 00 00 50 8b 1d 80 01 00 00 00",
+    "ascii": "`...............p.......P.......",
+    "gaps": []
+  },
+  "initialize_entry": "0x1801d8860",
+  "initialize_entry_rva": "0x1d8860",
+  "initialize_entry_instructions": [
+    {
+      "address": "1801d8860",
+      "bytes": "488b4908",
+      "instruction": "MOV RCX,qword ptr [RCX + 0x8]",
+      "comment": null
+    },
+    {
+      "address": "1801d8864",
+      "bytes": "e997e40400",
+      "instruction": "JMP 0x180226d00",
+      "comment": null
+    }
+  ],
+  "implementation_entry": "0x180226d00",
+  "implementation_entry_rva": "0x226d00",
+  "implementation_first_instructions": [
+    {
+      "address": "180226d00",
+      "bytes": "56",
+      "instruction": "PUSH RSI",
+      "comment": null
+    },
+    {
+      "address": "180226d01",
+      "bytes": "57",
+      "instruction": "PUSH RDI",
+      "comment": null
+    },
+    {
+      "address": "180226d02",
+      "bytes": "4883ec28",
+      "instruction": "SUB RSP,0x28",
+      "comment": null
+    },
+    {
+      "address": "180226d06",
+      "bytes": "4889cf",
+      "instruction": "MOV RDI,RCX",
+      "comment": null
+    },
+    {
+      "address": "180226d09",
+      "bytes": "40b601",
+      "instruction": "MOV SIL,0x1",
+      "comment": null
+    },
+    {
+      "address": "180226d0c",
+      "bytes": "80797a00",
+      "instruction": "CMP byte ptr [RCX + 0x7a],0x0",
+      "comment": null
+    },
+    {
+      "address": "180226d10",
+      "bytes": "751d",
+      "instruction": "JNZ 0x180226d2f",
+      "comment": null
+    },
+    {
+      "address": "180226d12",
+      "bytes": "885778",
+      "instruction": "MOV byte ptr [RDI + 0x78],DL",
+      "comment": null
+    }
+  ]
+}
