@@ -1,0 +1,17 @@
+{"utc": "2026-12-06T06:22:55.637238+00:00", "event": "begin", "stage": "LoadLibrary", "dll": "E:\\Projects\\dellu2414h-daisychain-flicker-debug\\bin\\widevine\\widevinecdm.dll"}
+{"utc": "2026-12-06T06:22:55.640236+00:00", "event": "end", "stage": "LoadLibrary"}
+{"utc": "2026-12-06T06:22:58.644190+00:00", "event": "begin", "stage": "InitializeCdmModule_4"}
+{"utc": "2026-12-06T06:22:58.644190+00:00", "event": "end", "stage": "InitializeCdmModule_4"}
+{"utc": "2026-12-06T06:23:01.645043+00:00", "event": "cdm_version", "version": "4.10.3112.0"}
+{"utc": "2026-12-06T06:23:01.646561+00:00", "event": "begin", "stage": "CreateCdmInstance", "interface": 11}
+{"utc": "2026-12-06T06:23:01.646561+00:00", "event": "GetCdmHost", "version": 11, "accepted": true}
+{"utc": "2026-12-06T06:23:01.647722+00:00", "event": "end", "stage": "CreateCdmInstance", "created": true}
+{"utc": "2026-12-06T06:23:04.649113+00:00", "event": "begin", "stage": "CDM.Initialize", "distinctive_identifier": false, "persistent_state": false, "hardware_secure_codecs": false}
+{"utc": "2026-12-06T06:23:04.915392+00:00", "event": "host_callback", "method": "QueryOutputProtectionStatus", "arguments": []}
+{"utc": "2026-12-06T06:23:04.915899+00:00", "event": "host_callback", "method": "OnInitialized", "arguments": [true]}
+{"utc": "2026-12-06T06:23:04.915899+00:00", "event": "end", "stage": "CDM.Initialize"}
+{"utc": "2026-12-06T06:23:09.912019+00:00", "event": "observation_end", "initialized": true}
+{"utc": "2026-12-06T06:23:09.912019+00:00", "event": "begin", "stage": "CDM.Destroy"}
+{"utc": "2026-12-06T06:23:09.912019+00:00", "event": "end", "stage": "CDM.Destroy"}
+{"utc": "2026-12-06T06:23:09.912523+00:00", "event": "begin", "stage": "DeinitializeCdmModule"}
+{"utc": "2026-12-06T06:23:09.912523+00:00", "event": "end", "stage": "DeinitializeCdmModule"}
