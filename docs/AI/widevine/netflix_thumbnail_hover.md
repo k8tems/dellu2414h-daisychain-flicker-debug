@@ -20,3 +20,33 @@ HDCP receiver, which may be a repeater in an MST chain. The decoded parameters
 establish the enable request. Whether authentication on the DisplayPort link caused the
 flicker remains unverified.
 [Windows driver path](https://learn.microsoft.com/en-us/windows-hardware/drivers/display/setting-the-protection-level-for-a-protected-output) · [HDCP on DisplayPort](https://www.digital-cp.com/sites/default/files/specifications/HDCP%20on%20DisplayPort%20Specification%20Rev2_3.pdf)
+
+The operator reports that enabling HDCP on the U2414H causes flicker or
+blackout only when the monitor's DisplayPort 1.2 setting is enabled.
+
+## HDCP 1.x reference sequence
+
+The NVIDIA driver-to-GPU command and status paths are hypotheses. The
+GPU-to-monitor exchange shows the specified HDCP 1.x protocol over
+DisplayPort. The experiment did not capture AUX traffic or verify which
+HDCP version was negotiated.
+[HDCP 1.x DisplayPort specification, first part of authentication](https://www.digital-cp.com/sites/default/files/specifications/HDCP%20on%20DisplayPort%20Specification%20Rev1_1.pdf#page=9)
+
+```text
+NVIDIA driver        GPU / firmware               Monitor / repeater
+      |                     |                              |
+      |-- Enable HDCP ----->|                              |
+      |                     |-- Read Bcaps over AUX ------>|
+      |                     |<-- Receiver capabilities ----|
+      |                     |-- Write An and Aksv -------->|
+      |                     |-- Read Bksv ---------------->|
+      |                     |<-- Receiver Bksv ------------|
+      |                     |-- Read R0' ----------------->|
+      |                     |<-- Receiver R0' -------------|
+      |                     | Compare R0 with R0'          |
+      |                     |-- Encrypt if R0 matches ---->|
+      |<-- Report status ---|                              |
+```
+
+The diagram omits AUX acknowledgments and the additional downstream
+authentication steps for an MST repeater.
