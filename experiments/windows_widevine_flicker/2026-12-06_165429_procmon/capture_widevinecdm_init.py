@@ -1,8 +1,7 @@
 """Capture Procmon logs during widevinecdm.dll initialization on x64 Windows.
 
-Use --procmon to capture activity across the Widevine startup sequence.
-The JSONL stage log timestamps each native call, including the CDM
-instance's Initialize() call.
+Use --procmon to capture activity during the CDM instance's Initialize()
+call. The JSONL stage log timestamps the full Widevine startup sequence.
 """
 
 import argparse
@@ -204,7 +203,7 @@ class DiagnosticHost:
                 continue
 
 
-def probe(path, interface, log):
+def probe(path, interface, log, capture_context):
     with log.stage("LoadLibrary", dll=str(path)):
         dll = C.CDLL(str(path))
 
@@ -231,9 +230,10 @@ def probe(path, interface, log):
             if not instance:
                 raise RuntimeError("CreateCdmInstance returned NULL")
         try:
-            with log.stage("CDM.Initialize", distinctive_identifier=False,
-                           persistent_state=False, hardware_secure_codecs=False):
-                call_virtual(instance, INITIALIZE, (BOOL, BOOL, BOOL), (False, False, False))
+            with capture_context:
+                with log.stage("CDM.Initialize", distinctive_identifier=False,
+                               persistent_state=False, hardware_secure_codecs=False):
+                    call_virtual(instance, INITIALIZE, (BOOL, BOOL, BOOL), (False, False, False))
             host.finish_initialization(instance)
         finally:
             with log.stage("CDM.Destroy"):
@@ -273,10 +273,8 @@ def main():
             parser.error("--output-dir cannot be combined with --procmon")
         if not args.procmon.is_file():
             parser.error("--procmon must point to the Procmon executable")
-        output_dir = artifacts / args.mode
-        if args.mode == "test":
-            output_dir /= run_id
-        output_dir.mkdir(parents=True, exist_ok=args.mode == "real")
+        output_dir = artifacts / args.mode / run_id
+        output_dir.mkdir(parents=True)
     if not output_dir.is_relative_to(artifacts) or not output_dir.is_dir():
         parser.error("--output-dir must be an existing directory under artifacts")
     if args.wait_for_enter:
@@ -293,10 +291,9 @@ def main():
         faulthandler.enable()
         try:
             path = widevine_dll_path()
-            with capture_context:
-                log.record("probe_start", pid=os.getpid(),
-                           elevated=bool(C.windll.shell32.IsUserAnAdmin()))
-                probe(path, args.interface, log)
+            log.record("probe_start", pid=os.getpid(),
+                       elevated=bool(C.windll.shell32.IsUserAnAdmin()))
+            probe(path, args.interface, log, capture_context)
         except (AttributeError, OSError, RuntimeError, ValueError) as error:
             log.record("error", message=str(error))
             return 1

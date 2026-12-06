@@ -55,12 +55,14 @@ The bundled `paths.example.ini` resolves the canonical DLL. A machine-local
        -Procmon ./bin/procmon/Procmon64.exe -Python ./.venv/Scripts/python.exe -Mode test
    ```
 
-2. Observe both monitors during the probe. The Python capture context waits
-   until Procmon is ready, runs the interface 11 probe under the caller's
-   user privileges, then stops Procmon and prints the PML size in bytes.
-   Each native call has its own JSONL stage markers. The probe starts each
-   call as soon as it can and services immediate host responses. If it still
+2. Observe both monitors during the probe. The interface 11 probe runs under
+   the caller's privileges. It loads the DLL and creates the CDM instance
+   before starting Procmon. Once Procmon is ready, the probe calls the
+   instance's `Initialize()` method and then stops the capture. It services
+   queued host responses and destroys the instance afterward. If it still
    needs the initialization result, it waits up to five seconds for it.
+   The JSONL includes stage markers for the full probe and the script prints
+   the PML size in bytes.
 3. Use `-Mode real` for the real capture. Both modes use the same capture
    procedure and differ in output location.
 4. To export after the capture closes, add `-Export csv` or `-Export xml`
@@ -88,8 +90,8 @@ Procmon version and display setup with the capture.
 ## Expected outputs
 
 Keep the original `.pml`, probe's `*_initialize.jsonl`, and any requested
-export in `artifacts/test/<datetime>/` for test runs and directly in
-`artifacts/real/` for real runs. The default saves the native PML and stage
+export in `artifacts/test/<datetime>/` for test runs and
+`artifacts/real/<datetime>/` for real runs. The default saves the native PML and stage
 log. An export uses the PML's base filename and the requested extension.
 After execution, record what the capture establishes in
 `docs/result_interpretation.md`.

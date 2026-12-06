@@ -1,0 +1,21 @@
+{"utc": "2026-12-06T09:44:27.920688+00:00", "event": "probe_start", "pid": 21956, "elevated": false}
+{"utc": "2026-12-06T09:44:27.920688+00:00", "event": "begin", "stage": "LoadLibrary", "dll": "E:\\Projects\\dellu2414h-daisychain-flicker-debug\\bin\\widevine\\widevinecdm.dll"}
+{"utc": "2026-12-06T09:44:27.923710+00:00", "event": "end", "stage": "LoadLibrary"}
+{"utc": "2026-12-06T09:44:27.923710+00:00", "event": "begin", "stage": "InitializeCdmModule_4"}
+{"utc": "2026-12-06T09:44:27.923710+00:00", "event": "end", "stage": "InitializeCdmModule_4"}
+{"utc": "2026-12-06T09:44:27.923710+00:00", "event": "begin", "stage": "GetCdmVersion"}
+{"utc": "2026-12-06T09:44:27.923710+00:00", "event": "end", "stage": "GetCdmVersion"}
+{"utc": "2026-12-06T09:44:27.925217+00:00", "event": "cdm_version", "version": "4.10.3112.0"}
+{"utc": "2026-12-06T09:44:27.926226+00:00", "event": "begin", "stage": "CreateCdmInstance", "interface": 11}
+{"utc": "2026-12-06T09:44:27.926226+00:00", "event": "GetCdmHost", "version": 11, "accepted": true}
+{"utc": "2026-12-06T09:44:27.927226+00:00", "event": "end", "stage": "CreateCdmInstance", "created": true}
+{"utc": "2026-12-06T09:44:32.393242+00:00", "event": "begin", "stage": "CDM.Initialize", "distinctive_identifier": false, "persistent_state": false, "hardware_secure_codecs": false}
+{"utc": "2026-12-06T09:44:32.675951+00:00", "event": "host_callback", "method": "QueryOutputProtectionStatus", "arguments": []}
+{"utc": "2026-12-06T09:44:32.676308+00:00", "event": "host_callback", "method": "OnInitialized", "arguments": [true]}
+{"utc": "2026-12-06T09:44:32.676308+00:00", "event": "end", "stage": "CDM.Initialize"}
+{"utc": "2026-12-06T09:44:44.980972+00:00", "event": "begin", "stage": "CDM.HostResponse", "slot": 17}
+{"utc": "2026-12-06T09:44:44.980972+00:00", "event": "end", "stage": "CDM.HostResponse"}
+{"utc": "2026-12-06T09:44:44.980972+00:00", "event": "begin", "stage": "CDM.Destroy"}
+{"utc": "2026-12-06T09:44:44.980972+00:00", "event": "end", "stage": "CDM.Destroy"}
+{"utc": "2026-12-06T09:44:44.980972+00:00", "event": "begin", "stage": "DeinitializeCdmModule"}
+{"utc": "2026-12-06T09:44:44.980972+00:00", "event": "end", "stage": "DeinitializeCdmModule"}
