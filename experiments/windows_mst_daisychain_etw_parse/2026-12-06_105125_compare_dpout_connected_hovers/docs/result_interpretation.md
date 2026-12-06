@@ -1,9 +1,9 @@
 # DP Out connected hover comparison
 
-The clearest difference from normal hover `001` was a cluster of DxgKrnl
-output-protection and Plug and Play events in each of the three symptomatic
-hovers. Windows and NVIDIA polling continued to show both display paths
-throughout. VSync interrupt records for Windows target `4612` stayed
+The clearest difference from normal hovers `001` and `005` was a cluster of
+DxgKrnl output-protection and Plug and Play events in each of the three
+symptomatic hovers. Windows and NVIDIA polling continued to show both
+display paths throughout. VSync interrupt records for Windows target `4612` stayed
 regular in all four hovers. Target `4613` had gaps even in the normal hover,
 with the longest gap on `011`. These are candidate signals for comparison
 with the video, whose symptom frames have yet to be aligned to the trace.
@@ -32,13 +32,21 @@ ETL header's FILETIME.
 
 The three symptomatic steps each recorded 27 Output Protection Manager
 (OPM) events, 54 internal IOCTL dispatch records, and four Plug and Play
-dispatch records. The normal control and all four pre-cue intervals had
-zero records in these three groups. All OPM records in the three bursts
+dispatch records. The original control (`001`) and all four pre-cue
+intervals had zero records in these three groups. All OPM records in the three bursts
 had process ID `22536`, thread ID `22356`, and `Status=0x0`.
+
+A follow-up scan used `005_thumbnail`, annotated “normal hover,” as a
+second control for HDCP activity. Across all 508,955 DxgKrnl records in
+that step, including the pre-cue interval, the scan found zero HDCP or
+OPM events and zero matching Plug and Play or internal IOCTL dispatch
+records. The table includes this follow-up result.
+[Second control ETL](../../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_134808_977399_dpout_connected/005_thumbnail/graphics.etl)
 
 | Step | First protected output created, target `4612` | Second protected output created, target `4613` | Last protected output destroyed |
 | --- | ---: | ---: | ---: |
 | `001` | None | None | None |
+| `005` | None | None | None |
 | `007` | +1.110 s | +1.386 s | +1.682 s |
 | `008` | +1.014 s | +1.062 s | +1.130 s |
 | `011` | +1.309 s | +1.357 s | +1.429 s |
@@ -67,8 +75,8 @@ None of the three OPM sequences overlapped a VSync interrupt gap of
 25 ms or longer on either target. In particular, the roughly 700 ms
 gap on `011` began more than five seconds after its OPM sequence ended.
 Output protection is a candidate for a frame-aligned comparison because
-the sequence occurred in every symptomatic step and was absent from
-the one normal control. Causality and the sequence's specificity across
+the sequence occurred in all three symptomatic steps and was absent from
+both normal controls. Causality and the sequence's specificity across
 other normal hovers remain open.
 [Individual VSync gaps](../artifacts/vsync_gaps.csv)
 
