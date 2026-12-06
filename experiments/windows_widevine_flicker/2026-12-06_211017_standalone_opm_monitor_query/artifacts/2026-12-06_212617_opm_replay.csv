@@ -1,0 +1,3 @@
+display,hmonitor,left,top,right,bottom,semantics,hresult,output_count,call_ms
+\\.\DISPLAY1,0x7B20981,1920,0,3840,1080,1,0x00000000,1,15.692
+\\.\DISPLAY2,0x11610677,0,0,1920,1080,1,0x00000000,1,15.137
