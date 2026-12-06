@@ -1,0 +1,61 @@
+// Run while paused on the first instruction of OPMGetVideoOutputsFromHMONITOR.
+cmp rip, dxva2.dll:OPMGetVideoOutputsFromHMONITOR
+jne wrong_entry
+
+mov $opmReturn, ptr(rsp)
+mov $opmCallerRsp, rsp+8
+mov $opmThread, tid()
+mov $opmCountOut, r8
+mov $opmArrayOut, r9
+cmp $opmReturn, 0
+je invalid_return
+
+// Run to the caller before reading the output parameters.
+run $opmReturn
+cmp rip, $opmReturn
+jne unexpected_stop
+cmp tid(), $opmThread
+jne unexpected_stop
+cmp rsp, $opmCallerRsp
+jne unexpected_stop
+cmp eax, 0
+jne failed_call
+
+mov $opmCount, dword($opmCountOut)
+cmp $opmCount, 0
+je no_outputs
+mov $opmArray, ptr($opmArrayOut)
+cmp $opmArray, 0
+je missing_pointer
+mov $opmFirst, ptr($opmArray)
+cmp $opmFirst, 0
+je missing_pointer
+mov $opmVtable, ptr($opmFirst)
+cmp $opmVtable, 0
+je missing_pointer
+log "OPM count={u:$opmCount} array={p:$opmArray} first output={p:$opmFirst} vtable base={p:$opmVtable}"
+ret
+
+wrong_entry:
+log "Run this script at the entry to dxva2.dll:OPMGetVideoOutputsFromHMONITOR."
+ret
+
+invalid_return:
+log "Could not read the return address from RSP."
+ret
+
+unexpected_stop:
+log "Stopped before the expected return at {p:$opmReturn} on thread {x:$opmThread}. Output parameters were not read."
+ret
+
+failed_call:
+log "OPMGetVideoOutputsFromHMONITOR returned HRESULT 0x{x:eax}."
+ret
+
+no_outputs:
+log "OPMGetVideoOutputsFromHMONITOR returned no outputs."
+ret
+
+missing_pointer:
+log "Could not follow the first OPM output to its vtable."
+ret

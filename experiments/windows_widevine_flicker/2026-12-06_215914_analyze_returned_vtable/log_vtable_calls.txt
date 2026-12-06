@@ -1,0 +1,76 @@
+// Run while paused with dxva2.dll loaded. These targets come from the live vtable dump.
+// Dump vtable VA 00007FF9D55F2288, dxva2.dll base 00007FF9D55D0000.
+// Existing software breakpoints at these addresses become logging breakpoints.
+// Fast resume must be off so x64dbg prints the log for a non-stopping breakpoint.
+
+// Vtable +0x00 -> dxva2.dll RVA 0x8FC0
+bp dxva2.dll:$8FC0
+SetBreakpointSingleshoot dxva2.dll:$8FC0, 0
+SetBreakpointFastResume dxva2.dll:$8FC0, 0
+SetBreakpointCommandCondition dxva2.dll:$8FC0, 0
+SetBreakpointCondition dxva2.dll:$8FC0, 0
+SetBreakpointLogCondition dxva2.dll:$8FC0, 1
+SetBreakpointLog dxva2.dll:$8FC0, "IOPMVideoOutput vtable+0x00 QueryInterface"
+
+// Vtable +0x08 -> dxva2.dll RVA 0x8FA0
+bp dxva2.dll:$8FA0
+SetBreakpointSingleshoot dxva2.dll:$8FA0, 0
+SetBreakpointFastResume dxva2.dll:$8FA0, 0
+SetBreakpointCommandCondition dxva2.dll:$8FA0, 0
+SetBreakpointCondition dxva2.dll:$8FA0, 0
+SetBreakpointLogCondition dxva2.dll:$8FA0, 1
+SetBreakpointLog dxva2.dll:$8FA0, "IOPMVideoOutput vtable+0x08 AddRef"
+
+// Vtable +0x10 -> dxva2.dll RVA 0x8F80
+bp dxva2.dll:$8F80
+SetBreakpointSingleshoot dxva2.dll:$8F80, 0
+SetBreakpointFastResume dxva2.dll:$8F80, 0
+SetBreakpointCommandCondition dxva2.dll:$8F80, 0
+SetBreakpointCondition dxva2.dll:$8F80, 0
+SetBreakpointLogCondition dxva2.dll:$8F80, 1
+SetBreakpointLog dxva2.dll:$8F80, "IOPMVideoOutput vtable+0x10 Release"
+
+// Vtable +0x18 -> dxva2.dll RVA 0x5A00
+bp dxva2.dll:$5A00
+SetBreakpointSingleshoot dxva2.dll:$5A00, 0
+SetBreakpointFastResume dxva2.dll:$5A00, 0
+SetBreakpointCommandCondition dxva2.dll:$5A00, 0
+SetBreakpointCondition dxva2.dll:$5A00, 0
+SetBreakpointLogCondition dxva2.dll:$5A00, 1
+SetBreakpointLog dxva2.dll:$5A00, "IOPMVideoOutput vtable+0x18 StartInitialization"
+
+// Vtable +0x20 -> dxva2.dll RVA 0x53E0
+bp dxva2.dll:$53E0
+SetBreakpointSingleshoot dxva2.dll:$53E0, 0
+SetBreakpointFastResume dxva2.dll:$53E0, 0
+SetBreakpointCommandCondition dxva2.dll:$53E0, 0
+SetBreakpointCondition dxva2.dll:$53E0, 0
+SetBreakpointLogCondition dxva2.dll:$53E0, 1
+SetBreakpointLog dxva2.dll:$53E0, "IOPMVideoOutput vtable+0x20 FinishInitialization"
+
+// Vtable +0x28 -> dxva2.dll RVA 0x9CB0
+bp dxva2.dll:$9CB0
+SetBreakpointSingleshoot dxva2.dll:$9CB0, 0
+SetBreakpointFastResume dxva2.dll:$9CB0, 0
+SetBreakpointCommandCondition dxva2.dll:$9CB0, 0
+SetBreakpointCondition dxva2.dll:$9CB0, 0
+SetBreakpointLogCondition dxva2.dll:$9CB0, 1
+SetBreakpointLog dxva2.dll:$9CB0, "IOPMVideoOutput vtable+0x28 GetInformation"
+
+// Vtable +0x30 -> dxva2.dll RVA 0x1C280
+bp dxva2.dll:$1C280
+SetBreakpointSingleshoot dxva2.dll:$1C280, 0
+SetBreakpointFastResume dxva2.dll:$1C280, 0
+SetBreakpointCommandCondition dxva2.dll:$1C280, 0
+SetBreakpointCondition dxva2.dll:$1C280, 0
+SetBreakpointLogCondition dxva2.dll:$1C280, 1
+SetBreakpointLog dxva2.dll:$1C280, "IOPMVideoOutput vtable+0x30 COPPCompatibleGetInformation"
+
+// Vtable +0x38 -> dxva2.dll RVA 0x5C00
+bp dxva2.dll:$5C00
+SetBreakpointSingleshoot dxva2.dll:$5C00, 0
+SetBreakpointFastResume dxva2.dll:$5C00, 0
+SetBreakpointCommandCondition dxva2.dll:$5C00, 0
+SetBreakpointCondition dxva2.dll:$5C00, 0
+SetBreakpointLogCondition dxva2.dll:$5C00, 1
+SetBreakpointLog dxva2.dll:$5C00, "IOPMVideoOutput vtable+0x38 Configure"

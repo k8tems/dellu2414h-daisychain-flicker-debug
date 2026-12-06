@@ -1,0 +1,38 @@
+INT3 ブレークポイント at <dxva2.OPMGetVideoOutputsFromHMONITOR> (00007FF9D55DC3C0)!
+IOPMVideoOutput vtable+0x00 QueryInterface
+IOPMVideoOutput vtable+0x08 AddRef
+INT3 ブレークポイント at widevinecdm.00007FF8D3E2D713!
+IOPMVideoOutput vtable+0x08 AddRef
+IOPMVideoOutput vtable+0x10 Release
+IOPMVideoOutput vtable+0x18 StartInitialization
+INT3 ブレークポイント at dxva2.00007FF9D55D5B40!
+INT3 ブレークポイント at dxva2.00007FF9D55D69D0!
+INT3 ブレークポイント at dxva2.00007FF9D55D69D0!
+IOPMVideoOutput vtable+0x38 Configure <--- flicker after this is shown
+IOPMVideoOutput vtable+0x38 Configure
+INT3 ブレークポイント at widevinecdm.00007FF8D3E2D70E!
+INT3 ブレークポイント at <dxva2.OPMGetVideoOutputsFromHMONITOR> (00007FF9D55DC3C0)!
+IOPMVideoOutput vtable+0x00 QueryInterface
+IOPMVideoOutput vtable+0x08 AddRef
+INT3 ブレークポイント at widevinecdm.00007FF8D3E2D713!
+IOPMVideoOutput vtable+0x08 AddRef
+IOPMVideoOutput vtable+0x10 Release
+IOPMVideoOutput vtable+0x18 StartInitialization
+INT3 ブレークポイント at dxva2.00007FF9D55D5B40!
+INT3 ブレークポイント at dxva2.00007FF9D55D69D0!
+INT3 ブレークポイント at dxva2.00007FF9D55D69D0!
+IOPMVideoOutput vtable+0x38 Configure
+IOPMVideoOutput vtable+0x38 Configure
+INT3 ブレークポイント at dxva2.00007FF9D55D69D0!
+IOPMVideoOutput vtable+0x10 Release
+IOPMVideoOutput vtable+0x10 Release
+DLL アンロード : 00007FF9D55D0000 dxva2.dll
+EXCEPTION_DEBUG_INFO:
+          dwFirstChance: 1
+          ExceptionCode: C0000005 (EXCEPTION_ACCESS_VIOLATION)
+          ExceptionFlags: 00000000
+       ExceptionAddress: 000063F800000000
+       NumberParameters: 2
+ExceptionInformation[00]: 0000000000000008 DEP Violation
+ExceptionInformation[01]: 000063F800000000 Inaccessible Address
+000063F800000000 (C0000005, EXCEPTION_ACCESS_VIOLATION) で ファーストチャンス 例外!
