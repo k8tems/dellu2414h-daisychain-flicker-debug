@@ -1,0 +1,1053 @@
+{
+  "run_id": "2026-12-05_134808_977399_dpout_connected",
+  "control": "001_thumbnail",
+  "duckdb_version": "2.0.1",
+  "pyarrow_version": "26.0.1",
+  "pyyaml_version": "6.0.3",
+  "event_log_export_status": {
+    "start_utc": "2026-12-05T04:47:53.977900+00:00",
+    "end_utc": "2026-12-05T04:52:12.301351+00:00",
+    "channels": {
+      "System": {
+        "records": 0
+      },
+      "Application": {
+        "records": 3
+      },
+      "Microsoft-Windows-DxgKrnl-Admin": {
+        "records": 0
+      },
+      "Microsoft-Windows-DxgKrnl-Operational": {
+        "records": 0
+      }
+    }
+  },
+  "steps": {
+    "001_thumbnail": {
+      "outcome": "normal",
+      "marker": {
+        "marker": {
+          "monotonic_ns": 93462903993600,
+          "utc_unix_ns": 1796446118233279100,
+          "utc": "2026-12-05T04:48:38.233279100Z"
+        },
+        "source": "hover_cue"
+      },
+      "raw_marker": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_134808_977399_dpout_connected/001_thumbnail/action_marker.json",
+      "raw_etl": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_134808_977399_dpout_connected/001_thumbnail/graphics.etl",
+      "etl_bytes": 54001664,
+      "decode": {
+        "provider_rows": {
+          "Microsoft-Windows-DxgKrnl": 527843,
+          "Microsoft-Windows-Dwm-Core": 13983
+        },
+        "missing_timestamps": {
+          "Microsoft-Windows-DxgKrnl": 0,
+          "Microsoft-Windows-Dwm-Core": 0
+        },
+        "other_records": 2,
+        "header_loss_fields": {
+          "EventsLost": 0,
+          "BuffersLost": 0
+        },
+        "header_timestamp_correction_ns": -60000000000,
+        "anchored_wall_offset_ns": -32400000000000
+      },
+      "polling": {
+        "display_state": {
+          "samples": 119,
+          "errors": [],
+          "missed_deadlines": 0,
+          "max_start_gap_ms": 114.46690000000004,
+          "states": [
+            {
+              "seconds": -3.0002787,
+              "state": [
+                {
+                  "source_adapter": [
+                    0,
+                    56927
+                  ],
+                  "source_id": 0,
+                  "target_adapter": [
+                    0,
+                    56927
+                  ],
+                  "target_id": 4612,
+                  "target_name_status": 0,
+                  "monitor_name": "DELL U2414H",
+                  "monitor_path": "\\\\?\\DISPLAY#DELA0A2#5&30e56c23&0&UID4612#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}",
+                  "available": true,
+                  "technology": 10,
+                  "refresh_hz": [
+                    60,
+                    1
+                  ],
+                  "path_flags": 1,
+                  "desktop": [
+                    1920,
+                    1080,
+                    -1920,
+                    0
+                  ],
+                  "signal": {
+                    "active": [
+                      1920,
+                      1080
+                    ],
+                    "total": [
+                      2200,
+                      1125
+                    ],
+                    "pixel_rate_hz": 148500000,
+                    "refresh_hz": [
+                      60,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "source_adapter": [
+                    0,
+                    56927
+                  ],
+                  "source_id": 1,
+                  "target_adapter": [
+                    0,
+                    56927
+                  ],
+                  "target_id": 4613,
+                  "target_name_status": 0,
+                  "monitor_name": "DELL U2414H",
+                  "monitor_path": "\\\\?\\DISPLAY#DELA0A2#5&30e56c23&0&UID4613#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}",
+                  "available": true,
+                  "technology": 10,
+                  "refresh_hz": [
+                    60,
+                    1
+                  ],
+                  "path_flags": 1,
+                  "desktop": [
+                    1920,
+                    1080,
+                    0,
+                    0
+                  ],
+                  "signal": {
+                    "active": [
+                      1920,
+                      1080
+                    ],
+                    "total": [
+                      2200,
+                      1125
+                    ],
+                    "pixel_rate_hz": 148500000,
+                    "refresh_hz": [
+                      60,
+                      1
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "nvidia": {
+          "samples": 119,
+          "errors": [],
+          "missed_deadlines": 0,
+          "max_start_gap_ms": 120.50550000000015,
+          "states": [
+            {
+              "seconds": -2.9957295,
+              "state": {
+                "status": 0,
+                "displays": [
+                  {
+                    "display_id": 2147881090,
+                    "mst_dynamic": false,
+                    "mst_root": true,
+                    "active": false,
+                    "os_visible": true,
+                    "connected": false,
+                    "port_status": -104,
+                    "port": null
+                  },
+                  {
+                    "display_id": 2175425081,
+                    "mst_dynamic": true,
+                    "mst_root": false,
+                    "active": true,
+                    "os_visible": true,
+                    "connected": true,
+                    "port_status": 0,
+                    "port": {
+                      "version": 131116,
+                      "dpcd_version": 17,
+                      "max_link_rate": 20,
+                      "max_lane_count": 4,
+                      "link_rate": 10000000,
+                      "lane_count": 4,
+                      "color_format": 0,
+                      "dynamic_range": 0,
+                      "colorimetry": 0,
+                      "bits_per_component_code": 2,
+                      "capability_flags": 114203
+                    }
+                  },
+                  {
+                    "display_id": 2174946179,
+                    "mst_dynamic": true,
+                    "mst_root": false,
+                    "active": true,
+                    "os_visible": true,
+                    "connected": true,
+                    "port_status": 0,
+                    "port": {
+                      "version": 131116,
+                      "dpcd_version": 17,
+                      "max_link_rate": 20,
+                      "max_lane_count": 4,
+                      "link_rate": 10000000,
+                      "lane_count": 4,
+                      "color_format": 0,
+                      "dynamic_range": 0,
+                      "colorimetry": 0,
+                      "bits_per_component_code": 2,
+                      "capability_flags": 114203
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "decoder_activity": [
+            {
+              "seconds": 1.8009864,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 1.902127,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.0019845,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.1075363,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.200422,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            }
+          ]
+        }
+      }
+    },
+    "007_thumbnail": {
+      "outcome": "lagged flicker first on monitor 1, then on monitor 2",
+      "marker": {
+        "marker": {
+          "monotonic_ns": 93539467458200,
+          "utc_unix_ns": 1796446194796742100,
+          "utc": "2026-12-05T04:49:54.796742100Z"
+        },
+        "source": "hover_cue"
+      },
+      "raw_marker": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_134808_977399_dpout_connected/007_thumbnail/action_marker.json",
+      "raw_etl": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_134808_977399_dpout_connected/007_thumbnail/graphics.etl",
+      "etl_bytes": 49152000,
+      "decode": {
+        "provider_rows": {
+          "Microsoft-Windows-DxgKrnl": 484953,
+          "Microsoft-Windows-Dwm-Core": 12808
+        },
+        "missing_timestamps": {
+          "Microsoft-Windows-DxgKrnl": 0,
+          "Microsoft-Windows-Dwm-Core": 0
+        },
+        "other_records": 2,
+        "header_loss_fields": {
+          "EventsLost": 0,
+          "BuffersLost": 0
+        },
+        "header_timestamp_correction_ns": -60000000000,
+        "anchored_wall_offset_ns": -32400000000000
+      },
+      "polling": {
+        "display_state": {
+          "samples": 120,
+          "errors": [],
+          "missed_deadlines": 0,
+          "max_start_gap_ms": 119.41160000000028,
+          "states": [
+            {
+              "seconds": -3.0008029,
+              "state": [
+                {
+                  "source_adapter": [
+                    0,
+                    56927
+                  ],
+                  "source_id": 0,
+                  "target_adapter": [
+                    0,
+                    56927
+                  ],
+                  "target_id": 4612,
+                  "target_name_status": 0,
+                  "monitor_name": "DELL U2414H",
+                  "monitor_path": "\\\\?\\DISPLAY#DELA0A2#5&30e56c23&0&UID4612#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}",
+                  "available": true,
+                  "technology": 10,
+                  "refresh_hz": [
+                    60,
+                    1
+                  ],
+                  "path_flags": 1,
+                  "desktop": [
+                    1920,
+                    1080,
+                    -1920,
+                    0
+                  ],
+                  "signal": {
+                    "active": [
+                      1920,
+                      1080
+                    ],
+                    "total": [
+                      2200,
+                      1125
+                    ],
+                    "pixel_rate_hz": 148500000,
+                    "refresh_hz": [
+                      60,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "source_adapter": [
+                    0,
+                    56927
+                  ],
+                  "source_id": 1,
+                  "target_adapter": [
+                    0,
+                    56927
+                  ],
+                  "target_id": 4613,
+                  "target_name_status": 0,
+                  "monitor_name": "DELL U2414H",
+                  "monitor_path": "\\\\?\\DISPLAY#DELA0A2#5&30e56c23&0&UID4613#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}",
+                  "available": true,
+                  "technology": 10,
+                  "refresh_hz": [
+                    60,
+                    1
+                  ],
+                  "path_flags": 1,
+                  "desktop": [
+                    1920,
+                    1080,
+                    0,
+                    0
+                  ],
+                  "signal": {
+                    "active": [
+                      1920,
+                      1080
+                    ],
+                    "total": [
+                      2200,
+                      1125
+                    ],
+                    "pixel_rate_hz": 148500000,
+                    "refresh_hz": [
+                      60,
+                      1
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "nvidia": {
+          "samples": 115,
+          "errors": [],
+          "missed_deadlines": 5,
+          "max_start_gap_ms": 603.4585000000001,
+          "states": [
+            {
+              "seconds": -2.9962258,
+              "state": {
+                "status": 0,
+                "displays": [
+                  {
+                    "display_id": 2147881090,
+                    "mst_dynamic": false,
+                    "mst_root": true,
+                    "active": false,
+                    "os_visible": true,
+                    "connected": false,
+                    "port_status": -104,
+                    "port": null
+                  },
+                  {
+                    "display_id": 2175425081,
+                    "mst_dynamic": true,
+                    "mst_root": false,
+                    "active": true,
+                    "os_visible": true,
+                    "connected": true,
+                    "port_status": 0,
+                    "port": {
+                      "version": 131116,
+                      "dpcd_version": 17,
+                      "max_link_rate": 20,
+                      "max_lane_count": 4,
+                      "link_rate": 10000000,
+                      "lane_count": 4,
+                      "color_format": 0,
+                      "dynamic_range": 0,
+                      "colorimetry": 0,
+                      "bits_per_component_code": 2,
+                      "capability_flags": 114203
+                    }
+                  },
+                  {
+                    "display_id": 2174946179,
+                    "mst_dynamic": true,
+                    "mst_root": false,
+                    "active": true,
+                    "os_visible": true,
+                    "connected": true,
+                    "port_status": 0,
+                    "port": {
+                      "version": 131116,
+                      "dpcd_version": 17,
+                      "max_link_rate": 20,
+                      "max_lane_count": 4,
+                      "link_rate": 10000000,
+                      "lane_count": 4,
+                      "color_format": 0,
+                      "dynamic_range": 0,
+                      "colorimetry": 0,
+                      "bits_per_component_code": 2,
+                      "capability_flags": 114203
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "decoder_activity": [
+            {
+              "seconds": 1.803211,
+              "status": 0,
+              "percent": 6,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 1.9025174,
+              "status": 0,
+              "percent": 6,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.0039335,
+              "status": 0,
+              "percent": 6,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.1076659,
+              "status": 0,
+              "percent": 6,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.2152306,
+              "status": 0,
+              "percent": 6,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.3053202,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.4067159,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.5048951,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.6183986,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.7170475,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            }
+          ]
+        }
+      }
+    },
+    "008_thumbnail": {
+      "outcome": "immediate flicker",
+      "marker": {
+        "marker": {
+          "monotonic_ns": 93551938093400,
+          "utc_unix_ns": 1796446207267379100,
+          "utc": "2026-12-05T04:50:07.267379100Z"
+        },
+        "source": "hover_cue"
+      },
+      "raw_marker": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_134808_977399_dpout_connected/008_thumbnail/action_marker.json",
+      "raw_etl": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_134808_977399_dpout_connected/008_thumbnail/graphics.etl",
+      "etl_bytes": 47579136,
+      "decode": {
+        "provider_rows": {
+          "Microsoft-Windows-DxgKrnl": 471663,
+          "Microsoft-Windows-Dwm-Core": 9909
+        },
+        "missing_timestamps": {
+          "Microsoft-Windows-DxgKrnl": 0,
+          "Microsoft-Windows-Dwm-Core": 0
+        },
+        "other_records": 2,
+        "header_loss_fields": {
+          "EventsLost": 0,
+          "BuffersLost": 0
+        },
+        "header_timestamp_correction_ns": -60000000000,
+        "anchored_wall_offset_ns": -32400000000000
+      },
+      "polling": {
+        "display_state": {
+          "samples": 122,
+          "errors": [],
+          "missed_deadlines": 0,
+          "max_start_gap_ms": 115.90549999999999,
+          "states": [
+            {
+              "seconds": -3.0013142,
+              "state": [
+                {
+                  "source_adapter": [
+                    0,
+                    56927
+                  ],
+                  "source_id": 0,
+                  "target_adapter": [
+                    0,
+                    56927
+                  ],
+                  "target_id": 4612,
+                  "target_name_status": 0,
+                  "monitor_name": "DELL U2414H",
+                  "monitor_path": "\\\\?\\DISPLAY#DELA0A2#5&30e56c23&0&UID4612#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}",
+                  "available": true,
+                  "technology": 10,
+                  "refresh_hz": [
+                    60,
+                    1
+                  ],
+                  "path_flags": 1,
+                  "desktop": [
+                    1920,
+                    1080,
+                    -1920,
+                    0
+                  ],
+                  "signal": {
+                    "active": [
+                      1920,
+                      1080
+                    ],
+                    "total": [
+                      2200,
+                      1125
+                    ],
+                    "pixel_rate_hz": 148500000,
+                    "refresh_hz": [
+                      60,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "source_adapter": [
+                    0,
+                    56927
+                  ],
+                  "source_id": 1,
+                  "target_adapter": [
+                    0,
+                    56927
+                  ],
+                  "target_id": 4613,
+                  "target_name_status": 0,
+                  "monitor_name": "DELL U2414H",
+                  "monitor_path": "\\\\?\\DISPLAY#DELA0A2#5&30e56c23&0&UID4613#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}",
+                  "available": true,
+                  "technology": 10,
+                  "refresh_hz": [
+                    60,
+                    1
+                  ],
+                  "path_flags": 1,
+                  "desktop": [
+                    1920,
+                    1080,
+                    0,
+                    0
+                  ],
+                  "signal": {
+                    "active": [
+                      1920,
+                      1080
+                    ],
+                    "total": [
+                      2200,
+                      1125
+                    ],
+                    "pixel_rate_hz": 148500000,
+                    "refresh_hz": [
+                      60,
+                      1
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "nvidia": {
+          "samples": 121,
+          "errors": [],
+          "missed_deadlines": 1,
+          "max_start_gap_ms": 193.42090000000002,
+          "states": [
+            {
+              "seconds": -2.9951819,
+              "state": {
+                "status": 0,
+                "displays": [
+                  {
+                    "display_id": 2147881090,
+                    "mst_dynamic": false,
+                    "mst_root": true,
+                    "active": false,
+                    "os_visible": true,
+                    "connected": false,
+                    "port_status": -104,
+                    "port": null
+                  },
+                  {
+                    "display_id": 2175425081,
+                    "mst_dynamic": true,
+                    "mst_root": false,
+                    "active": true,
+                    "os_visible": true,
+                    "connected": true,
+                    "port_status": 0,
+                    "port": {
+                      "version": 131116,
+                      "dpcd_version": 17,
+                      "max_link_rate": 20,
+                      "max_lane_count": 4,
+                      "link_rate": 10000000,
+                      "lane_count": 4,
+                      "color_format": 0,
+                      "dynamic_range": 0,
+                      "colorimetry": 0,
+                      "bits_per_component_code": 2,
+                      "capability_flags": 114203
+                    }
+                  },
+                  {
+                    "display_id": 2174946179,
+                    "mst_dynamic": true,
+                    "mst_root": false,
+                    "active": true,
+                    "os_visible": true,
+                    "connected": true,
+                    "port_status": 0,
+                    "port": {
+                      "version": 131116,
+                      "dpcd_version": 17,
+                      "max_link_rate": 20,
+                      "max_lane_count": 4,
+                      "link_rate": 10000000,
+                      "lane_count": 4,
+                      "color_format": 0,
+                      "dynamic_range": 0,
+                      "colorimetry": 0,
+                      "bits_per_component_code": 2,
+                      "capability_flags": 114203
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "decoder_activity": [
+            {
+              "seconds": 1.8143897,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 1.9162607,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.0158227,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.1021851,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.2103187,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            }
+          ]
+        }
+      }
+    },
+    "011_thumbnail": {
+      "outcome": "black out screen 1, flicker screen 2",
+      "marker": {
+        "marker": {
+          "monotonic_ns": 93589838961000,
+          "utc_unix_ns": 1796446245168247500,
+          "utc": "2026-12-05T04:50:45.168247500Z"
+        },
+        "source": "hover_cue"
+      },
+      "raw_marker": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_134808_977399_dpout_connected/011_thumbnail/action_marker.json",
+      "raw_etl": "../2026-12-05_081933_capture_display_actions/artifacts/2026-12-05_134808_977399_dpout_connected/011_thumbnail/graphics.etl",
+      "etl_bytes": 53870592,
+      "decode": {
+        "provider_rows": {
+          "Microsoft-Windows-DxgKrnl": 527450,
+          "Microsoft-Windows-Dwm-Core": 15931
+        },
+        "missing_timestamps": {
+          "Microsoft-Windows-DxgKrnl": 0,
+          "Microsoft-Windows-Dwm-Core": 0
+        },
+        "other_records": 2,
+        "header_loss_fields": {
+          "EventsLost": 0,
+          "BuffersLost": 0
+        },
+        "header_timestamp_correction_ns": -60000000000,
+        "anchored_wall_offset_ns": -32400000000000
+      },
+      "polling": {
+        "display_state": {
+          "samples": 119,
+          "errors": [],
+          "missed_deadlines": 0,
+          "max_start_gap_ms": 116.48930000000047,
+          "states": [
+            {
+              "seconds": -3.0006297,
+              "state": [
+                {
+                  "source_adapter": [
+                    0,
+                    56927
+                  ],
+                  "source_id": 0,
+                  "target_adapter": [
+                    0,
+                    56927
+                  ],
+                  "target_id": 4612,
+                  "target_name_status": 0,
+                  "monitor_name": "DELL U2414H",
+                  "monitor_path": "\\\\?\\DISPLAY#DELA0A2#5&30e56c23&0&UID4612#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}",
+                  "available": true,
+                  "technology": 10,
+                  "refresh_hz": [
+                    60,
+                    1
+                  ],
+                  "path_flags": 1,
+                  "desktop": [
+                    1920,
+                    1080,
+                    -1920,
+                    0
+                  ],
+                  "signal": {
+                    "active": [
+                      1920,
+                      1080
+                    ],
+                    "total": [
+                      2200,
+                      1125
+                    ],
+                    "pixel_rate_hz": 148500000,
+                    "refresh_hz": [
+                      60,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "source_adapter": [
+                    0,
+                    56927
+                  ],
+                  "source_id": 1,
+                  "target_adapter": [
+                    0,
+                    56927
+                  ],
+                  "target_id": 4613,
+                  "target_name_status": 0,
+                  "monitor_name": "DELL U2414H",
+                  "monitor_path": "\\\\?\\DISPLAY#DELA0A2#5&30e56c23&0&UID4613#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}",
+                  "available": true,
+                  "technology": 10,
+                  "refresh_hz": [
+                    60,
+                    1
+                  ],
+                  "path_flags": 1,
+                  "desktop": [
+                    1920,
+                    1080,
+                    0,
+                    0
+                  ],
+                  "signal": {
+                    "active": [
+                      1920,
+                      1080
+                    ],
+                    "total": [
+                      2200,
+                      1125
+                    ],
+                    "pixel_rate_hz": 148500000,
+                    "refresh_hz": [
+                      60,
+                      1
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "nvidia": {
+          "samples": 118,
+          "errors": [],
+          "missed_deadlines": 1,
+          "max_start_gap_ms": 192.2996000000001,
+          "states": [
+            {
+              "seconds": -2.9962005,
+              "state": {
+                "status": 0,
+                "displays": [
+                  {
+                    "display_id": 2147881090,
+                    "mst_dynamic": false,
+                    "mst_root": true,
+                    "active": false,
+                    "os_visible": true,
+                    "connected": false,
+                    "port_status": -104,
+                    "port": null
+                  },
+                  {
+                    "display_id": 2175425081,
+                    "mst_dynamic": true,
+                    "mst_root": false,
+                    "active": true,
+                    "os_visible": true,
+                    "connected": true,
+                    "port_status": 0,
+                    "port": {
+                      "version": 131116,
+                      "dpcd_version": 17,
+                      "max_link_rate": 20,
+                      "max_lane_count": 4,
+                      "link_rate": 10000000,
+                      "lane_count": 4,
+                      "color_format": 0,
+                      "dynamic_range": 0,
+                      "colorimetry": 0,
+                      "bits_per_component_code": 2,
+                      "capability_flags": 114203
+                    }
+                  },
+                  {
+                    "display_id": 2174946179,
+                    "mst_dynamic": true,
+                    "mst_root": false,
+                    "active": true,
+                    "os_visible": true,
+                    "connected": true,
+                    "port_status": 0,
+                    "port": {
+                      "version": 131116,
+                      "dpcd_version": 17,
+                      "max_link_rate": 20,
+                      "max_lane_count": 4,
+                      "link_rate": 10000000,
+                      "lane_count": 4,
+                      "color_format": 0,
+                      "dynamic_range": 0,
+                      "colorimetry": 0,
+                      "bits_per_component_code": 2,
+                      "capability_flags": 114203
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "decoder_activity": [
+            {
+              "seconds": 1.913916,
+              "status": 0,
+              "percent": 5,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.0108526,
+              "status": 0,
+              "percent": 5,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.1129315,
+              "status": 0,
+              "percent": 5,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.2132959,
+              "status": 0,
+              "percent": 5,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.3086785,
+              "status": 0,
+              "percent": 5,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.4139784,
+              "status": 0,
+              "percent": 7,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.5140111,
+              "status": 0,
+              "percent": 7,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.6159943,
+              "status": 0,
+              "percent": 7,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.7139424,
+              "status": 0,
+              "percent": 7,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.8125648,
+              "status": 0,
+              "percent": 7,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.9140025,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 2.9993007,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 3.113593,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 3.2108386,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            },
+            {
+              "seconds": 3.3065526,
+              "status": 0,
+              "percent": 2,
+              "sample_period_us": 100000
+            }
+          ]
+        }
+      }
+    }
+  }
+}

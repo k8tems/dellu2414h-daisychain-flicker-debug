@@ -1,0 +1,14 @@
+step,provider,seconds,event_id,version,task,opcode,task_name,process_id,thread_id,activity_id,related_activity_id,payload_xml
+011_thumbnail,dxgkrnl,-1.42368,191,0,112,0,DiscardAllocation,4,1272,{00000000-0000-0000-0000-000000000000},,"<ns0:EventData xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"">
+		<ns0:Data Name=""hGlobalAllocationHandle"">0xFFFFB9012579AB60</ns0:Data>
+	</ns0:EventData>
+	<ns0:RenderingInfo xmlns:ns0=""http://schemas.microsoft.com/win/2004/08/events/event"" Culture=""ja-JP"">
+		<ns0:Level>Log Always </ns0:Level>
+		<ns0:Opcode>Info </ns0:Opcode>
+		<ns0:Keywords>
+			<ns0:Keyword>Base</ns0:Keyword>
+		</ns0:Keywords>
+		<ns0:Task>DiscardAllocation</ns0:Task>
+		<ns0:Channel>Microsoft-Windows-DxgKrnl/Performance</ns0:Channel>
+	</ns0:RenderingInfo>
+"
