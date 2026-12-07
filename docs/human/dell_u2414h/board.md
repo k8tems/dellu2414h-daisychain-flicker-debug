@@ -1,0 +1,15 @@
+
+I physically traced the VCC legs to vias of the two chips: V7 and V23 that directly lead to "copper islands" on the rear side of the PCB.
+
+![img](../../img/U7_trace.png)
+
+![img](../../img/U23_trace.png)
+
+The trace coming out of VCC is coupled with another lane through a capacitor which leads to a copper pour on the rear side electrically connected with the GND leg on the chip.
+As for the VCC power rail, it appears that there is a hidden 3.3V layer in the board that supplies electricity to it.
+It appears that all the holes in the copper pour leading to GND are electrically connected, so the setup appears to be functional without an additional hidden GND layer.
+
+![img](../../img/VCC_GND_circuit.svg)
+
+Moreover, I was able to verify that both the V7 and V23 chips were on the same net by conducting a continuity test on the vias adjacent to the VCC legs of the two chips.
+This implies that if I'm able to extract the firmware from V23, then it should be electrically equivalent to do the same on V7 unless there's damage.
