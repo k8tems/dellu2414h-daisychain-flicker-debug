@@ -1,10 +1,9 @@
-
-I physically traced the VCC legs to vias of the two chips: V7 and V23 that directly lead to "copper islands" on the rear side of the PCB.
+The traces coming out of the VCC legs on the two SPI chips: U7 and U23, lead to "copper islands" on the rear side of the PCB that are essentially dead ends.
 
 <img src="../../img/U7_trace.png" width="500">
 <img src="../../img/U23_trace.png" width="500">
 
-The trace coming out of VCC is coupled with another lane through a capacitor which leads to a copper pour on the rear side electrically connected with the GND leg on the chip.
+Each VCC trace is coupled with another lane through a capacitor which leads to a copper pour on the rear side electrically connected with the GND leg on the chip.
 As for the VCC power rail, it appears that there is a hidden 3.3V layer in the board that supplies electricity to it.
 It appears that all the holes in the copper pour leading to GND are electrically connected, so the setup appears to be functional without an additional hidden GND layer.
 
