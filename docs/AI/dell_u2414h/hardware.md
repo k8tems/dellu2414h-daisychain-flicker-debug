@@ -25,6 +25,21 @@ HDMI connectors, is the MST output to the next monitor in a daisy chain.
 This identification comes from the connector descriptions in Dell's U2414H
 User's Guide; it is not a board-level trace result.
 
+## Statement of Volatility
+
+Dell's list of nonvolatile components was the starting point for identifying
+the monitor's two serial flash devices. The table below summarizes Dell's
+reported storage uses and write protections.
+[Dell U2414H Statement of Volatility, Table 1](https://downloads.dell.com/manuals/all-products/esuprt_display_projector/esuprt_display/dell-u2414h_white%20papers1_en-us.pdf#page=1)
+
+| Reference | Component | Capacity | What it stores | Remedial action |
+| --- | --- | ---: | --- | --- |
+| U24 | System EEPROM | 16 kbit | OSD settings and EDID for DisplayPort, Mini DisplayPort, and MHL | Software write protection |
+| U21 | HDMI 1 EDID EEPROM | 2 kbit | HDMI 1 EDID | Hardware and software write protection |
+| U151 | HDMI 2 EDID EEPROM | 2 kbit | HDMI 2 EDID | Hardware and software write protection |
+| U23 | Serial flash | 4 Mbit | System firmware | Software write protection |
+| U7 | Serial flash | 2 Mbit | System firmware | Software write protection |
+
 ## Serial flash devices
 
 | Reference | Marked/identified part | Capacity | Interface | Expected identification | I2C fallback needed |
@@ -40,8 +55,8 @@ The XTW100 documentation records its expected three-byte JEDEC response as
 `0x22` is the device ID. See
 [`../xtw100/desktop_client/device_auto_detection.md`](../xtw100/desktop_client/device_auto_detection.md).
 
-No U7 firmware dump or functional assignment is currently documented. Its
-presence and identity alone do not establish which monitor subsystem uses it.
+Dell identifies U7 as system firmware storage. The repository has no U7
+firmware dump or verified assignment to a specific monitor subsystem.
 
 ### U23
 
@@ -52,9 +67,9 @@ Dell firmware image was acquired. Firmware analysis is documented in
 ## Evidence and limitations
 
 The reference designators, part identities, capacities, interfaces, and
-detection expectations in the table were transcribed from the board-device
-comparison image supplied by the user on 2026-11-30. The Pm25LD020 JEDEC bytes
-are independently supported by the existing reverse-engineered XTW100 client
-documentation. No schematic, board photograph showing U7, datasheet, or U7
-binary was added with this record, so U7's electrical connections and role
-remain unverified.
+detection expectations in the serial flash table were transcribed from the
+board-device comparison image supplied by the user on 2026-11-30. The
+reverse-engineered XTW100 client documentation independently supports the
+Pm25LD020 JEDEC bytes. No schematic, board photograph showing U7, datasheet,
+or U7 binary was added with this record, so U7's electrical connections and
+subsystem assignment remain unverified.
