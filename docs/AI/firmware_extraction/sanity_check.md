@@ -28,6 +28,10 @@ to test each complete path:
 | `/HOLD` or `/RESET` | Corresponding flash leg |
 | VCC | Flash VCC leg |
 
+Fully seat the SOIC clip against the board so its contacts reach the flash
+legs. In the reported setup, an inexpensive clip only made reliable contact
+when pressed firmly all the way down against the board.
+
 Place one meter probe on the programmer-side or breakout-board contact and the
 other directly on the corresponding flash leg or on a separate board test
 point connected to that leg. Do not place the second probe on the clip jaw:
@@ -45,6 +49,12 @@ cable conductor when both ends of that conductor are accessible. It cannot by
 itself verify contact with the legs of the actual flash chip. Testing from the
 programmer or breakout contact to the physical flash leg verifies the complete
 cable-and-clip path used in the real setup.
+
+On the XTW100 setup checked, the programmer's socket GND contacts did not
+show continuity to the ground plane in the default state. Use the breakout
+board pins as the programmer-side probe points for end-to-end continuity
+testing. For GND, probe from breakout pin 4 to the flash GND leg or a verified
+GND test point on the target board. See [XTW100 pin alignment](../xtw100/pin_alignment.md#short-on-the-second-xtw100).
 
 Also check for unintended continuity between adjacent clip conductors, while
 recognizing that components on a populated target board may legitimately
