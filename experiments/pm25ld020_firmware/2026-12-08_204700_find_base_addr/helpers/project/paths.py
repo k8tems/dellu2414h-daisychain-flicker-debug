@@ -84,6 +84,15 @@ def xtw100_firmware_path() -> Path:
     return path
 
 
+def pm25ld020_firmware_path() -> Path:
+    """Return the canonical Dell U2414H U7 image for this experiment."""
+    path = _repository_file("inputs", "pm25ld020_firmware")
+    expected = "3ef10551ba65d2f060e6bd3592276b1510cf98638ff63b5295151072bdc969d6"
+    if path.stat().st_size != 262_144 or _sha256(path) != expected:
+        raise ValueError(f"PM25LD020 image does not match the recorded size and SHA-256: {path}")
+    return path
+
+
 def artifacts_directory(*, create: bool = False) -> Path:
     """Return this experiment's artifacts directory."""
     path = EXPERIMENT_DIR / "artifacts"
