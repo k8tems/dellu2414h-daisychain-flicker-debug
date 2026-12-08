@@ -64,6 +64,12 @@ U23 is the A25L040A0-F SPI serial flash from which the repository's 512-KiB
 Dell firmware image was acquired. Firmware analysis is documented in
 [`firmware/a25l040a/firmware.md`](firmware/a25l040a/firmware.md).
 
+## Candidate DisplayPort MST branch device
+
+The large ST-marked BGA is an STDP4320-family candidate. The partial board
+marking, unresolved U7 association, and vendor documentation for the candidate
+device are recorded in [the STDP4320 note](stdp4320.md).
+
 ## Evidence and limitations
 
 The reference designators, part identities, capacities, interfaces, and
