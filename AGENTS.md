@@ -38,6 +38,12 @@ working hypotheses, and externally reported claims.
   [`experiments_directory.md`](docs/AI/project_structure/experiments_directory.md)
   and follow that document's experiment-group, layout, configuration,
   provenance, and reproducibility rules.
+- While conducting an experiment, keep a chronological record in its
+  `docs/steps.md`. Record the steps actually taken, including commands or
+  scripts run, relevant settings, failed attempts, and deviations from the
+  plan. For each decision that changes what you do next, record the
+  observation, result, constraint, or user direction that prompted it and
+  explain why it led to that action.
 - Before investigating Dell U2414H flickering or firmware, DisplayPort MST,
   XTW100 firmware, or the XTW100 desktop client, read
   [`docs/AI/documentation_structure.md`](docs/AI/documentation_structure.md).
