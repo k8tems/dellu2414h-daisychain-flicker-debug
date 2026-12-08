@@ -3,10 +3,9 @@
 ## Scope
 
 This document records the observed orientation used to connect the XTW100's
-auxiliary adapter board, along with a later short-circuit incident involving
-the programmer socket and a logic analyzer. It separates successful operating
-evidence and user observations from reconstructed details and electrical
-interpretation.
+auxiliary adapter board, along with two reported short-circuit incidents. It
+separates successful operating evidence and user observations from
+reconstructed details and electrical interpretation.
 
 The diagrams below are orientation aids. They illustrate the conventional
 pin numbering of an 8-pin SPI-flash socket as viewed from above; they are not
@@ -106,6 +105,22 @@ Connecting pin 8/VCC to the logic analyzer's USB-referenced ground is therefore
 a plausible explanation for the short-circuit event and burnt smell. The exact
 current path, the component that produced the smell, and whether permanent
 damage occurred have not been independently confirmed.
+
+### Short on the second XTW100
+
+While double-checking the breakout board orientation on a second XTW100, the
+user chose the debug GND pin on the side of the programmer as the ground
+reference. The socket GND contacts appeared to lack continuity to the ground
+plane by default. The user suspected that software controlled the ground
+connection, but the switching mechanism was not verified.
+
+While attaching the multimeter hook to debug GND, the user accidentally
+touched the adjacent VCC pin and reported shorting the second programmer.
+
+Before attaching probe hooks, identify the pins next to GND and check whether
+any carry VCC. Disconnect USB and any other power from the programmer before
+setting up a continuity check. Keep the multimeter off until the hooks are
+in place. A hook can bridge adjacent pins even with the meter off.
 
 ## Interpretation of the multimeter indication
 
