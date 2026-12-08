@@ -55,8 +55,19 @@ The XTW100 documentation records its expected three-byte JEDEC response as
 `0x22` is the device ID. See
 [`../xtw100/desktop_client/device_auto_detection.md`](../xtw100/desktop_client/device_auto_detection.md).
 
-Dell identifies U7 as system firmware storage. The repository has no U7
-firmware dump or verified assignment to a specific monitor subsystem.
+Dell identifies U7 as system firmware storage. Its subsystem assignment
+remains unverified.
+
+- Local firmware image: `bin/dell_u2414h/firmware/pm25ld020/PM25LD020_C.bin`
+- Size: 262,144 bytes (256 KiB), matching the flash capacity
+- SHA-256: `3ef10551ba65d2f060e6bd3592276b1510cf98638ff63b5295151072bdc969d6`
+- Provenance: The user identified the image and verified matching SHA-256
+  hashes across two reads. The acquisition setup and any transformations
+  remain undocumented.
+
+The [initial binary analysis](../../../experiments/pm25ld020_firmware/2026-12-08_172711_binary_analysis/docs/result_interpretation.md)
+found 16-bit x86 startup code and Pegasus splitter identifiers. The exact
+board-level connection between U7 and the candidate BGA remains open.
 
 ### U23
 
@@ -76,6 +87,5 @@ The reference designators, part identities, capacities, interfaces, and
 detection expectations in the serial flash table were transcribed from the
 board-device comparison image supplied by the user on 2026-11-30. The
 reverse-engineered XTW100 client documentation independently supports the
-Pm25LD020 JEDEC bytes. No schematic, board photograph showing U7, datasheet,
-or U7 binary was added with this record, so U7's electrical connections and
-subsystem assignment remain unverified.
+Pm25LD020 JEDEC bytes. U7's electrical connections and subsystem assignment
+remain unverified.

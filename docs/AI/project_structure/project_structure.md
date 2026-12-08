@@ -60,10 +60,14 @@ binary research inputs:
 
 ```text
 bin/
+├─ binwalk/
+│  └─ binwalk.exe
 ├─ dell_u2414h/
 │  └─ firmware/
-│     └─ a25l040a/
-│        └─ A25L040A0-F.bin
+│     ├─ a25l040a/
+│     │  └─ A25L040A0-F.bin
+│     └─ pm25ld020/
+│        └─ PM25LD020_C.bin
 └─ xtw100/
    ├─ firmware/
    │  └─ stm32f103c8t6/
@@ -75,6 +79,14 @@ bin/
       ├─ XTW100.ini
       └─ XTW100.txt
 ```
+
+The user identified `bin/binwalk/binwalk.exe` as the local Windows Binwalk
+executable. It is 4,009,472 bytes with SHA-256
+`418392553d26406490decd8a9284a78ee8b60bab59b73ab7fa1a7fda7edf352a`.
+Its version and upstream release source have not been recorded.
+
+The [U7 hardware inventory entry](../dell_u2414h/hardware.md#u7) records the
+PM25LD020 image's size, SHA-256, and provenance.
 
 Binary payloads under `bin/` must remain ignored by Git for intellectual-
 property reasons. The directory layout itself may be documented under

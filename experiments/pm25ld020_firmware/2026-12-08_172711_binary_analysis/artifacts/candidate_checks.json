@@ -1,0 +1,93 @@
+{
+  "edid": [
+    {
+      "offset": 193117,
+      "size": 128,
+      "checksum_mod_256": 0,
+      "first_byte": 0,
+      "version": [
+        1,
+        3
+      ],
+      "manufacturer": "BNQ",
+      "product_code": 16389,
+      "display_names": [
+        "DELL 1704FPT"
+      ],
+      "extensions": [],
+      "extension_count": 0
+    },
+    {
+      "offset": 197472,
+      "size": 128,
+      "checksum_mod_256": 0,
+      "first_byte": 0,
+      "version": [
+        1,
+        3
+      ],
+      "manufacturer": "VIZ",
+      "product_code": 98,
+      "display_names": [
+        "M220MV"
+      ],
+      "extensions": [
+        {
+          "offset": 197600,
+          "size": 128,
+          "checksum_mod_256": 0,
+          "first_byte": 2
+        }
+      ],
+      "extension_count": 1
+    }
+  ],
+  "assumed_flash_base": 262144,
+  "far_jumps": [
+    {
+      "flash_offset": 262095,
+      "hex": "ea 00 00 00 40",
+      "target_cs_ip": "4000:0000",
+      "linear_target": 262144,
+      "target_flash_offset_under_model": 0,
+      "target_window_start": 0,
+      "target_window_hex": "b8 00 00 8e d0 8e d8 8e c0 bc 00 80 b8 f2 42 8e d8 be 00 00 bf 00 0d b9"
+    },
+    {
+      "flash_offset": 71,
+      "hex": "ea 7a 02 03 40",
+      "target_cs_ip": "4003:027a",
+      "linear_target": 262826,
+      "target_flash_offset_under_model": 682,
+      "target_window_start": 674,
+      "target_window_hex": "8a 46 08 8a e0 f7 c7 01 00 74 02 aa 49 d1 e9 f3 ab 13 c9 f3 aa 8b fa 93 5d cb 55 8b ec 33 c0 8b"
+    }
+  ],
+  "startup_data_copy": {
+    "bytes": "b8 f2 42 8e d8 be 00 00 bf 00 0d b9 40 1c 2b cf d1 e9 f3 a5",
+    "source_segment": 17138,
+    "source_flash_offset_under_model": 12064,
+    "destination_start": 3328,
+    "destination_end_exclusive": 7232,
+    "source_sample_hex": "e8 89 46 f6 8b 46 e2 23 46 ea 89 46 f8 8b 46 f6 09 46 fa 8b 46 f8 09 46 fc 8b 46 e4 23 46 e8 89"
+  },
+  "strings": {
+    "DellU2414H delay 1500ms": [
+      1378
+    ],
+    "Dp4320": [
+      193111
+    ],
+    "Pegasus Splitter App 0.41": [
+      197392,
+      197424
+    ],
+    "PEGG": [
+      262128
+    ]
+  },
+  "tail": {
+    "flash_offset": 262080,
+    "hex": "b8 00 00 8e d8 c7 06 c0 c9 00 04 90 90 90 90 ea 00 00 00 40 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1e 00 00 00 40 00 00 00 00 00 00 00 50 45 47 47 ff ff ff ff ff ff ff 00 21 10 00 00"
+  }
+}
