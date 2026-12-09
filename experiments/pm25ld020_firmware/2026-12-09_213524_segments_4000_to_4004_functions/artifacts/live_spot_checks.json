@@ -1,0 +1,191 @@
+{
+  "memory": [
+    {
+      "address": "0043ffc6",
+      "length": 14,
+      "hex": "06 c0 c9 00 04 90 90 90 90 ea 00 00 00 40",
+      "ascii": ".............@",
+      "gaps": []
+    },
+    {
+      "address": "0040ffcb",
+      "length": 18,
+      "hex": "e9 93 01 c4 1e 5c 1c 26 80 7f 02 00 75 03 e9 85 01 8b",
+      "ascii": ".....\\.&....u.....",
+      "gaps": []
+    },
+    {
+      "address": "0040007c",
+      "length": 5,
+      "hex": "5b 0e 53 80 f9",
+      "ascii": "[.S..",
+      "gaps": []
+    },
+    {
+      "address": "0040014f",
+      "length": 5,
+      "hex": "59 0e 51 55 8b",
+      "ascii": "Y.QU.",
+      "gaps": []
+    },
+    {
+      "address": "004001b1",
+      "length": 5,
+      "hex": "5b 0e 53 80 f9",
+      "ascii": "[.S..",
+      "gaps": []
+    },
+    {
+      "address": "0040033f",
+      "length": 39,
+      "hex": "c8 36 00 00 6a 32 68 03 40 68 0e 00 16 8d 46 ca 50 9a 4e 00 00 40 83 c4 0a 8d 46 ca 8c 56 fe 89 46 fc ff 5e fc c9 cb",
+      "ascii": ".6..j2h.@h....F.P.N..@....F..V..F..^...",
+      "gaps": []
+    },
+    {
+      "address": "0040055d",
+      "length": 6,
+      "hex": "55 8b ec 5d cb 44",
+      "ascii": "U..].D",
+      "gaps": []
+    },
+    {
+      "address": "00400671",
+      "length": 12,
+      "hex": "9a 7a 03 03 40 eb f9 5d cb 55 8b ec",
+      "ascii": ".z..@..].U..",
+      "gaps": []
+    }
+  ],
+  "decompilation": {
+    "400138": {
+      "function": {
+        "name": "FUN_00400138",
+        "address": "00400138"
+      },
+      "code": "\r\nundefined4 FUN_00400138(void)\r\n\r\n{\r\n  uint in_AX;\r\n  int iVar1;\r\n  int in_CX;\r\n  int in_DX;\r\n  uint in_BX;\r\n  \r\n  iVar1 = 0;\r\n  if (in_DX != 0) {\r\n    iVar1 = in_DX * in_BX;\r\n  }\r\n  if (in_CX != 0) {\r\n    iVar1 = in_CX * in_AX + iVar1;\r\n  }\r\n  return CONCAT22((int)((ulong)in_AX * (ulong)in_BX >> 0x10) + iVar1,\r\n                  (int)((ulong)in_AX * (ulong)in_BX));\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "400152": {
+      "function": {
+        "name": "FUN_00400152",
+        "address": "00400152"
+      },
+      "code": "\r\nundefined4 FUN_00400152(undefined2 param_1,uint param_2,uint param_3,uint param_4,uint param_5)\r\n\r\n{\r\n  ulong uVar1;\r\n  long lVar2;\r\n  uint uVar3;\r\n  int iVar4;\r\n  uint uVar5;\r\n  uint uVar7;\r\n  uint uVar8;\r\n  uint uVar9;\r\n  uint uVar6;\r\n  \r\n  uVar9 = param_2;\r\n  uVar6 = param_5;\r\n  uVar7 = param_3;\r\n  uVar3 = param_4;\r\n  if (param_5 == 0) {\r\n    uVar3 = param_3 / param_4;\r\n    iVar4 = (int)(((ulong)param_3 % (ulong)param_4 << 0x10 | (ulong)param_2) / (ulong)param_4);\r\n  }\r\n  else {\r\n    do {\r\n      uVar5 = uVar6 >> 1;\r\n      uVar3 = (uint)(CONCAT12((uVar6 & 1) != 0,uVar3) >> 1);\r\n      uVar8 = uVar7 >> 1;\r\n      uVar9 = (uint)(CONCAT12((uVar7 & 1) != 0,uVar9) >> 1);\r\n      uVar6 = uVar5;\r\n      uVar7 = uVar8;\r\n    } while (uVar5 != 0);\r\n    uVar1 = CONCAT22(uVar8,uVar9) / (ulong)uVar3;\r\n    iVar4 = (int)uVar1;\r\n    lVar2 = (ulong)param_4 * (uVar1 & 0xffff);\r\n    uVar3 = (uint)((ulong)lVar2 >> 0x10);\r\n    uVar9 = uVar3 + iVar4 * param_5;\r\n    if (((CARRY2(uVar3,iVar4 * param_5)) || (param_3 < uVar9)) ||\r\n       ((param_3 <= uVar9 && (param_2 < (uint)lVar2)))) {\r\n      iVar4 = iVar4 + -1;\r\n    }\r\n    uVar3 = 0;\r\n  }\r\n  return CONCAT22(uVar3,iVar4);\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "400366": {
+      "function": {
+        "name": "FUN_00400366",
+        "address": "00400366"
+      },
+      "code": "\r\nvoid __cdecl16far FUN_00400366(undefined2 param_1,char param_2)\r\n\r\n{\r\n  uint uVar1;\r\n  uint uVar2;\r\n  undefined2 unaff_DS;\r\n  \r\n  *(uint *)0x8800 = CONCAT11(*(undefined1 *)0x8801,*(undefined1 *)0x8800) & 0xfff3;\r\n  uVar1 = (int)param_2 << 6;\r\n  uVar2 = CONCAT11((char)(uVar1 >> 8),(char)(uVar1 | 0x31)) & 0xffdf;\r\n  *(uint *)0x8822 = uVar2;\r\n  *(uint *)0x8822 = uVar1 | 1;\r\n  *(uint *)0x8822 = uVar2;\r\n  *(uint *)0x8822 = uVar1 | 0x31;\r\n  *(undefined2 *)0x8908 = 0x7684;\r\n  *(uint *)0x8800 = CONCAT11(*(undefined1 *)0x8801,*(undefined1 *)0x8800) & 0xfff3 | 8;\r\n  return;\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "40004e": {
+      "function": {
+        "name": "FUN_0040004e",
+        "address": "0040004e"
+      },
+      "code": "\r\nvoid FUN_0040004e(undefined2 param_1,undefined2 *param_2,undefined2 *param_3,uint param_4)\r\n\r\n{\r\n  undefined2 *puVar1;\r\n  undefined2 *puVar2;\r\n  uint uVar3;\r\n  undefined2 *puVar4;\r\n  undefined2 *puVar5;\r\n  undefined2 uVar6;\r\n  undefined2 uVar7;\r\n  \r\n  uVar7 = (undefined2)((ulong)param_3 >> 0x10);\r\n  puVar4 = (undefined2 *)param_3;\r\n  uVar6 = (undefined2)((ulong)param_2 >> 0x10);\r\n  puVar5 = (undefined2 *)param_2;\r\n  if (param_4 != 0) {\r\n    if (((ulong)param_2 & 1) != 0) {\r\n      puVar5 = (undefined2 *)((int)puVar5 + 1);\r\n      puVar4 = (undefined2 *)((int)puVar4 + 1);\r\n      *(undefined1 *)param_2 = *(undefined1 *)param_3;\r\n      param_4 = param_4 - 1;\r\n    }\r\n    for (uVar3 = param_4 >> 1; uVar3 != 0; uVar3 = uVar3 - 1) {\r\n      puVar2 = puVar5;\r\n      puVar5 = puVar5 + 1;\r\n      puVar1 = puVar4;\r\n      puVar4 = puVar4 + 1;\r\n      *puVar2 = *puVar1;\r\n    }\r\n    for (uVar3 = (uint)((param_4 & 1) != 0); uVar3 != 0; uVar3 = uVar3 - 1) {\r\n      puVar2 = puVar5;\r\n      puVar5 = (undefined2 *)((int)puVar5 + 1);\r\n      puVar1 = puVar4;\r\n      puVar4 = (undefined2 *)((int)puVar4 + 1);\r\n      *(undefined1 *)puVar2 = *(undefined1 *)puVar1;\r\n    }\r\n  }\r\n  return;\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "40007f": {
+      "function": {
+        "name": "FUN_0040007f",
+        "address": "0040007f"
+      },
+      "code": "\r\nlong FUN_0040007f(void)\r\n\r\n{\r\n  uint in_AX;\r\n  byte in_CL;\r\n  int in_DX;\r\n  \r\n  if (in_CL < 0x10) {\r\n    return CONCAT22(in_DX << (in_CL & 0x1f) | in_AX >> (0x10 - in_CL & 0x1f),in_AX << (in_CL & 0x1f)\r\n                   );\r\n  }\r\n  return (ulong)(in_AX << (in_CL - 0x10 & 0x1f)) << 0x10;\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "40009e": {
+      "function": {
+        "name": "FUN_0040009e",
+        "address": "0040009e"
+      },
+      "code": "\r\nvoid FUN_0040009e(undefined2 param_1,undefined1 *param_2,undefined1 *param_3,uint param_4)\r\n\r\n{\r\n  undefined1 *puVar1;\r\n  undefined2 *puVar2;\r\n  undefined1 *puVar3;\r\n  undefined2 *puVar4;\r\n  uint uVar5;\r\n  uint uVar6;\r\n  undefined1 *puVar7;\r\n  undefined2 *puVar8;\r\n  undefined1 *puVar9;\r\n  undefined2 *puVar10;\r\n  undefined2 uVar11;\r\n  undefined2 uVar12;\r\n  byte in_CF;\r\n  \r\n  FUN_0040026c();\r\n  uVar5 = (uint)in_CF;\r\n  uVar12 = (undefined2)((ulong)param_3 >> 0x10);\r\n  puVar7 = (undefined1 *)param_3;\r\n  uVar11 = (undefined2)((ulong)param_2 >> 0x10);\r\n  puVar9 = (undefined1 *)param_2;\r\n  if (uVar5 != 0) {\r\n    puVar7 = puVar7 + (param_4 - 1);\r\n    puVar9 = puVar9 + (param_4 - 1);\r\n  }\r\n  if (((uint)puVar9 & 1) != 0) {\r\n    if (param_4 == 0) {\r\n      return;\r\n    }\r\n    puVar3 = puVar9;\r\n    puVar9 = puVar9 + (uint)in_CF * -2 + 1;\r\n    puVar1 = puVar7;\r\n    puVar7 = puVar7 + (uint)in_CF * -2 + 1;\r\n    *puVar3 = *puVar1;\r\n    param_4 = param_4 - 1;\r\n  }\r\n  puVar8 = (undefined2 *)(puVar7 + -uVar5);\r\n  puVar10 = (undefined2 *)(puVar9 + -uVar5);\r\n  for (uVar6 = param_4 >> 1; uVar6 != 0; uVar6 = uVar6 - 1) {\r\n    puVar4 = puVar10;\r\n    puVar10 = puVar10 + (uint)in_CF * -2 + 1;\r\n    puVar2 = puVar8;\r\n    puVar8 = puVar8 + (uint)in_CF * -2 + 1;\r\n    *puVar4 = *puVar2;\r\n  }\r\n  if ((param_4 & 1) != 0) {\r\n    *(undefined1 *)((int)puVar10 + uVar5) = *(undefined1 *)((int)puVar8 + uVar5);\r\n  }\r\n  return;\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "4000f0": {
+      "function": {
+        "name": "FUN_004000f0",
+        "address": "004000f0"
+      },
+      "code": "\r\nundefined2 * __cdecl16far FUN_004000f0(undefined2 *param_1,undefined1 param_2,uint param_3)\r\n\r\n{\r\n  undefined2 *puVar1;\r\n  uint uVar2;\r\n  undefined2 *puVar3;\r\n  undefined2 *puVar4;\r\n  undefined2 uVar5;\r\n  \r\n  uVar5 = (undefined2)((ulong)param_1 >> 0x10);\r\n  puVar3 = (undefined2 *)param_1;\r\n  if (param_3 != 0) {\r\n    puVar4 = puVar3;\r\n    if (((ulong)param_1 & 1) != 0) {\r\n      puVar4 = (undefined2 *)((int)puVar3 + 1);\r\n      *(undefined1 *)param_1 = param_2;\r\n      param_3 = param_3 - 1;\r\n    }\r\n    for (uVar2 = param_3 >> 1; uVar2 != 0; uVar2 = uVar2 - 1) {\r\n      puVar1 = puVar4;\r\n      puVar4 = puVar4 + 1;\r\n      *puVar1 = CONCAT11(param_2,param_2);\r\n    }\r\n    for (uVar2 = (uint)((param_3 & 1) != 0); uVar2 != 0; uVar2 = uVar2 - 1) {\r\n      puVar1 = puVar4;\r\n      puVar4 = (undefined2 *)((int)puVar4 + 1);\r\n      *(undefined1 *)puVar1 = param_2;\r\n    }\r\n  }\r\n  return puVar3;\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "40011c": {
+      "function": {
+        "name": "FUN_0040011c",
+        "address": "0040011c"
+      },
+      "code": "\r\nvoid __stdcall16far FUN_0040011c(undefined2 *param_1,undefined2 *param_2)\r\n\r\n{\r\n  undefined2 *puVar1;\r\n  undefined2 *puVar2;\r\n  uint in_CX;\r\n  uint uVar3;\r\n  undefined2 *puVar4;\r\n  undefined2 *puVar5;\r\n  undefined2 uVar6;\r\n  undefined2 uVar7;\r\n  \r\n  uVar7 = (undefined2)((ulong)param_1 >> 0x10);\r\n  puVar4 = (undefined2 *)param_1;\r\n  uVar6 = (undefined2)((ulong)param_2 >> 0x10);\r\n  puVar5 = (undefined2 *)param_2;\r\n  for (uVar3 = in_CX >> 1; uVar3 != 0; uVar3 = uVar3 - 1) {\r\n    puVar2 = puVar5;\r\n    puVar5 = puVar5 + 1;\r\n    puVar1 = puVar4;\r\n    puVar4 = puVar4 + 1;\r\n    *puVar2 = *puVar1;\r\n  }\r\n  for (uVar3 = (uint)((in_CX & 1) != 0); uVar3 != 0; uVar3 = uVar3 - 1) {\r\n    puVar2 = puVar5;\r\n    puVar5 = (undefined2 *)((int)puVar5 + 1);\r\n    puVar1 = puVar4;\r\n    puVar4 = (undefined2 *)((int)puVar4 + 1);\r\n    *(undefined1 *)puVar2 = *(undefined1 *)puVar1;\r\n  }\r\n  return;\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "4001b4": {
+      "function": {
+        "name": "FUN_004001b4",
+        "address": "004001b4"
+      },
+      "code": "\r\nulong FUN_004001b4(void)\r\n\r\n{\r\n  uint in_AX;\r\n  byte in_CL;\r\n  uint in_DX;\r\n  \r\n  if (in_CL < 0x10) {\r\n    return CONCAT22(in_DX >> (in_CL & 0x1f),in_AX >> (in_CL & 0x1f) | in_DX << (0x10 - in_CL & 0x1f)\r\n                   );\r\n  }\r\n  return (ulong)(in_DX >> (in_CL - 0x10 & 0x1f));\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "4001d2": {
+      "function": {
+        "name": "FUN_004001d2",
+        "address": "004001d2"
+      },
+      "code": "\r\nundefined2 FUN_004001d2(int param_1,int *param_2)\r\n\r\n{\r\n  int unaff_BP;\r\n  int unaff_SI;\r\n  int unaff_DI;\r\n  int unaff_ES;\r\n  int unaff_SS;\r\n  int unaff_DS;\r\n  byte in_CF;\r\n  byte in_PF;\r\n  byte in_AF;\r\n  byte in_ZF;\r\n  byte in_SF;\r\n  byte in_TF;\r\n  byte in_IF;\r\n  byte in_OF;\r\n  byte in_NT;\r\n  int in_stack_00000000;\r\n  \r\n  *param_2 = (int)&param_2;\r\n  param_2[1] = unaff_SS;\r\n  param_2[2] = (uint)(in_NT & 1) * 0x4000 | (uint)(in_OF & 1) * 0x800 | (uint)(in_IF & 1) * 0x200 |\r\n               (uint)(in_TF & 1) * 0x100 | (uint)(in_SF & 1) * 0x80 | (uint)(in_ZF & 1) * 0x40 |\r\n               (uint)(in_AF & 1) * 0x10 | (uint)(in_PF & 1) * 4 | (uint)(in_CF & 1);\r\n  param_2[3] = param_1;\r\n  param_2[4] = in_stack_00000000;\r\n  param_2[5] = unaff_BP;\r\n  param_2[6] = unaff_DI;\r\n  param_2[7] = unaff_ES;\r\n  param_2[8] = unaff_SI;\r\n  param_2[9] = unaff_DS;\r\n  return 0;\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "40020a": {
+      "function": {
+        "name": "FUN_0040020a",
+        "address": "0040020a"
+      },
+      "code": "\r\n/* WARNING: Unable to track spacebase fully for stack */\r\n\r\nundefined4 FUN_0040020a(undefined2 param_1,int *param_2,uint param_3)\r\n\r\n{\r\n  int iVar1;\r\n  int iVar2;\r\n  uint uVar3;\r\n  uint uVar4;\r\n  int *piVar5;\r\n  undefined2 unaff_DS;\r\n  byte in_AF;\r\n  byte in_TF;\r\n  byte in_IF;\r\n  bool bVar6;\r\n  byte in_NT;\r\n  \r\n  uVar3 = (uint)(param_3 == 0);\r\n  uVar4 = param_3 + uVar3;\r\n  iVar2 = *param_2;\r\n  iVar1 = param_2[1];\r\n  *(uint *)(iVar2 + -2) =\r\n       (uint)(in_NT & 1) * 0x4000 | (uint)SCARRY2(param_3,uVar3) * 0x800 | (uint)(in_IF & 1) * 0x200\r\n       | (uint)(in_TF & 1) * 0x100 | (uint)((int)uVar4 < 0) * 0x80 | (uint)(uVar4 == 0) * 0x40 |\r\n       (uint)(in_AF & 1) * 0x10 | (uint)((POPCOUNT(uVar4 & 0xff) & 1U) == 0) * 4 |\r\n       (uint)CARRY2(param_3,uVar3);\r\n  bVar6 = (*(uint *)(iVar2 + -2) & 0x400) != 0;\r\n  param_2 = param_2 + (uint)bVar6 * -2 + 2;\r\n  piVar5 = param_2 + (uint)bVar6 * -2 + 1;\r\n  *(int *)(iVar2 + -2) = *param_2;\r\n  *(int *)(iVar2 + -4) = *piVar5;\r\n  *(int *)(iVar2 + -6) = piVar5[(uint)bVar6 * -2 + 1];\r\n  return CONCAT22(piVar5 + (uint)bVar6 * -2 + 1 +\r\n                  (uint)bVar6 * -2 +\r\n                  (uint)bVar6 * -2 + (uint)bVar6 * -2 + (uint)bVar6 * -2 + (uint)bVar6 * -2 + 5,\r\n                  uVar4);\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "40023e": {
+      "function": {
+        "name": "FUN_0040023e",
+        "address": "0040023e"
+      },
+      "code": "\r\nvoid __cdecl16far FUN_0040023e(undefined2 *param_1,undefined2 *param_2,uint param_3)\r\n\r\n{\r\n  undefined2 *puVar1;\r\n  undefined2 *puVar2;\r\n  uint uVar3;\r\n  undefined2 unaff_DS;\r\n  \r\n  if (param_3 != 0) {\r\n    if (((uint)param_1 & 1) != 0) {\r\n      puVar2 = param_1;\r\n      param_1 = (undefined2 *)((int)param_1 + 1);\r\n      puVar1 = param_2;\r\n      param_2 = (undefined2 *)((int)param_2 + 1);\r\n      *(undefined1 *)puVar2 = *(undefined1 *)puVar1;\r\n      param_3 = param_3 - 1;\r\n    }\r\n    for (uVar3 = param_3 >> 1; uVar3 != 0; uVar3 = uVar3 - 1) {\r\n      puVar2 = param_1;\r\n      param_1 = param_1 + 1;\r\n      puVar1 = param_2;\r\n      param_2 = param_2 + 1;\r\n      *puVar2 = *puVar1;\r\n    }\r\n    for (uVar3 = (uint)((param_3 & 1) != 0); uVar3 != 0; uVar3 = uVar3 - 1) {\r\n      puVar2 = param_1;\r\n      param_1 = (undefined2 *)((int)param_1 + 1);\r\n      puVar1 = param_2;\r\n      param_2 = (undefined2 *)((int)param_2 + 1);\r\n      *(undefined1 *)puVar2 = *(undefined1 *)puVar1;\r\n    }\r\n  }\r\n  return;\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "40028e": {
+      "function": {
+        "name": "FUN_0040028e",
+        "address": "0040028e"
+      },
+      "code": "\r\nundefined2 * __cdecl16far FUN_0040028e(undefined2 *param_1,undefined1 param_2,uint param_3)\r\n\r\n{\r\n  undefined2 *puVar1;\r\n  uint uVar2;\r\n  undefined2 *puVar3;\r\n  undefined2 unaff_DS;\r\n  \r\n  if (param_3 != 0) {\r\n    puVar3 = param_1;\r\n    if (((uint)param_1 & 1) != 0) {\r\n      puVar3 = (undefined2 *)((int)param_1 + 1);\r\n      *(undefined1 *)param_1 = param_2;\r\n      param_3 = param_3 - 1;\r\n    }\r\n    for (uVar2 = param_3 >> 1; uVar2 != 0; uVar2 = uVar2 - 1) {\r\n      puVar1 = puVar3;\r\n      puVar3 = puVar3 + 1;\r\n      *puVar1 = CONCAT11(param_2,param_2);\r\n    }\r\n    for (uVar2 = (uint)((param_3 & 1) != 0); uVar2 != 0; uVar2 = uVar2 - 1) {\r\n      puVar1 = puVar3;\r\n      puVar3 = (undefined2 *)((int)puVar3 + 1);\r\n      *(undefined1 *)puVar1 = param_2;\r\n    }\r\n  }\r\n  return param_1;\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "4002bc": {
+      "function": {
+        "name": "FUN_004002bc",
+        "address": "004002bc"
+      },
+      "code": "\r\nint __cdecl16far FUN_004002bc(byte *param_1,byte *param_2,uint param_3)\r\n\r\n{\r\n  byte *pbVar1;\r\n  byte *pbVar2;\r\n  uint uVar3;\r\n  uint uVar4;\r\n  int iVar5;\r\n  byte *pbVar6;\r\n  byte *pbVar7;\r\n  undefined2 uVar8;\r\n  undefined2 uVar9;\r\n  bool bVar10;\r\n  bool bVar11;\r\n  \r\n  if (param_3 == 0) {\r\n    return 0;\r\n  }\r\n  uVar9 = (undefined2)((ulong)param_1 >> 0x10);\r\n  pbVar6 = (byte *)param_1;\r\n  uVar8 = (undefined2)((ulong)param_2 >> 0x10);\r\n  pbVar7 = (byte *)param_2;\r\n  bVar10 = param_3 < 10;\r\n  bVar11 = param_3 == 10;\r\n  if ((int)param_3 < 0xb) {\r\n    do {\r\n      if (param_3 == 0) break;\r\n      param_3 = param_3 - 1;\r\n      pbVar2 = pbVar7;\r\n      pbVar7 = pbVar7 + 1;\r\n      pbVar1 = pbVar6;\r\n      pbVar6 = pbVar6 + 1;\r\n      bVar10 = *pbVar1 < *pbVar2;\r\n      bVar11 = *pbVar1 == *pbVar2;\r\n    } while (bVar11);\r\n    if (bVar11) {\r\n      return 0;\r\n    }\r\n  }\r\n  else {\r\n    if (((ulong)param_2 & 1) != 0) {\r\n      param_3 = param_3 - 1;\r\n      pbVar7 = pbVar7 + 1;\r\n      pbVar6 = pbVar6 + 1;\r\n      bVar10 = *param_1 < *param_2;\r\n      if (*param_1 != *param_2) goto LAB_00400301;\r\n    }\r\n    uVar4 = param_3 >> 1;\r\n    bVar10 = uVar4 == 0;\r\n    do {\r\n      if (uVar4 == 0) break;\r\n      uVar4 = uVar4 - 1;\r\n      pbVar2 = pbVar7;\r\n      pbVar7 = pbVar7 + 2;\r\n      pbVar1 = pbVar6;\r\n      pbVar6 = pbVar6 + 2;\r\n      bVar10 = *(int *)pbVar1 == *(int *)pbVar2;\r\n    } while (bVar10);\r\n    if (bVar10) {\r\n      uVar3 = (uint)((param_3 & 1) != 0);\r\n      bVar10 = CARRY2(uVar4,uVar4) || CARRY2(uVar4 * 2,uVar3);\r\n      iVar5 = uVar4 * 2 + uVar3;\r\n      bVar11 = iVar5 == 0;\r\n      do {\r\n        if (iVar5 == 0) break;\r\n        iVar5 = iVar5 + -1;\r\n        pbVar2 = pbVar7;\r\n        pbVar7 = pbVar7 + 1;\r\n        pbVar1 = pbVar6;\r\n        pbVar6 = pbVar6 + 1;\r\n        bVar10 = *pbVar1 < *pbVar2;\r\n        bVar11 = *pbVar1 == *pbVar2;\r\n      } while (bVar11);\r\n      if (bVar11) {\r\n        return 0;\r\n      }\r\n    }\r\n    else {\r\n      bVar10 = pbVar6[-2] < pbVar7[-2];\r\n      if (pbVar6[-2] == pbVar7[-2]) {\r\n        bVar10 = pbVar6[-1] < pbVar7[-1];\r\n      }\r\n    }\r\n  }\r\nLAB_00400301:\r\n  return (1 - (uint)bVar10) - (uint)(bVar10 != 0);\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "40057a": {
+      "function": {
+        "name": "FUN_0040057a",
+        "address": "0040057a"
+      },
+      "code": "\r\nvoid FUN_0040057a(void)\r\n\r\n{\r\n  uint uVar1;\r\n  undefined2 unaff_DS;\r\n  \r\n  FUN_0040040e();\r\n  *(uint *)0x9104 = *(uint *)0x9104 | 0xf;\r\n  *(uint *)0x9804 = *(uint *)0x9804 | 0xf;\r\n  *(uint *)0xd504 = *(uint *)0xd504 | 8;\r\n  *(uint *)0xd004 = *(uint *)0xd004 | 8;\r\n  *(undefined1 *)0x8088 = 2;\r\n  *(undefined1 *)0x8096 = 2;\r\n  *(undefined2 *)0x890e = 0;\r\n  *(undefined2 *)0x890c = 0x6aaa;\r\n  *(undefined2 *)0x891a = 0;\r\n  *(undefined2 *)0x8918 = 0x6aaa;\r\n  *(undefined2 *)0x880a = 0x202;\r\n  func_0x00ff00b1();\r\n  uVar1 = *(uint *)0x8c80;\r\n  *(undefined2 *)0x8c82 = *(undefined2 *)0x8c82;\r\n  *(uint *)0x8c80 = uVar1 | 0x2000;\r\n  FUN_004006de(0xff00);\r\n  uVar1 = *(uint *)0x8c84;\r\n  *(undefined2 *)0x8c86 = *(undefined2 *)0x8c86;\r\n  *(uint *)0x8c84 = uVar1 | 0x40;\r\n  uVar1 = *(uint *)0x8c8c;\r\n  *(undefined2 *)0x8c8e = *(undefined2 *)0x8c8e;\r\n  *(uint *)0x8c8c = uVar1 | 0x40;\r\n  FUN_00401846();\r\n  FUN_0040207c();\r\n  FUN_00403eed();\r\n  FUN_0040527f();\r\n  FUN_004032a3(0x4051);\r\n  *(undefined2 *)0x9336 = 5;\r\n  *(undefined2 *)0x9334 = 0;\r\n  *(undefined2 *)0x933a = 5;\r\n  *(undefined2 *)0x9338 = 0x1000;\r\n  FUN_00402055();\r\n  func_0x00ff007b(0x4018,0x5dc,0,0);\r\n  func_0x00ff0063(0xff00,0x262,0xff00,0);\r\n  return;\r\n}\r\n\r\n",
+      "truncated": false
+    },
+    "40067a": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Error executing tool decompile_function_by_address: [FUNCTION_NOT_FOUND] No function found at or containing 0040067a"
+        }
+      ],
+      "isError": true
+    }
+  }
+}

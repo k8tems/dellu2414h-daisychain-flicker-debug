@@ -1,0 +1,756 @@
+{
+  "firmware": {
+    "name": "PM25LD020_C.bin",
+    "sha256": "3ef10551ba65d2f060e6bd3592276b1510cf98638ff63b5295151072bdc969d6",
+    "language": "x86:LE:16:Turbo186",
+    "image_base": "0x400000"
+  },
+  "scope": {
+    "segments_requested": [
+      "0x4000",
+      "0x4001",
+      "0x4002",
+      "0x4003",
+      "0x4004"
+    ],
+    "segments_with_independent_code_evidence": [
+      "0x4000",
+      "0x4003"
+    ],
+    "selection": "Encoded CS destinations, same-CS near calls, copied code and reviewed early candidates. Arithmetic address aliases alone do not establish CS.",
+    "limits": "Direct encodings were scanned throughout the dump. Indirect code pointers and runtime segment choices may expose further entries. Compiler symbol names below are semantic analogs."
+  },
+  "confidence_scale": {
+    "high": "Instruction body and call/transfer or distinctive ABI evidence support the interpretation.",
+    "medium": "Behavior is clear but entry ownership or role is partly inferred.",
+    "low": "Short isolated body with limited context."
+  },
+  "functions": [
+    {
+      "address": "0x400000",
+      "body_end": "0x40004B",
+      "proposed_name": "flash_startup",
+      "segment": "0x4000",
+      "segment_offset": "0x0000",
+      "segment_evidence": "Explicit raw far jump 0x43FFCF -> 4000:0000",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "reset/boot transfer",
+        "inputs": [],
+        "return": "No normal return. JMPF to 4003:027A."
+      },
+      "description": "Sets up SS/DS/ES and SP, copies initialized data from 42F2:0000 to 0000:0D00, clears subsequent RAM, fills the top of the stack area with 0x5555, and transfers to application startup.",
+      "standard_function_mapping": null,
+      "evidence": [
+        "0x43FFCF EA 00 00 00 40",
+        "0x40001E REP MOVSW",
+        "0x400041 REP STOSW; 0x400047 JMPF"
+      ]
+    },
+    {
+      "address": "0x40004E",
+      "body_end": "0x40007A",
+      "proposed_name": "far_memcpy",
+      "segment": "0x4000",
+      "segment_offset": "0x004E",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [
+          {
+            "name": "destination",
+            "type": "far pointer (offset, segment)",
+            "location": "[BP+06] offset, [BP+08] segment"
+          },
+          {
+            "name": "source",
+            "type": "far pointer (offset, segment)",
+            "location": "[BP+0A] offset, [BP+0C] segment"
+          },
+          {
+            "name": "byte_count",
+            "type": "uint16_t",
+            "location": "[BP+0E]"
+          }
+        ],
+        "return": "DX:AX = destination segment:offset"
+      },
+      "description": "Copies bytes forward, aligns an odd destination with MOVSB, uses REP MOVSW, and copies a trailing byte when needed.",
+      "standard_function_mapping": {
+        "name": "memcpy",
+        "confidence": "high",
+        "notes": "Far-pointer form. Overlapping regions have no protection.",
+        "reference": "https://man7.org/linux/man-pages/man3/memcpy.3.html"
+      },
+      "evidence": [
+        "0x400056 LDS; 0x400059 LES",
+        "0x40006C REP MOVSW; 0x400077 MOV DX,ES"
+      ]
+    },
+    {
+      "address": "0x40007F",
+      "body_end": "0x40009C",
+      "proposed_name": "shift_left_32",
+      "segment": "0x4000",
+      "segment_offset": "0x007F",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far register helper (RETF)",
+        "inputs": [
+          {
+            "name": "value",
+            "type": "uint32_t",
+            "location": "DX:AX"
+          },
+          {
+            "name": "shift",
+            "type": "uint8_t",
+            "location": "CL"
+          }
+        ],
+        "return": "DX:AX = shifted value"
+      },
+      "description": "Shifts a 32-bit value left across the two words, with a separate path for counts at least 16. Normal 0–31-bit shift domain.",
+      "standard_function_mapping": {
+        "name": "__ashlsi3",
+        "confidence": "high",
+        "notes": "Semantic analog with a different register ABI.",
+        "reference": "https://gcc.gnu.org/onlinedocs/gccint/Integer-library-routines.html"
+      },
+      "evidence": [
+        "0x40007F CMP CL,0x10",
+        "0x400086 SHL AX,CL; 0x400091 OR DX,BX",
+        "0x40AA19 is a caller assembling a 32-bit field"
+      ]
+    },
+    {
+      "address": "0x40009E",
+      "body_end": "0x4000EF",
+      "proposed_name": "far_memmove",
+      "segment": "0x4000",
+      "segment_offset": "0x009E",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [
+          {
+            "name": "destination",
+            "type": "far pointer (offset, segment)",
+            "location": "[BP+06] offset, [BP+08] segment"
+          },
+          {
+            "name": "source",
+            "type": "far pointer (offset, segment)",
+            "location": "[BP+0A] offset, [BP+0C] segment"
+          },
+          {
+            "name": "byte_count",
+            "type": "uint16_t",
+            "location": "[BP+0E]"
+          }
+        ],
+        "return": "No standard destination-pointer return. AX retains the selected direction (0 forward, 1 backward)."
+      },
+      "description": "Compares source and destination linear order using 0x40026C, copies backward when source precedes destination, and clears DF before returning.",
+      "standard_function_mapping": {
+        "name": "memmove",
+        "confidence": "high",
+        "notes": "Overlap-safe copy behavior. AX does not return destination.",
+        "reference": "https://man7.org/linux/man-pages/man3/memmove.3.html"
+      },
+      "evidence": [
+        "0x402FEE CALLF 4000:009E; caller discards AX",
+        "0x4000B0 calls pointer-order helper; 0x4000B5 STD; 0x4000EA CLD"
+      ]
+    },
+    {
+      "address": "0x4000F0",
+      "body_end": "0x40011B",
+      "proposed_name": "far_memset",
+      "segment": "0x4000",
+      "segment_offset": "0x00F0",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [
+          {
+            "name": "destination",
+            "type": "far pointer (offset, segment)",
+            "location": "[BP+06] offset, [BP+08] segment"
+          },
+          {
+            "name": "fill_byte",
+            "type": "uint8_t in a stack word",
+            "location": "low byte at [BP+0A]"
+          },
+          {
+            "name": "byte_count",
+            "type": "uint16_t",
+            "location": "[BP+0C]"
+          }
+        ],
+        "return": "DX:AX = destination segment:offset"
+      },
+      "description": "Repeats the low byte into both halves of a word, handles alignment and tail bytes, then returns the original far pointer.",
+      "standard_function_mapping": {
+        "name": "memset",
+        "confidence": "high",
+        "notes": "Far-pointer form.",
+        "reference": "https://man7.org/linux/man-pages/man3/memset.3.html"
+      },
+      "evidence": [
+        "0x400100–0x400103 duplicates the fill byte",
+        "0x40010F REP STOSW; 0x400118 MOV DX,ES"
+      ]
+    },
+    {
+      "address": "0x40011C",
+      "body_end": "0x400137",
+      "proposed_name": "far_block_copy_cx",
+      "segment": "0x4000",
+      "segment_offset": "0x011C",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, callee pops 8 argument bytes (RETF 8)",
+        "inputs": [
+          {
+            "name": "source",
+            "type": "far pointer (offset, segment)",
+            "location": "[BP+06] offset, [BP+08] segment"
+          },
+          {
+            "name": "destination",
+            "type": "far pointer (offset, segment)",
+            "location": "[BP+0A] offset, [BP+0C] segment"
+          },
+          {
+            "name": "byte_count",
+            "type": "uint16_t",
+            "location": "CX"
+          }
+        ],
+        "return": "No explicit return value"
+      },
+      "description": "Copies forward with a source-first stack argument order and register byte count. Preserves AX/DX and does not establish a destination return.",
+      "standard_function_mapping": {
+        "name": "memcpy",
+        "confidence": "high",
+        "notes": "Copy semantics only. Source-first arguments, count in CX, callee cleanup, and no destination return.",
+        "reference": "https://man7.org/linux/man-pages/man3/memcpy.3.html"
+      },
+      "evidence": [
+        "0x400122 LDS from first argument; 0x400125 LES from second",
+        "0x40012B REP MOVSW; 0x400135 RETF 8"
+      ]
+    },
+    {
+      "address": "0x400138",
+      "body_end": "0x40014E",
+      "proposed_name": "multiply_low_32",
+      "segment": "0x4000",
+      "segment_offset": "0x0138",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far register helper (RETF)",
+        "inputs": [
+          {
+            "name": "left",
+            "type": "uint32_t",
+            "location": "DX:AX"
+          },
+          {
+            "name": "right",
+            "type": "uint32_t",
+            "location": "CX:BX"
+          }
+        ],
+        "return": "DX:AX = product modulo 2^32"
+      },
+      "description": "Multiplies the low words and adds the two cross products to the high output word. Discards bits above bit 31.",
+      "standard_function_mapping": {
+        "name": "__mulsi3",
+        "confidence": "high",
+        "notes": "Semantic analog with a different register ABI.",
+        "reference": "https://gcc.gnu.org/onlinedocs/gccint/Integer-library-routines.html"
+      },
+      "evidence": [
+        "0x40013F, 0x400144, and 0x400149 MUL",
+        "0x40014B ADD DX,SI"
+      ]
+    },
+    {
+      "address": "0x400152",
+      "body_end": "0x4001B0",
+      "proposed_name": "divide_unsigned_32",
+      "segment": "0x4000",
+      "segment_offset": "0x0152",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, callee pops 8 argument bytes (RETF 8)",
+        "inputs": [
+          {
+            "name": "dividend",
+            "type": "uint32_t",
+            "location": "[BP+06] low, [BP+08] high"
+          },
+          {
+            "name": "divisor",
+            "type": "uint32_t",
+            "location": "[BP+0A] low, [BP+0C] high"
+          }
+        ],
+        "return": "DX:AX = unsigned quotient"
+      },
+      "description": "Uses two DIV instructions when the divisor fits in 16 bits. Otherwise normalizes both operands, divides the reduced words, and corrects the candidate quotient by multiplication and comparison.",
+      "standard_function_mapping": {
+        "name": "__udivsi3",
+        "confidence": "high",
+        "notes": "Quotient only. The original compiler/runtime symbol is unverified.",
+        "reference": "https://gcc.gnu.org/onlinedocs/gccint/Integer-library-routines.html"
+      },
+      "evidence": [
+        "0x400166 and 0x40016D DIV CX",
+        "0x40017E normalization loop; 0x4001A7 correction; 0x4001AE RETF 8"
+      ]
+    },
+    {
+      "address": "0x4001B4",
+      "body_end": "0x4001D1",
+      "proposed_name": "logical_shift_right_32",
+      "segment": "0x4000",
+      "segment_offset": "0x01B4",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far register helper (RETF)",
+        "inputs": [
+          {
+            "name": "value",
+            "type": "uint32_t",
+            "location": "DX:AX"
+          },
+          {
+            "name": "shift",
+            "type": "uint8_t",
+            "location": "CL"
+          }
+        ],
+        "return": "DX:AX = logically shifted value"
+      },
+      "description": "Shifts right across two words and zero-fills the upper bits. Uses a separate path for counts at least 16. Normal 0–31-bit shift domain.",
+      "standard_function_mapping": {
+        "name": "__lshrsi3",
+        "confidence": "high",
+        "notes": "Semantic analog with a different register ABI.",
+        "reference": "https://gcc.gnu.org/onlinedocs/gccint/Integer-library-routines.html"
+      },
+      "evidence": [
+        "0x4001BB–0x4001BD SHR AX and DX",
+        "0x4001CD zeros DX on the >=16 path"
+      ]
+    },
+    {
+      "address": "0x4001D2",
+      "body_end": "0x400209",
+      "proposed_name": "save_execution_context",
+      "segment": "0x4000",
+      "segment_offset": "0x01D2",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [
+          {
+            "name": "environment",
+            "type": "near pointer in DS",
+            "location": "[BP+06]"
+          }
+        ],
+        "return": "AX = 0 initially. The companion restore can resume this caller with a nonzero AX."
+      },
+      "description": "Saves ten words: resume SP, SS, FLAGS, return CS, return IP, BP, DI, ES, SI, DS.",
+      "standard_function_mapping": {
+        "name": "setjmp",
+        "confidence": "high",
+        "notes": "Segmented runtime-specific context buffer and ABI.",
+        "reference": "https://man7.org/linux/man-pages/man3/setjmp.3.html"
+      },
+      "evidence": [
+        "0x4001E3–0x400201 register and return-address stores",
+        "0x400204 XOR AX,AX; 0x400209 RETF"
+      ]
+    },
+    {
+      "address": "0x40020A",
+      "body_end": "0x400239",
+      "proposed_name": "restore_execution_context",
+      "segment": "0x4000",
+      "segment_offset": "0x020A",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, nonlocal IRET",
+        "inputs": [
+          {
+            "name": "environment",
+            "type": "near pointer in DS",
+            "location": "[BP+06]"
+          },
+          {
+            "name": "value",
+            "type": "uint16_t",
+            "location": "[BP+08]"
+          }
+        ],
+        "return": "Resumes saved CS:IP with AX = value, or AX = 1 when value is zero."
+      },
+      "description": "Restores the companion context buffer. Changes SS:SP, rebuilds the saved FLAGS/CS/IP frame, restores saved registers, and transfers with IRET.",
+      "standard_function_mapping": {
+        "name": "longjmp",
+        "confidence": "high",
+        "notes": "Segmented runtime-specific context buffer and ABI.",
+        "reference": "https://man7.org/linux/man-pages/man3/setjmp.3.html"
+      },
+      "evidence": [
+        "0x400212–0x400215 normalize zero return value",
+        "0x40021F–0x400239 switch stack, restore registers, IRET"
+      ]
+    },
+    {
+      "address": "0x40023E",
+      "body_end": "0x40026A",
+      "proposed_name": "near_memcpy",
+      "segment": "0x4000",
+      "segment_offset": "0x023E",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [
+          {
+            "name": "destination",
+            "type": "near pointer in DS",
+            "location": "[BP+06]"
+          },
+          {
+            "name": "source",
+            "type": "near pointer in DS",
+            "location": "[BP+08]"
+          },
+          {
+            "name": "byte_count",
+            "type": "uint16_t",
+            "location": "[BP+0A]"
+          }
+        ],
+        "return": "AX = original destination offset in DS"
+      },
+      "description": "Copies forward within DS after loading ES from DS. Handles odd alignment and a one-byte tail.",
+      "standard_function_mapping": {
+        "name": "memcpy",
+        "confidence": "high",
+        "notes": "Near data pointers with a far code entry.",
+        "reference": "https://man7.org/linux/man-pages/man3/memcpy.3.html"
+      },
+      "evidence": [
+        "0x400245–0x400247 establish ES=DS",
+        "0x40024F preserves destination in AX; 0x40025F REP MOVSW"
+      ]
+    },
+    {
+      "address": "0x40026C",
+      "body_end": "0x40028D",
+      "proposed_name": "compare_far_pointer_order",
+      "segment": "0x4000",
+      "segment_offset": "0x026C",
+      "segment_evidence": "Near call at 0x4000B0 from confirmed 0x4000 routine",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "near register helper (RET)",
+        "inputs": [
+          {
+            "name": "source",
+            "type": "far pointer",
+            "location": "DX:AX (segment:offset)"
+          },
+          {
+            "name": "destination",
+            "type": "far pointer",
+            "location": "CX:BX (segment:offset)"
+          }
+        ],
+        "return": "CF = source below destination, ZF = equivalent linear addresses. Clobbers AX/BX/CX/DX."
+      },
+      "description": "Normalizes each pointer as a high 16-bit part (segment plus offset >> 8) and low 8-bit offset, then compares high and low parts.",
+      "standard_function_mapping": null,
+      "evidence": [
+        "0x4000A4–0x4000AD load inputs",
+        "0x40026C–0x400285 normalize; 0x400287–0x40028B compare"
+      ]
+    },
+    {
+      "address": "0x40028E",
+      "body_end": "0x4002BB",
+      "proposed_name": "near_memset",
+      "segment": "0x4000",
+      "segment_offset": "0x028E",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [
+          {
+            "name": "destination",
+            "type": "near pointer in DS",
+            "location": "[BP+06]"
+          },
+          {
+            "name": "fill_byte",
+            "type": "uint8_t in a stack word",
+            "location": "low byte at [BP+08]"
+          },
+          {
+            "name": "byte_count",
+            "type": "uint16_t",
+            "location": "[BP+0A]"
+          }
+        ],
+        "return": "AX = original destination offset in DS"
+      },
+      "description": "Fills a DS-relative byte range using byte/word stores and returns the original near data pointer.",
+      "standard_function_mapping": {
+        "name": "memset",
+        "confidence": "high",
+        "notes": "Near data pointer with a far code entry.",
+        "reference": "https://man7.org/linux/man-pages/man3/memset.3.html"
+      },
+      "evidence": [
+        "0x400293–0x400295 establish ES=DS; 0x4002A2–0x4002A5 build repeated byte",
+        "0x4002B1 REP STOSW; 0x4002B9 XCHG AX,BX"
+      ]
+    },
+    {
+      "address": "0x4002BC",
+      "body_end": "0x40030C",
+      "proposed_name": "far_memcmp",
+      "segment": "0x4000",
+      "segment_offset": "0x02BC",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [
+          {
+            "name": "left",
+            "type": "far pointer (offset, segment)",
+            "location": "[BP+06] offset, [BP+08] segment"
+          },
+          {
+            "name": "right",
+            "type": "far pointer (offset, segment)",
+            "location": "[BP+0A] offset, [BP+0C] segment"
+          },
+          {
+            "name": "byte_count",
+            "type": "uint16_t",
+            "location": "[BP+0E]"
+          }
+        ],
+        "return": "AX = -1, 0 or +1 for unsigned-byte ordering"
+      },
+      "description": "Compares bytes directly for short counts. For longer counts, checks matching words and then isolates the first differing byte.",
+      "standard_function_mapping": {
+        "name": "memcmp",
+        "confidence": "high",
+        "notes": "Far-pointer form. Return sign follows unsigned-byte ordering.",
+        "reference": "https://man7.org/linux/man-pages/man3/memcmp.3.html"
+      },
+      "evidence": [
+        "0x4002D7 REPE CMPSB; 0x4002EB REPE CMPSW",
+        "0x4002F0–0x4002F7 compare bytes at the differing word; 0x400301–0x400303 map CF to result"
+      ]
+    },
+    {
+      "address": "0x40030E",
+      "body_end": "0x40033E",
+      "proposed_name": "register_sequence_copy_source",
+      "segment": "0x4003",
+      "segment_offset": "0x000E",
+      "segment_evidence": "0x400345–0x40034F explicitly pass 4003:000E as source; execution through an SS-based pointer",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "copied far routine (RETF)",
+        "inputs": [],
+        "return": "No result consumed by the wrapper"
+      },
+      "description": "Toggles fields at DS:8088 and DS:8090, waits through a ten-iteration loop, then writes DS:8096. The original bytes are copied into a stack buffer and called there by 0x40033F.",
+      "standard_function_mapping": null,
+      "evidence": [
+        "0x40031A/0x400324 register writes; 0x400329–0x40032D delay",
+        "0x400350 copy of 0x32 bytes; 0x400361 CALLF through SS-relative pointer"
+      ]
+    },
+    {
+      "address": "0x40033F",
+      "body_end": "0x400365",
+      "proposed_name": "run_register_sequence_from_stack",
+      "segment": null,
+      "segment_offset": null,
+      "segment_evidence": "Located in the early code cluster; routine boundaries are clear but no incoming transfer establishing CS was found",
+      "confidence": "medium",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [],
+        "return": "No explicit return value"
+      },
+      "description": "Copies 0x32 bytes from 4003:000E into a 0x36-byte stack frame and far-calls the copied code through SS plus the local buffer offset.",
+      "standard_function_mapping": null,
+      "evidence": [
+        "0x40033F ENTER 0x36",
+        "0x400350 CALLF 4000:004E; 0x400361 CALLF [BP-4]"
+      ]
+    },
+    {
+      "address": "0x400366",
+      "body_end": "0x4003C1",
+      "proposed_name": "configure_register_bank",
+      "segment": "0x4003",
+      "segment_offset": "0x0066",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [
+          {
+            "name": "unused_word",
+            "type": "uint16_t",
+            "location": "[BP+06]"
+          },
+          {
+            "name": "selector",
+            "type": "int8_t in a stack word",
+            "location": "low byte at [BP+08]"
+          }
+        ],
+        "return": "No explicit return value"
+      },
+      "description": "Uses the second argument to build a control word and stages writes at DS:8800, DS:8822 and DS:8908.",
+      "standard_function_mapping": null,
+      "evidence": [
+        "0x40041D–0x400422 pass 0x0B and 6 (callee order 6, 0x0B)",
+        "0x40037F MOV AL,[BP+8]; CBW; SHL AX,6"
+      ]
+    },
+    {
+      "address": "0x4003C2",
+      "body_end": "0x40040D",
+      "proposed_name": "configure_rom_context",
+      "segment": "0x4003",
+      "segment_offset": "0x00C2",
+      "segment_evidence": "Same-CS call from confirmed segment 0x4003",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [],
+        "return": "No explicit return value"
+      },
+      "description": "Runs ROM configuration calls using fixed far pointer 08F0:D180. The prologue starts at 0x4003C2 and flows into 0x4003C3.",
+      "standard_function_mapping": null,
+      "evidence": [
+        "0x40044D PUSH CS; 0x40044E CALL 0x4003C2",
+        "0x4003D5/0x4003E3/0x4003FC call ROM configuration services"
+      ]
+    },
+    {
+      "address": "0x40040E",
+      "body_end": "0x40055C",
+      "proposed_name": "initialize_rom_and_descriptors",
+      "segment": "0x4003",
+      "segment_offset": "0x010E",
+      "segment_evidence": "Same-CS call from confirmed segment 0x4003",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [],
+        "return": "No explicit return value"
+      },
+      "description": "Initializes ROM services, installs an interrupt vector, sets DS:6000 data and descriptors at DS:8100–8126, and supplies an in-flash callback to the ROM.",
+      "standard_function_mapping": null,
+      "evidence": [
+        "0x40057D PUSH CS; 0x40057E CALL 0x40040E",
+        "0x400457–0x40045D install 4007:001D",
+        "0x400528 CALLF FF00:0FF2; 0x40055C RETF"
+      ]
+    },
+    {
+      "address": "0x40055D",
+      "body_end": "0x400561",
+      "proposed_name": "empty_far_stub",
+      "segment": null,
+      "segment_offset": null,
+      "segment_evidence": "Standalone prologue/RETF beside confirmed 0x4003 code; no incoming reference establishing CS",
+      "confidence": "low",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [],
+        "return": "Returns immediately without defining a result"
+      },
+      "description": "Empty far routine. The byte after RETF starts a NUL-terminated diagnostic string.",
+      "standard_function_mapping": null,
+      "evidence": [
+        "0x40055D 55 8B EC 5D CB"
+      ]
+    },
+    {
+      "address": "0x40057A",
+      "body_end": "0x400679",
+      "proposed_name": "application_start_and_service_loop",
+      "segment": "0x4003",
+      "segment_offset": "0x027A",
+      "segment_evidence": "Encoded far jump at 0x400047",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far jump from flash startup",
+        "inputs": [],
+        "return": "No return on the observed normal path. The RETF at 0x400679 follows an unconditional backedge."
+      },
+      "description": "Runs firmware and peripheral initialization, registers a callback, logs the startup delay, and continuously calls the service routine at 0x40067A.",
+      "standard_function_mapping": null,
+      "evidence": [
+        "0x400047 JMPF 4003:027A",
+        "0x4005CF CALLF FF00:00B1",
+        "0x400671 CALLF 4003:037A; 0x400676 JMP 0x400671"
+      ]
+    },
+    {
+      "address": "0x40067A",
+      "body_end": "0x4006C7",
+      "proposed_name": "service_loop_iteration",
+      "segment": "0x4003",
+      "segment_offset": "0x037A",
+      "segment_evidence": "Encoded far destination",
+      "confidence": "high",
+      "interface": {
+        "calling_convention": "far call, caller stack cleanup (RETF)",
+        "inputs": [],
+        "return": "No explicit return value"
+      },
+      "description": "Runs common ROM service steps, branches on DS:0E00, and runs additional in-flash services when DS:0108 is zero.",
+      "standard_function_mapping": null,
+      "evidence": [
+        "0x400671 encoded far call reaches prologue at 0x40067A",
+        "0x40067D CALLF FF00:0081; 0x400695 CALLF FF00:00A8",
+        "0x4006C7 RETF"
+      ]
+    }
+  ],
+  "evidence_file": "listing_evidence.json",
+  "additional_evidence_file": "live_spot_checks.json"
+}
