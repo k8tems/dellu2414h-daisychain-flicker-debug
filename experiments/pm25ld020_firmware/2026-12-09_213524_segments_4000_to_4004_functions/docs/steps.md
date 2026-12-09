@@ -41,3 +41,14 @@
    live byte windows, correct displacement targets for the two false
    references, and valid Python syntax. The two local INIs were ignored
    by Git.
+9. At the user's request, read `0x43FFB0–0x43FFFF` with Ghidra MCP and
+   separated the stub start `0x43FFC0` from its jump at `0x43FFCF`.
+   Checked function membership and cross-references. The live reference
+   says call, but the saved byte sequence starts with the far-jump
+   opcode `EA` at that site. Recorded the full instruction sequence
+   and the limits on reset-time interpretation in the artifact and report.
+10. Tried Ghidra MCP `rename_data` at `0x43FFC0` and `0x43FFCF`.
+    Both returned `NOT_FOUND` because neither address has defined data
+    or a symbol. The MCP exposes renaming but has no label-creation
+    operation, so added end-of-line comments with the proposed names
+    at the exact addresses.
