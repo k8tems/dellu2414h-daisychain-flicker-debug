@@ -1,0 +1,327 @@
+{
+  "strings": [
+    {
+      "segment": "4040",
+      "entries": [
+        {
+          "address": "004042f4",
+          "offset": "2f4",
+          "value": "1 <Rx0 enable> <Rx1 Enable>",
+          "nul_terminated": true
+        },
+        {
+          "address": "00404310",
+          "offset": "310",
+          "value": "appstest 2 <Addr> <addr len> ",
+          "nul_terminated": true
+        },
+        {
+          "address": "0040432e",
+          "offset": "32e",
+          "value": "1 <Rx0 enable> <Rx1 Enable>",
+          "nul_terminated": true
+        },
+        {
+          "address": "0040434a",
+          "offset": "34a",
+          "value": "Rx0 is Enabled",
+          "nul_terminated": true
+        },
+        {
+          "address": "00404359",
+          "offset": "359",
+          "value": "Rx0 is disabled",
+          "nul_terminated": true
+        },
+        {
+          "address": "00404388",
+          "offset": "388",
+          "value": " RX Port Number  %X",
+          "nul_terminated": true
+        },
+        {
+          "address": "0040439c",
+          "offset": "39c",
+          "value": " Link Rate  %X",
+          "nul_terminated": true
+        },
+        {
+          "address": "004043bb",
+          "offset": "3bb",
+          "value": "CHIP Power OFF!!!",
+          "nul_terminated": true
+        },
+        {
+          "address": "004043cd",
+          "offset": "3cd",
+          "value": "CHIP Power ON!!!",
+          "nul_terminated": true
+        },
+        {
+          "address": "004043de",
+          "offset": "3de",
+          "value": "DC %x",
+          "nul_terminated": true
+        },
+        {
+          "address": "004043e4",
+          "offset": "3e4",
+          "value": "PE %x",
+          "nul_terminated": true
+        },
+        {
+          "address": "004043ea",
+          "offset": "3ea",
+          "value": "Eq %x",
+          "nul_terminated": true
+        },
+        {
+          "address": "004043f0",
+          "offset": "3f0",
+          "value": "LC %x",
+          "nul_terminated": true
+        },
+        {
+          "address": "004043f6",
+          "offset": "3f6",
+          "value": "LR %x",
+          "nul_terminated": true
+        },
+        {
+          "address": "004043fc",
+          "offset": "3fc",
+          "value": "Write to VR",
+          "nul_terminated": true
+        },
+        {
+          "address": "00404408",
+          "offset": "408",
+          "value": "Addr=%x",
+          "nul_terminated": true
+        },
+        {
+          "address": "00404410",
+          "offset": "410",
+          "value": "Data=%x",
+          "nul_terminated": true
+        },
+        {
+          "address": "00404418",
+          "offset": "418",
+          "value": "Action=%x",
+          "nul_terminated": true
+        },
+        {
+          "address": "00404422",
+          "offset": "422",
+          "value": "Addr = %x",
+          "nul_terminated": true
+        },
+        {
+          "address": "0040442c",
+          "offset": "42c",
+          "value": "Cnt = %d",
+          "nul_terminated": true
+        },
+        {
+          "address": "00404435",
+          "offset": "435",
+          "value": "%x",
+          "nul_terminated": true
+        }
+      ]
+    },
+    {
+      "segment": "4032",
+      "entries": [
+        {
+          "address": "0040366e",
+          "offset": "46e",
+          "value": "Here..... Low Power mode",
+          "nul_terminated": true
+        },
+        {
+          "address": "00403687",
+          "offset": "487",
+          "value": "Here..... Power ON mode",
+          "nul_terminated": true
+        },
+        {
+          "address": "004036bc",
+          "offset": "4bc",
+          "value": "HPD_HpdLongPulse_No HPD ...2",
+          "nul_terminated": true
+        },
+        {
+          "address": "004036ee",
+          "offset": "4ee",
+          "value": "HPD_HpdLongPulse...2",
+          "nul_terminated": true
+        },
+        {
+          "address": "00403703",
+          "offset": "503",
+          "value": "HPD_HpdLongPulse...3",
+          "nul_terminated": true
+        },
+        {
+          "address": "00403718",
+          "offset": "518",
+          "value": "VR_OCM_SysCtrl=%x",
+          "nul_terminated": true
+        },
+        {
+          "address": "0040372a",
+          "offset": "52a",
+          "value": "Auto Sleep",
+          "nul_terminated": true
+        }
+      ]
+    },
+    {
+      "segment": "4303",
+      "entries": [
+        {
+          "address": "00430330",
+          "offset": "30",
+          "value": "Pegasus Splitter App 0.41.TestRel 8",
+          "nul_terminated": true
+        }
+      ]
+    },
+    {
+      "segment": "4306",
+      "entries": [
+        {
+          "address": "004306c0",
+          "offset": "c0",
+          "value": "DP1.2 Pegasus Lib Version 0.16",
+          "nul_terminated": true
+        }
+      ]
+    },
+    {
+      "segment": "4307",
+      "entries": [
+        {
+          "address": "00430730",
+          "offset": "30",
+          "value": "HDCP Repeater Lib Version 0.7",
+          "nul_terminated": true
+        }
+      ]
+    },
+    {
+      "segment": "4211",
+      "entries": [
+        {
+          "address": "00421d26",
+          "offset": "c26",
+          "value": "+Video  Enabled   ",
+          "nul_terminated": true
+        },
+        {
+          "address": "00421d39",
+          "offset": "c39",
+          "value": "+Video  Disabled   ",
+          "nul_terminated": true
+        }
+      ]
+    },
+    {
+      "segment": "413d",
+      "entries": [
+        {
+          "address": "00416d17",
+          "offset": "3017",
+          "value": "DPRX0_CRC_TEST",
+          "nul_terminated": true
+        },
+        {
+          "address": "00416d26",
+          "offset": "3026",
+          "value": "DPRX1_CRC_TEST",
+          "nul_terminated": true
+        },
+        {
+          "address": "0041d71f",
+          "offset": "9a1f",
+          "value": "1C0h",
+          "nul_terminated": true
+        },
+        {
+          "address": "0041e4a2",
+          "offset": "a7a2",
+          "value": "LQA Disable",
+          "nul_terminated": true
+        }
+      ]
+    }
+  ],
+  "byte_windows": [
+    {
+      "label": "0x404805",
+      "address": "00404805",
+      "length": 64,
+      "hex": "00 00 01 00 04 00 05 00 06 00 07 00 0a 00 0b 00 0c 00 14 00 15 00 dd 00 de 00 ff 00 a4 04 bb 04 11 05 73 05 cf 05 16 06 ef 06 ef 06 5f 07 c4 07 d1 07 e4 07 ed 07 f6 07 c8 1c 00 00 56 57 8b 56",
+      "ascii": "..................................s........._...............VW.V",
+      "gaps": []
+    },
+    {
+      "label": "0x402d12",
+      "address": "00402d12",
+      "length": 100,
+      "hex": "0e 68 c7 03 9a 63 00 00 ff 83 c4 04 6a 00 6a 00 0e e8 5f ff 83 c4 04 6a 00 6a 01 0e e8 54 ff 83 c4 04 6a 00 6a 03 0e e8 49 ff 83 c4 04 6a 00 6a 02 0e e8 3e ff 83 c4 04 6a 00 0e e8 ca fb 59 eb 4d 0e 68 d9 03 9a 63 00 00 ff 83 c4 04 6a 01 0e e8 b5 fb 59 80 3e dd 0d 00 74 0b 6a 01 6a 00 0e e8 10 ff 83",
+      "ascii": ".h...c......j.j..._....j.j...T....j.j...I....j.j...>....j.....Y.M.h...c......j.....Y.>...t.j.j......",
+      "gaps": []
+    },
+    {
+      "label": "0x4046c0",
+      "address": "004046c0",
+      "length": 45,
+      "hex": "07 00 50 0e 68 f0 03 9a 63 00 00 ff 83 c4 06 8a 46 fe 80 e4 00 50 0e 68 f6 03 9a 63 00 00 ff 83 c4 06 8d 46 fc 50 9a af 38 3d 41 59 e9",
+      "ascii": "..P.h...c.......F....P.h...c.......F.P..8=AY.",
+      "gaps": []
+    },
+    {
+      "label": "0x402755",
+      "address": "00402755",
+      "length": 38,
+      "hex": "c8 18 00 00 56 57 8a 46 0e 98 03 c0 8b d8 8b bf 26 06 8a 46 0a b4 00 25 03 00 3d 01 00 74 05 b8 01 00 eb 02 33 c0",
+      "ascii": "....VW.F........&..F...%..=..t......3.",
+      "gaps": []
+    },
+    {
+      "label": "0x403eac",
+      "address": "00403eac",
+      "length": 55,
+      "hex": "55 8b ec 8a 56 06 8b 5e 08 8b 46 0a 3d 00 8a 74 0c 3d 26 8a 74 27 3d 4c 8a 74 22 eb 20 8a c2 b4 00 25 fe 00 3d e0 00 75 14 f6 c2 01 74 08 53 0e e8 a2 f4 59 eb 07 53",
+      "ascii": "U...V..^..F.=..t.=&.t'=L.t\". ....%..=..u....t.S....Y..S",
+      "gaps": []
+    },
+    {
+      "label": "0x4040c4",
+      "address": "004040c4",
+      "length": 50,
+      "hex": "c8 0c 00 00 56 57 8b 76 06 c6 46 fe 00 9a ee 2e 57 40 89 46 fa 8b 7e fa c4 5e 08 26 8a 47 01 b4 00 89 46 f8 b9 05 00 bb 8a 02 2e 8b 07 3b 46 f8 74 08",
+      "ascii": "....VW.v..F.....W@.F..~..^.&.G....F..........;F.t.",
+      "gaps": []
+    },
+    {
+      "label": "0x40044d",
+      "address": "0040044d",
+      "length": 215,
+      "hex": "0e e8 71 ff c7 06 a8 80 02 00 c7 06 34 00 1d 00 c7 06 36 00 07 40 fb c6 04 01 c6 44 01 00 c6 44 02 08 c6 44 03 90 c6 44 04 81 c6 44 05 4f c6 44 06 58 c6 44 07 00 c6 44 08 30 c6 44 09 9a c6 44 0a 00 c6 44 0b eb c7 06 02 81 ff 00 c7 06 04 81 00 13 c7 06 06 81 ff 00 c7 06 08 81 c0 62 c7 06 00 81 09 00 c7 06 0c 81 ff 00 c7 06 0e 81 d4 12 c7 06 10 81 00 00 c7 06 12 81 08 60 c7 06 0a 81 09 00 6a 00 9a 51 12 00 ff 59 6a 01 9a 51 12 00 ff 59 c7 06 16 81 ff 00 c7 06 18 81 6e 0f c7 06 1a 81 00 00 c7 06 1c 81 0a 60 c7 06 14 81 09 00 c7 06 20 81 ff 00 c7 06 22 81 08 13 c7 06 24 81 00 00 c7 06 26 81 00 60 c7 06 1e 81 0b 00 6a 00 6a 00 68 24 40 68 a3",
+      "ascii": "..q.........4.....6..@.....D...D...D...D...D.O.D.X.D...D.0.D...D...D.........................b.............................`......j..Q...Yj..Q...Y..........n............`........ .....\".....$.....&..`......j.j.h$@h.",
+      "gaps": []
+    },
+    {
+      "label": "0x404480",
+      "address": "00404480",
+      "length": 45,
+      "hex": "00 56 8a 46 06 b4 00 89 46 f6 b9 0e 00 bb 05 08 2e 8b 07 3b 46 f6 74 08 83 c3 02 e2 f3 e9 60 03 2e ff 67 1c 6a 00 0e 68 f4 02 9a 63 00",
+      "ascii": ".V.F....F..........;F.t.......`...g.j..h...c.",
+      "gaps": []
+    }
+  ]
+}

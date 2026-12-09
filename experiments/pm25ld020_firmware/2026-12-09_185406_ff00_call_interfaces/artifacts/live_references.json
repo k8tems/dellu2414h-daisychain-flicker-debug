@@ -1,0 +1,683 @@
+[
+  {
+    "target": "00ff0093",
+    "from": "004003c5",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004003c3",
+      "address": "004003c3"
+    }
+  },
+  {
+    "target": "00ff7989",
+    "from": "004003ca",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004003c3",
+      "address": "004003c3"
+    }
+  },
+  {
+    "target": "00ff7989",
+    "from": "00400406",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004003c3",
+      "address": "004003c3"
+    }
+  },
+  {
+    "target": "00ff008d",
+    "from": "004003d5",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004003c3",
+      "address": "004003c3"
+    }
+  },
+  {
+    "target": "00ff008d",
+    "from": "0040459d",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00401f3c",
+      "address": "00401f3c"
+    }
+  },
+  {
+    "target": "00ff0090",
+    "from": "004003e3",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004003c3",
+      "address": "004003c3"
+    }
+  },
+  {
+    "target": "00ff0090",
+    "from": "00402986",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00402939",
+      "address": "00402939"
+    }
+  },
+  {
+    "target": "00ff0090",
+    "from": "004029fb",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004029cf",
+      "address": "004029cf"
+    }
+  },
+  {
+    "target": "00ff0090",
+    "from": "004045ab",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00401f3c",
+      "address": "00401f3c"
+    }
+  },
+  {
+    "target": "00ff008a",
+    "from": "004003fc",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004003c3",
+      "address": "004003c3"
+    }
+  },
+  {
+    "target": "00ff008a",
+    "from": "0040299f",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040298e",
+      "address": "0040298e"
+    }
+  },
+  {
+    "target": "00ff008a",
+    "from": "00402a14",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004029cf",
+      "address": "004029cf"
+    }
+  },
+  {
+    "target": "00ff008a",
+    "from": "004045c4",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00401f3c",
+      "address": "00401f3c"
+    }
+  },
+  {
+    "target": "00ff63ad",
+    "from": "00400417",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040040e",
+      "address": "0040040e"
+    }
+  },
+  {
+    "target": "00ff7fdf",
+    "from": "00400434",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040040e",
+      "address": "0040040e"
+    }
+  },
+  {
+    "target": "00ff23a0",
+    "from": "00400439",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040040e",
+      "address": "0040040e"
+    }
+  },
+  {
+    "target": "00ff0617",
+    "from": "0040043e",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040040e",
+      "address": "0040040e"
+    }
+  },
+  {
+    "target": "00ff05a7",
+    "from": "00400443",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040040e",
+      "address": "0040040e"
+    }
+  },
+  {
+    "target": "00ff7dcd",
+    "from": "00400448",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040040e",
+      "address": "0040040e"
+    }
+  },
+  {
+    "target": "00ff1251",
+    "from": "004004d1",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff1251",
+    "from": "004004d9",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff0ff2",
+    "from": "00400528",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff0ff2",
+    "from": "00404277",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004041a0",
+      "address": "004041a0"
+    }
+  },
+  {
+    "target": "00ff006c",
+    "from": "00400554",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff00b1",
+    "from": "004005cf",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff007b",
+    "from": "0040064b",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff007b",
+    "from": "004006f7",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff007b",
+    "from": "00400713",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff0063",
+    "from": "00400659",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff0063",
+    "from": "004006e9",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004006de",
+      "address": "004006de"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00402d16",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00402cea",
+      "address": "00402cea"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00402d57",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00402cea",
+      "address": "00402cea"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00409531",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040951e",
+      "address": "0040951e"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "0040d707",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040d67b",
+      "address": "0040d67b"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00416de8",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00416d35",
+      "address": "00416d35"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00416e50",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00416d35",
+      "address": "00416d35"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00401d6a",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00401d30",
+      "address": "00401d30"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00403792",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040373a",
+      "address": "0040373a"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "004037bd",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040373a",
+      "address": "0040373a"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00403853",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040373a",
+      "address": "0040373a"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "0040398b",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040390a",
+      "address": "0040390a"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "004039ac",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00403993",
+      "address": "00403993"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00403a3d",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00403a06",
+      "address": "00403a06"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "004044f2",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00404412",
+      "address": "00404412"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "0040456b",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "<EXTERNAL>::thunk_EXT_FUN_00ff0063",
+      "address": "0040456b"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00404685",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040462d",
+      "address": "0040462d"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "004046c7",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004046c3",
+      "address": "004046c3"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "004046da",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004046d2",
+      "address": "004046d2"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00404712",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00404700",
+      "address": "00404700"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "0040478f",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "switchD_0000:3bfb::caseD_0",
+      "address": "00404788"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "004047af",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff0063",
+    "from": "004084ba",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004084a1",
+      "address": "004084a1"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "004084c8",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "<EXTERNAL>::thunk_EXT_FUN_00ff0063",
+      "address": "004084c8"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "0041d796",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0041d724",
+      "address": "0041d724"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "0042ba2d",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0042ba1a",
+      "address": "0042ba1a"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "004056c5",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00400e2b",
+      "address": "00400e2b"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00421d61",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00421d4d",
+      "address": "00421d4d"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00421d85",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00421d4d",
+      "address": "00421d4d"
+    }
+  },
+  {
+    "target": "00ff0063",
+    "from": "00400705",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff0081",
+    "from": "0040067d",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff00a5",
+    "from": "00400689",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": null
+  },
+  {
+    "target": "00ff00a8",
+    "from": "00400695",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040068f",
+      "address": "0040068f"
+    }
+  },
+  {
+    "target": "00ff0087",
+    "from": "004052fe",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004052f5",
+      "address": "004052f5"
+    }
+  },
+  {
+    "target": "00ff0087",
+    "from": "00401aac",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00401aa9",
+      "address": "00401aa9"
+    }
+  },
+  {
+    "target": "00ff0087",
+    "from": "004040bd",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004040ba",
+      "address": "004040ba"
+    }
+  },
+  {
+    "target": "00ff000f",
+    "from": "0040261c",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00402506",
+      "address": "00402506"
+    }
+  },
+  {
+    "target": "00ff0066",
+    "from": "00402632",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00402506",
+      "address": "00402506"
+    }
+  },
+  {
+    "target": "00ff116e",
+    "from": "004026ce",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004026a3",
+      "address": "004026a3"
+    }
+  },
+  {
+    "target": "00ff116e",
+    "from": "004027ac",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00402784",
+      "address": "00402784"
+    }
+  },
+  {
+    "target": "00ff0d17",
+    "from": "004026f5",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004026a3",
+      "address": "004026a3"
+    }
+  },
+  {
+    "target": "00ff0d17",
+    "from": "00402726",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004026a3",
+      "address": "004026a3"
+    }
+  },
+  {
+    "target": "00ff0d17",
+    "from": "004027d5",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00402784",
+      "address": "00402784"
+    }
+  },
+  {
+    "target": "00ff0d17",
+    "from": "004028e2",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040285f",
+      "address": "0040285f"
+    }
+  },
+  {
+    "target": "00ff11d4",
+    "from": "0040273a",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004026a3",
+      "address": "004026a3"
+    }
+  },
+  {
+    "target": "00ff11d4",
+    "from": "004028f6",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040285f",
+      "address": "0040285f"
+    }
+  },
+  {
+    "target": "00ff1233",
+    "from": "00402748",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_004026a3",
+      "address": "004026a3"
+    }
+  },
+  {
+    "target": "00ff1233",
+    "from": "00402904",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_0040285f",
+      "address": "0040285f"
+    }
+  },
+  {
+    "target": "00ff009c",
+    "from": "0040327d",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00403274",
+      "address": "00403274"
+    }
+  },
+  {
+    "target": "00ff53c6",
+    "from": "00403287",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00403274",
+      "address": "00403274"
+    }
+  },
+  {
+    "target": "00ff00ab",
+    "from": "00403297",
+    "type": "UNCONDITIONAL_CALL",
+    "from_function": {
+      "name": "FUN_00403290",
+      "address": "00403290"
+    }
+  }
+]

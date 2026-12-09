@@ -1,0 +1,52 @@
+[
+  {
+    "ds_offset": "068e",
+    "callsites": 1,
+    "startup_pointer": null
+  },
+  {
+    "ds_offset": "0914",
+    "callsites": 3,
+    "startup_pointer": null
+  },
+  {
+    "ds_offset": "0e3a",
+    "callsites": 5,
+    "startup_pointer": "0000:0000"
+  },
+  {
+    "ds_offset": "0e3e",
+    "callsites": 29,
+    "startup_pointer": "0000:0000"
+  },
+  {
+    "ds_offset": "0e42",
+    "callsites": 20,
+    "startup_pointer": "0000:0000"
+  },
+  {
+    "ds_offset": "0e46",
+    "callsites": 1,
+    "startup_pointer": "0000:0000"
+  },
+  {
+    "ds_offset": "0e4a",
+    "callsites": 1,
+    "startup_pointer": "0000:0000"
+  },
+  {
+    "ds_offset": "1c2c",
+    "callsites": 1,
+    "startup_pointer": "0000:0000"
+  },
+  {
+    "ds_offset": "1c30",
+    "callsites": 1,
+    "startup_pointer": "0000:0000"
+  },
+  {
+    "ds_offset": "1c42",
+    "callsites": 1,
+    "startup_pointer": null
+  }
+]
