@@ -34,6 +34,9 @@ docs/
    │  └─ CH341A_logic_analyzer_test.md
    ├─ firmware_extraction/
    │  └─ sanity_check.md
+   ├─ firmware/
+   │  └─ pm25ld020/
+   │     └─ segmented_addressing.md
    ├─ CH347/
    │  └─ pin_alignment.md
    ├─ flickering/
@@ -92,6 +95,7 @@ clear subject grouping improves navigation.
 | Recover a U2414H after DP 1.2 causes a blank screen | `dell_u2414h/displayport_1_2_blank_screen_recovery.md` | The relevant DisplayPort experiment record |
 | Review Ubuntu/nouveau DP 1.2 MST initialization behavior | `dell_u2414h/daisychain_experiments/ubuntu_nouveau.md` | The linked experiment result interpretation and artifacts |
 | Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
+| Resolve Turbo186 far transfers or map PM25LD020 flash offsets | [Segmented addressing](firmware/pm25ld020/segmented_addressing.md) | The linked base-address experiment |
 | Identify Dell U2414H board devices or reference designators | `dell_u2414h/hardware.md` | The firmware overview for the relevant flash device, when applicable |
 | Investigate the candidate STDP4320 MST branch device or its GProbe interface | `dell_u2414h/hardware.md` | [`dell_u2414h/stdp4320.md`](dell_u2414h/stdp4320.md) |
 | Analyze the processor that executes the Dell firmware | `dell_u2414h/firmware/a25l040a/firmware.md` | `dell_u2414h/firmware/a25l040a/processor.md` |
@@ -118,8 +122,8 @@ evidence and experiment records rather than inventing the missing context.
 
 ## Scope boundaries
 
-- Dell U2414H firmware documentation concerns the image acquired from the
-  monitor's A25L040A flash device.
+- Dell U2414H firmware documentation covers the monitor's A25L040A and
+  PM25LD020 flash images.
 - XTW100 firmware documentation concerns firmware for the programmer's
   STM32F103C8T6 controller.
 - XTW100 desktop-client documentation concerns the host application and its

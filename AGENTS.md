@@ -44,6 +44,11 @@ working hypotheses, and externally reported claims.
   plan. For each decision that changes what you do next, record the
   observation, result, constraint, or user direction that prompted it and
   explain why it led to that action.
+- Add `#my-mistake` to an experiment's `docs/steps.md` **only when the user
+  explicitly asks to tag that specific mistake as their own**. The tag makes
+  those notes easy to find and learn from. Record the original assumption or
+  action, how it affected the investigation, what evidence revealed the error,
+  and the corrected interpretation or result.
 - Before investigating Dell U2414H flickering or firmware, DisplayPort MST,
   XTW100 firmware, or the XTW100 desktop client, read
   [`docs/AI/documentation_structure.md`](docs/AI/documentation_structure.md).
