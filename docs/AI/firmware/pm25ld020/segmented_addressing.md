@@ -79,3 +79,52 @@ instructions in the base-zero file view. Correct automatic far references
 require the Turbo186 segment calculation in the processor language model.
 Changing the image base alone leaves the four-bit calculation in place.
 [Ghidra spot checks](../../../../experiments/pm25ld020_firmware/2026-12-08_204700_find_base_addr/artifacts/ghidra_mapping_checks.json)
+
+## Ghidra fix for Turbo186 direct far transfers
+
+The local Ghidra `12.1.4_PUBLIC` installation registers
+`x86:LE:16:Turbo186` in `x86.ldefs`. Its language files are under
+`Ghidra/Processors/x86/data/languages` in the installation.
+
+| File | Change |
+| --- | --- |
+| `x86.ldefs` | Register the Turbo186 variant with `turbo186.sla` and `turbo186.pspec`. Reuse `x86-16.cspec`. |
+| `turbo186.pspec` | Copy `x86-16-real.pspec`, change `<segmentop>` to `(zext(base) << 8) + zext(inner)`, and remove `<segmented_address space="ram" type="real" />` so the flat RAM space can represent `0x400000`. |
+| `ia.sinc` | Guard the real-mode `ptr1616` calculation with `@ifdef TURBO186`. Use `j16*0x100 + imm16` in the Turbo186 branch and keep `j16*0x10 + imm16` in the `@else` branch. The constructor supplies the decoded destination of immediate `JMPF` and `CALLF`. |
+| `turbo186.slaspec` | Copy `x86.slaspec` and put `@define TURBO186 "1"` before `@include "ia.sinc"`. This selects the eight-bit shift only when compiling the Turbo186 entry point. |
+
+Compile both entry points from the languages directory, then restart Ghidra.
+These PowerShell commands use the local installation path.
+
+~~~powershell
+$ghidraInstall = 'C:\Program Files\ghidra_12.1.4_PUBLIC'
+& "$ghidraInstall\support\sleigh.bat" x86.slaspec
+& "$ghidraInstall\support\sleigh.bat" turbo186.slaspec
+~~~
+
+The first build regenerates the stock `x86.sla` with the four-bit shift. The
+second generates `turbo186.sla` with the eight-bit shift. The user observed a
+stock real-mode decoding regression before adding the guard. After the
+guarded rebuild, the expected stock result for `EA 7A 02 03 40` is
+`4000:02AA` (linear `0x402AA`). That final stock check remains unverified.
+
+### PM25LD020 validation
+
+With `x86:LE:16:Turbo186` and image base `0x400000`, Ghidra displayed
+`JMPF 0x40057A` at `0x400047`. Three immediate `CALLF` instructions also
+displayed the expected Turbo186 targets, but their stored cross-references
+still used the four-bit calculation after a plain **Auto Analyze** rerun.
+The user then selected the whole listing, ran **Clear Code Bytes**, and
+reran analysis. Each of the three sites had exactly one stored unconditional
+call reference, matching the decoded target and reaching an existing function.
+
+| Callsite | Old stored reference | Verified reference after clearing and reanalysis |
+| --- | --- | --- |
+| `0x403ADE` | `0x4012B1` | `0x406441` |
+| `0x4147D0` | `0x401794` | `0x4140C4` |
+| `0x401086` | `0x402225` | `0x421215` |
+
+Indirect far transfers, far returns, segment-relative memory accesses,
+address wrapping, and decompiler behavior still need validation. The target
+`0xFF00B1` of `CALLF` at `0x4005CF` lies outside the mapped flash image and
+remains deferred.
