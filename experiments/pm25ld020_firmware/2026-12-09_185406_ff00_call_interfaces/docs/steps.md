@@ -59,3 +59,11 @@
     slot totals, and verified local Markdown links. `git diff --check`
     passed for the tracked diff, and `git status` showed only files in
     the new experiment.
+13. At the user's request, added callsite and pointer-push addresses to the
+    formatter strings in `argument_evidence.json`. Used Ghidra
+    `read_memory` to check the NUL-terminated literals and both instruction
+    encodings. Followed branches into the shared calls at `004044F2` and
+    `0040456B`. The JSON records 50 string pointers across 46 callsites
+    and identifies the two sites that forward a caller-supplied pointer.
+    Checked that the combined set matches the 48 `0063` calls in
+    `callsites.csv`.

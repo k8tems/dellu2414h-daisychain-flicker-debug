@@ -1,133 +1,82 @@
 {
   "strings": [
     {
-      "segment": "4040",
+      "segment": "4003",
       "entries": [
         {
-          "address": "004042f4",
-          "offset": "2f4",
-          "value": "1 <Rx0 enable> <Rx1 Enable>",
-          "nul_terminated": true
-        },
+          "address": "00400562",
+          "offset": "262",
+          "value": "DellU2414H delay 1500ms",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00400659",
+              "pointer_push": "00400656"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segment": "4006",
+      "entries": [
         {
-          "address": "00404310",
-          "offset": "310",
-          "value": "appstest 2 <Addr> <addr len> ",
-          "nul_terminated": true
-        },
+          "address": "004006c8",
+          "offset": "c8",
+          "value": "11:20:16  Nov 27 2013",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00400705",
+              "pointer_push": "00400702"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segment": "4018",
+      "entries": [
         {
-          "address": "0040432e",
-          "offset": "32e",
-          "value": "1 <Rx0 enable> <Rx1 Enable>",
-          "nul_terminated": true
-        },
+          "address": "00401d0d",
+          "offset": "50d",
+          "value": "Go Sleep (%d)",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00401d6a",
+              "pointer_push": "00401d67"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segment": "4029",
+      "entries": [
         {
-          "address": "0040434a",
-          "offset": "34a",
-          "value": "Rx0 is Enabled",
-          "nul_terminated": true
-        },
-        {
-          "address": "00404359",
-          "offset": "359",
-          "value": "Rx0 is disabled",
-          "nul_terminated": true
-        },
-        {
-          "address": "00404388",
-          "offset": "388",
-          "value": " RX Port Number  %X",
-          "nul_terminated": true
-        },
-        {
-          "address": "0040439c",
-          "offset": "39c",
-          "value": " Link Rate  %X",
-          "nul_terminated": true
-        },
-        {
-          "address": "004043bb",
-          "offset": "3bb",
+          "address": "00402cc7",
+          "offset": "3c7",
           "value": "CHIP Power OFF!!!",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00402d16",
+              "pointer_push": "00402d13"
+            }
+          ]
         },
         {
-          "address": "004043cd",
-          "offset": "3cd",
+          "address": "00402cd9",
+          "offset": "3d9",
           "value": "CHIP Power ON!!!",
-          "nul_terminated": true
-        },
-        {
-          "address": "004043de",
-          "offset": "3de",
-          "value": "DC %x",
-          "nul_terminated": true
-        },
-        {
-          "address": "004043e4",
-          "offset": "3e4",
-          "value": "PE %x",
-          "nul_terminated": true
-        },
-        {
-          "address": "004043ea",
-          "offset": "3ea",
-          "value": "Eq %x",
-          "nul_terminated": true
-        },
-        {
-          "address": "004043f0",
-          "offset": "3f0",
-          "value": "LC %x",
-          "nul_terminated": true
-        },
-        {
-          "address": "004043f6",
-          "offset": "3f6",
-          "value": "LR %x",
-          "nul_terminated": true
-        },
-        {
-          "address": "004043fc",
-          "offset": "3fc",
-          "value": "Write to VR",
-          "nul_terminated": true
-        },
-        {
-          "address": "00404408",
-          "offset": "408",
-          "value": "Addr=%x",
-          "nul_terminated": true
-        },
-        {
-          "address": "00404410",
-          "offset": "410",
-          "value": "Data=%x",
-          "nul_terminated": true
-        },
-        {
-          "address": "00404418",
-          "offset": "418",
-          "value": "Action=%x",
-          "nul_terminated": true
-        },
-        {
-          "address": "00404422",
-          "offset": "422",
-          "value": "Addr = %x",
-          "nul_terminated": true
-        },
-        {
-          "address": "0040442c",
-          "offset": "42c",
-          "value": "Cnt = %d",
-          "nul_terminated": true
-        },
-        {
-          "address": "00404435",
-          "offset": "435",
-          "value": "%x",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00402d57",
+              "pointer_push": "00402d54"
+            }
+          ]
         }
       ]
     },
@@ -138,76 +87,424 @@
           "address": "0040366e",
           "offset": "46e",
           "value": "Here..... Low Power mode",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00403792",
+              "pointer_push": "0040378f"
+            }
+          ]
         },
         {
           "address": "00403687",
           "offset": "487",
           "value": "Here..... Power ON mode",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004037bd",
+              "pointer_push": "004037ba"
+            }
+          ]
         },
         {
           "address": "004036bc",
           "offset": "4bc",
           "value": "HPD_HpdLongPulse_No HPD ...2",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00403853",
+              "pointer_push": "00403850"
+            }
+          ]
         },
         {
           "address": "004036ee",
           "offset": "4ee",
           "value": "HPD_HpdLongPulse...2",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0040398b",
+              "pointer_push": "00403988"
+            }
+          ]
         },
         {
           "address": "00403703",
           "offset": "503",
           "value": "HPD_HpdLongPulse...3",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004039ac",
+              "pointer_push": "004039a9"
+            }
+          ]
         },
         {
           "address": "00403718",
           "offset": "518",
           "value": "VR_OCM_SysCtrl=%x",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004039bd",
+              "pointer_push": "004039ba"
+            }
+          ]
         },
         {
           "address": "0040372a",
           "offset": "52a",
           "value": "Auto Sleep",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00403a3d",
+              "pointer_push": "00403a3a"
+            }
+          ]
         }
       ]
     },
     {
-      "segment": "4303",
+      "segment": "4040",
       "entries": [
         {
-          "address": "00430330",
-          "offset": "30",
-          "value": "Pegasus Splitter App 0.41.TestRel 8",
-          "nul_terminated": true
+          "address": "004042f4",
+          "offset": "2f4",
+          "value": "1 <Rx0 enable> <Rx1 Enable>",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004044aa",
+              "pointer_push": "004044a7"
+            }
+          ]
+        },
+        {
+          "address": "00404310",
+          "offset": "310",
+          "value": "appstest 2 <Addr> <addr len> ",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0040456b",
+              "pointer_push": "004044b5"
+            }
+          ]
+        },
+        {
+          "address": "0040432e",
+          "offset": "32e",
+          "value": "1 <Rx0 enable> <Rx1 Enable>",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004044c1",
+              "pointer_push": "004044be"
+            }
+          ]
+        },
+        {
+          "address": "0040434a",
+          "offset": "34a",
+          "value": "Rx0 is Enabled",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004044f2",
+              "pointer_push": "004044e7"
+            }
+          ]
+        },
+        {
+          "address": "00404359",
+          "offset": "359",
+          "value": "Rx0 is disabled",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004044f2",
+              "pointer_push": "004044ef"
+            }
+          ]
+        },
+        {
+          "address": "00404369",
+          "offset": "369",
+          "value": "Rx1 is Enabled",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0040456b",
+              "pointer_push": "00404504"
+            }
+          ]
+        },
+        {
+          "address": "00404378",
+          "offset": "378",
+          "value": "Rx1 is disabled",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0040456b",
+              "pointer_push": "0040450c"
+            }
+          ]
+        },
+        {
+          "address": "00404388",
+          "offset": "388",
+          "value": " RX Port Number  %X",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0040453f",
+              "pointer_push": "0040453c"
+            }
+          ]
+        },
+        {
+          "address": "0040439c",
+          "offset": "39c",
+          "value": " Link Rate  %X",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00404555",
+              "pointer_push": "00404552"
+            }
+          ]
+        },
+        {
+          "address": "004043ab",
+          "offset": "3ab",
+          "value": " Lane Count  %X",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0040456b",
+              "pointer_push": "00404568"
+            }
+          ]
+        },
+        {
+          "address": "004043bb",
+          "offset": "3bb",
+          "value": "CHIP Power OFF!!!",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00404579",
+              "pointer_push": "00404576"
+            }
+          ]
+        },
+        {
+          "address": "004043cd",
+          "offset": "3cd",
+          "value": "CHIP Power ON!!!",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004045d5",
+              "pointer_push": "004045d2"
+            }
+          ]
+        },
+        {
+          "address": "004043de",
+          "offset": "3de",
+          "value": "DC %x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00404685",
+              "pointer_push": "00404682"
+            }
+          ]
+        },
+        {
+          "address": "004043e4",
+          "offset": "3e4",
+          "value": "PE %x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0040469b",
+              "pointer_push": "00404698"
+            }
+          ]
+        },
+        {
+          "address": "004043ea",
+          "offset": "3ea",
+          "value": "Eq %x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004046b1",
+              "pointer_push": "004046ae"
+            }
+          ]
+        },
+        {
+          "address": "004043f0",
+          "offset": "3f0",
+          "value": "LC %x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004046c7",
+              "pointer_push": "004046c4"
+            }
+          ]
+        },
+        {
+          "address": "004043f6",
+          "offset": "3f6",
+          "value": "LR %x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004046da",
+              "pointer_push": "004046d7"
+            }
+          ]
+        },
+        {
+          "address": "004043fc",
+          "offset": "3fc",
+          "value": "Write to VR",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00404712",
+              "pointer_push": "0040470f"
+            }
+          ]
+        },
+        {
+          "address": "00404408",
+          "offset": "408",
+          "value": "Addr=%x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00404724",
+              "pointer_push": "00404721"
+            }
+          ]
+        },
+        {
+          "address": "00404410",
+          "offset": "410",
+          "value": "Data=%x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00404731",
+              "pointer_push": "0040472e"
+            }
+          ]
+        },
+        {
+          "address": "00404418",
+          "offset": "418",
+          "value": "Action=%x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00404743",
+              "pointer_push": "00404740"
+            }
+          ]
+        },
+        {
+          "address": "00404422",
+          "offset": "422",
+          "value": "Addr = %x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0040477d",
+              "pointer_push": "0040477a"
+            }
+          ]
+        },
+        {
+          "address": "0040442c",
+          "offset": "42c",
+          "value": "Cnt = %d",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0040478f",
+              "pointer_push": "0040478c"
+            }
+          ]
+        },
+        {
+          "address": "00404435",
+          "offset": "435",
+          "value": "%x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004047af",
+              "pointer_push": "004047ac"
+            }
+          ]
         }
       ]
     },
     {
-      "segment": "4306",
+      "segment": "4055",
       "entries": [
         {
-          "address": "004306c0",
-          "offset": "c0",
-          "value": "DP1.2 Pegasus Lib Version 0.16",
-          "nul_terminated": true
+          "address": "004055ac",
+          "offset": "ac",
+          "value": "WARNING!! No room to add 6-byte VSDB to EDID !!\n",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004056c5",
+              "pointer_push": "004056c2"
+            }
+          ]
         }
       ]
     },
     {
-      "segment": "4307",
+      "segment": "4057",
       "entries": [
         {
-          "address": "00430730",
-          "offset": "30",
-          "value": "HDCP Repeater Lib Version 0.7",
-          "nul_terminated": true
+          "address": "00408499",
+          "offset": "2d99",
+          "value": "14:26:45  Oct 21 2013",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004084c8",
+              "pointer_push": "004084c5"
+            }
+          ]
+        },
+        {
+          "address": "0040d666",
+          "offset": "7f66",
+          "value": "No DR free buffer %x",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0040d707",
+              "pointer_push": "0040d704"
+            }
+          ]
         }
       ]
     },
@@ -218,13 +515,76 @@
           "address": "00421d26",
           "offset": "c26",
           "value": "+Video  Enabled   ",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00421d61",
+              "pointer_push": "00421d5e"
+            }
+          ]
         },
         {
           "address": "00421d39",
           "offset": "c39",
           "value": "+Video  Disabled   ",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00421d85",
+              "pointer_push": "00421d82"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segment": "4303",
+      "entries": [
+        {
+          "address": "00430330",
+          "offset": "30",
+          "value": "Pegasus Splitter App 0.41.TestRel 8",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004006e9",
+              "pointer_push": "004006e6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segment": "4306",
+      "entries": [
+        {
+          "address": "004306c0",
+          "offset": "c0",
+          "value": "DP1.2 Pegasus Lib Version 0.16",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004084ba",
+              "pointer_push": "004084b7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segment": "4307",
+      "entries": [
+        {
+          "address": "00430730",
+          "offset": "30",
+          "value": "HDCP Repeater Lib Version 0.7",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0042b9f7",
+              "pointer_push": "0042b9f4"
+            }
+          ]
         }
       ]
     },
@@ -232,30 +592,93 @@
       "segment": "413d",
       "entries": [
         {
+          "address": "00414781",
+          "offset": "a81",
+          "value": "PowerHandlerState_e = %d",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "004147aa",
+              "pointer_push": "004147a7"
+            }
+          ]
+        },
+        {
           "address": "00416d17",
           "offset": "3017",
           "value": "DPRX0_CRC_TEST",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00416de8",
+              "pointer_push": "00416de5"
+            }
+          ]
         },
         {
           "address": "00416d26",
           "offset": "3026",
           "value": "DPRX1_CRC_TEST",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "00416e50",
+              "pointer_push": "00416e4d"
+            }
+          ]
         },
         {
           "address": "0041d71f",
           "offset": "9a1f",
           "value": "1C0h",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0041d796",
+              "pointer_push": "0041d793"
+            }
+          ]
         },
         {
           "address": "0041e4a2",
           "offset": "a7a2",
           "value": "LQA Disable",
-          "nul_terminated": true
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0041e505",
+              "pointer_push": "0041e502"
+            }
+          ]
         }
       ]
+    },
+    {
+      "segment": "42b4",
+      "entries": [
+        {
+          "address": "0042b9d6",
+          "offset": "5d6",
+          "value": "18:35:47  Sep  5 2013",
+          "nul_terminated": true,
+          "references": [
+            {
+              "call_site": "0042ba05",
+              "pointer_push": "0042ba02"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unresolved_format_calls": [
+    {
+      "call_site": "00409531",
+      "reason": "Forwards a caller-supplied far pointer from BP+6 and BP+8."
+    },
+    {
+      "call_site": "0042ba2d",
+      "reason": "Forwards a caller-supplied far pointer from BP+6 and BP+8."
     }
   ],
   "byte_windows": [
