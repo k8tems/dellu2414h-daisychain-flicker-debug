@@ -1,0 +1,211 @@
+{
+  "language": "x86:LE:16:Turbo186",
+  "sha256": "3ef10551ba65d2f060e6bd3592276b1510cf98638ff63b5295151072bdc969d6",
+  "tail_range": [
+    "0042f186",
+    "0043ffff"
+  ],
+  "tail_boundary_bytes": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+  "preceding_bytes": "75 ff c9 cb c9 0a 60 0b d2 0b 9d 0c f6 0c 78 0d",
+  "known_boot_stub": {
+    "address": "0043ffc0",
+    "function": null,
+    "entry": null,
+    "instruction_address": "0043ffc0",
+    "instruction": "MOV AX,0x0",
+    "unit": "instruction_start"
+  },
+  "known_suspect_source": {
+    "address": "00420080",
+    "function": "FUN_0041c33e",
+    "entry": "0041c33e",
+    "instruction_address": "00420080",
+    "instruction": "JMP 0x0042ff3f",
+    "unit": "instruction_start"
+  },
+  "known_suspect_source_bytes": "e9 bc fe 8a 46 08 04 ff",
+  "tail_function_entries": [],
+  "counts_by_evidence": {
+    "opcode_match_overlapping_listing": 1,
+    "listed_near_jump_cs_unverified": 3
+  },
+  "transfers": [
+    {
+      "kind": "JMPF",
+      "evidence": "opcode_match_overlapping_listing",
+      "encoded_pointer": "4375:0100",
+      "near_target_evidence": null,
+      "source": {
+        "address": "00419827",
+        "function": "FUN_0041980e",
+        "entry": "0041980e",
+        "instruction_address": "00419825",
+        "instruction": "CMP byte ptr [BX + 0xea],0x1",
+        "unit": "inside_instruction"
+      },
+      "source_bytes": "ea 00 01 75 43",
+      "inbound_flow_reference_count": 0,
+      "inbound_flow_reference_sample": [],
+      "preceding_fallthrough": null,
+      "stored_flow_references": [],
+      "target": {
+        "address": "00437600",
+        "function": null,
+        "entry": null,
+        "instruction_address": null,
+        "instruction": null,
+        "unit": "undefined"
+      },
+      "target_bytes": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+      "target_fill_run": 35072,
+      "assessment": "target_in_ff_run"
+    },
+    {
+      "kind": "near_jump",
+      "evidence": "listed_near_jump_cs_unverified",
+      "encoded_pointer": null,
+      "near_target_evidence": {
+        "flat_relative": [
+          "0041ff67"
+        ],
+        "default_flows": [
+          "0042ff67"
+        ],
+        "effective_flows": [
+          "0042ff67"
+        ],
+        "stored_flow_references": [
+          "0042ff67"
+        ],
+        "flow_override": "CALL_RETURN"
+      },
+      "source": {
+        "address": "00420004",
+        "function": "FUN_0041c33e",
+        "entry": "0041c33e",
+        "instruction_address": "00420004",
+        "instruction": "JMP 0x0042ff67",
+        "unit": "instruction_start"
+      },
+      "source_bytes": "e9 60 ff",
+      "inbound_flow_reference_count": 0,
+      "inbound_flow_reference_sample": [],
+      "preceding_fallthrough": "00420002",
+      "stored_flow_references": [
+        {
+          "target": "0042ff67",
+          "type": "UNCONDITIONAL_CALL"
+        }
+      ],
+      "target": {
+        "address": "0042ff67",
+        "function": null,
+        "entry": null,
+        "instruction_address": null,
+        "instruction": null,
+        "unit": "undefined"
+      },
+      "target_bytes": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "target_fill_run": 469,
+      "assessment": "target_in_zero_run"
+    },
+    {
+      "kind": "near_jump",
+      "evidence": "listed_near_jump_cs_unverified",
+      "encoded_pointer": null,
+      "near_target_evidence": {
+        "flat_relative": [
+          "0041ff48"
+        ],
+        "default_flows": [
+          "0042ff48"
+        ],
+        "effective_flows": [
+          "0042ff48"
+        ],
+        "stored_flow_references": [
+          "0042ff48"
+        ],
+        "flow_override": "CALL_RETURN"
+      },
+      "source": {
+        "address": "00420012",
+        "function": "FUN_0041c33e",
+        "entry": "0041c33e",
+        "instruction_address": "00420012",
+        "instruction": "JMP 0x0042ff48",
+        "unit": "instruction_start"
+      },
+      "source_bytes": "e9 33 ff",
+      "inbound_flow_reference_count": 0,
+      "inbound_flow_reference_sample": [],
+      "preceding_fallthrough": "00420010",
+      "stored_flow_references": [
+        {
+          "target": "0042ff48",
+          "type": "UNCONDITIONAL_CALL"
+        }
+      ],
+      "target": {
+        "address": "0042ff48",
+        "function": null,
+        "entry": null,
+        "instruction_address": null,
+        "instruction": null,
+        "unit": "undefined"
+      },
+      "target_bytes": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "target_fill_run": 500,
+      "assessment": "target_in_zero_run"
+    },
+    {
+      "kind": "near_jump",
+      "evidence": "listed_near_jump_cs_unverified",
+      "encoded_pointer": null,
+      "near_target_evidence": {
+        "flat_relative": [
+          "0041ff3f"
+        ],
+        "default_flows": [
+          "0042ff3f"
+        ],
+        "effective_flows": [
+          "0042ff3f"
+        ],
+        "stored_flow_references": [
+          "0042ff3f"
+        ],
+        "flow_override": "CALL_RETURN"
+      },
+      "source": {
+        "address": "00420080",
+        "function": "FUN_0041c33e",
+        "entry": "0041c33e",
+        "instruction_address": "00420080",
+        "instruction": "JMP 0x0042ff3f",
+        "unit": "instruction_start"
+      },
+      "source_bytes": "e9 bc fe",
+      "inbound_flow_reference_count": 0,
+      "inbound_flow_reference_sample": [],
+      "preceding_fallthrough": "0042007e",
+      "stored_flow_references": [
+        {
+          "target": "0042ff3f",
+          "type": "UNCONDITIONAL_CALL"
+        }
+      ],
+      "target": {
+        "address": "0042ff3f",
+        "function": null,
+        "entry": null,
+        "instruction_address": null,
+        "instruction": null,
+        "unit": "undefined"
+      },
+      "target_bytes": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "target_fill_run": 509,
+      "assessment": "target_in_zero_run"
+    }
+  ]
+}
