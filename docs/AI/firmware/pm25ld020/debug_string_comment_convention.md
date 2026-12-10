@@ -4,14 +4,14 @@ Consult this convention when reviewing, adding, or updating Ghidra
 comments for PM25LD020 debug formatter calls, including calls to
 `debug_printf` at `FF00:0063`.
 
-Add a `Format: "…"` line to the end-of-line comment at the callsite.
-Quote the recovered string, preserve its whitespace and format
-specifiers, and escape control characters such as `\n`. Preserve
-existing comment text when adding a format annotation.
+Put the recovered string in double quotes in the end-of-line comment
+at the callsite. Preserve its whitespace and format specifiers, and
+escape control characters such as `\n`. Preserve other comment text
+when adding or updating the quoted string.
 
 When different branches reach the same callsite with different format
 strings, include the literal marker `<MULTIPLE BRANCHES>` in the comment
-and list each distinct verified string on its own `Format:` line.
+and list each distinct verified string in double quotes on its own line.
 Each invocation uses the string supplied by the branch it took. If
 several branches supply the same string, list it once.
 
@@ -20,8 +20,8 @@ formats.
 
 ```text
 <MULTIPLE BRANCHES>
-Format: "Rx0 is Enabled"
-Format: "Rx0 is disabled"
+"Rx0 is Enabled"
+"Rx0 is disabled"
 ```
 
 Trace the format argument along the incoming branches before adding the
