@@ -1,0 +1,147 @@
+{
+  "decoded_formatter_calls": 48,
+  "existing_format_comments": 41,
+  "added_callsite_comments": 7,
+  "additional_functions_annotated": 0,
+  "saved_project_verified": false,
+  "added_comments_pending_save_verification": [
+    "004044f2",
+    "0040453f",
+    "00404555",
+    "0040456b",
+    "00404685",
+    "00404712",
+    "004084c8"
+  ],
+  "additional_function_entries": [],
+  "added_callsites_outside_defined_functions": 7,
+  "remaining_decoded_calls_without_format_in_live_program": [],
+  "added": [
+    {
+      "site": "004044f2",
+      "function": null,
+      "function_name": null,
+      "formats": [
+        {
+          "segment": "4040",
+          "address": "0040434a",
+          "text": "Rx0 is Enabled"
+        },
+        {
+          "segment": "4040",
+          "address": "00404359",
+          "text": "Rx0 is disabled"
+        }
+      ],
+      "eol_comment": "Format: \"Rx0 is Enabled\"\nFormat: \"Rx0 is disabled\""
+    },
+    {
+      "site": "0040453f",
+      "function": null,
+      "function_name": null,
+      "formats": [
+        {
+          "segment": "4040",
+          "address": "00404388",
+          "text": " RX Port Number  %X"
+        }
+      ],
+      "eol_comment": "Format: \" RX Port Number  %X\""
+    },
+    {
+      "site": "00404555",
+      "function": null,
+      "function_name": null,
+      "formats": [
+        {
+          "segment": "4040",
+          "address": "0040439c",
+          "text": " Link Rate  %X"
+        }
+      ],
+      "eol_comment": "Format: \" Link Rate  %X\""
+    },
+    {
+      "site": "0040456b",
+      "function": null,
+      "function_name": null,
+      "formats": [
+        {
+          "segment": "4040",
+          "address": "0040445c",
+          "text": "Enable BathTubMeasurement Define"
+        },
+        {
+          "segment": "4040",
+          "address": "0040443b",
+          "text": "Enable BathTubMeasurement Define"
+        },
+        {
+          "segment": "4040",
+          "address": "00404438",
+          "text": "%x"
+        },
+        {
+          "segment": "4040",
+          "address": "00404378",
+          "text": "Rx1 is disabled"
+        },
+        {
+          "segment": "4040",
+          "address": "00404369",
+          "text": "Rx1 is Enabled"
+        },
+        {
+          "segment": "4040",
+          "address": "00404310",
+          "text": "appstest 2 <Addr> <addr len> "
+        },
+        {
+          "segment": "4040",
+          "address": "004043ab",
+          "text": " Lane Count  %X"
+        }
+      ],
+      "eol_comment": "Format: \"Enable BathTubMeasurement Define\"\nFormat: \"%x\"\nFormat: \"Rx1 is disabled\"\nFormat: \"Rx1 is Enabled\"\nFormat: \"appstest 2 <Addr> <addr len> \"\nFormat: \" Lane Count  %X\""
+    },
+    {
+      "site": "00404685",
+      "function": null,
+      "function_name": null,
+      "formats": [
+        {
+          "segment": "4040",
+          "address": "004043de",
+          "text": "DC %x"
+        }
+      ],
+      "eol_comment": "Format: \"DC %x\""
+    },
+    {
+      "site": "00404712",
+      "function": null,
+      "function_name": null,
+      "formats": [
+        {
+          "segment": "4040",
+          "address": "004043fc",
+          "text": "Write to VR"
+        }
+      ],
+      "eol_comment": "Format: \"Write to VR\""
+    },
+    {
+      "site": "004084c8",
+      "function": null,
+      "function_name": null,
+      "formats": [
+        {
+          "segment": "4057",
+          "address": "00408499",
+          "text": "14:26:45  Oct 21 2013"
+        }
+      ],
+      "eol_comment": "Format: \"14:26:45  Oct 21 2013\""
+    }
+  ]
+}

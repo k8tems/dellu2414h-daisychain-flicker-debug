@@ -36,6 +36,7 @@ docs/
    │  └─ sanity_check.md
    ├─ firmware/
    │  └─ pm25ld020/
+   │     ├─ debug_string_comment_convention.md
    │     ├─ segmented_addressing.md
    │     └─ STDP4320_ROM.md
    ├─ CH347/
@@ -98,6 +99,7 @@ clear subject grouping improves navigation.
 | Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
 | Resolve Turbo186 far transfers or map PM25LD020 flash offsets | [Segmented addressing](firmware/pm25ld020/segmented_addressing.md) | The linked base-address experiment |
 | Investigate unresolved `FF00` calls in the PM25LD020 image | [Segmented addressing](firmware/pm25ld020/segmented_addressing.md) | [STDP4320 internal ROM investigation](firmware/pm25ld020/STDP4320_ROM.md) |
+| Review or annotate PM25LD020 debug formatter calls | [Debug string comment convention](firmware/pm25ld020/debug_string_comment_convention.md) | The linked annotation experiment |
 | Identify Dell U2414H board devices or reference designators | `dell_u2414h/hardware.md` | The firmware overview for the relevant flash device, when applicable |
 | Investigate the candidate STDP4320 MST branch device or its GProbe interface | `dell_u2414h/hardware.md` | [`dell_u2414h/stdp4320.md`](dell_u2414h/stdp4320.md) |
 | Analyze the processor that executes the Dell firmware | `dell_u2414h/firmware/a25l040a/firmware.md` | `dell_u2414h/firmware/a25l040a/processor.md` |

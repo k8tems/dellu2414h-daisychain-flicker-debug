@@ -1,0 +1,37 @@
+[
+  {
+    "address": "0040453f",
+    "comment_type": "EOL",
+    "comment": "Format: \" RX Port Number  %X\""
+  },
+  {
+    "address": "004044f2",
+    "comment_type": "EOL",
+    "comment": "Format: \"Rx0 is Enabled\"\nFormat: \"Rx0 is disabled\""
+  },
+  {
+    "address": "00404555",
+    "comment_type": "EOL",
+    "comment": "Format: \" Link Rate  %X\""
+  },
+  {
+    "address": "0040456b",
+    "comment_type": "EOL",
+    "comment": "Format: \"Enable BathTubMeasurement Define\"\nFormat: \"%x\"\nFormat: \"Rx1 is disabled\"\nFormat: \"Rx1 is Enabled\"\nFormat: \"appstest 2 <Addr> <addr len> \"\nFormat: \" Lane Count  %X\""
+  },
+  {
+    "address": "00404685",
+    "comment_type": "EOL",
+    "comment": "Format: \"DC %x\""
+  },
+  {
+    "address": "00404712",
+    "comment_type": "EOL",
+    "comment": "Format: \"Write to VR\""
+  },
+  {
+    "address": "004084c8",
+    "comment_type": "EOL",
+    "comment": "Format: \"14:26:45  Oct 21 2013\""
+  }
+]

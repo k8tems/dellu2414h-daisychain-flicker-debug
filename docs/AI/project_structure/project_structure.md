@@ -97,6 +97,10 @@ Treat acquired files under `bin/` as canonical inputs and do not overwrite
 them. Record their source, size, SHA-256, and relevant transformations in the
 corresponding technical document or experiment README.
 
+When a task involves reviewing or annotating debug formatter calls in the
+PM25LD020 firmware, consult the
+[debug string comment convention](../firmware/pm25ld020/debug_string_comment_convention.md).
+
 When a function or data item in the XTW100 firmware is assigned a label in
 Ghidra, add its address, exact label, and brief context to
 [`../xtw100/firmware/labels.md`](../xtw100/firmware/labels.md). Keep this table

@@ -1,0 +1,1812 @@
+[
+  {
+    "site": "00400659",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"DellU2414H delay 1500ms\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x262",
+          "CS"
+        ],
+        "context": [
+          [
+            "00400655",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00400656",
+            "68 62 02",
+            "PUSH 0x262"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004006e9",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "004006de",
+    "function_name": "FUN_004006de",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Pegasus Splitter App 0.41.TestRel 8\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x30",
+          "0x4303"
+        ],
+        "context": [
+          [
+            "004006e3",
+            "68 03 43",
+            "PUSH 0x4303"
+          ],
+          [
+            "004006e6",
+            "68 30 00",
+            "PUSH 0x30"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "4303",
+            "address": "00430330",
+            "text": "Pegasus Splitter App 0.41.TestRel 8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "00400705",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"11:20:16  Nov 27 2013\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0xc8",
+          "CS"
+        ],
+        "context": [
+          [
+            "00400701",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00400702",
+            "68 c8 00",
+            "PUSH 0xc8"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00401d6a",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00401d30",
+    "function_name": "FUN_00401d30",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Go Sleep (%d)\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x4ff",
+          "CS"
+        ],
+        "context": [
+          [
+            "00401d3f",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00401d40",
+            "68 ff 04",
+            "PUSH 0x4ff"
+          ],
+          [
+            "00401d43",
+            "eb 25",
+            "JMP 0x00401d6a"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "0x50d",
+          "CS"
+        ],
+        "context": [
+          [
+            "00401d66",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00401d67",
+            "68 0d 05",
+            "PUSH 0x50d"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00402d16",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00402cea",
+    "function_name": "FUN_00402cea",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"CHIP Power OFF!!!\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3c7",
+          "CS"
+        ],
+        "context": [
+          [
+            "00402d12",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00402d13",
+            "68 c7 03",
+            "PUSH 0x3c7"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "4029",
+            "address": "00402cc7",
+            "text": "CHIP Power OFF!!!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "00402d57",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00402cea",
+    "function_name": "FUN_00402cea",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"CHIP Power ON!!!\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3d9",
+          "CS"
+        ],
+        "context": [
+          [
+            "00402d53",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00402d54",
+            "68 d9 03",
+            "PUSH 0x3d9"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "4029",
+            "address": "00402cd9",
+            "text": "CHIP Power ON!!!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "00403792",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00403735",
+    "function_name": "FUN_00403735",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Here..... Low Power mode\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x46e",
+          "CS"
+        ],
+        "context": [
+          [
+            "0040378e",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0040378f",
+            "68 6e 04",
+            "PUSH 0x46e"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004037bd",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00403735",
+    "function_name": "FUN_00403735",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Here..... Power ON mode\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x487",
+          "CS"
+        ],
+        "context": [
+          [
+            "004037b9",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004037ba",
+            "68 87 04",
+            "PUSH 0x487"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00403853",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00403735",
+    "function_name": "FUN_00403735",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"HPD_HpdLongPulse_No HPD ...2\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x49f",
+          "CS"
+        ],
+        "context": [
+          [
+            "00403837",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00403838",
+            "68 9f 04",
+            "PUSH 0x49f"
+          ],
+          [
+            "0040383b",
+            "eb 16",
+            "JMP 0x00403853"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "0x4bc",
+          "CS"
+        ],
+        "context": [
+          [
+            "0040384f",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00403850",
+            "68 bc 04",
+            "PUSH 0x4bc"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "0040398b",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "0040389f",
+    "function_name": "FUN_0040389f",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"HPD_HpdLongPulse...2\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x4d9",
+          "CS"
+        ],
+        "context": [
+          [
+            "0040393c",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0040393d",
+            "68 d9 04",
+            "PUSH 0x4d9"
+          ],
+          [
+            "00403940",
+            "eb 49",
+            "JMP 0x0040398b"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "0x4ee",
+          "CS"
+        ],
+        "context": [
+          [
+            "00403987",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00403988",
+            "68 ee 04",
+            "PUSH 0x4ee"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004039ac",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00403990",
+    "function_name": "FUN_00403990",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"HPD_HpdLongPulse...3\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x503",
+          "CS"
+        ],
+        "context": [
+          [
+            "004039a8",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004039a9",
+            "68 03 05",
+            "PUSH 0x503"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004039bd",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"VR_OCM_SysCtrl=%x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x518",
+          "CS"
+        ],
+        "context": [
+          [
+            "004039b9",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004039ba",
+            "68 18 05",
+            "PUSH 0x518"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00403a3d",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00403990",
+    "function_name": "FUN_00403990",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Auto Sleep\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x52a",
+          "CS"
+        ],
+        "context": [
+          [
+            "00403a39",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00403a3a",
+            "68 2a 05",
+            "PUSH 0x52a"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004044aa",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"1 <Rx0 enable> <Rx1 Enable>\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x2f4",
+          "CS"
+        ],
+        "context": [
+          [
+            "004044a6",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004044a7",
+            "68 f4 02",
+            "PUSH 0x2f4"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004044c1",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"1 <Rx0 enable> <Rx1 Enable>\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x32e",
+          "CS"
+        ],
+        "context": [
+          [
+            "004044bd",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004044be",
+            "68 2e 03",
+            "PUSH 0x32e"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004044f2",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {},
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x34a",
+          "CS"
+        ],
+        "context": [
+          [
+            "004044e6",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004044e7",
+            "68 4a 03",
+            "PUSH 0x34a"
+          ],
+          [
+            "004044ea",
+            "eb 06",
+            "JMP 0x004044f2"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "0x359",
+          "CS"
+        ],
+        "context": [
+          [
+            "004044ee",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004044ef",
+            "68 59 03",
+            "PUSH 0x359"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "0040453f",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {},
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x388",
+          "CS"
+        ],
+        "context": [
+          [
+            "0040453b",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0040453c",
+            "68 88 03",
+            "PUSH 0x388"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00404555",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {},
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x39c",
+          "CS"
+        ],
+        "context": [
+          [
+            "00404551",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00404552",
+            "68 9c 03",
+            "PUSH 0x39c"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "0040456b",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {},
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x45c",
+          "CS"
+        ],
+        "context": [
+          [
+            "004047ef",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004047f0",
+            "68 5c 04",
+            "PUSH 0x45c"
+          ],
+          [
+            "004047f3",
+            "e9 75 fd",
+            "JMP 0x0040456b"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "0x43b",
+          "CS"
+        ],
+        "context": [
+          [
+            "004047e6",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004047e7",
+            "68 3b 04",
+            "PUSH 0x43b"
+          ],
+          [
+            "004047ea",
+            "e9 7e fd",
+            "JMP 0x0040456b"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "0x438",
+          "CS"
+        ],
+        "context": [
+          [
+            "004047dd",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004047de",
+            "68 38 04",
+            "PUSH 0x438"
+          ],
+          [
+            "004047e1",
+            "e9 87 fd",
+            "JMP 0x0040456b"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "0x378",
+          "CS"
+        ],
+        "context": [
+          [
+            "0040450b",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0040450c",
+            "68 78 03",
+            "PUSH 0x378"
+          ],
+          [
+            "0040450f",
+            "eb 5a",
+            "JMP 0x0040456b"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "0x369",
+          "CS"
+        ],
+        "context": [
+          [
+            "00404503",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00404504",
+            "68 69 03",
+            "PUSH 0x369"
+          ],
+          [
+            "00404507",
+            "eb 62",
+            "JMP 0x0040456b"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "0x310",
+          "CS"
+        ],
+        "context": [
+          [
+            "004044b4",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004044b5",
+            "68 10 03",
+            "PUSH 0x310"
+          ],
+          [
+            "004044b8",
+            "e9 b0 00",
+            "JMP 0x0040456b"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "0x3ab",
+          "CS"
+        ],
+        "context": [
+          [
+            "00404567",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00404568",
+            "68 ab 03",
+            "PUSH 0x3ab"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00404579",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00401f3c",
+    "function_name": "FUN_00401f3c",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"CHIP Power OFF!!!\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3bb",
+          "CS"
+        ],
+        "context": [
+          [
+            "00404575",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00404576",
+            "68 bb 03",
+            "PUSH 0x3bb"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004045d5",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"CHIP Power ON!!!\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3cd",
+          "CS"
+        ],
+        "context": [
+          [
+            "004045d1",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004045d2",
+            "68 cd 03",
+            "PUSH 0x3cd"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00404685",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {},
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3de",
+          "CS"
+        ],
+        "context": [
+          [
+            "00404681",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00404682",
+            "68 de 03",
+            "PUSH 0x3de"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "0040469b",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"PE %x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3e4",
+          "CS"
+        ],
+        "context": [
+          [
+            "00404697",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00404698",
+            "68 e4 03",
+            "PUSH 0x3e4"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004046b1",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Eq %x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3ea",
+          "CS"
+        ],
+        "context": [
+          [
+            "004046ad",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004046ae",
+            "68 ea 03",
+            "PUSH 0x3ea"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004046c7",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"LC %x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3f0",
+          "CS"
+        ],
+        "context": [
+          [
+            "004046c3",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004046c4",
+            "68 f0 03",
+            "PUSH 0x3f0"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004046da",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"LR %x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3f6",
+          "CS"
+        ],
+        "context": [
+          [
+            "004046d6",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004046d7",
+            "68 f6 03",
+            "PUSH 0x3f6"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00404712",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {},
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3fc",
+          "CS"
+        ],
+        "context": [
+          [
+            "0040470e",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0040470f",
+            "68 fc 03",
+            "PUSH 0x3fc"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00404724",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Addr=%x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x408",
+          "CS"
+        ],
+        "context": [
+          [
+            "00404720",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00404721",
+            "68 08 04",
+            "PUSH 0x408"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00404731",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Data=%x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x410",
+          "CS"
+        ],
+        "context": [
+          [
+            "0040472d",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0040472e",
+            "68 10 04",
+            "PUSH 0x410"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00404743",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Action=%x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x418",
+          "CS"
+        ],
+        "context": [
+          [
+            "0040473f",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00404740",
+            "68 18 04",
+            "PUSH 0x418"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "0040477d",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Addr = %x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x422",
+          "CS"
+        ],
+        "context": [
+          [
+            "00404779",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0040477a",
+            "68 22 04",
+            "PUSH 0x422"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "0040478f",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"Cnt = %d\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x42c",
+          "CS"
+        ],
+        "context": [
+          [
+            "0040478b",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0040478c",
+            "68 2c 04",
+            "PUSH 0x42c"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004047af",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"%x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x435",
+          "CS"
+        ],
+        "context": [
+          [
+            "004047ab",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004047ac",
+            "68 35 04",
+            "PUSH 0x435"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004056c5",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "004055dd",
+    "function_name": "FUN_004055dd",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"WARNING!! No room to add 6-byte VSDB to EDID !!\\n\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0xac",
+          "CS"
+        ],
+        "context": [
+          [
+            "004056c1",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004056c2",
+            "68 ac 00",
+            "PUSH 0xac"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "004084ba",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "004084a1",
+    "function_name": "get_dp12_pegasus_lib",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"DP1.2 Pegasus Lib Version 0.16\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0xc0",
+          "0x4306"
+        ],
+        "context": [
+          [
+            "004084b4",
+            "68 06 43",
+            "PUSH 0x4306"
+          ],
+          [
+            "004084b7",
+            "68 c0 00",
+            "PUSH 0xc0"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "4306",
+            "address": "004306c0",
+            "text": "DP1.2 Pegasus Lib Version 0.16"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "004084c8",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": null,
+    "function_name": null,
+    "decoded_call": true,
+    "comments": {},
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x2d99",
+          "CS"
+        ],
+        "context": [
+          [
+            "004084c4",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004084c5",
+            "68 99 2d",
+            "PUSH 0x2d99"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00409531",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "0040951e",
+    "function_name": "FUN_0040951e",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: caller-supplied far pointer (offset [BP+6], segment [BP+8])."
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "word ptr [BP + 0x6]",
+          "word ptr [BP + 0x8]"
+        ],
+        "context": [
+          [
+            "0040952b",
+            "ff 76 08",
+            "PUSH word ptr [BP + 0x8]"
+          ],
+          [
+            "0040952e",
+            "ff 76 06",
+            "PUSH word ptr [BP + 0x6]"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "0040d707",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "0040d67b",
+    "function_name": "FUN_0040d67b",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"No DR free buffer %x\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x7f66",
+          "CS"
+        ],
+        "context": [
+          [
+            "0040d703",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0040d704",
+            "68 66 7f",
+            "PUSH 0x7f66"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "4057",
+            "address": "0040d666",
+            "text": "No DR free buffer %x"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "004147aa",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "0041479a",
+    "function_name": "FUN_0041479a",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"PowerHandlerState_e = %d\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0xa81",
+          "CS"
+        ],
+        "context": [
+          [
+            "004147a6",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "004147a7",
+            "68 81 0a",
+            "PUSH 0xa81"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "413d",
+            "address": "00414781",
+            "text": "PowerHandlerState_e = %d"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "00416de8",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00416d35",
+    "function_name": "FUN_00416d35",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"DPRX0_CRC_TEST\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3017",
+          "CS"
+        ],
+        "context": [
+          [
+            "00416de4",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00416de5",
+            "68 17 30",
+            "PUSH 0x3017"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "413d",
+            "address": "00416d17",
+            "text": "DPRX0_CRC_TEST"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "00416e50",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00416d35",
+    "function_name": "FUN_00416d35",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"DPRX1_CRC_TEST\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x3026",
+          "CS"
+        ],
+        "context": [
+          [
+            "00416e4c",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00416e4d",
+            "68 26 30",
+            "PUSH 0x3026"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "413d",
+            "address": "00416d26",
+            "text": "DPRX1_CRC_TEST"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "0041d796",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "0041d724",
+    "function_name": "FUN_0041d724",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"1C0h\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "-0x65e1",
+          "CS"
+        ],
+        "context": [
+          [
+            "0041d792",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0041d793",
+            "68 1f 9a",
+            "PUSH -0x65e1"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "413d",
+            "address": "0041d71f",
+            "text": "1C0h"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "0041e505",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "0041e4ae",
+    "function_name": "FUN_0041e4ae",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"LQA Disable\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "-0x5869",
+          "CS"
+        ],
+        "context": [
+          [
+            "0041e4d9",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0041e4da",
+            "68 97 a7",
+            "PUSH -0x5869"
+          ],
+          [
+            "0041e4dd",
+            "eb 26",
+            "JMP 0x0041e505"
+          ]
+        ],
+        "format_candidates": []
+      },
+      {
+        "pushes_reverse_order": [
+          "-0x585e",
+          "CS"
+        ],
+        "context": [
+          [
+            "0041e501",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0041e502",
+            "68 a2 a7",
+            "PUSH -0x585e"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "00421d61",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00421d4d",
+    "function_name": "FUN_00421d4d",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"+Video  Enabled   \""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0xc26",
+          "CS"
+        ],
+        "context": [
+          [
+            "00421d5d",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00421d5e",
+            "68 26 0c",
+            "PUSH 0xc26"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "4211",
+            "address": "00421d26",
+            "text": "+Video  Enabled   "
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "00421d85",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "00421d4d",
+    "function_name": "FUN_00421d4d",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"+Video  Disabled   \""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0xc39",
+          "CS"
+        ],
+        "context": [
+          [
+            "00421d81",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "00421d82",
+            "68 39 0c",
+            "PUSH 0xc39"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "4211",
+            "address": "00421d39",
+            "text": "+Video  Disabled   "
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "0042b9f7",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "0042b9ec",
+    "function_name": "print_hdcp_repeater_lib_ver",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"HDCP Repeater Lib Version 0.7\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x30",
+          "0x4307"
+        ],
+        "context": [
+          [
+            "0042b9f1",
+            "68 07 43",
+            "PUSH 0x4307"
+          ],
+          [
+            "0042b9f4",
+            "68 30 00",
+            "PUSH 0x30"
+          ]
+        ],
+        "format_candidates": [
+          {
+            "segment": "4307",
+            "address": "00430730",
+            "text": "HDCP Repeater Lib Version 0.7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "site": "0042ba05",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "0042b9ec",
+    "function_name": "print_hdcp_repeater_lib_ver",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: \"18:35:47  Sep  5 2013\""
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "0x5d6",
+          "CS"
+        ],
+        "context": [
+          [
+            "0042ba01",
+            "0e",
+            "PUSH CS"
+          ],
+          [
+            "0042ba02",
+            "68 d6 05",
+            "PUSH 0x5d6"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  },
+  {
+    "site": "0042ba2d",
+    "containing_code_unit": "CALLF 0x00ff0063",
+    "function": "0042ba1a",
+    "function_name": "FUN_0042ba1a",
+    "decoded_call": true,
+    "comments": {
+      "EOL": "Format: caller-supplied far pointer (offset [BP+6], segment [BP+8])."
+    },
+    "paths": [
+      {
+        "pushes_reverse_order": [
+          "word ptr [BP + 0x6]",
+          "word ptr [BP + 0x8]"
+        ],
+        "context": [
+          [
+            "0042ba27",
+            "ff 76 08",
+            "PUSH word ptr [BP + 0x8]"
+          ],
+          [
+            "0042ba2a",
+            "ff 76 06",
+            "PUSH word ptr [BP + 0x6]"
+          ]
+        ],
+        "format_candidates": []
+      }
+    ]
+  }
+]

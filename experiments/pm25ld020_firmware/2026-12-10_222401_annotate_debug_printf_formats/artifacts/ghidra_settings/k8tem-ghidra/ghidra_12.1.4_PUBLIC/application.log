@@ -1,0 +1,20 @@
+2026-12-10 22:25:51 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Program%20Files/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-10 22:25:51 INFO  (LoggingInitialization) Using log file: E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pm25ld020_firmware\2026-12-10_222401_annotate_debug_printf_formats\artifacts\ghidra_settings\k8tem-ghidra\ghidra_12.1.4_PUBLIC\application.log  
+2026-12-10 22:25:51 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-10 22:25:51 INFO  (Preferences) Loading user preferences: E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pm25ld020_firmware\2026-12-10_222401_annotate_debug_printf_formats\artifacts\ghidra_settings\k8tem-ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-12-10 22:25:51 INFO  (ClassSearcher) Searching for classes...  
+2026-12-10 22:25:53 INFO  (ClassSearcher) Class search complete (1747 ms)  
+2026-12-10 22:25:53 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-10 22:25:53 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-10 22:25:53 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-10 22:25:53 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-10 22:27:48 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Program%20Files/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-10 22:27:48 INFO  (LoggingInitialization) Using log file: E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pm25ld020_firmware\2026-12-10_222401_annotate_debug_printf_formats\artifacts\ghidra_settings\k8tem-ghidra\ghidra_12.1.4_PUBLIC\application.log  
+2026-12-10 22:27:48 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-10 22:27:48 INFO  (Preferences) Loading user preferences: E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pm25ld020_firmware\2026-12-10_222401_annotate_debug_printf_formats\artifacts\ghidra_settings\k8tem-ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-12-10 22:27:48 INFO  (ClassSearcher) Searching for classes...  
+2026-12-10 22:27:49 INFO  (ClassSearcher) Class search complete (1318 ms)  
+2026-12-10 22:27:49 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-10 22:27:49 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-10 22:27:50 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-10 22:27:50 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
