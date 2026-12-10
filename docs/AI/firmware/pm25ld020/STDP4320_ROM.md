@@ -60,3 +60,36 @@ internal ROM readability unspecified. No hardware probe was performed for
 this investigation. Dell-specific GProbe access and the contents of the
 `0xFFxxxx` destinations remain unverified.
 [STDP4320 datasheet, §4.17.2](https://www.mouser.com/datasheet/2/936/STDP4320_03c-3105399.pdf#page=32)
+
+## STDP4320 programming tools listed by Dr.Web
+
+Doctor Web's Virus Monitoring Service entry `31768209` classifies the analyzed
+executable as `Trojan.MulDrop20.5442`. The detection entered the virus database
+on 2022-05-18, and the technical description was added on 2025-12-31. Dr.Web
+reports that the executable created the following files under
+`%HOMEPATH%\documents\sd4849pvtool\stdp4320\`. The roles are inferred from the
+names and directory layout. [Dr.Web VMS entry](https://vms.drweb.ru/virus/?i=31768209)
+
+| Relative path | Likely role |
+| --- | --- |
+| `ktdpisp.exe` | DisplayPort in-system programming utility |
+| `bin\pegasus\isp_drv_pegasus_v2.0.bin` | Pegasus ISP driver payload |
+| `bin\pegasus\isptemp_spi.bin` | Temporary SPI image |
+| `config.ini` | Programming configuration |
+| `pegasus_appwithbootcode_0.60.21.40.bin` | Pegasus application image with boot code, version 0.60.21.40 |
+| `pegasus_appwithbootcode_0.60.21.42.bin` | Pegasus application image with boot code, version 0.60.21.42 |
+
+The same entry lists a sibling `kinetic_aux-isp_tool_v7.0.0` directory with
+`ktdp_aux-isp_tool.exe`, `ktdpisp.exe`, `bin\pegasus\isp_drv_pegasus_v2.0.bin`,
+and `pegasus_appwithbootcode_0.60.22.24.bin`. These names provide search terms
+for a legitimate distribution. Static analysis of a vendor-sourced utility
+could help identify the vendor-specific DisplayPort AUX commands used for
+external SPI flash programming. Whether those commands can read internal ROM
+or work on the Dell U2414H remains open.
+[Dr.Web VMS entry](https://vms.drweb.ru/virus/?i=31768209)
+
+The report gives file paths observed for the flagged executable. The safety
+and origin of the individual files, whether the parent detection was a false
+positive, and whether any listed image matches the Dell U7 dump remain
+unverified. Future analysis should use a distribution with independently
+verified provenance and avoid executing the flagged sample.
