@@ -1,0 +1,30 @@
+2026-12-11 13:04:37 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Program%20Files/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-11 13:04:37 INFO  (LoggingInitialization) Using log file: E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\artifacts\ghidra_settings\k8tem-ghidra\ghidra_12.1.4_PUBLIC\application.log  
+2026-12-11 13:04:38 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-11 13:04:38 INFO  (Preferences) Loading user preferences: E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\artifacts\ghidra_settings\k8tem-ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-12-11 13:04:38 INFO  (ClassSearcher) Searching for classes...  
+2026-12-11 13:04:39 INFO  (ClassSearcher) Class search complete (1100 ms)  
+2026-12-11 13:04:39 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-11 13:04:39 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-11 13:04:39 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-11 13:04:39 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-11 13:05:15 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Program%20Files/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-11 13:05:15 INFO  (LoggingInitialization) Using log file: E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\artifacts\ghidra_settings\k8tem-ghidra\ghidra_12.1.4_PUBLIC\application.log  
+2026-12-11 13:05:15 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-11 13:05:15 INFO  (Preferences) Loading user preferences: E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\artifacts\ghidra_settings\k8tem-ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-12-11 13:05:15 INFO  (ClassSearcher) Searching for classes...  
+2026-12-11 13:05:16 INFO  (ClassSearcher) Class search complete (1107 ms)  
+2026-12-11 13:05:16 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-11 13:05:16 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-11 13:05:16 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-11 13:05:16 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-11 13:06:04 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Program%20Files/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-11 13:06:04 INFO  (LoggingInitialization) Using log file: E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\artifacts\ghidra_settings\k8tem-ghidra\ghidra_12.1.4_PUBLIC\application.log  
+2026-12-11 13:06:04 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-11 13:06:04 INFO  (Preferences) Loading user preferences: E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\artifacts\ghidra_settings\k8tem-ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-12-11 13:06:04 INFO  (ClassSearcher) Searching for classes...  
+2026-12-11 13:06:05 INFO  (ClassSearcher) Class search complete (1093 ms)  
+2026-12-11 13:06:05 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-11 13:06:05 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-11 13:06:05 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-11 13:06:05 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  

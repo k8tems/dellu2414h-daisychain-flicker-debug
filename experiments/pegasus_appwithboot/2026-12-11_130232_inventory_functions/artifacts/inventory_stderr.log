@@ -1,0 +1,379 @@
+Failed to add property customizations for <java class 'java.lang.Object'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.Class'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null. Did you mean: 'classes'?
+Failed to add property customizations for <java class 'java.lang.String'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.Number'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.Character.Subset'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.Enum'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.constant.DynamicConstantDesc'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'org.jpype.JPypeKeywords'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'org.jpype.JPypeContext'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.ClassLoader'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.io.RandomAccessFile'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.nio.channels.spi.AbstractInterruptibleChannel'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.nio.channels.FileChannel.MapMode'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.nio.channels.FileLock'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'utility.application.ApplicationLayout'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.io.File'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.GhidraLauncher'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.app.script.ScriptControls'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.framework.Application'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.app.script.GhidraScriptProvider'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.framework.plugintool.Plugin'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.io.Reader'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.Thread'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.util.Collections'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.app.script.GhidraScriptUtil'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.awt.Component'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'javax.accessibility.AccessibleContext'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.awt.Color'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.app.plugin.core.console.CodeCompletion'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.util.Arrays'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.reflect.AccessibleObject'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.Character.UnicodeBlock'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.Character.UnicodeScript'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.Thread.State'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.awt.Component.BaselineResizeBehavior'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.Enum.EnumDesc'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.security.SecureClassLoader'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.nio.channels.FileChannel'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'sun.nio.ch.FileLockImpl'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.GhidraApplicationLayout'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.app.script.AbstractPythonScriptProvider'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.app.plugin.ProgramPlugin'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.io.BufferedReader'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.io.InputStreamReader'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.awt.Container'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.awt.Component.AccessibleAWTComponent'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'generic.theme.GColor'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.reflect.Executable'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.net.URLClassLoader'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'sun.nio.ch.FileChannelImpl'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.pyghidra.PyGhidraScriptProvider'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'ghidra.pyghidra.PyGhidraPlugin'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'javax.swing.JComponent'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.awt.Container.AccessibleAWTContainer'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.reflect.Method'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'java.lang.reflect.Constructor'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'org.jpype.JPypeClassLoader'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'javax.swing.JLabel'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'javax.swing.JComponent.AccessibleJComponent'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Failed to add property customizations for <java class 'docking.widgets.label.GLabel'>
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\.venv\Lib\site-packages\pyghidra\properties.py", line 33, in __jclass_init__
+    if exposer.class_.isAssignableFrom(self.class_):
+                                       ^^^^^^^^^^^
+AttributeError: Java slot is null
+Traceback (most recent call last):
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\inventory_functions.py", line 325, in <module>
+    main()
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\inventory_functions.py", line 298, in main
+    rows = discover(program, image, listed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\inventory_functions.py", line 172, in discover
+    first_targets, _ = direct_targets(known, known, decode)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\inventory_functions.py", line 154, in direct_targets
+    for site, target in walk_body(entry, boundaries, decode)["calls"]:
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\inventory_functions.py", line 100, in walk_body
+    instruction = decode(address)
+                  ^^^^^^^^^^^^^^^
+  File "E:\Projects\dellu2414h-daisychain-flicker-debug\experiments\pegasus_appwithboot\2026-12-11_130232_inventory_functions\inventory_functions.py", line 61, in decode
+    flow = insn.getFlowType()
+           ^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'getFlowType'
