@@ -1,0 +1,3940 @@
+{
+  "anchor_offset": 99,
+  "scored_slots": [
+    96,
+    99,
+    102,
+    108,
+    123,
+    129,
+    132,
+    135,
+    138,
+    141,
+    144,
+    147,
+    153,
+    156,
+    165,
+    168,
+    171,
+    177
+  ],
+  "allowed_eb_padding": [
+    0,
+    144,
+    204,
+    255
+  ],
+  "images": [
+    {
+      "file": "Pegasus_AppwithBootCode_0.60.21.40.bin",
+      "size": 262144,
+      "sha256": "15f27571fea01fd96b778f41127d6fb1f948607cc7ad56d7ca890808bda2e04a",
+      "raw_call_0063_file_offsets": [
+        1862,
+        1892,
+        1920,
+        3952,
+        4085,
+        9740,
+        9772,
+        9806,
+        9831,
+        9875,
+        9937,
+        9999,
+        19046,
+        19184,
+        23794,
+        26184,
+        26346,
+        26584,
+        26697,
+        27101,
+        29271,
+        29293,
+        29342,
+        29371,
+        29425,
+        29447,
+        29477,
+        29569,
+        29745,
+        29767,
+        29789,
+        29811,
+        29830,
+        30001,
+        30019,
+        30032,
+        30050,
+        30108,
+        30126,
+        30158,
+        30383,
+        30425,
+        30483,
+        30555,
+        30571,
+        30804,
+        30869,
+        32167,
+        32226,
+        32271,
+        32312,
+        32353,
+        32415,
+        32449,
+        32539,
+        32563,
+        32582,
+        32601,
+        32656,
+        33513,
+        33560,
+        33596,
+        33718,
+        33783,
+        33980,
+        34100,
+        34465,
+        34500,
+        34626,
+        34783,
+        34843,
+        34921,
+        35111,
+        35216,
+        36864,
+        43578,
+        45555,
+        46057,
+        46223,
+        46318,
+        49758,
+        49772,
+        49812,
+        84815,
+        84919,
+        108429,
+        108472,
+        108714,
+        113964,
+        119381,
+        121839,
+        121854,
+        121993,
+        122006,
+        122048,
+        122063,
+        123060,
+        123229,
+        123243,
+        129841,
+        129877,
+        132408,
+        139252,
+        154755,
+        169928,
+        171480,
+        171494,
+        212431,
+        213668,
+        230360,
+        254350,
+        254589,
+        255897,
+        257800,
+        257814
+      ],
+      "e9_only": {
+        "bases_tested": 261965,
+        "zero_match_bases": 242853,
+        "with_0063": {
+          "score_histogram": {
+            "1": 962,
+            "2": 202,
+            "3": 20,
+            "4": 3
+          },
+          "top_candidates": [
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 166886,
+              "slots": {
+                "0063": {
+                  "file_offset": 166985,
+                  "bytes": "e9 52 ff",
+                  "destination_ip": 65464,
+                  "destination_file_offset": 232350,
+                  "destination_prefix": "49 44 00 c8 0a 00 00 56 57 8b 7e 0e"
+                },
+                "0081": {
+                  "file_offset": 167015,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 307,
+                  "destination_file_offset": 167193,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0084": {
+                  "file_offset": 167018,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 314,
+                  "destination_file_offset": 167200,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "00A5": {
+                  "file_offset": 167051,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 304,
+                  "destination_file_offset": 167190,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 176364,
+              "slots": {
+                "0063": {
+                  "file_offset": 176463,
+                  "bytes": "e9 c1 00",
+                  "destination_ip": 295,
+                  "destination_file_offset": 176659,
+                  "destination_prefix": "8a 46 ff 5f 5e c9 cb 55 8b ec 56 8b"
+                },
+                "0066": {
+                  "file_offset": 176466,
+                  "bytes": "e9 b5 00",
+                  "destination_ip": 286,
+                  "destination_file_offset": 176650,
+                  "destination_prefix": "80 7e fa 25 73 03 e9 42 ff 8a 46 ff"
+                },
+                "007B": {
+                  "file_offset": 176487,
+                  "bytes": "e9 98 00",
+                  "destination_ip": 278,
+                  "destination_file_offset": 176642,
+                  "destination_prefix": "8a 46 fa 04 12 88 46 fa 80 7e fa 25"
+                },
+                "0090": {
+                  "file_offset": 176508,
+                  "bytes": "e9 83 00",
+                  "destination_ip": 278,
+                  "destination_file_offset": 176642,
+                  "destination_prefix": "8a 46 fa 04 12 88 46 fa 80 7e fa 25"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203274,
+              "slots": {
+                "0063": {
+                  "file_offset": 203373,
+                  "bytes": "e9 2a 01",
+                  "destination_ip": 400,
+                  "destination_file_offset": 203674,
+                  "destination_prefix": "c4 5e f0 eb 79 c4 1e 2e 1f 26 80 7f"
+                },
+                "006C": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0081": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "008D": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 22607,
+              "slots": {
+                "0063": {
+                  "file_offset": 22706,
+                  "bytes": "e9 14 01",
+                  "destination_ip": 378,
+                  "destination_file_offset": 22985,
+                  "destination_prefix": "c7 06 4a 0e 00 00 5e c9 cb c8 02 00"
+                },
+                "009C": {
+                  "file_offset": 22763,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "00AB": {
+                  "file_offset": 22778,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 22625,
+              "slots": {
+                "0063": {
+                  "file_offset": 22724,
+                  "bytes": "e9 fc 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "008A": {
+                  "file_offset": 22763,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "0099": {
+                  "file_offset": 22778,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 30078,
+              "slots": {
+                "0063": {
+                  "file_offset": 30177,
+                  "bytes": "e9 eb 02",
+                  "destination_ip": 849,
+                  "destination_file_offset": 30927,
+                  "destination_prefix": "b0 01 5e c9 cb 00 00 00 01 00 04 00"
+                },
+                "008A": {
+                  "file_offset": 30216,
+                  "bytes": "e9 8a 02",
+                  "destination_ip": 791,
+                  "destination_file_offset": 30869,
+                  "destination_prefix": "9a 63 00 00 ff 83 c4 04 eb 30 6a 00"
+                },
+                "00AB": {
+                  "file_offset": 30249,
+                  "bytes": "e9 8f fc",
+                  "destination_ip": 64829,
+                  "destination_file_offset": 94907,
+                  "destination_prefix": "8a 56 fe b6 00 6b d2 14 03 16 28 1f"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 110288,
+              "slots": {
+                "0063": {
+                  "file_offset": 110387,
+                  "bytes": "e9 53 01",
+                  "destination_ip": 441,
+                  "destination_file_offset": 110729,
+                  "destination_prefix": "0b f6 74 03 e9 a6 fe e9 bc 00 8b f7"
+                },
+                "0081": {
+                  "file_offset": 110417,
+                  "bytes": "e9 35 01",
+                  "destination_ip": 441,
+                  "destination_file_offset": 110729,
+                  "destination_prefix": "0b f6 74 03 e9 a6 fe e9 bc 00 8b f7"
+                },
+                "00A5": {
+                  "file_offset": 110453,
+                  "bytes": "e9 fd 00",
+                  "destination_ip": 421,
+                  "destination_file_offset": 110709,
+                  "destination_prefix": "9a 28 32 e2 41 8a 46 ff b4 00 25 01"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 112482,
+              "slots": {
+                "0063": {
+                  "file_offset": 112581,
+                  "bytes": "e9 d6 fd",
+                  "destination_ip": 65084,
+                  "destination_file_offset": 177566,
+                  "destination_prefix": "9a d8 06 98 42 83 c4 04 3c 01 75 08"
+                },
+                "009C": {
+                  "file_offset": 112638,
+                  "bytes": "e9 e4 00",
+                  "destination_ip": 387,
+                  "destination_file_offset": 112869,
+                  "destination_prefix": "8a 46 06 f6 d0 8b 1e 24 1f 20 47 2f"
+                },
+                "00A5": {
+                  "file_offset": 112647,
+                  "bytes": "e9 b1 00",
+                  "destination_ip": 345,
+                  "destination_file_offset": 112827,
+                  "destination_prefix": "c7 06 ca 0e 01 00 6a 00 0e 68 93 0e"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 116792,
+              "slots": {
+                "0063": {
+                  "file_offset": 116891,
+                  "bytes": "e9 8b 1e",
+                  "destination_ip": 7921,
+                  "destination_file_offset": 124713,
+                  "destination_prefix": "8b 1e 38 1f 8b 1f 89 57 0e 89 47 0c"
+                },
+                "008D": {
+                  "file_offset": 116933,
+                  "bytes": "e9 e4 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 117164,
+                  "destination_prefix": "8b 1e 62 0d 8a 47 01 3a 46 fd 76 03"
+                },
+                "00B1": {
+                  "file_offset": 116969,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 355,
+                  "destination_file_offset": 117147,
+                  "destination_prefix": "8b 1e 42 1f c7 47 03 00 00 c7 47 01"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 124815,
+              "slots": {
+                "0063": {
+                  "file_offset": 124914,
+                  "bytes": "e9 ce 01",
+                  "destination_ip": 564,
+                  "destination_file_offset": 125379,
+                  "destination_prefix": "5e c9 cb 55 8b ec 8b 56 06 8b 1e 38"
+                },
+                "0066": {
+                  "file_offset": 124917,
+                  "bytes": "e9 cb 01",
+                  "destination_ip": 564,
+                  "destination_file_offset": 125379,
+                  "destination_prefix": "5e c9 cb 55 8b ec 8b 56 06 8b 1e 38"
+                },
+                "0093": {
+                  "file_offset": 124962,
+                  "bytes": "e9 98 00",
+                  "destination_ip": 302,
+                  "destination_file_offset": 125117,
+                  "destination_prefix": "f7 46 fc 02 00 74 6f 83 7c 04 00 75"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 124818,
+              "slots": {
+                "0060": {
+                  "file_offset": 124914,
+                  "bytes": "e9 ce 01",
+                  "destination_ip": 561,
+                  "destination_file_offset": 125379,
+                  "destination_prefix": "5e c9 cb 55 8b ec 8b 56 06 8b 1e 38"
+                },
+                "0063": {
+                  "file_offset": 124917,
+                  "bytes": "e9 cb 01",
+                  "destination_ip": 561,
+                  "destination_file_offset": 125379,
+                  "destination_prefix": "5e c9 cb 55 8b ec 8b 56 06 8b 1e 38"
+                },
+                "0090": {
+                  "file_offset": 124962,
+                  "bytes": "e9 98 00",
+                  "destination_ip": 299,
+                  "destination_file_offset": 125117,
+                  "destination_prefix": "f7 46 fc 02 00 74 6f 83 7c 04 00 75"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 142514,
+              "slots": {
+                "0063": {
+                  "file_offset": 142613,
+                  "bytes": "e9 a6 01",
+                  "destination_ip": 524,
+                  "destination_file_offset": 143038,
+                  "destination_prefix": "5e c9 cb 00 41 4c 6e 4c 75 4c 77 4c"
+                },
+                "008A": {
+                  "file_offset": 142652,
+                  "bytes": "e9 e9 00",
+                  "destination_ip": 374,
+                  "destination_file_offset": 142888,
+                  "destination_prefix": "e9 93 00 8a 46 0a 98 48 8b d8 83 fb"
+                },
+                "0099": {
+                  "file_offset": 142667,
+                  "bytes": "e9 d8 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 142886,
+                  "destination_prefix": "eb 00 e9 93 00 8a 46 0a 98 48 8b d8"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 166916,
+              "slots": {
+                "0063": {
+                  "file_offset": 167015,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 277,
+                  "destination_file_offset": 167193,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0066": {
+                  "file_offset": 167018,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 284,
+                  "destination_file_offset": 167200,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "0087": {
+                  "file_offset": 167051,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 274,
+                  "destination_file_offset": 167190,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 166919,
+              "slots": {
+                "0060": {
+                  "file_offset": 167015,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 274,
+                  "destination_file_offset": 167193,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0063": {
+                  "file_offset": 167018,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 281,
+                  "destination_file_offset": 167200,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "0084": {
+                  "file_offset": 167051,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 271,
+                  "destination_file_offset": 167190,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 175964,
+              "slots": {
+                "0063": {
+                  "file_offset": 176063,
+                  "bytes": "e9 b2 00",
+                  "destination_ip": 280,
+                  "destination_file_offset": 176244,
+                  "destination_prefix": "ff 5f 32 83 c4 04 b0 00 e9 97 01 fe"
+                },
+                "006C": {
+                  "file_offset": 176072,
+                  "bytes": "e9 48 02",
+                  "destination_ip": 695,
+                  "destination_file_offset": 176659,
+                  "destination_prefix": "8a 46 ff 5f 5e c9 cb 55 8b ec 56 8b"
+                },
+                "0090": {
+                  "file_offset": 176108,
+                  "bytes": "e9 9a 00",
+                  "destination_ip": 301,
+                  "destination_file_offset": 176265,
+                  "destination_prefix": "80 7e fe 00 76 09 80 7e ff 01 75 03"
+                }
+              }
+            }
+          ]
+        },
+        "without_0063": {
+          "score_histogram": {
+            "1": 16070,
+            "2": 1739,
+            "3": 107,
+            "4": 7,
+            "5": 2
+          },
+          "top_candidates": [
+            {
+              "matched_slots": 5,
+              "assumed_segment_file_offset": 203238,
+              "slots": {
+                "0087": {
+                  "file_offset": 203373,
+                  "bytes": "e9 2a 01",
+                  "destination_ip": 436,
+                  "destination_file_offset": 203674,
+                  "destination_prefix": "c4 5e f0 eb 79 c4 1e 2e 1f 26 80 7f"
+                },
+                "0090": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A5": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00B1": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 5,
+              "assumed_segment_file_offset": 203250,
+              "slots": {
+                "007B": {
+                  "file_offset": 203373,
+                  "bytes": "e9 2a 01",
+                  "destination_ip": 424,
+                  "destination_file_offset": 203674,
+                  "destination_prefix": "c4 5e f0 eb 79 c4 1e 2e 1f 26 80 7f"
+                },
+                "0084": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0099": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A5": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 166883,
+              "slots": {
+                "0066": {
+                  "file_offset": 166985,
+                  "bytes": "e9 52 ff",
+                  "destination_ip": 65467,
+                  "destination_file_offset": 232350,
+                  "destination_prefix": "49 44 00 c8 0a 00 00 56 57 8b 7e 0e"
+                },
+                "0084": {
+                  "file_offset": 167015,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 310,
+                  "destination_file_offset": 167193,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0087": {
+                  "file_offset": 167018,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 317,
+                  "destination_file_offset": 167200,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "00A8": {
+                  "file_offset": 167051,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 307,
+                  "destination_file_offset": 167190,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 176331,
+              "slots": {
+                "0084": {
+                  "file_offset": 176463,
+                  "bytes": "e9 c1 00",
+                  "destination_ip": 328,
+                  "destination_file_offset": 176659,
+                  "destination_prefix": "8a 46 ff 5f 5e c9 cb 55 8b ec 56 8b"
+                },
+                "0087": {
+                  "file_offset": 176466,
+                  "bytes": "e9 b5 00",
+                  "destination_ip": 319,
+                  "destination_file_offset": 176650,
+                  "destination_prefix": "80 7e fa 25 73 03 e9 42 ff 8a 46 ff"
+                },
+                "009C": {
+                  "file_offset": 176487,
+                  "bytes": "e9 98 00",
+                  "destination_ip": 311,
+                  "destination_file_offset": 176642,
+                  "destination_prefix": "8a 46 fa 04 12 88 46 fa 80 7e fa 25"
+                },
+                "00B1": {
+                  "file_offset": 176508,
+                  "bytes": "e9 83 00",
+                  "destination_ip": 311,
+                  "destination_file_offset": 176642,
+                  "destination_prefix": "8a 46 fa 04 12 88 46 fa 80 7e fa 25"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203062,
+              "slots": {
+                "0066": {
+                  "file_offset": 203164,
+                  "bytes": "e9 ac 02",
+                  "destination_ip": 789,
+                  "destination_file_offset": 203851,
+                  "destination_prefix": "c4 5e f0 26 8a 07 c1 e8 07 25 01 00"
+                },
+                "0084": {
+                  "file_offset": 203194,
+                  "bytes": "e9 e2 01",
+                  "destination_ip": 617,
+                  "destination_file_offset": 203679,
+                  "destination_prefix": "c4 1e 2e 1f 26 80 7f 02 01 74 03 e9"
+                },
+                "00A8": {
+                  "file_offset": 203230,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 307,
+                  "destination_file_offset": 203369,
+                  "destination_prefix": "26 80 27 7f e9 2a 01 83 7e fc 00 73"
+                },
+                "00B1": {
+                  "file_offset": 203239,
+                  "bytes": "e9 86 00",
+                  "destination_ip": 314,
+                  "destination_file_offset": 203376,
+                  "destination_prefix": "83 7e fc 00 73 03 e9 ae 00 75 0a 81"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203226,
+              "slots": {
+                "0093": {
+                  "file_offset": 203373,
+                  "bytes": "e9 2a 01",
+                  "destination_ip": 448,
+                  "destination_file_offset": 203674,
+                  "destination_prefix": "c4 5e f0 eb 79 c4 1e 2e 1f 26 80 7f"
+                },
+                "009C": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A8": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00B1": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203247,
+              "slots": {
+                "0087": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0093": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A8": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203259,
+              "slots": {
+                "007B": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0087": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203271,
+              "slots": {
+                "0066": {
+                  "file_offset": 203373,
+                  "bytes": "e9 2a 01",
+                  "destination_ip": 403,
+                  "destination_file_offset": 203674,
+                  "destination_prefix": "c4 5e f0 eb 79 c4 1e 2e 1f 26 80 7f"
+                },
+                "007B": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0084": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 15808,
+              "slots": {
+                "008A": {
+                  "file_offset": 15946,
+                  "bytes": "e9 51 01",
+                  "destination_ip": 478,
+                  "destination_file_offset": 16286,
+                  "destination_prefix": "5f 5e c9 cb 55 8b ec b2 00 8a c2 b4"
+                },
+                "009C": {
+                  "file_offset": 15964,
+                  "bytes": "e9 0f 01",
+                  "destination_ip": 430,
+                  "destination_file_offset": 16238,
+                  "destination_prefix": "8a 46 fb b4 00 3b c1 76 03 e9 e5 fe"
+                },
+                "00B1": {
+                  "file_offset": 15985,
+                  "bytes": "e9 80 00",
+                  "destination_ip": 308,
+                  "destination_file_offset": 16116,
+                  "destination_prefix": "8b c1 05 85 00 c4 5e 06 03 d8 26 c6"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 15817,
+              "slots": {
+                "0081": {
+                  "file_offset": 15946,
+                  "bytes": "e9 51 01",
+                  "destination_ip": 469,
+                  "destination_file_offset": 16286,
+                  "destination_prefix": "5f 5e c9 cb 55 8b ec b2 00 8a c2 b4"
+                },
+                "0093": {
+                  "file_offset": 15964,
+                  "bytes": "e9 0f 01",
+                  "destination_ip": 421,
+                  "destination_file_offset": 16238,
+                  "destination_prefix": "8a 46 fb b4 00 3b c1 76 03 e9 e5 fe"
+                },
+                "00A8": {
+                  "file_offset": 15985,
+                  "bytes": "e9 80 00",
+                  "destination_ip": 299,
+                  "destination_file_offset": 16116,
+                  "destination_prefix": "8b c1 05 85 00 c4 5e 06 03 d8 26 c6"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 22610,
+              "slots": {
+                "0060": {
+                  "file_offset": 22706,
+                  "bytes": "e9 14 01",
+                  "destination_ip": 375,
+                  "destination_file_offset": 22985,
+                  "destination_prefix": "c7 06 4a 0e 00 00 5e c9 cb c8 02 00"
+                },
+                "0099": {
+                  "file_offset": 22763,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 369,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "00A8": {
+                  "file_offset": 22778,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 369,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 22622,
+              "slots": {
+                "0066": {
+                  "file_offset": 22724,
+                  "bytes": "e9 fc 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "008D": {
+                  "file_offset": 22763,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "009C": {
+                  "file_offset": 22778,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 30081,
+              "slots": {
+                "0060": {
+                  "file_offset": 30177,
+                  "bytes": "e9 eb 02",
+                  "destination_ip": 846,
+                  "destination_file_offset": 30927,
+                  "destination_prefix": "b0 01 5e c9 cb 00 00 00 01 00 04 00"
+                },
+                "0087": {
+                  "file_offset": 30216,
+                  "bytes": "e9 8a 02",
+                  "destination_ip": 788,
+                  "destination_file_offset": 30869,
+                  "destination_prefix": "9a 63 00 00 ff 83 c4 04 eb 30 6a 00"
+                },
+                "00A8": {
+                  "file_offset": 30249,
+                  "bytes": "e9 8f fc",
+                  "destination_ip": 64826,
+                  "destination_file_offset": 94907,
+                  "destination_prefix": "8a 56 fe b6 00 6b d2 14 03 16 28 1f"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 30086,
+              "slots": {
+                "007B": {
+                  "file_offset": 30209,
+                  "bytes": "e9 93 fe",
+                  "destination_ip": 65297,
+                  "destination_file_offset": 95383,
+                  "destination_prefix": "46 08 25 0f 00 8a 56 fe b6 00 6b d2"
+                },
+                "0090": {
+                  "file_offset": 30230,
+                  "bytes": "e9 b6 02",
+                  "destination_ip": 841,
+                  "destination_file_offset": 30927,
+                  "destination_prefix": "b0 01 5e c9 cb 00 00 00 01 00 04 00"
+                },
+                "00B1": {
+                  "file_offset": 30263,
+                  "bytes": "e9 81 fc",
+                  "destination_ip": 64821,
+                  "destination_file_offset": 94907,
+                  "destination_prefix": "8a 56 fe b6 00 6b d2 14 03 16 28 1f"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "e9_or_padded_eb": {
+        "bases_tested": 261965,
+        "zero_match_bases": 242234,
+        "with_0063": {
+          "score_histogram": {
+            "1": 995,
+            "2": 206,
+            "3": 20,
+            "4": 3
+          },
+          "top_candidates": [
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 166886,
+              "slots": {
+                "0063": {
+                  "file_offset": 166985,
+                  "bytes": "e9 52 ff",
+                  "destination_ip": 65464,
+                  "destination_file_offset": 232350,
+                  "destination_prefix": "49 44 00 c8 0a 00 00 56 57 8b 7e 0e"
+                },
+                "0081": {
+                  "file_offset": 167015,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 307,
+                  "destination_file_offset": 167193,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0084": {
+                  "file_offset": 167018,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 314,
+                  "destination_file_offset": 167200,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "00A5": {
+                  "file_offset": 167051,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 304,
+                  "destination_file_offset": 167190,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 176364,
+              "slots": {
+                "0063": {
+                  "file_offset": 176463,
+                  "bytes": "e9 c1 00",
+                  "destination_ip": 295,
+                  "destination_file_offset": 176659,
+                  "destination_prefix": "8a 46 ff 5f 5e c9 cb 55 8b ec 56 8b"
+                },
+                "0066": {
+                  "file_offset": 176466,
+                  "bytes": "e9 b5 00",
+                  "destination_ip": 286,
+                  "destination_file_offset": 176650,
+                  "destination_prefix": "80 7e fa 25 73 03 e9 42 ff 8a 46 ff"
+                },
+                "007B": {
+                  "file_offset": 176487,
+                  "bytes": "e9 98 00",
+                  "destination_ip": 278,
+                  "destination_file_offset": 176642,
+                  "destination_prefix": "8a 46 fa 04 12 88 46 fa 80 7e fa 25"
+                },
+                "0090": {
+                  "file_offset": 176508,
+                  "bytes": "e9 83 00",
+                  "destination_ip": 278,
+                  "destination_file_offset": 176642,
+                  "destination_prefix": "8a 46 fa 04 12 88 46 fa 80 7e fa 25"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203274,
+              "slots": {
+                "0063": {
+                  "file_offset": 203373,
+                  "bytes": "e9 2a 01",
+                  "destination_ip": 400,
+                  "destination_file_offset": 203674,
+                  "destination_prefix": "c4 5e f0 eb 79 c4 1e 2e 1f 26 80 7f"
+                },
+                "006C": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0081": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "008D": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 22607,
+              "slots": {
+                "0063": {
+                  "file_offset": 22706,
+                  "bytes": "e9 14 01",
+                  "destination_ip": 378,
+                  "destination_file_offset": 22985,
+                  "destination_prefix": "c7 06 4a 0e 00 00 5e c9 cb c8 02 00"
+                },
+                "009C": {
+                  "file_offset": 22763,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "00AB": {
+                  "file_offset": 22778,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 22625,
+              "slots": {
+                "0063": {
+                  "file_offset": 22724,
+                  "bytes": "e9 fc 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "008A": {
+                  "file_offset": 22763,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "0099": {
+                  "file_offset": 22778,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 30078,
+              "slots": {
+                "0063": {
+                  "file_offset": 30177,
+                  "bytes": "e9 eb 02",
+                  "destination_ip": 849,
+                  "destination_file_offset": 30927,
+                  "destination_prefix": "b0 01 5e c9 cb 00 00 00 01 00 04 00"
+                },
+                "008A": {
+                  "file_offset": 30216,
+                  "bytes": "e9 8a 02",
+                  "destination_ip": 791,
+                  "destination_file_offset": 30869,
+                  "destination_prefix": "9a 63 00 00 ff 83 c4 04 eb 30 6a 00"
+                },
+                "00AB": {
+                  "file_offset": 30249,
+                  "bytes": "e9 8f fc",
+                  "destination_ip": 64829,
+                  "destination_file_offset": 94907,
+                  "destination_prefix": "8a 56 fe b6 00 6b d2 14 03 16 28 1f"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 110288,
+              "slots": {
+                "0063": {
+                  "file_offset": 110387,
+                  "bytes": "e9 53 01",
+                  "destination_ip": 441,
+                  "destination_file_offset": 110729,
+                  "destination_prefix": "0b f6 74 03 e9 a6 fe e9 bc 00 8b f7"
+                },
+                "0081": {
+                  "file_offset": 110417,
+                  "bytes": "e9 35 01",
+                  "destination_ip": 441,
+                  "destination_file_offset": 110729,
+                  "destination_prefix": "0b f6 74 03 e9 a6 fe e9 bc 00 8b f7"
+                },
+                "00A5": {
+                  "file_offset": 110453,
+                  "bytes": "e9 fd 00",
+                  "destination_ip": 421,
+                  "destination_file_offset": 110709,
+                  "destination_prefix": "9a 28 32 e2 41 8a 46 ff b4 00 25 01"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 112482,
+              "slots": {
+                "0063": {
+                  "file_offset": 112581,
+                  "bytes": "e9 d6 fd",
+                  "destination_ip": 65084,
+                  "destination_file_offset": 177566,
+                  "destination_prefix": "9a d8 06 98 42 83 c4 04 3c 01 75 08"
+                },
+                "009C": {
+                  "file_offset": 112638,
+                  "bytes": "e9 e4 00",
+                  "destination_ip": 387,
+                  "destination_file_offset": 112869,
+                  "destination_prefix": "8a 46 06 f6 d0 8b 1e 24 1f 20 47 2f"
+                },
+                "00A5": {
+                  "file_offset": 112647,
+                  "bytes": "e9 b1 00",
+                  "destination_ip": 345,
+                  "destination_file_offset": 112827,
+                  "destination_prefix": "c7 06 ca 0e 01 00 6a 00 0e 68 93 0e"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 116792,
+              "slots": {
+                "0063": {
+                  "file_offset": 116891,
+                  "bytes": "e9 8b 1e",
+                  "destination_ip": 7921,
+                  "destination_file_offset": 124713,
+                  "destination_prefix": "8b 1e 38 1f 8b 1f 89 57 0e 89 47 0c"
+                },
+                "008D": {
+                  "file_offset": 116933,
+                  "bytes": "e9 e4 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 117164,
+                  "destination_prefix": "8b 1e 62 0d 8a 47 01 3a 46 fd 76 03"
+                },
+                "00B1": {
+                  "file_offset": 116969,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 355,
+                  "destination_file_offset": 117147,
+                  "destination_prefix": "8b 1e 42 1f c7 47 03 00 00 c7 47 01"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 124815,
+              "slots": {
+                "0063": {
+                  "file_offset": 124914,
+                  "bytes": "e9 ce 01",
+                  "destination_ip": 564,
+                  "destination_file_offset": 125379,
+                  "destination_prefix": "5e c9 cb 55 8b ec 8b 56 06 8b 1e 38"
+                },
+                "0066": {
+                  "file_offset": 124917,
+                  "bytes": "e9 cb 01",
+                  "destination_ip": 564,
+                  "destination_file_offset": 125379,
+                  "destination_prefix": "5e c9 cb 55 8b ec 8b 56 06 8b 1e 38"
+                },
+                "0093": {
+                  "file_offset": 124962,
+                  "bytes": "e9 98 00",
+                  "destination_ip": 302,
+                  "destination_file_offset": 125117,
+                  "destination_prefix": "f7 46 fc 02 00 74 6f 83 7c 04 00 75"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 124818,
+              "slots": {
+                "0060": {
+                  "file_offset": 124914,
+                  "bytes": "e9 ce 01",
+                  "destination_ip": 561,
+                  "destination_file_offset": 125379,
+                  "destination_prefix": "5e c9 cb 55 8b ec 8b 56 06 8b 1e 38"
+                },
+                "0063": {
+                  "file_offset": 124917,
+                  "bytes": "e9 cb 01",
+                  "destination_ip": 561,
+                  "destination_file_offset": 125379,
+                  "destination_prefix": "5e c9 cb 55 8b ec 8b 56 06 8b 1e 38"
+                },
+                "0090": {
+                  "file_offset": 124962,
+                  "bytes": "e9 98 00",
+                  "destination_ip": 299,
+                  "destination_file_offset": 125117,
+                  "destination_prefix": "f7 46 fc 02 00 74 6f 83 7c 04 00 75"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 142514,
+              "slots": {
+                "0063": {
+                  "file_offset": 142613,
+                  "bytes": "e9 a6 01",
+                  "destination_ip": 524,
+                  "destination_file_offset": 143038,
+                  "destination_prefix": "5e c9 cb 00 41 4c 6e 4c 75 4c 77 4c"
+                },
+                "008A": {
+                  "file_offset": 142652,
+                  "bytes": "e9 e9 00",
+                  "destination_ip": 374,
+                  "destination_file_offset": 142888,
+                  "destination_prefix": "e9 93 00 8a 46 0a 98 48 8b d8 83 fb"
+                },
+                "0099": {
+                  "file_offset": 142667,
+                  "bytes": "e9 d8 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 142886,
+                  "destination_prefix": "eb 00 e9 93 00 8a 46 0a 98 48 8b d8"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 166916,
+              "slots": {
+                "0063": {
+                  "file_offset": 167015,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 277,
+                  "destination_file_offset": 167193,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0066": {
+                  "file_offset": 167018,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 284,
+                  "destination_file_offset": 167200,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "0087": {
+                  "file_offset": 167051,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 274,
+                  "destination_file_offset": 167190,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 166919,
+              "slots": {
+                "0060": {
+                  "file_offset": 167015,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 274,
+                  "destination_file_offset": 167193,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0063": {
+                  "file_offset": 167018,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 281,
+                  "destination_file_offset": 167200,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "0084": {
+                  "file_offset": 167051,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 271,
+                  "destination_file_offset": 167190,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 175964,
+              "slots": {
+                "0063": {
+                  "file_offset": 176063,
+                  "bytes": "e9 b2 00",
+                  "destination_ip": 280,
+                  "destination_file_offset": 176244,
+                  "destination_prefix": "ff 5f 32 83 c4 04 b0 00 e9 97 01 fe"
+                },
+                "006C": {
+                  "file_offset": 176072,
+                  "bytes": "e9 48 02",
+                  "destination_ip": 695,
+                  "destination_file_offset": 176659,
+                  "destination_prefix": "8a 46 ff 5f 5e c9 cb 55 8b ec 56 8b"
+                },
+                "0090": {
+                  "file_offset": 176108,
+                  "bytes": "e9 9a 00",
+                  "destination_ip": 301,
+                  "destination_file_offset": 176265,
+                  "destination_prefix": "80 7e fe 00 76 09 80 7e ff 01 75 03"
+                }
+              }
+            }
+          ]
+        },
+        "without_0063": {
+          "score_histogram": {
+            "1": 16609,
+            "2": 1782,
+            "3": 107,
+            "4": 7,
+            "5": 2
+          },
+          "top_candidates": [
+            {
+              "matched_slots": 5,
+              "assumed_segment_file_offset": 203238,
+              "slots": {
+                "0087": {
+                  "file_offset": 203373,
+                  "bytes": "e9 2a 01",
+                  "destination_ip": 436,
+                  "destination_file_offset": 203674,
+                  "destination_prefix": "c4 5e f0 eb 79 c4 1e 2e 1f 26 80 7f"
+                },
+                "0090": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A5": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00B1": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 5,
+              "assumed_segment_file_offset": 203250,
+              "slots": {
+                "007B": {
+                  "file_offset": 203373,
+                  "bytes": "e9 2a 01",
+                  "destination_ip": 424,
+                  "destination_file_offset": 203674,
+                  "destination_prefix": "c4 5e f0 eb 79 c4 1e 2e 1f 26 80 7f"
+                },
+                "0084": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0099": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A5": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 166883,
+              "slots": {
+                "0066": {
+                  "file_offset": 166985,
+                  "bytes": "e9 52 ff",
+                  "destination_ip": 65467,
+                  "destination_file_offset": 232350,
+                  "destination_prefix": "49 44 00 c8 0a 00 00 56 57 8b 7e 0e"
+                },
+                "0084": {
+                  "file_offset": 167015,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 310,
+                  "destination_file_offset": 167193,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0087": {
+                  "file_offset": 167018,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 317,
+                  "destination_file_offset": 167200,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "00A8": {
+                  "file_offset": 167051,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 307,
+                  "destination_file_offset": 167190,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 176331,
+              "slots": {
+                "0084": {
+                  "file_offset": 176463,
+                  "bytes": "e9 c1 00",
+                  "destination_ip": 328,
+                  "destination_file_offset": 176659,
+                  "destination_prefix": "8a 46 ff 5f 5e c9 cb 55 8b ec 56 8b"
+                },
+                "0087": {
+                  "file_offset": 176466,
+                  "bytes": "e9 b5 00",
+                  "destination_ip": 319,
+                  "destination_file_offset": 176650,
+                  "destination_prefix": "80 7e fa 25 73 03 e9 42 ff 8a 46 ff"
+                },
+                "009C": {
+                  "file_offset": 176487,
+                  "bytes": "e9 98 00",
+                  "destination_ip": 311,
+                  "destination_file_offset": 176642,
+                  "destination_prefix": "8a 46 fa 04 12 88 46 fa 80 7e fa 25"
+                },
+                "00B1": {
+                  "file_offset": 176508,
+                  "bytes": "e9 83 00",
+                  "destination_ip": 311,
+                  "destination_file_offset": 176642,
+                  "destination_prefix": "8a 46 fa 04 12 88 46 fa 80 7e fa 25"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203062,
+              "slots": {
+                "0066": {
+                  "file_offset": 203164,
+                  "bytes": "e9 ac 02",
+                  "destination_ip": 789,
+                  "destination_file_offset": 203851,
+                  "destination_prefix": "c4 5e f0 26 8a 07 c1 e8 07 25 01 00"
+                },
+                "0084": {
+                  "file_offset": 203194,
+                  "bytes": "e9 e2 01",
+                  "destination_ip": 617,
+                  "destination_file_offset": 203679,
+                  "destination_prefix": "c4 1e 2e 1f 26 80 7f 02 01 74 03 e9"
+                },
+                "00A8": {
+                  "file_offset": 203230,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 307,
+                  "destination_file_offset": 203369,
+                  "destination_prefix": "26 80 27 7f e9 2a 01 83 7e fc 00 73"
+                },
+                "00B1": {
+                  "file_offset": 203239,
+                  "bytes": "e9 86 00",
+                  "destination_ip": 314,
+                  "destination_file_offset": 203376,
+                  "destination_prefix": "83 7e fc 00 73 03 e9 ae 00 75 0a 81"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203226,
+              "slots": {
+                "0093": {
+                  "file_offset": 203373,
+                  "bytes": "e9 2a 01",
+                  "destination_ip": 448,
+                  "destination_file_offset": 203674,
+                  "destination_prefix": "c4 5e f0 eb 79 c4 1e 2e 1f 26 80 7f"
+                },
+                "009C": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A8": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00B1": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203247,
+              "slots": {
+                "0087": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0093": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A8": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203259,
+              "slots": {
+                "007B": {
+                  "file_offset": 203382,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0087": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 203271,
+              "slots": {
+                "0066": {
+                  "file_offset": 203373,
+                  "bytes": "e9 2a 01",
+                  "destination_ip": 403,
+                  "destination_file_offset": 203674,
+                  "destination_prefix": "c4 5e f0 eb 79 c4 1e 2e 1f 26 80 7f"
+                },
+                "007B": {
+                  "file_offset": 203394,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0084": {
+                  "file_offset": 203403,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 203415,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 203559,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 15808,
+              "slots": {
+                "008A": {
+                  "file_offset": 15946,
+                  "bytes": "e9 51 01",
+                  "destination_ip": 478,
+                  "destination_file_offset": 16286,
+                  "destination_prefix": "5f 5e c9 cb 55 8b ec b2 00 8a c2 b4"
+                },
+                "009C": {
+                  "file_offset": 15964,
+                  "bytes": "e9 0f 01",
+                  "destination_ip": 430,
+                  "destination_file_offset": 16238,
+                  "destination_prefix": "8a 46 fb b4 00 3b c1 76 03 e9 e5 fe"
+                },
+                "00B1": {
+                  "file_offset": 15985,
+                  "bytes": "e9 80 00",
+                  "destination_ip": 308,
+                  "destination_file_offset": 16116,
+                  "destination_prefix": "8b c1 05 85 00 c4 5e 06 03 d8 26 c6"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 15817,
+              "slots": {
+                "0081": {
+                  "file_offset": 15946,
+                  "bytes": "e9 51 01",
+                  "destination_ip": 469,
+                  "destination_file_offset": 16286,
+                  "destination_prefix": "5f 5e c9 cb 55 8b ec b2 00 8a c2 b4"
+                },
+                "0093": {
+                  "file_offset": 15964,
+                  "bytes": "e9 0f 01",
+                  "destination_ip": 421,
+                  "destination_file_offset": 16238,
+                  "destination_prefix": "8a 46 fb b4 00 3b c1 76 03 e9 e5 fe"
+                },
+                "00A8": {
+                  "file_offset": 15985,
+                  "bytes": "e9 80 00",
+                  "destination_ip": 299,
+                  "destination_file_offset": 16116,
+                  "destination_prefix": "8b c1 05 85 00 c4 5e 06 03 d8 26 c6"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 22610,
+              "slots": {
+                "0060": {
+                  "file_offset": 22706,
+                  "bytes": "e9 14 01",
+                  "destination_ip": 375,
+                  "destination_file_offset": 22985,
+                  "destination_prefix": "c7 06 4a 0e 00 00 5e c9 cb c8 02 00"
+                },
+                "0099": {
+                  "file_offset": 22763,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 369,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "00A8": {
+                  "file_offset": 22778,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 369,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 22622,
+              "slots": {
+                "0066": {
+                  "file_offset": 22724,
+                  "bytes": "e9 fc 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "008D": {
+                  "file_offset": 22763,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                },
+                "009C": {
+                  "file_offset": 22778,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 22979,
+                  "destination_prefix": "ff 06 4a 0e eb 06 c7 06 4a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 30081,
+              "slots": {
+                "0060": {
+                  "file_offset": 30177,
+                  "bytes": "e9 eb 02",
+                  "destination_ip": 846,
+                  "destination_file_offset": 30927,
+                  "destination_prefix": "b0 01 5e c9 cb 00 00 00 01 00 04 00"
+                },
+                "0087": {
+                  "file_offset": 30216,
+                  "bytes": "e9 8a 02",
+                  "destination_ip": 788,
+                  "destination_file_offset": 30869,
+                  "destination_prefix": "9a 63 00 00 ff 83 c4 04 eb 30 6a 00"
+                },
+                "00A8": {
+                  "file_offset": 30249,
+                  "bytes": "e9 8f fc",
+                  "destination_ip": 64826,
+                  "destination_file_offset": 94907,
+                  "destination_prefix": "8a 56 fe b6 00 6b d2 14 03 16 28 1f"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 30086,
+              "slots": {
+                "007B": {
+                  "file_offset": 30209,
+                  "bytes": "e9 93 fe",
+                  "destination_ip": 65297,
+                  "destination_file_offset": 95383,
+                  "destination_prefix": "46 08 25 0f 00 8a 56 fe b6 00 6b d2"
+                },
+                "0090": {
+                  "file_offset": 30230,
+                  "bytes": "e9 b6 02",
+                  "destination_ip": 841,
+                  "destination_file_offset": 30927,
+                  "destination_prefix": "b0 01 5e c9 cb 00 00 00 01 00 04 00"
+                },
+                "00B1": {
+                  "file_offset": 30263,
+                  "bytes": "e9 81 fc",
+                  "destination_ip": 64821,
+                  "destination_file_offset": 94907,
+                  "destination_prefix": "8a 56 fe b6 00 6b d2 14 03 16 28 1f"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "PM25LD020_C.bin",
+      "size": 262144,
+      "sha256": "3ef10551ba65d2f060e6bd3592276b1510cf98638ff63b5295151072bdc969d6",
+      "raw_call_0063_file_offsets": [
+        1625,
+        1769,
+        1797,
+        7530,
+        11542,
+        11607,
+        14226,
+        14269,
+        14419,
+        14731,
+        14764,
+        14781,
+        14909,
+        17578,
+        17601,
+        17650,
+        17727,
+        17749,
+        17771,
+        17785,
+        17877,
+        18053,
+        18075,
+        18097,
+        18119,
+        18138,
+        18194,
+        18212,
+        18225,
+        18243,
+        18301,
+        18319,
+        18351,
+        22213,
+        33978,
+        33992,
+        38193,
+        55047,
+        83882,
+        93672,
+        93776,
+        120726,
+        124165,
+        138593,
+        138629,
+        178679,
+        178693,
+        178733
+      ],
+      "e9_only": {
+        "bases_tested": 261965,
+        "zero_match_bases": 246238,
+        "with_0063": {
+          "score_histogram": {
+            "1": 797,
+            "2": 155,
+            "3": 16,
+            "4": 3
+          },
+          "top_candidates": [
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 32517,
+              "slots": {
+                "0063": {
+                  "file_offset": 32616,
+                  "bytes": "e9 f8 02",
+                  "destination_ip": 862,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "007B": {
+                  "file_offset": 32640,
+                  "bytes": "e9 e0 02",
+                  "destination_ip": 862,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "0093": {
+                  "file_offset": 32664,
+                  "bytes": "e9 c8 02",
+                  "destination_ip": 862,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "009C": {
+                  "file_offset": 32673,
+                  "bytes": "e9 bf 02",
+                  "destination_ip": 862,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 35247,
+              "slots": {
+                "0063": {
+                  "file_offset": 35346,
+                  "bytes": "e9 52 ff",
+                  "destination_ip": 65464,
+                  "destination_file_offset": 100711,
+                  "destination_prefix": "c0 8b f8 8b c6 25 11 11 f7 d8 1b c0"
+                },
+                "0081": {
+                  "file_offset": 35376,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 307,
+                  "destination_file_offset": 35554,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0084": {
+                  "file_offset": 35379,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 314,
+                  "destination_file_offset": 35561,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "00A5": {
+                  "file_offset": 35412,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 304,
+                  "destination_file_offset": 35551,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 71561,
+              "slots": {
+                "0063": {
+                  "file_offset": 71660,
+                  "bytes": "e9 6e ff",
+                  "destination_ip": 65492,
+                  "destination_file_offset": 137053,
+                  "destination_prefix": "09 eb 0e 9a 17 67 11 42 eb 09 9a d7"
+                },
+                "006C": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0081": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "008D": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 13198,
+              "slots": {
+                "0063": {
+                  "file_offset": 13297,
+                  "bytes": "e9 14 01",
+                  "destination_ip": 378,
+                  "destination_file_offset": 13576,
+                  "destination_prefix": "c7 06 0a 0e 00 00 5e c9 cb c8 02 00"
+                },
+                "009C": {
+                  "file_offset": 13354,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "00AB": {
+                  "file_offset": 13369,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 13216,
+              "slots": {
+                "0063": {
+                  "file_offset": 13315,
+                  "bytes": "e9 fc 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "008A": {
+                  "file_offset": 13354,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "0099": {
+                  "file_offset": 13369,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 25005,
+              "slots": {
+                "0063": {
+                  "file_offset": 25104,
+                  "bytes": "e9 1b fe",
+                  "destination_ip": 65153,
+                  "destination_file_offset": 90158,
+                  "destination_prefix": "1c 8b 9f 37 01 89 57 4e 89 47 4c 5d"
+                },
+                "009C": {
+                  "file_offset": 25161,
+                  "bytes": "e9 b8 00",
+                  "destination_ip": 343,
+                  "destination_file_offset": 25348,
+                  "destination_prefix": "8a 46 06 f6 d0 8b 1e 52 1c 20 47 2f"
+                },
+                "00A5": {
+                  "file_offset": 25170,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 343,
+                  "destination_file_offset": 25348,
+                  "destination_prefix": "8a 46 06 f6 d0 8b 1e 52 1c 20 47 2f"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 27990,
+              "slots": {
+                "0063": {
+                  "file_offset": 28089,
+                  "bytes": "e9 6d ff",
+                  "destination_ip": 65491,
+                  "destination_file_offset": 93481,
+                  "destination_prefix": "58 31 5f 43 52 43 5f 54 45 53 54 00"
+                },
+                "0066": {
+                  "file_offset": 28092,
+                  "bytes": "e9 e0 00",
+                  "destination_ip": 329,
+                  "destination_file_offset": 28319,
+                  "destination_prefix": "5f 5e c9 cb c8 06 00 00 56 c6 46 ff"
+                },
+                "0099": {
+                  "file_offset": 28143,
+                  "bytes": "e9 ad 00",
+                  "destination_ip": 329,
+                  "destination_file_offset": 28319,
+                  "destination_prefix": "5f 5e c9 cb c8 06 00 00 56 c6 46 ff"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 28576,
+              "slots": {
+                "0063": {
+                  "file_offset": 28675,
+                  "bytes": "e9 8b 1e",
+                  "destination_ip": 7921,
+                  "destination_file_offset": 36497,
+                  "destination_prefix": "02 9a f3 33 57 40 59 0b c0 74 65 8b"
+                },
+                "008D": {
+                  "file_offset": 28717,
+                  "bytes": "e9 e4 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 28948,
+                  "destination_prefix": "8b 1e 3e 0d 8a 47 01 3a 46 fd 76 03"
+                },
+                "00B1": {
+                  "file_offset": 28753,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 355,
+                  "destination_file_offset": 28931,
+                  "destination_prefix": "8b 1e 70 1c c7 47 03 00 00 c7 47 01"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 32251,
+              "slots": {
+                "0063": {
+                  "file_offset": 32350,
+                  "bytes": "e9 b2 00",
+                  "destination_ip": 280,
+                  "destination_file_offset": 32531,
+                  "destination_prefix": "8b 1e 3e 0d 8a 07 3a 46 fd 76 03 e9"
+                },
+                "009C": {
+                  "file_offset": 32407,
+                  "bytes": "e9 ce 01",
+                  "destination_ip": 621,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                },
+                "00A8": {
+                  "file_offset": 32419,
+                  "bytes": "e9 c2 01",
+                  "destination_ip": 621,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 32272,
+              "slots": {
+                "0063": {
+                  "file_offset": 32371,
+                  "bytes": "e9 f2 01",
+                  "destination_ip": 600,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                },
+                "0087": {
+                  "file_offset": 32407,
+                  "bytes": "e9 ce 01",
+                  "destination_ip": 600,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                },
+                "0093": {
+                  "file_offset": 32419,
+                  "bytes": "e9 c2 01",
+                  "destination_ip": 600,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 32541,
+              "slots": {
+                "0063": {
+                  "file_offset": 32640,
+                  "bytes": "e9 e0 02",
+                  "destination_ip": 838,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "007B": {
+                  "file_offset": 32664,
+                  "bytes": "e9 c8 02",
+                  "destination_ip": 838,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "0084": {
+                  "file_offset": 32673,
+                  "bytes": "e9 bf 02",
+                  "destination_ip": 838,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 35277,
+              "slots": {
+                "0063": {
+                  "file_offset": 35376,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 277,
+                  "destination_file_offset": 35554,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0066": {
+                  "file_offset": 35379,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 284,
+                  "destination_file_offset": 35561,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "0087": {
+                  "file_offset": 35412,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 274,
+                  "destination_file_offset": 35551,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 35280,
+              "slots": {
+                "0060": {
+                  "file_offset": 35376,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 274,
+                  "destination_file_offset": 35554,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0063": {
+                  "file_offset": 35379,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 281,
+                  "destination_file_offset": 35561,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "0084": {
+                  "file_offset": 35412,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 271,
+                  "destination_file_offset": 35551,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 40909,
+              "slots": {
+                "0063": {
+                  "file_offset": 41008,
+                  "bytes": "e9 02 01",
+                  "destination_ip": 360,
+                  "destination_file_offset": 41269,
+                  "destination_prefix": "c4 5e f8 26 8a 47 3c b4 00 33 d2 26"
+                },
+                "0087": {
+                  "file_offset": 41044,
+                  "bytes": "e9 de 00",
+                  "destination_ip": 360,
+                  "destination_file_offset": 41269,
+                  "destination_prefix": "c4 5e f8 26 8a 47 3c b4 00 33 d2 26"
+                },
+                "00A8": {
+                  "file_offset": 41077,
+                  "bytes": "e9 bd 00",
+                  "destination_ip": 360,
+                  "destination_file_offset": 41269,
+                  "destination_prefix": "c4 5e f8 26 8a 47 3c b4 00 33 d2 26"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 46381,
+              "slots": {
+                "0063": {
+                  "file_offset": 46480,
+                  "bytes": "e9 51 01",
+                  "destination_ip": 439,
+                  "destination_file_offset": 46820,
+                  "destination_prefix": "c6 47 6a 03 eb 0c 8b 1e 70 1c c6 47"
+                },
+                "007B": {
+                  "file_offset": 46504,
+                  "bytes": "e9 cc 00",
+                  "destination_ip": 330,
+                  "destination_file_offset": 46711,
+                  "destination_prefix": "8b 1e 70 1c 80 7f 6a 00 75 4c c6 47"
+                },
+                "008A": {
+                  "file_offset": 46519,
+                  "bytes": "e9 3c 01",
+                  "destination_ip": 457,
+                  "destination_file_offset": 46838,
+                  "destination_prefix": "33 c0 c9 cb 2a 2a 2a 44 45 4c 20 44"
+                }
+              }
+            }
+          ]
+        },
+        "without_0063": {
+          "score_histogram": {
+            "1": 13335,
+            "2": 1319,
+            "3": 93,
+            "4": 7,
+            "5": 2
+          },
+          "top_candidates": [
+            {
+              "matched_slots": 5,
+              "assumed_segment_file_offset": 71525,
+              "slots": {
+                "0087": {
+                  "file_offset": 71660,
+                  "bytes": "e9 6e ff",
+                  "destination_ip": 65528,
+                  "destination_file_offset": 137053,
+                  "destination_prefix": "09 eb 0e 9a 17 67 11 42 eb 09 9a d7"
+                },
+                "0090": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A5": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00B1": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 5,
+              "assumed_segment_file_offset": 71537,
+              "slots": {
+                "007B": {
+                  "file_offset": 71660,
+                  "bytes": "e9 6e ff",
+                  "destination_ip": 65516,
+                  "destination_file_offset": 137053,
+                  "destination_prefix": "09 eb 0e 9a 17 67 11 42 eb 09 9a d7"
+                },
+                "0084": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0099": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A5": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 32242,
+              "slots": {
+                "006C": {
+                  "file_offset": 32350,
+                  "bytes": "e9 b2 00",
+                  "destination_ip": 289,
+                  "destination_file_offset": 32531,
+                  "destination_prefix": "8b 1e 3e 0d 8a 07 3a 46 fd 76 03 e9"
+                },
+                "0081": {
+                  "file_offset": 32371,
+                  "bytes": "e9 f2 01",
+                  "destination_ip": 630,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                },
+                "00A5": {
+                  "file_offset": 32407,
+                  "bytes": "e9 ce 01",
+                  "destination_ip": 630,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                },
+                "00B1": {
+                  "file_offset": 32419,
+                  "bytes": "e9 c2 01",
+                  "destination_ip": 630,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 32508,
+              "slots": {
+                "006C": {
+                  "file_offset": 32616,
+                  "bytes": "e9 f8 02",
+                  "destination_ip": 871,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "0084": {
+                  "file_offset": 32640,
+                  "bytes": "e9 e0 02",
+                  "destination_ip": 871,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "009C": {
+                  "file_offset": 32664,
+                  "bytes": "e9 c8 02",
+                  "destination_ip": 871,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "00A5": {
+                  "file_offset": 32673,
+                  "bytes": "e9 bf 02",
+                  "destination_ip": 871,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 35244,
+              "slots": {
+                "0066": {
+                  "file_offset": 35346,
+                  "bytes": "e9 52 ff",
+                  "destination_ip": 65467,
+                  "destination_file_offset": 100711,
+                  "destination_prefix": "c0 8b f8 8b c6 25 11 11 f7 d8 1b c0"
+                },
+                "0084": {
+                  "file_offset": 35376,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 310,
+                  "destination_file_offset": 35554,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0087": {
+                  "file_offset": 35379,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 317,
+                  "destination_file_offset": 35561,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "00A8": {
+                  "file_offset": 35412,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 307,
+                  "destination_file_offset": 35551,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 71513,
+              "slots": {
+                "0093": {
+                  "file_offset": 71660,
+                  "bytes": "e9 6e ff",
+                  "destination_ip": 4,
+                  "destination_file_offset": 71517,
+                  "destination_prefix": "26 80 27 7f e9 b5 01 83 7e fc 06 74"
+                },
+                "009C": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A8": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00B1": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 71534,
+              "slots": {
+                "0087": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0093": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A8": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 71546,
+              "slots": {
+                "007B": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0087": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 71558,
+              "slots": {
+                "0066": {
+                  "file_offset": 71660,
+                  "bytes": "e9 6e ff",
+                  "destination_ip": 65495,
+                  "destination_file_offset": 137053,
+                  "destination_prefix": "09 eb 0e 9a 17 67 11 42 eb 09 9a d7"
+                },
+                "007B": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0084": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 13201,
+              "slots": {
+                "0060": {
+                  "file_offset": 13297,
+                  "bytes": "e9 14 01",
+                  "destination_ip": 375,
+                  "destination_file_offset": 13576,
+                  "destination_prefix": "c7 06 0a 0e 00 00 5e c9 cb c8 02 00"
+                },
+                "0099": {
+                  "file_offset": 13354,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 369,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "00A8": {
+                  "file_offset": 13369,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 369,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 13213,
+              "slots": {
+                "0066": {
+                  "file_offset": 13315,
+                  "bytes": "e9 fc 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "008D": {
+                  "file_offset": 13354,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "009C": {
+                  "file_offset": 13369,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 18254,
+              "slots": {
+                "0093": {
+                  "file_offset": 18401,
+                  "bytes": "e9 87 fd",
+                  "destination_ip": 65053,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "009C": {
+                  "file_offset": 18410,
+                  "bytes": "e9 7e fd",
+                  "destination_ip": 65053,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "00A5": {
+                  "file_offset": 18419,
+                  "bytes": "e9 75 fd",
+                  "destination_ip": 65053,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 18263,
+              "slots": {
+                "008A": {
+                  "file_offset": 18401,
+                  "bytes": "e9 87 fd",
+                  "destination_ip": 65044,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "0093": {
+                  "file_offset": 18410,
+                  "bytes": "e9 7e fd",
+                  "destination_ip": 65044,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "009C": {
+                  "file_offset": 18419,
+                  "bytes": "e9 75 fd",
+                  "destination_ip": 65044,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 18266,
+              "slots": {
+                "0087": {
+                  "file_offset": 18401,
+                  "bytes": "e9 87 fd",
+                  "destination_ip": 65041,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "0090": {
+                  "file_offset": 18410,
+                  "bytes": "e9 7e fd",
+                  "destination_ip": 65041,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "0099": {
+                  "file_offset": 18419,
+                  "bytes": "e9 75 fd",
+                  "destination_ip": 65041,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 18272,
+              "slots": {
+                "0081": {
+                  "file_offset": 18401,
+                  "bytes": "e9 87 fd",
+                  "destination_ip": 65035,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "008A": {
+                  "file_offset": 18410,
+                  "bytes": "e9 7e fd",
+                  "destination_ip": 65035,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "0093": {
+                  "file_offset": 18419,
+                  "bytes": "e9 75 fd",
+                  "destination_ip": 65035,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "e9_or_padded_eb": {
+        "bases_tested": 261965,
+        "zero_match_bases": 245896,
+        "with_0063": {
+          "score_histogram": {
+            "1": 815,
+            "2": 157,
+            "3": 16,
+            "4": 3
+          },
+          "top_candidates": [
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 32517,
+              "slots": {
+                "0063": {
+                  "file_offset": 32616,
+                  "bytes": "e9 f8 02",
+                  "destination_ip": 862,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "007B": {
+                  "file_offset": 32640,
+                  "bytes": "e9 e0 02",
+                  "destination_ip": 862,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "0093": {
+                  "file_offset": 32664,
+                  "bytes": "e9 c8 02",
+                  "destination_ip": 862,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "009C": {
+                  "file_offset": 32673,
+                  "bytes": "e9 bf 02",
+                  "destination_ip": 862,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 35247,
+              "slots": {
+                "0063": {
+                  "file_offset": 35346,
+                  "bytes": "e9 52 ff",
+                  "destination_ip": 65464,
+                  "destination_file_offset": 100711,
+                  "destination_prefix": "c0 8b f8 8b c6 25 11 11 f7 d8 1b c0"
+                },
+                "0081": {
+                  "file_offset": 35376,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 307,
+                  "destination_file_offset": 35554,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0084": {
+                  "file_offset": 35379,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 314,
+                  "destination_file_offset": 35561,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "00A5": {
+                  "file_offset": 35412,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 304,
+                  "destination_file_offset": 35551,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 71561,
+              "slots": {
+                "0063": {
+                  "file_offset": 71660,
+                  "bytes": "e9 6e ff",
+                  "destination_ip": 65492,
+                  "destination_file_offset": 137053,
+                  "destination_prefix": "09 eb 0e 9a 17 67 11 42 eb 09 9a d7"
+                },
+                "006C": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0081": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "008D": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 285,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 13198,
+              "slots": {
+                "0063": {
+                  "file_offset": 13297,
+                  "bytes": "e9 14 01",
+                  "destination_ip": 378,
+                  "destination_file_offset": 13576,
+                  "destination_prefix": "c7 06 0a 0e 00 00 5e c9 cb c8 02 00"
+                },
+                "009C": {
+                  "file_offset": 13354,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "00AB": {
+                  "file_offset": 13369,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 13216,
+              "slots": {
+                "0063": {
+                  "file_offset": 13315,
+                  "bytes": "e9 fc 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "008A": {
+                  "file_offset": 13354,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "0099": {
+                  "file_offset": 13369,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 354,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 25005,
+              "slots": {
+                "0063": {
+                  "file_offset": 25104,
+                  "bytes": "e9 1b fe",
+                  "destination_ip": 65153,
+                  "destination_file_offset": 90158,
+                  "destination_prefix": "1c 8b 9f 37 01 89 57 4e 89 47 4c 5d"
+                },
+                "009C": {
+                  "file_offset": 25161,
+                  "bytes": "e9 b8 00",
+                  "destination_ip": 343,
+                  "destination_file_offset": 25348,
+                  "destination_prefix": "8a 46 06 f6 d0 8b 1e 52 1c 20 47 2f"
+                },
+                "00A5": {
+                  "file_offset": 25170,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 343,
+                  "destination_file_offset": 25348,
+                  "destination_prefix": "8a 46 06 f6 d0 8b 1e 52 1c 20 47 2f"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 27990,
+              "slots": {
+                "0063": {
+                  "file_offset": 28089,
+                  "bytes": "e9 6d ff",
+                  "destination_ip": 65491,
+                  "destination_file_offset": 93481,
+                  "destination_prefix": "58 31 5f 43 52 43 5f 54 45 53 54 00"
+                },
+                "0066": {
+                  "file_offset": 28092,
+                  "bytes": "e9 e0 00",
+                  "destination_ip": 329,
+                  "destination_file_offset": 28319,
+                  "destination_prefix": "5f 5e c9 cb c8 06 00 00 56 c6 46 ff"
+                },
+                "0099": {
+                  "file_offset": 28143,
+                  "bytes": "e9 ad 00",
+                  "destination_ip": 329,
+                  "destination_file_offset": 28319,
+                  "destination_prefix": "5f 5e c9 cb c8 06 00 00 56 c6 46 ff"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 28576,
+              "slots": {
+                "0063": {
+                  "file_offset": 28675,
+                  "bytes": "e9 8b 1e",
+                  "destination_ip": 7921,
+                  "destination_file_offset": 36497,
+                  "destination_prefix": "02 9a f3 33 57 40 59 0b c0 74 65 8b"
+                },
+                "008D": {
+                  "file_offset": 28717,
+                  "bytes": "e9 e4 00",
+                  "destination_ip": 372,
+                  "destination_file_offset": 28948,
+                  "destination_prefix": "8b 1e 3e 0d 8a 47 01 3a 46 fd 76 03"
+                },
+                "00B1": {
+                  "file_offset": 28753,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 355,
+                  "destination_file_offset": 28931,
+                  "destination_prefix": "8b 1e 70 1c c7 47 03 00 00 c7 47 01"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 32251,
+              "slots": {
+                "0063": {
+                  "file_offset": 32350,
+                  "bytes": "e9 b2 00",
+                  "destination_ip": 280,
+                  "destination_file_offset": 32531,
+                  "destination_prefix": "8b 1e 3e 0d 8a 07 3a 46 fd 76 03 e9"
+                },
+                "009C": {
+                  "file_offset": 32407,
+                  "bytes": "e9 ce 01",
+                  "destination_ip": 621,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                },
+                "00A8": {
+                  "file_offset": 32419,
+                  "bytes": "e9 c2 01",
+                  "destination_ip": 621,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 32272,
+              "slots": {
+                "0063": {
+                  "file_offset": 32371,
+                  "bytes": "e9 f2 01",
+                  "destination_ip": 600,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                },
+                "0087": {
+                  "file_offset": 32407,
+                  "bytes": "e9 ce 01",
+                  "destination_ip": 600,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                },
+                "0093": {
+                  "file_offset": 32419,
+                  "bytes": "e9 c2 01",
+                  "destination_ip": 600,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 32541,
+              "slots": {
+                "0063": {
+                  "file_offset": 32640,
+                  "bytes": "e9 e0 02",
+                  "destination_ip": 838,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "007B": {
+                  "file_offset": 32664,
+                  "bytes": "e9 c8 02",
+                  "destination_ip": 838,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "0084": {
+                  "file_offset": 32673,
+                  "bytes": "e9 bf 02",
+                  "destination_ip": 838,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 35277,
+              "slots": {
+                "0063": {
+                  "file_offset": 35376,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 277,
+                  "destination_file_offset": 35554,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0066": {
+                  "file_offset": 35379,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 284,
+                  "destination_file_offset": 35561,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "0087": {
+                  "file_offset": 35412,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 274,
+                  "destination_file_offset": 35551,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 35280,
+              "slots": {
+                "0060": {
+                  "file_offset": 35376,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 274,
+                  "destination_file_offset": 35554,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0063": {
+                  "file_offset": 35379,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 281,
+                  "destination_file_offset": 35561,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "0084": {
+                  "file_offset": 35412,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 271,
+                  "destination_file_offset": 35551,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 40909,
+              "slots": {
+                "0063": {
+                  "file_offset": 41008,
+                  "bytes": "e9 02 01",
+                  "destination_ip": 360,
+                  "destination_file_offset": 41269,
+                  "destination_prefix": "c4 5e f8 26 8a 47 3c b4 00 33 d2 26"
+                },
+                "0087": {
+                  "file_offset": 41044,
+                  "bytes": "e9 de 00",
+                  "destination_ip": 360,
+                  "destination_file_offset": 41269,
+                  "destination_prefix": "c4 5e f8 26 8a 47 3c b4 00 33 d2 26"
+                },
+                "00A8": {
+                  "file_offset": 41077,
+                  "bytes": "e9 bd 00",
+                  "destination_ip": 360,
+                  "destination_file_offset": 41269,
+                  "destination_prefix": "c4 5e f8 26 8a 47 3c b4 00 33 d2 26"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 46381,
+              "slots": {
+                "0063": {
+                  "file_offset": 46480,
+                  "bytes": "e9 51 01",
+                  "destination_ip": 439,
+                  "destination_file_offset": 46820,
+                  "destination_prefix": "c6 47 6a 03 eb 0c 8b 1e 70 1c c6 47"
+                },
+                "007B": {
+                  "file_offset": 46504,
+                  "bytes": "e9 cc 00",
+                  "destination_ip": 330,
+                  "destination_file_offset": 46711,
+                  "destination_prefix": "8b 1e 70 1c 80 7f 6a 00 75 4c c6 47"
+                },
+                "008A": {
+                  "file_offset": 46519,
+                  "bytes": "e9 3c 01",
+                  "destination_ip": 457,
+                  "destination_file_offset": 46838,
+                  "destination_prefix": "33 c0 c9 cb 2a 2a 2a 44 45 4c 20 44"
+                }
+              }
+            }
+          ]
+        },
+        "without_0063": {
+          "score_histogram": {
+            "1": 13641,
+            "2": 1335,
+            "3": 93,
+            "4": 7,
+            "5": 2
+          },
+          "top_candidates": [
+            {
+              "matched_slots": 5,
+              "assumed_segment_file_offset": 71525,
+              "slots": {
+                "0087": {
+                  "file_offset": 71660,
+                  "bytes": "e9 6e ff",
+                  "destination_ip": 65528,
+                  "destination_file_offset": 137053,
+                  "destination_prefix": "09 eb 0e 9a 17 67 11 42 eb 09 9a d7"
+                },
+                "0090": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A5": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00B1": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 321,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 5,
+              "assumed_segment_file_offset": 71537,
+              "slots": {
+                "007B": {
+                  "file_offset": 71660,
+                  "bytes": "e9 6e ff",
+                  "destination_ip": 65516,
+                  "destination_file_offset": 137053,
+                  "destination_prefix": "09 eb 0e 9a 17 67 11 42 eb 09 9a d7"
+                },
+                "0084": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0099": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A5": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 309,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 32242,
+              "slots": {
+                "006C": {
+                  "file_offset": 32350,
+                  "bytes": "e9 b2 00",
+                  "destination_ip": 289,
+                  "destination_file_offset": 32531,
+                  "destination_prefix": "8b 1e 3e 0d 8a 07 3a 46 fd 76 03 e9"
+                },
+                "0081": {
+                  "file_offset": 32371,
+                  "bytes": "e9 f2 01",
+                  "destination_ip": 630,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                },
+                "00A5": {
+                  "file_offset": 32407,
+                  "bytes": "e9 ce 01",
+                  "destination_ip": 630,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                },
+                "00B1": {
+                  "file_offset": 32419,
+                  "bytes": "e9 c2 01",
+                  "destination_ip": 630,
+                  "destination_file_offset": 32872,
+                  "destination_prefix": "b0 00 e9 f9 01 8b 1e 72 1c 8b 56 f2"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 32508,
+              "slots": {
+                "006C": {
+                  "file_offset": 32616,
+                  "bytes": "e9 f8 02",
+                  "destination_ip": 871,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "0084": {
+                  "file_offset": 32640,
+                  "bytes": "e9 e0 02",
+                  "destination_ip": 871,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "009C": {
+                  "file_offset": 32664,
+                  "bytes": "e9 c8 02",
+                  "destination_ip": 871,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                },
+                "00A5": {
+                  "file_offset": 32673,
+                  "bytes": "e9 bf 02",
+                  "destination_ip": 871,
+                  "destination_file_offset": 33379,
+                  "destination_prefix": "8a 46 fe 5f 5e c9 cb 00 00 00 01 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 35244,
+              "slots": {
+                "0066": {
+                  "file_offset": 35346,
+                  "bytes": "e9 52 ff",
+                  "destination_ip": 65467,
+                  "destination_file_offset": 100711,
+                  "destination_prefix": "c0 8b f8 8b c6 25 11 11 f7 d8 1b c0"
+                },
+                "0084": {
+                  "file_offset": 35376,
+                  "bytes": "e9 af 00",
+                  "destination_ip": 310,
+                  "destination_file_offset": 35554,
+                  "destination_prefix": "0b f6 74 03 e9 4d ff 33 c0 5e 5d cb"
+                },
+                "0087": {
+                  "file_offset": 35379,
+                  "bytes": "e9 b3 00",
+                  "destination_ip": 317,
+                  "destination_file_offset": 35561,
+                  "destination_prefix": "33 c0 5e 5d cb 55 8b ec 5d cb 55 8b"
+                },
+                "00A8": {
+                  "file_offset": 35412,
+                  "bytes": "e9 88 00",
+                  "destination_ip": 307,
+                  "destination_file_offset": 35551,
+                  "destination_prefix": "8b 74 05 0b f6 74 03 e9 4d ff 33 c0"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 71513,
+              "slots": {
+                "0093": {
+                  "file_offset": 71660,
+                  "bytes": "e9 6e ff",
+                  "destination_ip": 4,
+                  "destination_file_offset": 71517,
+                  "destination_prefix": "26 80 27 7f e9 b5 01 83 7e fc 06 74"
+                },
+                "009C": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A8": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00B1": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 333,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 71534,
+              "slots": {
+                "0087": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0093": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "00A8": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 312,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 71546,
+              "slots": {
+                "007B": {
+                  "file_offset": 71669,
+                  "bytes": "e9 ae 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0087": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "009C": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 300,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 4,
+              "assumed_segment_file_offset": 71558,
+              "slots": {
+                "0066": {
+                  "file_offset": 71660,
+                  "bytes": "e9 6e ff",
+                  "destination_ip": 65495,
+                  "destination_file_offset": 137053,
+                  "destination_prefix": "09 eb 0e 9a 17 67 11 42 eb 09 9a d7"
+                },
+                "007B": {
+                  "file_offset": 71681,
+                  "bytes": "e9 a2 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0084": {
+                  "file_offset": 71690,
+                  "bytes": "e9 99 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                },
+                "0090": {
+                  "file_offset": 71702,
+                  "bytes": "e9 8d 00",
+                  "destination_ip": 288,
+                  "destination_file_offset": 71846,
+                  "destination_prefix": "83 7e fc 00 72 56 75 06 83 7e fa 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 13201,
+              "slots": {
+                "0060": {
+                  "file_offset": 13297,
+                  "bytes": "e9 14 01",
+                  "destination_ip": 375,
+                  "destination_file_offset": 13576,
+                  "destination_prefix": "c7 06 0a 0e 00 00 5e c9 cb c8 02 00"
+                },
+                "0099": {
+                  "file_offset": 13354,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 369,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "00A8": {
+                  "file_offset": 13369,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 369,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 13213,
+              "slots": {
+                "0066": {
+                  "file_offset": 13315,
+                  "bytes": "e9 fc 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "008D": {
+                  "file_offset": 13354,
+                  "bytes": "e9 d5 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                },
+                "009C": {
+                  "file_offset": 13369,
+                  "bytes": "e9 c6 00",
+                  "destination_ip": 357,
+                  "destination_file_offset": 13570,
+                  "destination_prefix": "ff 06 0a 0e eb 06 c7 06 0a 0e 00 00"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 18254,
+              "slots": {
+                "0093": {
+                  "file_offset": 18401,
+                  "bytes": "e9 87 fd",
+                  "destination_ip": 65053,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "009C": {
+                  "file_offset": 18410,
+                  "bytes": "e9 7e fd",
+                  "destination_ip": 65053,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "00A5": {
+                  "file_offset": 18419,
+                  "bytes": "e9 75 fd",
+                  "destination_ip": 65053,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 18263,
+              "slots": {
+                "008A": {
+                  "file_offset": 18401,
+                  "bytes": "e9 87 fd",
+                  "destination_ip": 65044,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "0093": {
+                  "file_offset": 18410,
+                  "bytes": "e9 7e fd",
+                  "destination_ip": 65044,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "009C": {
+                  "file_offset": 18419,
+                  "bytes": "e9 75 fd",
+                  "destination_ip": 65044,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 18266,
+              "slots": {
+                "0087": {
+                  "file_offset": 18401,
+                  "bytes": "e9 87 fd",
+                  "destination_ip": 65041,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "0090": {
+                  "file_offset": 18410,
+                  "bytes": "e9 7e fd",
+                  "destination_ip": 65041,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "0099": {
+                  "file_offset": 18419,
+                  "bytes": "e9 75 fd",
+                  "destination_ip": 65041,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                }
+              }
+            },
+            {
+              "matched_slots": 3,
+              "assumed_segment_file_offset": 18272,
+              "slots": {
+                "0081": {
+                  "file_offset": 18401,
+                  "bytes": "e9 87 fd",
+                  "destination_ip": 65035,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "008A": {
+                  "file_offset": 18410,
+                  "bytes": "e9 7e fd",
+                  "destination_ip": 65035,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                },
+                "0093": {
+                  "file_offset": 18419,
+                  "bytes": "e9 75 fd",
+                  "destination_ip": 65035,
+                  "destination_file_offset": 83307,
+                  "destination_prefix": "4e 1c 83 bf 28 01 00 74 14 8b 1e 4e"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
