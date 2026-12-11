@@ -1,0 +1,317 @@
+[
+  {
+    "sha256": "08b79b966ef21a5043be023608c8f1cc1cca92203b55c8744d1a37818f92a4e3",
+    "body_bytes": 45,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4194382
+    ],
+    "dell_u7": [
+      4194382
+    ]
+  },
+  {
+    "sha256": "1ab16c8beaeff0c9fb1a6f306cbae238e226e2219352a7483f8aa8b0327f684d",
+    "body_bytes": 41,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4278869
+    ],
+    "dell_u7": [
+      4287726
+    ]
+  },
+  {
+    "sha256": "2ae4c135d664095752aab3020fa435d06e1f75406b93997dc7f00fdb6fdeb7c5",
+    "body_bytes": 19,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4211676
+    ],
+    "dell_u7": [
+      4204176
+    ]
+  },
+  {
+    "sha256": "2dd87bd3131299cf9b9b363515beb1c0d533840a5fd0b2b2118c64ac1b051674",
+    "body_bytes": 31,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4355964
+    ],
+    "dell_u7": [
+      4365100
+    ]
+  },
+  {
+    "sha256": "2fd01d0eb42b261e884d90adc53b9977c3988aa0e227ba4f6647fe03f6dac335",
+    "body_bytes": 33,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4360980
+    ],
+    "dell_u7": [
+      4229341
+    ]
+  },
+  {
+    "sha256": "38d2310516257b589b834174ee0d6b2a99d532607e208b7bd48742d2f753f65c",
+    "body_bytes": 28,
+    "match_type": "repeated",
+    "pegasus": [
+      4194708,
+      4448382
+    ],
+    "dell_u7": [
+      4194588
+    ]
+  },
+  {
+    "sha256": "3d84981a3f4ebde5e33f00b57db59937ef59b50998858b6bbc3ea7e5a9cab467",
+    "body_bytes": 96,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4206740
+    ],
+    "dell_u7": [
+      4202402
+    ]
+  },
+  {
+    "sha256": "48f8d023be26d1d6853434bef4d475b23d844e2262f43da72d130892f06eebde",
+    "body_bytes": 44,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4374141
+    ],
+    "dell_u7": [
+      4234730
+    ]
+  },
+  {
+    "sha256": "5ab84313b732df53c3065f34cdc00a7bc07af512bf9895466317eccf549bfef2",
+    "body_bytes": 44,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4194664
+    ],
+    "dell_u7": [
+      4194544
+    ]
+  },
+  {
+    "sha256": "5dfb6524151697e302c4aa0206a755a564762bfcbd279e979a7ebe3830ae758b",
+    "body_bytes": 48,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4235209
+    ],
+    "dell_u7": [
+      4215245
+    ]
+  },
+  {
+    "sha256": "6bdbbaade4ff6d0a3a3147e6f0b0380ea589f1bb7c35934ae5dc465f3e9040cd",
+    "body_bytes": 39,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4278366
+    ],
+    "dell_u7": [
+      4287223
+    ]
+  },
+  {
+    "sha256": "7d52b75c4a61f007651a180fb53d19288e1a72080410cb02fc1ee427fdc781cb",
+    "body_bytes": 10,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4205702
+    ],
+    "dell_u7": [
+      4201129
+    ]
+  },
+  {
+    "sha256": "841a95be8650797953a779826e17ae917ec71753b50f1634301090438cb211a4",
+    "body_bytes": 45,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4194960
+    ],
+    "dell_u7": [
+      4194878
+    ]
+  },
+  {
+    "sha256": "89a43813408d0d0084c4e3e2a931877947e4aa9b8e16925f9abcaa18c1d62110",
+    "body_bytes": 7,
+    "match_type": "repeated",
+    "pegasus": [
+      4204819,
+      4423477
+    ],
+    "dell_u7": [
+      4258555
+    ]
+  },
+  {
+    "sha256": "904dc85e2c199a58b2b34a4d940a9f455aa64aa55b89b838fd7c26dea934edd8",
+    "body_bytes": 105,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4235379
+    ],
+    "dell_u7": [
+      4215423
+    ]
+  },
+  {
+    "sha256": "90ea7aca7d86cc9bf4fb591ddf328a5f5041102cfb7a09aeeacdd02fc01f3716",
+    "body_bytes": 46,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4195006
+    ],
+    "dell_u7": [
+      4194958
+    ]
+  },
+  {
+    "sha256": "9440d363e33f24d72e5e834b79a9d75bdcdbe4019f1604596e8420ee8695c62c",
+    "body_bytes": 30,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4194739
+    ],
+    "dell_u7": [
+      4194740
+    ]
+  },
+  {
+    "sha256": "989a58344cc39c1eaa20ca028e6985c992ac0d0e0ad79b82ebd99fb3af86ce1c",
+    "body_bytes": 5,
+    "match_type": "repeated",
+    "pegasus": [
+      4202547,
+      4347833,
+      4362991
+    ],
+    "dell_u7": [
+      4200415,
+      4202576,
+      4231316,
+      4356176
+    ]
+  },
+  {
+    "sha256": "c86024733ddd1f62dd2bf7b421ea2043c4f4d8979171459d0ffae383102b12dd",
+    "body_bytes": 178,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4421710
+    ],
+    "dell_u7": [
+      4256726
+    ]
+  },
+  {
+    "sha256": "ccd3e03d62e418c16c1046d8a1934fdeed6a4796f921ffdb08800051fd9c3f49",
+    "body_bytes": 20,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4448192
+    ],
+    "dell_u7": [
+      4456384
+    ]
+  },
+  {
+    "sha256": "d0fb87764f208b31c1f0dfed394e3c8354d9183a2e799dd58318c8a06e1c0f6a",
+    "body_bytes": 42,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4399068
+    ],
+    "dell_u7": [
+      4267353
+    ]
+  },
+  {
+    "sha256": "d5f822233e1c746df789ba1d393d7dd76f5ffc9d18de3f0c0479078a93c44477",
+    "body_bytes": 59,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4398785
+    ],
+    "dell_u7": [
+      4267070
+    ]
+  },
+  {
+    "sha256": "e64031f85d4d5c92704cc6ae3e7824d6f0fe5650e157ef9c8c364f65e281945c",
+    "body_bytes": 13,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4423509
+    ],
+    "dell_u7": [
+      4258587
+    ]
+  },
+  {
+    "sha256": "ea7e9a96414a68b8b7bc86e6828b831d834d5852060c7fa9afb085750cc23451",
+    "body_bytes": 30,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4194431
+    ],
+    "dell_u7": [
+      4194431
+    ]
+  },
+  {
+    "sha256": "ea850092e54e226422672b59d6401416b3fbea537dfa97713a50a8354c8de652",
+    "body_bytes": 115,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4278754
+    ],
+    "dell_u7": [
+      4287611
+    ]
+  },
+  {
+    "sha256": "ef174ae63c3b261ec06bfb90971aa0b027a3aed7ecf56996ae283ecad2f42da3",
+    "body_bytes": 266,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4375349
+    ],
+    "dell_u7": [
+      4236343
+    ]
+  },
+  {
+    "sha256": "f196af702abaffa92cceeeba324b77fdff67df1570835778cc41ae6139701771",
+    "body_bytes": 35,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4360794
+    ],
+    "dell_u7": [
+      4229155
+    ]
+  },
+  {
+    "sha256": "f20cf02d3269ae898bdb38831e1830424daf8c504d9ba05582aa647e830423cf",
+    "body_bytes": 76,
+    "match_type": "one_to_one",
+    "pegasus": [
+      4195279
+    ],
+    "dell_u7": [
+      4195266
+    ]
+  }
+]
