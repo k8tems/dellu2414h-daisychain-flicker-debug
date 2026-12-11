@@ -66,3 +66,11 @@
     ID probes for connected DisplayPort outputs, selected the first
     Pegasus App match, and printed the selection. Added mock discovery
     tests. Reviewed the diff without running the reader or tests.
+14. The user ran `uv run --no-project python read_pegasus.py memory
+    0x43FFEC 11`. Discovery read `Dp4320` on `0x80061082` and stopped
+    because the reader only accepted `PEGGG`. Rechecked the saved branch
+    table at `0x005BE9FC` and the device-info path through `0x00446BC0`
+    and `0x004474B0`. The vendor assigns `Dp4320` the same Pegasus
+    family and I²C destination as `PEGGG` and reaches the same trailer
+    reader. Added `Dp4320` to discovery and covered the observed ID with
+    a mock test. Did not rerun the reader or tests.

@@ -4,18 +4,19 @@
 
 Reproduce the Kinetic tool's Pegasus reads on the DisplayPort-connected
 Dell U2414H through the RTX 3060. Enumerate connected NVIDIA DisplayPort
-outputs and use the first output whose branch ID matches Pegasus App.
+outputs and use the first output whose branch ID matches `PEGGG` or
+`Dp4320`.
 Implement separate GProbe register and memory reads,
 with memory requests restricted to `0x400000–0xFFFFFF` inclusive.
 
-The script is prepared for user review. Execution starts only after the
-user vets the code. No result is recorded for this experiment yet.
+The first user-run attempt read `Dp4320` from display `0x80061082` and
+stopped during discovery. GProbe memory readback remains unverified.
 
 ## Inputs and provenance
 
 - [Prior KtdpIsp.exe trace](../../2026-12-11_233957_trace_aux_isp_packets/docs/result_interpretation.md)
   and its Ghidra snapshot provide the GProbe framing, opcodes, delays,
-  packet lengths and expected Pegasus App prefix. The traced executable
+  packet lengths and Pegasus branch IDs. The traced executable
   is v6.3.0, SHA-256
   `58851a531d21ff77252e4c3157609d2c99ca296f38c8237abd05e5edc0f1de7f`.
 - [User's device-information run](../../../../docs/AI/dell_u2414h/firmware/pegasus_appwithboot/chip_debug_app_ktdpisp.md#dell-u2414h-device-information-query)
@@ -51,7 +52,9 @@ python read_pegasus.py memory 0x43FFEC 11
 ```
 
 1. `probe` reads six bytes at native DPCD `0x00503` on each candidate
-   until it finds the `PEGGG` prefix. It prints the selected display ID
+   until it finds `PEGGG` or `Dp4320`. KtdpIsp.exe assigns both IDs to
+   the Pegasus device family at I²C address field `0x60`. The script
+   prints the selected display ID
    and branch ID. The register and memory commands perform the same
    discovery on startup and print the selection to stderr.
 2. `register` uses GProbe opcode `0x06` at I²C destination field

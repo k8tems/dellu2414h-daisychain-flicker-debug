@@ -69,10 +69,18 @@ class GProbeTransferTests(TestCase):
             call(0x3333, 1, 0x00503, 6),
         ])
 
+    def test_discovery_accepts_dp4320(self):
+        self.transfer.return_value = b"Dp4320"
+        self.assertEqual(
+            aux_find_pegasus(self.transfer, [0x80061082]),
+            (0x80061082, b"Dp4320"),
+        )
+        self.transfer.assert_called_once_with(0x80061082, 1, 0x00503, 6)
+
     def test_discovery_fails_without_a_matching_branch(self):
         self.transfer.return_value = b"Dp1.4\0"
         stderr = StringIO()
-        with redirect_stderr(stderr), self.assertRaisesRegex(AuxError, "No Pegasus App"):
+        with redirect_stderr(stderr), self.assertRaisesRegex(AuxError, "No supported Pegasus"):
             aux_find_pegasus(self.transfer, [0x1111])
         self.assertIn("Dp1.4", stderr.getvalue())
         self.transfer.assert_called_once_with(0x1111, 1, 0x00503, 6)

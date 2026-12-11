@@ -9,7 +9,8 @@ from time import sleep
 
 
 BRANCH_ID_ADDRESS = 0x00503
-PEGASUS_APP_ID = b"PEGGG"
+# KtdpIsp.exe uses GProbe at 0x60 for both Pegasus branch IDs.
+PEGASUS_BRANCH_PREFIXES = (b"PEGGG", b"Dp4320")
 I2C_ADDRESS = 0x60
 
 MIN_MEMORY_ADDRESS = 0x400000
@@ -192,10 +193,10 @@ def aux_find_pegasus(transfer, display_ids):
                 file=sys.stderr,
             )
             continue
-        if branch_id.startswith(PEGASUS_APP_ID):
+        if branch_id.startswith(PEGASUS_BRANCH_PREFIXES):
             return display_id, branch_id
         print(f"Display 0x{display_id:08X}: branch ID {branch_id!r}", file=sys.stderr)
-    raise AuxError("No Pegasus App found on connected NVIDIA DisplayPort outputs")
+    raise AuxError("No supported Pegasus branch found on connected NVIDIA DisplayPort outputs")
 
 
 def aux_read_gprobe_frame(transfer):
