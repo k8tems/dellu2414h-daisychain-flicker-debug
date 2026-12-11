@@ -1,0 +1,79 @@
+# Read Pegasus memory through NVIDIA AUX
+
+## Objective
+
+Reproduce the Kinetic tool's Pegasus reads on the DisplayPort-connected
+Dell U2414H through the RTX 3060. Use the known display ID
+`0x80061082` and confirm its Pegasus App branch ID before sending a
+GProbe request. Implement separate GProbe register and memory reads,
+with memory requests restricted to `0x400000–0xFFFFFF` inclusive.
+
+The script is prepared for user review. Execution starts only after the
+user vets the code. No result is recorded for this experiment yet.
+
+## Inputs and provenance
+
+- [Prior KtdpIsp.exe trace](../../2026-12-11_233957_trace_aux_isp_packets/docs/result_interpretation.md)
+  and its Ghidra snapshot provide the GProbe framing, opcodes, delays,
+  packet lengths and expected Pegasus App prefix. The traced executable
+  is v6.3.0, SHA-256
+  `58851a531d21ff77252e4c3157609d2c99ca296f38c8237abd05e5edc0f1de7f`.
+- [User's device-information run](../../../../docs/AI/dell_u2414h/firmware/pegasus_appwithboot/chip_debug_app_ktdpisp.md#dell-u2414h-device-information-query)
+  reported Pegasus v2.0, App v0.41, on NVIDIA display ID `0x80061082`.
+  The RTX 3060 had driver 616.64. An earlier local 32-bit lookup confirmed
+  the driver exposed the required AUX entry point. That lookup did not
+  perform an AUX transfer.
+- The 64-bit binding uses the recovered request layout documented in
+  [gpu_aux's NVIDIA backend notes](https://github.com/cnbright/gpu_aux/blob/main/GPU_AUX_BACKEND_RESEARCH.md#nvidia-implementation).
+  The NVIDIA function ID, transfer command values and field offsets agree
+  with the relevant KtdpIsp.exe x86 functions. The script uses the
+  reference's version field `0x00010028` and a `0x68`-byte buffer.
+  KtdpIsp.exe uses version `0x00020068` and copies per-display fields.
+  The version-1 request format remains to be verified on this RTX 3060.
+
+Use 64-bit Python 3 on Windows and the installed NVIDIA display driver.
+The script calls the system `nvapi64.dll` through the Python standard
+library. It needs no copied helpers, additional package, or firmware
+input file.
+
+## Procedure and acceptance criteria
+
+Run from this experiment directory after review.
+
+```powershell
+python read_pegasus.py probe
+python read_pegasus.py register 0x8004
+python read_pegasus.py memory 0x43FFEC 11
+```
+
+1. `probe` reads six bytes at native DPCD `0x00503`. The prefix should
+   be `PEGGG`. The register and memory commands repeat this check once
+   on startup to confirm the still-active display ID.
+2. `register` uses GProbe opcode `0x06` at I²C destination field
+   `0x60`. The decoded 16-bit result at `0x8004` should agree with the
+   v2.0 chip revision reported by the tool.
+3. `memory` uses opcode `0x52` with the address and byte count encoded
+   most-significant byte first, as in KtdpIsp.exe function `0x0044FAD0`.
+   It checks the reply's framing, opcode and XOR. A valid reply with a
+   different data count prints a warning and returns the bytes received.
+   For the trailer check, expect 11 data bytes and the four-byte `PEGG`
+   marker at offsets 4–7. The installed Dell App v0.41 can contain
+   different version bytes from the bundled image.
+4. The whole memory span must be in `0x400000–0xFFFFFF`. Each invocation
+   sends one GProbe memory command and accepts 1–122 data bytes. The
+   seven-bit DDC reply length counts five framing bytes, so 128 data
+   bytes cannot fit in one reply. Argument validation happens before
+   the NVIDIA library is loaded. Actual device acceptance of large or
+   cross-boundary reads remains to be checked.
+
+The 16-byte `I2C_WRITE` for a memory read sends opcode `0x52`, the
+address, and the count to endpoint `0x60`. The opcode requests a read.
+The NVIDIA transport then reads the reply header and collects the rest
+in AUX transfers of up to 16 bytes. Each transfer gets one retry after
+5 ms if NVAPI reports AUX result `2`.
+
+The script prints the branch ID, register value, or memory bytes on
+success. Each hardware invocation writes a timestamped JSON record to
+`artifacts/` with the AUX request and reply data and driver status
+observed by the script. These are API-level recordings.
+

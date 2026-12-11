@@ -1,0 +1,49 @@
+# Steps
+
+1. Read the experiment layout rules, documentation index, Pegasus
+   chip-debug note, and prior KtdpIsp.exe packet trace. Continued in the
+   existing user-selected `ktdpisp_exe` group because the task extends
+   the host tool's Pegasus read path.
+2. Confirmed the live Ghidra program was the same KtdpIsp.exe binary.
+   Used `decompile_function_by_address` and `disassemble_function`
+   to check NVIDIA wrappers at `0x0043CDC0`, `0x0043D130`,
+   `0x0043D9B0`, `0x0043CD60`, and `0x00412E70`, and protocol
+   functions at `0x004501C0`, `0x00450640`, `0x0044F0C0`, and
+   `0x0044FAD0`. Checked the register reply's data byte offsets against
+   the instruction listing.
+3. Compared the x86 layout with the published 64-bit driver-call
+   reconstruction. Selected the reference's version-1 request format so
+   the Python binding can run on 64-bit Python without reproducing the
+   vendor tool's per-display version-2 structure.
+4. Ran `python experiments/create_experiment.py ktdpisp_exe
+   read_pegasus_memory` to initialize the new experiment. Used the local
+   interpreter because this initializer is dependency-free and uv had a
+   sandbox cache failure in the previous experiment.
+5. Wrote `read_pegasus.py` with the fixed display ID, one Pegasus
+   branch-ID probe per invocation, separate register and memory methods,
+   and the requested address check and comment. Reviewed the source and
+   packet calculations without executing or importing the reader.
+6. Independently calculated the trailer request envelope and matched it
+   to the earlier trace. Checked the reply checksum directly against
+   `0x0044F0C0`, which excludes the three-byte GProbe prefix from the
+   XOR. Kept the request version and output-field initialization aligned
+   with the selected 64-bit reference.
+7. Removed the loop that split memory reads after the user requested
+   one command with a 128-byte limit. The reply parser's seven-bit DDC
+   length covers three prefix bytes and two GProbe header bytes, leaving
+   a maximum of 122 data bytes. Applied that limit at validation and
+   kept the AUX transfers that receive the single reply. The reader
+   remained unrun.
+8. Rechecked the byte assignments in `0x0044FAD0`. The address is
+   written most-significant byte first, followed by two zero bytes
+   and the high and low bytes of the count. Confirmed that the
+   `I2C_WRITE` transfer carries the GProbe read request. Changed a
+   valid reply with a different data count to emit a warning and return
+   the received bytes. Reviewed the change without running the reader.
+9. Documented the 16-byte read-command frame and how the NVIDIA
+   transport receives a larger reply in multiple AUX transfers.
+10. Rechecked the NVIDIA AUX retry loop in KtdpIsp.exe at `0x0043CD60`.
+    Its result-`2` path can make 11 attempts and calls a timer helper at
+    `0x00438550`. Per user direction, reduced the Python reader to two
+    attempts total for that result. The 5 ms delay is a Python experiment
+    setting. Reviewed the change without running the reader.
