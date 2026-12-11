@@ -27,6 +27,8 @@ the user explicitly asks for visual analysis of that specific image.
 docs/
 └─ AI/
    ├─ documentation_structure.md
+   ├─ Ghidra/
+   │  └─ script_convention.md
    ├─ project_structure/
    │  ├─ project_structure.md
    │  └─ experiments_directory.md
@@ -92,6 +94,7 @@ clear subject grouping improves navigation.
 | Task | Read first | Then read |
 | --- | --- | --- |
 | Understand the repository layout | `project_structure/project_structure.md` | The focused directory guide linked for the area of interest |
+| Write Ghidra scripts or paste-ready PyGhidra console snippets | [Ghidra script conventions](Ghidra/script_convention.md) | The script's experiment or technical documentation |
 | Create or change an experiment | `project_structure/experiments_directory.md` | The technical documents for the experiment's subject |
 | Reuse the verified CH341A SPI capture configuration | `logic_analyzer/CH341A_logic_analyzer_test.md` | The technical documentation for the device being observed |
 | Reproduce or characterize flickering | `flickering/problem_statement.md` | `test_topology.md`, `observations.md`, and the relevant parts of `hypotheses.md` |
