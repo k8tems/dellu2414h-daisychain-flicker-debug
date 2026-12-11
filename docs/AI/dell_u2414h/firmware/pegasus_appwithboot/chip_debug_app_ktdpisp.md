@@ -7,10 +7,28 @@ referenced by the Pegasus application in Ghidra. The observed startup
 accesses below come from a separate firmware trace.
 [Host tool analysis](../../../../../experiments/ktdpisp_exe/2026-12-11_233957_trace_aux_isp_packets/docs/result_interpretation.md)
 
-`KtdpISP_Console.log` and `McdpISP.log` were distributed with the tool.
-Their Intel adapter and Pegasus detection lines describe the bundled log
-environment. No run or monitor communication was performed on the user's
-system during this analysis.
+The Kinetic console log from June 26, 2022 and `McdpISP.log` were
+distributed with the tool. Their Intel adapter and Pegasus detection
+lines describe the bundled log environment. The original Kinetic console
+log is now preserved locally as `bin/ktdpIsp/KtdpISP_Console.bundled.log`.
+
+## Dell U2414H device-information query
+
+On 2026-12-12 at 00:18:18 local time, the user ran KtdpIsp.exe v6.3.0
+with `-DevInfo`. The resulting `bin/ktdpIsp/KtdpISP_Console.log` has
+SHA-256 `d882bc70073be2f0a9f12f4e14f2423c366061e95b2ea93ed78f2e2cde56691`.
+
+| Field | Reported value |
+| --- | --- |
+| Selected graphics port | `NVidia: 0x80061082 [DP_External] - Pegasus App` |
+| Chip | `Pegasus v2.0` |
+| Current FW | `App v0.41 (Customer Rev: v8.0)` |
+| New FW, parsed from the configured local image | `v0.60, Boot-code v1.1 (Customer Rev: v21.42)` |
+
+The query confirms that the tool can obtain Pegasus device information
+from this U2414H through the RTX 3060's DisplayPort path. The current
+firmware field omits a boot-code version. The log records no ISP run,
+full firmware readback, or AUX packet capture.
 
 ## Addresses used by the host tool
 
