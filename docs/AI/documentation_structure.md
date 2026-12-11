@@ -53,12 +53,14 @@ docs/
    │  ├─ daisychain_experiments/
    │  │  └─ ubuntu_nouveau.md
    │  └─ firmware/
-   │     └─ a25l040a/
-   │        ├─ firmware.md
-   │        ├─ processor.md
-   │        ├─ bank.md
-   │        ├─ main_loop.md
-   │        └─ interrupts.md
+   │     ├─ a25l040a/
+   │     │  ├─ firmware.md
+   │     │  ├─ processor.md
+   │     │  ├─ bank.md
+   │     │  ├─ main_loop.md
+   │     │  └─ interrupts.md
+   │     └─ pegasus_appwithboot/
+   │        └─ sections.md
    └─ xtw100/
       ├─ pin_alignment.md
       ├─ usb_packet_flow.md
@@ -97,6 +99,7 @@ clear subject grouping improves navigation.
 | Recover a U2414H after DP 1.2 causes a blank screen | `dell_u2414h/displayport_1_2_blank_screen_recovery.md` | The relevant DisplayPort experiment record |
 | Review Ubuntu/nouveau DP 1.2 MST initialization behavior | `dell_u2414h/daisychain_experiments/ubuntu_nouveau.md` | The linked experiment result interpretation and artifacts |
 | Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
+| Locate application code, boot code, initialized data, or EDIDs in the Pegasus image | [Pegasus firmware sections](dell_u2414h/firmware/pegasus_appwithboot/sections.md) | The linked region-mapping experiment |
 | Resolve Turbo186 far transfers or map PM25LD020 flash offsets | [Segmented addressing](firmware/pm25ld020/segmented_addressing.md) | The linked base-address experiment |
 | Investigate unresolved `FF00` calls in the PM25LD020 image | [Segmented addressing](firmware/pm25ld020/segmented_addressing.md) | [STDP4320 internal ROM investigation](firmware/pm25ld020/STDP4320_ROM.md) |
 | Review or annotate PM25LD020 debug formatter calls | [Debug string comment convention](firmware/pm25ld020/debug_string_comment_convention.md) | The linked annotation experiment |
@@ -127,7 +130,8 @@ evidence and experiment records rather than inventing the missing context.
 ## Scope boundaries
 
 - Dell U2414H firmware documentation covers the monitor's A25L040A and
-  PM25LD020 flash images.
+  PM25LD020 flash images and the Pegasus application and boot image examined
+  alongside them.
 - XTW100 firmware documentation concerns firmware for the programmer's
   STM32F103C8T6 controller.
 - XTW100 desktop-client documentation concerns the host application and its
