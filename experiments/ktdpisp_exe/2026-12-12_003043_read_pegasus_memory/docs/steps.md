@@ -47,3 +47,22 @@
     `0x00438550`. Per user direction, reduced the Python reader to two
     attempts total for that result. The 5 ms delay is a Python experiment
     setting. Reviewed the change without running the reader.
+11. Moved register and memory request construction into
+    `prepare_aux_packet()` and simplified `gprobe_exchange()` to send
+    the prepared packet, receive the reply, and validate the frame.
+    Removed transfer tracing and JSON output. The working copy already
+    used a 300 ms delay between attempts, so preserved that setting and
+    updated the plan. Added offline tests with a mocked transfer method
+    and fixed request and reply fixtures. Reviewed the source without
+    executing the reader or tests.
+12. Replaced the transport class with module-level `aux_` functions.
+    `main()` binds the NVIDIA entry point through `aux_initialize()`
+    and passes its transfer callable into the probe and GProbe readers.
+    Updated tests to pass a mock callable directly and cover the branch
+    probe. Reviewed the diff without executing the reader or tests.
+13. Removed the fixed display ID after the user asked to use port
+    probing for selection. Checked the NVIDIA headers and API reference
+    for the connected-display enumeration interface. Added native branch
+    ID probes for connected DisplayPort outputs, selected the first
+    Pegasus App match, and printed the selection. Added mock discovery
+    tests. Reviewed the diff without running the reader or tests.

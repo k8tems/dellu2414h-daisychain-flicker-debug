@@ -3,9 +3,9 @@
 ## Objective
 
 Reproduce the Kinetic tool's Pegasus reads on the DisplayPort-connected
-Dell U2414H through the RTX 3060. Use the known display ID
-`0x80061082` and confirm its Pegasus App branch ID before sending a
-GProbe request. Implement separate GProbe register and memory reads,
+Dell U2414H through the RTX 3060. Enumerate connected NVIDIA DisplayPort
+outputs and use the first output whose branch ID matches Pegasus App.
+Implement separate GProbe register and memory reads,
 with memory requests restricted to `0x400000–0xFFFFFF` inclusive.
 
 The script is prepared for user review. Execution starts only after the
@@ -23,6 +23,10 @@ user vets the code. No result is recorded for this experiment yet.
   The RTX 3060 had driver 616.64. An earlier local 32-bit lookup confirmed
   the driver exposed the required AUX entry point. That lookup did not
   perform an AUX transfer.
+- The display scan uses `NvAPI_EnumPhysicalGPUs` and
+  `NvAPI_GPU_GetConnectedDisplayIds`.
+  [NVIDIA GPU API reference](https://docs.nvidia.com/nvapi/group__gpu.html) ·
+  [NVAPI interface IDs](https://github.com/NVIDIA/nvapi/blob/main/nvapi_interface.h)
 - The 64-bit binding uses the recovered request layout documented in
   [gpu_aux's NVIDIA backend notes](https://github.com/cnbright/gpu_aux/blob/main/GPU_AUX_BACKEND_RESEARCH.md#nvidia-implementation).
   The NVIDIA function ID, transfer command values and field offsets agree
@@ -46,9 +50,10 @@ python read_pegasus.py register 0x8004
 python read_pegasus.py memory 0x43FFEC 11
 ```
 
-1. `probe` reads six bytes at native DPCD `0x00503`. The prefix should
-   be `PEGGG`. The register and memory commands repeat this check once
-   on startup to confirm the still-active display ID.
+1. `probe` reads six bytes at native DPCD `0x00503` on each candidate
+   until it finds the `PEGGG` prefix. It prints the selected display ID
+   and branch ID. The register and memory commands perform the same
+   discovery on startup and print the selection to stderr.
 2. `register` uses GProbe opcode `0x06` at I²C destination field
    `0x60`. The decoded 16-bit result at `0x8004` should agree with the
    v2.0 chip revision reported by the tool.
@@ -70,10 +75,18 @@ The 16-byte `I2C_WRITE` for a memory read sends opcode `0x52`, the
 address, and the count to endpoint `0x60`. The opcode requests a read.
 The NVIDIA transport then reads the reply header and collects the rest
 in AUX transfers of up to 16 bytes. Each transfer gets one retry after
-5 ms if NVAPI reports AUX result `2`.
+300 ms if NVAPI reports AUX result `2`.
 
-The script prints the branch ID, register value, or memory bytes on
-success. Each hardware invocation writes a timestamped JSON record to
-`artifacts/` with the AUX request and reply data and driver status
-observed by the script. These are API-level recordings.
+The script prints the probe result, register value, or memory bytes on
+success. Save any experiment output you want to retain under
+`artifacts/`. The reader does not collect a transfer trace.
+
+## Offline tests
+
+From the experiment directory, run `python -m unittest test_read_pegasus`
+after review. The tests supply a mock transfer callable directly.
+`main()` initializes NVAPI through `aux_initialize()` for live runs.
+The tests compare prepared register and memory packets against the prior
+trace and check display selection, the branch probe, AUX receive sequence, decoded data,
+short-reply warning, and checksum rejection using synthetic replies.
 
