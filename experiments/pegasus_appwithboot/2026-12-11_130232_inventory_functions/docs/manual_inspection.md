@@ -36,3 +36,11 @@ gen = lambda jumps=jumps: next(jumps, None)
 
 `gen()` returns `None` after the last candidate. Paste either snippet again
 to restart or switch lists.
+
+## Create the lower-confidence functions in bulk
+
+With the Pegasus program active, add this experiment's directory to
+Ghidra's Script Manager and run
+[`create_low_confidence_functions.py`](../create_low_confidence_functions.py)
+using PyGhidra. It attempts all 325 entries, leaves existing functions
+in place, and prints the addresses and reasons for any skips.
