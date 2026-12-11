@@ -1,0 +1,1278 @@
+[
+  {
+    "site": 4196166,
+    "next_address": 4196171,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0040073b",
+      "address": "0040073b"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4196196,
+    "next_address": 4196201,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4196224,
+    "next_address": 4196229,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4198256,
+    "next_address": 4198261,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00400f27",
+      "address": "00400f27"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4198389,
+    "next_address": 4198394,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00400faa",
+      "address": "00400faa"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4204044,
+    "next_address": 4204049,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4204076,
+    "next_address": 4204081,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4204110,
+    "next_address": 4204115,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4204135,
+    "next_address": 4204140,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4204179,
+    "next_address": 4204184,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4204241,
+    "next_address": 4204246,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4204303,
+    "next_address": 4204308,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4213350,
+    "next_address": 4213355,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00404a56",
+      "address": "00404a56"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4213488,
+    "next_address": 4213493,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00404ab3",
+      "address": "00404ab3"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4218098,
+    "next_address": 4218103,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00405c57",
+      "address": "00405c57"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4220488,
+    "next_address": 4220493,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0040662c",
+      "address": "0040662c"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4220650,
+    "next_address": 4220655,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_004066d3",
+      "address": "004066d3"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4220888,
+    "next_address": 4220893,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_004067b3",
+      "address": "004067b3"
+    },
+    "cleanup_bytes": "83 c4 08",
+    "stack_cleanup": 8,
+    "batch_candidate": true
+  },
+  {
+    "site": 4221001,
+    "next_address": 4221006,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00406835",
+      "address": "00406835"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4221405,
+    "next_address": 4221410,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00406999",
+      "address": "00406999"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4223575,
+    "next_address": 4223580,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4223597,
+    "next_address": 4223602,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4223646,
+    "next_address": 4223651,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4223675,
+    "next_address": 4223680,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": null,
+    "stack_cleanup": null,
+    "batch_candidate": false
+  },
+  {
+    "site": 4223729,
+    "next_address": 4223734,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4223751,
+    "next_address": 4223756,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4223781,
+    "next_address": 4223786,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4223873,
+    "next_address": 4223878,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4224049,
+    "next_address": 4224054,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4224071,
+    "next_address": 4224076,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4224093,
+    "next_address": 4224098,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4224115,
+    "next_address": 4224120,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4224134,
+    "next_address": 4224139,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4224305,
+    "next_address": 4224310,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4224323,
+    "next_address": 4224328,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4224336,
+    "next_address": 4224341,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4224354,
+    "next_address": 4224359,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4224412,
+    "next_address": 4224417,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4224430,
+    "next_address": 4224435,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4224462,
+    "next_address": 4224467,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4224687,
+    "next_address": 4224692,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4224729,
+    "next_address": 4224734,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4224787,
+    "next_address": 4224792,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 08",
+    "stack_cleanup": 8,
+    "batch_candidate": true
+  },
+  {
+    "site": 4224859,
+    "next_address": 4224864,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 08",
+    "stack_cleanup": 8,
+    "batch_candidate": true
+  },
+  {
+    "site": 4224875,
+    "next_address": 4224880,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 08",
+    "stack_cleanup": 8,
+    "batch_candidate": true
+  },
+  {
+    "site": 4225108,
+    "next_address": 4225113,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4225173,
+    "next_address": 4225178,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 04",
+    "stack_cleanup": 4,
+    "batch_candidate": true
+  },
+  {
+    "site": 4226471,
+    "next_address": 4226476,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00407d64",
+      "address": "00407d64"
+    },
+    "cleanup_bytes": "83 c4 0c",
+    "stack_cleanup": 12,
+    "batch_candidate": true
+  },
+  {
+    "site": 4226530,
+    "next_address": 4226535,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 0c",
+    "stack_cleanup": 12,
+    "batch_candidate": true
+  },
+  {
+    "site": 4226575,
+    "next_address": 4226580,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4226616,
+    "next_address": 4226621,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 0a",
+    "stack_cleanup": 10,
+    "batch_candidate": false
+  },
+  {
+    "site": 4226657,
+    "next_address": 4226662,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 0a",
+    "stack_cleanup": 10,
+    "batch_candidate": false
+  },
+  {
+    "site": 4226719,
+    "next_address": 4226724,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 08",
+    "stack_cleanup": 8,
+    "batch_candidate": false
+  },
+  {
+    "site": 4226753,
+    "next_address": 4226758,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 08",
+    "stack_cleanup": 8,
+    "batch_candidate": false
+  },
+  {
+    "site": 4226843,
+    "next_address": 4226848,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 08",
+    "stack_cleanup": 8,
+    "batch_candidate": false
+  },
+  {
+    "site": 4226867,
+    "next_address": 4226872,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4226886,
+    "next_address": 4226891,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4226905,
+    "next_address": 4226910,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4226960,
+    "next_address": 4226965,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 0a",
+    "stack_cleanup": 10,
+    "batch_candidate": true
+  },
+  {
+    "site": 4227817,
+    "next_address": 4227822,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_004081d1",
+      "address": "004081d1"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4227864,
+    "next_address": 4227869,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_004081d1",
+      "address": "004081d1"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4227900,
+    "next_address": 4227905,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 0c",
+    "stack_cleanup": 12,
+    "batch_candidate": false
+  },
+  {
+    "site": 4228022,
+    "next_address": 4228027,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 08",
+    "stack_cleanup": 8,
+    "batch_candidate": true
+  },
+  {
+    "site": 4228087,
+    "next_address": 4228092,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 08",
+    "stack_cleanup": 8,
+    "batch_candidate": true
+  },
+  {
+    "site": 4228284,
+    "next_address": 4228289,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4228404,
+    "next_address": 4228409,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4228769,
+    "next_address": 4228774,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00408625",
+      "address": "00408625"
+    },
+    "cleanup_bytes": "83 c4 0a",
+    "stack_cleanup": 10,
+    "batch_candidate": true
+  },
+  {
+    "site": 4228804,
+    "next_address": 4228809,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4228930,
+    "next_address": 4228935,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4229087,
+    "next_address": 4229092,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4229147,
+    "next_address": 4229152,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4229225,
+    "next_address": 4229230,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4229415,
+    "next_address": 4229420,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4229520,
+    "next_address": 4229525,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4231168,
+    "next_address": 4231173,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00408bb2",
+      "address": "00408bb2"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4237882,
+    "next_address": 4237887,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0040a953",
+      "address": "0040a953"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4239859,
+    "next_address": 4239864,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0040aeba",
+      "address": "0040aeba"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4240361,
+    "next_address": 4240366,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0040b353",
+      "address": "0040b353"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4240527,
+    "next_address": 4240532,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0040b439",
+      "address": "0040b439"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4240622,
+    "next_address": 4240627,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0040b4b8",
+      "address": "0040b4b8"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4244062,
+    "next_address": 4244067,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0040c253",
+      "address": "0040c253"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4244076,
+    "next_address": 4244081,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4244116,
+    "next_address": 4244121,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0040c281",
+      "address": "0040c281"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4279119,
+    "next_address": 4279124,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00414a9c",
+      "address": "00414a9c"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4279223,
+    "next_address": 4279228,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00414a9c",
+      "address": "00414a9c"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4302733,
+    "next_address": 4302738,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4302776,
+    "next_address": 4302781,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4303018,
+    "next_address": 4303023,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4308268,
+    "next_address": 4308273,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0041bc69",
+      "address": "0041bc69"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4313685,
+    "next_address": 4313690,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0041d16c",
+      "address": "0041d16c"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4316143,
+    "next_address": 4316148,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4316158,
+    "next_address": 4316163,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4316297,
+    "next_address": 4316302,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0041dc67",
+      "address": "0041dc67"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4316310,
+    "next_address": 4316315,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4316352,
+    "next_address": 4316357,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4316367,
+    "next_address": 4316372,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4317364,
+    "next_address": 4317369,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0041e084",
+      "address": "0041e084"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4317533,
+    "next_address": 4317538,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0041e152",
+      "address": "0041e152"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4317547,
+    "next_address": 4317552,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4324145,
+    "next_address": 4324150,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0041fb1d",
+      "address": "0041fb1d"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4324181,
+    "next_address": 4324186,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0041fb1d",
+      "address": "0041fb1d"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4326712,
+    "next_address": 4326717,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4333556,
+    "next_address": 4333561,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4349059,
+    "next_address": 4349064,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00425c72",
+      "address": "00425c72"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4364232,
+    "next_address": 4364237,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_004297b5",
+      "address": "004297b5"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4365784,
+    "next_address": 4365789,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00429dbb",
+      "address": "00429dbb"
+    },
+    "cleanup_bytes": "83 c4 08",
+    "stack_cleanup": 8,
+    "batch_candidate": true
+  },
+  {
+    "site": 4365798,
+    "next_address": 4365803,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  },
+  {
+    "site": 4406735,
+    "next_address": 4406740,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_00433d43",
+      "address": "00433d43"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4407972,
+    "next_address": 4407977,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0043407f",
+      "address": "0043407f"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4424664,
+    "next_address": 4424669,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0043838f",
+      "address": "0043838f"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4448654,
+    "next_address": 4448659,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0043e119",
+      "address": "0043e119"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4448893,
+    "next_address": 4448898,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0043e232",
+      "address": "0043e232"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4450201,
+    "next_address": 4450206,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0043e70b",
+      "address": "0043e70b"
+    },
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": true
+  },
+  {
+    "site": 4452104,
+    "next_address": 4452109,
+    "listed_call_reference": true,
+    "raw_call_bytes_match": true,
+    "caller": {
+      "name": "FUN_0043eeff",
+      "address": "0043eeff"
+    },
+    "cleanup_bytes": "83 c4 04",
+    "stack_cleanup": 4,
+    "batch_candidate": true
+  },
+  {
+    "site": 4452118,
+    "next_address": 4452123,
+    "listed_call_reference": false,
+    "raw_call_bytes_match": true,
+    "caller": null,
+    "cleanup_bytes": "83 c4 06",
+    "stack_cleanup": 6,
+    "batch_candidate": false
+  }
+]

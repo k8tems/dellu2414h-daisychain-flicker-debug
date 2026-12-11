@@ -1,0 +1,564 @@
+{
+  "function_entries_walked": 1548,
+  "instruction_cap_hits": 0,
+  "rows": [
+    {
+      "address": 4194375,
+      "bytes": "ea ad 02 03 40",
+      "instruction": "JMPF 0x004005ad",
+      "source_entry": 4194304,
+      "source_name": "FUN_00400000",
+      "owners": [
+        {
+          "entry": 4194304,
+          "target": 4195757,
+          "context": [
+            {
+              "address": 4194360,
+              "text": "MOV AX,0x5555",
+              "bytes": "b8 55 55"
+            },
+            {
+              "address": 4194363,
+              "text": "MOV DI,0x7ffe",
+              "bytes": "bf fe 7f"
+            },
+            {
+              "address": 4194366,
+              "text": "MOV CX,0x400",
+              "bytes": "b9 00 04"
+            },
+            {
+              "address": 4194369,
+              "text": "STOSW.REP ES:DI",
+              "bytes": "f3 ab"
+            },
+            {
+              "address": 4194371,
+              "text": "CLD",
+              "bytes": "fc"
+            },
+            {
+              "address": 4194372,
+              "text": "MOV BP,0x0",
+              "bytes": "bd 00 00"
+            }
+          ],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4195757,
+      "target_name": "FUN_004005ad",
+      "source_frame": "",
+      "source_calls": [],
+      "target_calls": [],
+      "source_returns": [],
+      "target_returns": [],
+      "convention": null,
+      "hold_reasons": [
+        "startup or boot dispatch",
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated",
+        "far jump without a corroborated far-return convention"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4235849,
+      "bytes": "e9 54 01",
+      "instruction": "JMP 0x0040a3a0",
+      "source_entry": 4235811,
+      "source_name": "FUN_0040a223",
+      "owners": [
+        {
+          "entry": 4235811,
+          "target": 4236192,
+          "context": [],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4236192,
+      "target_name": "FUN_0040a3a0",
+      "source_frame": "ENTER",
+      "source_calls": [
+        [
+          4236588,
+          "far"
+        ],
+        [
+          4236626,
+          "far"
+        ]
+      ],
+      "target_calls": [],
+      "source_returns": [
+        "RETF"
+      ],
+      "target_returns": [
+        "RETF"
+      ],
+      "convention": null,
+      "hold_reasons": [
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4235856,
+      "bytes": "e9 3b 01",
+      "instruction": "JMP 0x0040a38e",
+      "source_entry": 4235811,
+      "source_name": "FUN_0040a223",
+      "owners": [
+        {
+          "entry": 4235811,
+          "target": 4236174,
+          "context": [],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4236174,
+      "target_name": "FUN_0040a38e",
+      "source_frame": "ENTER",
+      "source_calls": [
+        [
+          4236588,
+          "far"
+        ],
+        [
+          4236626,
+          "far"
+        ]
+      ],
+      "target_calls": [],
+      "source_returns": [
+        "RETF"
+      ],
+      "target_returns": [
+        "RETF"
+      ],
+      "convention": null,
+      "hold_reasons": [
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4403245,
+      "bytes": "e9 0f 01",
+      "instruction": "JMP 0x0043313f",
+      "source_entry": 4403207,
+      "source_name": "FUN_00433007",
+      "owners": [
+        {
+          "entry": 4403207,
+          "target": 4403519,
+          "context": [],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4403519,
+      "target_name": "FUN_0043313f",
+      "source_frame": "ENTER",
+      "source_calls": [],
+      "target_calls": [],
+      "source_returns": [
+        "RETF"
+      ],
+      "target_returns": [
+        "RETF"
+      ],
+      "convention": null,
+      "hold_reasons": [
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4448207,
+      "bytes": "ea 00 00 00 40",
+      "instruction": "JMPF 0x00400000",
+      "source_entry": 4448192,
+      "source_name": "",
+      "owners": [
+        {
+          "entry": 4448192,
+          "target": 4194304,
+          "context": [
+            {
+              "address": 4448195,
+              "text": "MOV DS,AX",
+              "bytes": "8e d8"
+            },
+            {
+              "address": 4448197,
+              "text": "MOV word ptr [0xc9c0],0x400",
+              "bytes": "c7 06 c0 c9 00 04"
+            },
+            {
+              "address": 4448203,
+              "text": "NOP",
+              "bytes": "90"
+            },
+            {
+              "address": 4448204,
+              "text": "NOP",
+              "bytes": "90"
+            },
+            {
+              "address": 4448205,
+              "text": "NOP",
+              "bytes": "90"
+            },
+            {
+              "address": 4448206,
+              "text": "NOP",
+              "bytes": "90"
+            }
+          ],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4194304,
+      "target_name": "FUN_00400000",
+      "source_frame": "",
+      "source_calls": [],
+      "target_calls": [],
+      "source_returns": [],
+      "target_returns": [],
+      "convention": null,
+      "hold_reasons": [
+        "startup or boot dispatch",
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated",
+        "far jump without a corroborated far-return convention"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4448256,
+      "bytes": "ea 28 04 e5 43",
+      "instruction": "JMPF 0x0043e928",
+      "source_entry": 4448256,
+      "source_name": "",
+      "owners": [
+        {
+          "entry": 4448256,
+          "target": 4450600,
+          "context": [],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4450600,
+      "target_name": "FUN_0043e928",
+      "source_frame": "",
+      "source_calls": [],
+      "target_calls": [
+        [
+          4452054,
+          "far"
+        ]
+      ],
+      "source_returns": [],
+      "target_returns": [
+        "RETF"
+      ],
+      "convention": null,
+      "hold_reasons": [
+        "startup or boot dispatch",
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated",
+        "far jump without a corroborated far-return convention"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4448261,
+      "bytes": "ea 96 07 e5 43",
+      "instruction": "JMPF 0x0043ec96",
+      "source_entry": 4448261,
+      "source_name": "",
+      "owners": [
+        {
+          "entry": 4448261,
+          "target": 4451478,
+          "context": [],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4451478,
+      "target_name": "FUN_0043ec96",
+      "source_frame": "",
+      "source_calls": [],
+      "target_calls": [
+        [
+          4452059,
+          "far"
+        ]
+      ],
+      "source_returns": [],
+      "target_returns": [
+        "RETF"
+      ],
+      "convention": null,
+      "hold_reasons": [
+        "startup or boot dispatch",
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated",
+        "far jump without a corroborated far-return convention"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4448266,
+      "bytes": "ea c1 06 e5 43",
+      "instruction": "JMPF 0x0043ebc1",
+      "source_entry": 4448266,
+      "source_name": "",
+      "owners": [
+        {
+          "entry": 4448266,
+          "target": 4451265,
+          "context": [],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4451265,
+      "target_name": "FUN_0043ebc1",
+      "source_frame": "",
+      "source_calls": [],
+      "target_calls": [],
+      "source_returns": [],
+      "target_returns": [
+        "RETF"
+      ],
+      "convention": null,
+      "hold_reasons": [
+        "startup or boot dispatch",
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated",
+        "far jump without a corroborated far-return convention"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4448271,
+      "bytes": "ea 88 00 e5 43",
+      "instruction": "JMPF 0x0043e588",
+      "source_entry": 4448271,
+      "source_name": "",
+      "owners": [
+        {
+          "entry": 4448271,
+          "target": 4449672,
+          "context": [],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4449672,
+      "target_name": "FUN_0043e588",
+      "source_frame": "",
+      "source_calls": [],
+      "target_calls": [
+        [
+          4450210,
+          "far"
+        ],
+        [
+          4452034,
+          "far"
+        ]
+      ],
+      "source_returns": [],
+      "target_returns": [
+        "RETF"
+      ],
+      "convention": null,
+      "hold_reasons": [
+        "startup or boot dispatch",
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated",
+        "far jump without a corroborated far-return convention"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4448276,
+      "bytes": "ea e7 02 e0 43",
+      "instruction": "JMPF 0x0043e2e7",
+      "source_entry": 4448276,
+      "source_name": "",
+      "owners": [
+        {
+          "entry": 4448276,
+          "target": 4448999,
+          "context": [],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4448999,
+      "target_name": "FUN_0043e2e7",
+      "source_frame": "",
+      "source_calls": [],
+      "target_calls": [],
+      "source_returns": [],
+      "target_returns": [
+        "RETF"
+      ],
+      "convention": null,
+      "hold_reasons": [
+        "startup or boot dispatch",
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated",
+        "far jump without a corroborated far-return convention"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4448281,
+      "bytes": "ea ef 02 e0 43",
+      "instruction": "JMPF 0x0043e2ef",
+      "source_entry": 4448281,
+      "source_name": "",
+      "owners": [
+        {
+          "entry": 4448281,
+          "target": 4449007,
+          "context": [],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4449007,
+      "target_name": "FUN_0043e2ef",
+      "source_frame": "",
+      "source_calls": [],
+      "target_calls": [],
+      "source_returns": [],
+      "target_returns": [
+        "RETF"
+      ],
+      "convention": null,
+      "hold_reasons": [
+        "startup or boot dispatch",
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated",
+        "far jump without a corroborated far-return convention"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4448376,
+      "bytes": "ea 44 02 ec 43",
+      "instruction": "JMPF 0x0043ee44",
+      "source_entry": 4448286,
+      "source_name": "FUN_0043e01e",
+      "owners": [
+        {
+          "entry": 4448286,
+          "target": 4451908,
+          "context": [
+            {
+              "address": 4448371,
+              "text": "MOV byte ptr [0x6fc],0x64",
+              "bytes": "c6 06 fc 06 64"
+            }
+          ],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4451908,
+      "target_name": "FUN_0043ee44",
+      "source_frame": "",
+      "source_calls": [],
+      "target_calls": [],
+      "source_returns": [],
+      "target_returns": [],
+      "convention": null,
+      "hold_reasons": [
+        "startup or boot dispatch",
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated",
+        "far jump without a corroborated far-return convention"
+      ],
+      "proposal": ""
+    },
+    {
+      "address": 4456399,
+      "bytes": "ea 1e 00 e0 43",
+      "instruction": "JMPF 0x0043e01e",
+      "source_entry": 4456384,
+      "source_name": "",
+      "owners": [
+        {
+          "entry": 4456384,
+          "target": 4448286,
+          "context": [
+            {
+              "address": 4456387,
+              "text": "MOV DS,AX",
+              "bytes": "8e d8"
+            },
+            {
+              "address": 4456389,
+              "text": "MOV word ptr [0xc9c0],0x43a",
+              "bytes": "c7 06 c0 c9 3a 04"
+            },
+            {
+              "address": 4456395,
+              "text": "NOP",
+              "bytes": "90"
+            },
+            {
+              "address": 4456396,
+              "text": "NOP",
+              "bytes": "90"
+            },
+            {
+              "address": 4456397,
+              "text": "NOP",
+              "bytes": "90"
+            },
+            {
+              "address": 4456398,
+              "text": "NOP",
+              "bytes": "90"
+            }
+          ],
+          "teardown": false,
+          "limited": false
+        }
+      ],
+      "target": 4448286,
+      "target_name": "FUN_0043e01e",
+      "source_frame": "",
+      "source_calls": [],
+      "target_calls": [],
+      "source_returns": [],
+      "target_returns": [],
+      "convention": null,
+      "hold_reasons": [
+        "startup or boot dispatch",
+        "source frame teardown unverified at the jump",
+        "source and destination call/return conventions not corroborated",
+        "far jump without a corroborated far-return convention"
+      ],
+      "proposal": ""
+    }
+  ],
+  "image_sha256": "15f27571fa01fd96b778f41127d6fb1f948607cc7ad56d7ca890808bda2e04a"
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "address": 4194375,
+    "target": 4195757,
+    "bytes": "ea ad 02 03 40",
+    "source_entry": 4194304,
+    "proposed": "NONE",
+    "reason": "Application startup jumps into the application body after initializing RAM."
+  },
+  {
+    "address": 4235849,
+    "target": 4236192,
+    "bytes": "e9 54 01",
+    "source_entry": 4235811,
+    "proposed": "NONE",
+    "reason": "Branch into the same active frame. The target uses SI and DL and can reach the saved-register restore at 0x40A502."
+  },
+  {
+    "address": 4235856,
+    "target": 4236174,
+    "bytes": "e9 3b 01",
+    "source_entry": 4235811,
+    "proposed": "NONE",
+    "reason": "Branch into the same active frame. The target jumps onward to 0x40A4FB and restores DI, SI, and BP before RETF."
+  },
+  {
+    "address": 4403245,
+    "target": 4403519,
+    "bytes": "e9 0f 01",
+    "source_entry": 4403207,
+    "proposed": "NONE",
+    "reason": "Shared error epilogue. The target clears AX then restores the DI and BP saved at 0x433007."
+  },
+  {
+    "address": 4448207,
+    "target": 4194304,
+    "bytes": "ea 00 00 00 40",
+    "source_entry": 4448192,
+    "proposed": "NONE",
+    "reason": "Application handoff to 0x400000, with no return address pushed by the stub."
+  },
+  {
+    "address": 4448256,
+    "target": 4450600,
+    "bytes": "ea 28 04 e5 43",
+    "source_entry": 4448256,
+    "proposed": null,
+    "reason": "Boot dispatch-table jump; caller expectations and thunk semantics need review."
+  },
+  {
+    "address": 4448261,
+    "target": 4451478,
+    "bytes": "ea 96 07 e5 43",
+    "source_entry": 4448261,
+    "proposed": null,
+    "reason": "Boot dispatch-table jump; caller expectations and thunk semantics need review."
+  },
+  {
+    "address": 4448266,
+    "target": 4451265,
+    "bytes": "ea c1 06 e5 43",
+    "source_entry": 4448266,
+    "proposed": null,
+    "reason": "Boot dispatch-table jump; caller expectations and thunk semantics need review."
+  },
+  {
+    "address": 4448271,
+    "target": 4449672,
+    "bytes": "ea 88 00 e5 43",
+    "source_entry": 4448271,
+    "proposed": null,
+    "reason": "Boot dispatch-table jump; caller expectations and thunk semantics need review."
+  },
+  {
+    "address": 4448276,
+    "target": 4448999,
+    "bytes": "ea e7 02 e0 43",
+    "source_entry": 4448276,
+    "proposed": null,
+    "reason": "Boot dispatch-table jump; caller expectations and thunk semantics need review."
+  },
+  {
+    "address": 4448281,
+    "target": 4449007,
+    "bytes": "ea ef 02 e0 43",
+    "source_entry": 4448281,
+    "proposed": null,
+    "reason": "Boot dispatch-table jump; caller expectations and thunk semantics need review."
+  },
+  {
+    "address": 4448376,
+    "target": 4451908,
+    "bytes": "ea 44 02 ec 43",
+    "source_entry": 4448286,
+    "proposed": null,
+    "reason": "Boot fallback transfer; destination's return behavior needs review."
+  },
+  {
+    "address": 4456399,
+    "target": 4448286,
+    "bytes": "ea 1e 00 e0 43",
+    "source_entry": 4456384,
+    "proposed": "NONE",
+    "reason": "Boot handoff to 0x43E01E, with no return address pushed by the stub."
+  }
+]
