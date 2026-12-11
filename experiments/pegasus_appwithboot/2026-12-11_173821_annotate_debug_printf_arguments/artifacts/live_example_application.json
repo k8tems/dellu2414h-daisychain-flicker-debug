@@ -1,0 +1,21 @@
+{
+  "site": "004069dd",
+  "pre": "(0x0464, 0x4065, word ptr [BP+0x08])\n(0x0481, 0x4065, zero_extend8([BP+0x06]))",
+  "eol": "\"MODULE_SYSTEM::REQ_DEBUG(%d)\"\n\"Unsupported Request(%d)\"",
+  "pre_result": {
+    "address": "004069dd",
+    "comment_type": "PRE",
+    "comment": "(0x0464, 0x4065, word ptr [BP+0x08])\n(0x0481, 0x4065, zero_extend8([BP+0x06]))"
+  },
+  "eol_result": {
+    "address": "004069dd",
+    "comment_type": "EOL",
+    "comment": "\"MODULE_SYSTEM::REQ_DEBUG(%d)\"\n\"Unsupported Request(%d)\""
+  },
+  "listing": {
+    "address": "004069dd",
+    "bytes": "9a630000ff",
+    "instruction": "CALLF 0x00ff0063",
+    "comment": "\"MODULE_SYSTEM::REQ_DEBUG(%d)\"\n\"Unsupported Request(%d)\""
+  }
+}

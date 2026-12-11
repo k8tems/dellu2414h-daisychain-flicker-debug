@@ -1,0 +1,1334 @@
+[
+  {
+    "site": "00400746",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0050, 0x43A5, 0x0000)",
+      "eol": "\"/*USB_TYPEC_APPLICATION*/\""
+    }
+  },
+  {
+    "site": "00400764",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0030, 0x43A5, 0x0000)",
+      "eol": "\"Pegasus Splitter App 0.60.21.40\""
+    }
+  },
+  {
+    "site": "00400780",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0025, 0x4007, 0x0000)",
+      "eol": "\"14:26:23  Aug 30 2021\""
+    }
+  },
+  {
+    "site": "00400f70",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x06F6, 0x4008, zero_extend8([BP + 0x6]))",
+      "eol": "\"DisableHDMISignalOutput PortId_8 is not correct!\""
+    }
+  },
+  {
+    "site": "00400ff5",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x077A, 0x4008, zero_extend8([BP + 0x6]))",
+      "eol": "\"EnableHDMISignalOutput PortId_8 is not correct!\""
+    }
+  },
+  {
+    "site": "0040260c",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x00A9, 0x4024, value in AX at push)",
+      "eol": "\"===PrintDpPwrCheck(DpRx%d)===\""
+    }
+  },
+  {
+    "site": "0040262c",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x00C7, 0x4024, zero_extend8([BX + 0x30ba]))",
+      "eol": "\"DpcdSetPwrDwn  :%d\""
+    }
+  },
+  {
+    "site": "0040264e",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x00DA, 0x4024, zero_extend8([BX + 0x30ba]))",
+      "eol": "\"SrcPwrOverride :%d\""
+    }
+  },
+  {
+    "site": "00402667",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x00ED, 0x4024, zero_extend8(AL after CALLF 0x00402913 at 0x40265A))",
+      "eol": "\"SinkTesting    :%d\""
+    }
+  },
+  {
+    "site": "00402693",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0100, 0x4024, 0x0000)\n(0x011D, 0x4024, 0x0000)",
+      "eol": "\"PwrState       :DP_PWR_PHYON\"\n\"PwrState       :DP_PWR_PHYOFF\""
+    }
+  },
+  {
+    "site": "004026d1",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x013B, 0x4024, 0x0000)\n(0x014F, 0x4024, 0x0000)\n(0x0167, 0x4024, 0x0000)\n(0x0181, 0x4024, 0x0000)",
+      "eol": "\"SrcPower       :OFF\"\n\"SrcPower       :LOSTING\"\n\"SrcPower       :DETECTING\"\n\"SrcPower       :ON\""
+    }
+  },
+  {
+    "site": "0040270f",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0194, 0x4024, 0x0000)\n(0x01B1, 0x4024, 0x0000)\n(0x01CA, 0x4024, 0x0000)\n(0x01E4, 0x4024, 0x0000)",
+      "eol": "\"CableState_Raw :DISCONNECTED\"\n\"CableState_Raw :PLUGGING\"\n\"CableState_Raw :CONNECTED\"\n\"CableState_Raw :UNPLUGGING\""
+    }
+  },
+  {
+    "site": "00404a66",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0449, 0x4046, 0x0000)",
+      "eol": "\"Ignore-Sleep\""
+    }
+  },
+  {
+    "site": "00404af0",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x048B, 0x4046, 0x0000)\n(0x0497, 0x4046, 0x0000)\n(0x04A6, 0x4046, 0x0000)",
+      "eol": "\"->PM:Pwr-On\"\n\"->PM:Pwr-Sleep\"\n\"->PM:Pwr-Off\""
+    }
+  },
+  {
+    "site": "00406648",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0111, 0x4065, 0x0000)",
+      "eol": "\"Scheduler::Wrong module ID\""
+    }
+  },
+  {
+    "site": "004066ea",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x01AB, 0x4065, 0x0000)",
+      "eol": "\"Scheduler Find Oldest ::Wrong module ID\""
+    }
+  },
+  {
+    "site": "004067d8",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x027F, 0x4065, value in SI at push, zero_extend8([BP + 0x8]))",
+      "eol": "\"*** Scheduler::Module(%d): Request(%d): Queue Full.\""
+    }
+  },
+  {
+    "site": "00406849",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x031C, 0x4065, 0x0000)",
+      "eol": "\"Scheduler::Wrong request\""
+    }
+  },
+  {
+    "site": "004069dd",
+    "status": "verified",
+    "before": {
+      "pre": "(0x0464, 0x4065, word ptr [BP+0x08])\n(0x0481, 0x4065, zero_extend8([BP+0x06]))",
+      "eol": "\"MODULE_SYSTEM::REQ_DEBUG(%d)\"\n\"Unsupported Request(%d)\""
+    },
+    "after": {
+      "pre": "(0x0464, 0x4065, word ptr [BP+0x08])\n(0x0481, 0x4065, zero_extend8([BP+0x06]))",
+      "eol": "\"MODULE_SYSTEM::REQ_DEBUG(%d)\"\n\"Unsupported Request(%d)\""
+    }
+  },
+  {
+    "site": "00407257",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x034B, 0x406C, 0x0000)",
+      "eol": "\"1 <Rx0 enable> <Rx1 Enable>\""
+    }
+  },
+  {
+    "site": "0040726d",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0385, 0x406C, 0x0000)",
+      "eol": "\"1 <Rx0 enable> <Rx1 Enable>\""
+    }
+  },
+  {
+    "site": "0040729e",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x03A1, 0x406C, 0x0000)\n(0x03B0, 0x406C, 0x0000)",
+      "eol": "\"Rx0 is Enabled\"\n\"Rx0 is disabled\""
+    }
+  },
+  {
+    "site": "004072bb",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0367, 0x406C, 0x0000)\n(0x03C0, 0x406C, 0x0000)\n(0x03CF, 0x406C, 0x0000)\n(0x0402, 0x406C, zero_extend8(AL after CALL 0x00406ef5 at 0x407312))\n(0x04B7, 0x406C, value in AX at push)\n(0x04BA, 0x406C, value in AX at push)\n(0x04D9, 0x406C, value in AX at push)\n(0x05A8, 0x406C, AX after CALLF 0x004230c7 at 0x407864)\n(0x05F9, 0x406C, 0x0000)\n(0x0612, 0x406C, 0x0000)",
+      "eol": "\"appstest 2 <Addr> <addr len> \"\n\"Rx1 is Enabled\"\n\"Rx1 is disabled\"\n\" Lane Count  %X\"\n\"%x\"\n\"DPTX_GetCableStatusIntFn = %d.\"\n\"RxMstSstFeCommonData_ps->HpdAppStatus = %d.\"\n\"DPTX1 QSES_Behaviors as_LogicalPort = %d.\"\n\"Disable SPI flash cache.\"\n\"Enable SPI flash cache.\""
+    }
+  },
+  {
+    "site": "004072f1",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x03DF, 0x406C, value in AX at push)",
+      "eol": "\" RX Port Number  %X\""
+    }
+  },
+  {
+    "site": "00407307",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x03F3, 0x406C, zero_extend8(AL after CALL 0x00406ef5 at 0x4072FC))",
+      "eol": "\" Link Rate  %X\""
+    }
+  },
+  {
+    "site": "00407325",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0412, 0x406C, 0x0000)",
+      "eol": "\"CHIP Power OFF!!!\""
+    }
+  },
+  {
+    "site": "00407381",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0424, 0x406C, 0x0000)",
+      "eol": "\"CHIP Power ON!!!\""
+    }
+  },
+  {
+    "site": "00407431",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0435, 0x406C, value in AX at push)",
+      "eol": "\"DC %x\""
+    }
+  },
+  {
+    "site": "00407447",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x043B, 0x406C, value in AX at push)",
+      "eol": "\"PE %x\""
+    }
+  },
+  {
+    "site": "0040745d",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0441, 0x406C, and16(shr16(word ptr [BP + -0x4], 0x0008), 0x000F))",
+      "eol": "\"Eq %x\""
+    }
+  },
+  {
+    "site": "00407473",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0447, 0x406C, and16(shr16(word ptr [BP + -0x4], 0x000C), 0x0007))",
+      "eol": "\"LC %x\""
+    }
+  },
+  {
+    "site": "00407486",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x044D, 0x406C, value in AX at push)",
+      "eol": "\"LR %x\""
+    }
+  },
+  {
+    "site": "00407531",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0453, 0x406C, 0x0000)",
+      "eol": "\"Write to VR\""
+    }
+  },
+  {
+    "site": "00407543",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x045F, 0x406C, zero_extend8([BP + -0x5]))",
+      "eol": "\"Addr=%x\""
+    }
+  },
+  {
+    "site": "00407550",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0467, 0x406C, value in SI at push)",
+      "eol": "\"Data=%x\""
+    }
+  },
+  {
+    "site": "00407562",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x046F, 0x406C, zero_extend8([BP + -0x6]))",
+      "eol": "\"Action=%x\""
+    }
+  },
+  {
+    "site": "0040759c",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0479, 0x406C, value in AX at push)",
+      "eol": "\"Addr = %x\""
+    }
+  },
+  {
+    "site": "004075ae",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0483, 0x406C, zero_extend8([BP + -0x7]))",
+      "eol": "\"Cnt = %d\""
+    }
+  },
+  {
+    "site": "004075ce",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x048C, 0x406C, AX after CALLF 0x00406463 at 0x4075C3)",
+      "eol": "\"%x\""
+    }
+  },
+  {
+    "site": "004076af",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0505, 0x406C, zero_extend8(ES:[BX]))",
+      "eol": "\"EDID_BufPtr[1] = 0x%x\""
+    }
+  },
+  {
+    "site": "004076d9",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x051B, 0x406C, zero_extend8([BX + 0x444e]))",
+      "eol": "\"DPSinkEdid[1] = 0x%x\""
+    }
+  },
+  {
+    "site": "00407713",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0530, 0x406C, value in SI at push, unknown)",
+      "eol": "\"Read 0x%x_L = 0x%x\""
+    }
+  },
+  {
+    "site": "0040775b",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0556, 0x406C, value in SI at push, unknown)",
+      "eol": "\"Write 0x%x_L = 0x%x\""
+    }
+  },
+  {
+    "site": "0040776b",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0543, 0x406C, value in SI at push, word ptr [BP + -0xc])\n(0x056A, 0x406C, value in SI at push, word ptr [BP + -0xc])",
+      "eol": "\"Read 0x%x_H = 0x%x\"\n\"Write 0x%x_H = 0x%x\""
+    }
+  },
+  {
+    "site": "00407854",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x057E, 0x406C, value in AX at push)",
+      "eol": "\"DPTX0 QSES_Behaviors as_LogicalPort = %d.\""
+    }
+  },
+  {
+    "site": "00407895",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x048F, 0x406C)\n(0x05D2, 0x406C)\n(0x05E5, 0x406C)",
+      "eol": "\"Param Err: 0=Rx0_MstPort, 1=Rx1_MstPort\"\n\"Enable Auto Sleep.\"\n\"Disable Auto Sleep.\""
+    }
+  },
+  {
+    "site": "00407da7",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x1018, 0x406C, zero_extend8([BP + -0x1]), AX after CALLF 0x00404013 at 0x407D96, word ptr ES:[BX + 0x90], word ptr ES:[BX + 0x92])",
+      "eol": "\"GetRxCableState(%d) = %d %s\""
+    }
+  },
+  {
+    "site": "00407de2",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x1034, 0x406C, zero_extend8([BP + -0x1]), AX after CALLF 0x004040cb at 0x407DD1, word ptr ES:[BX + 0xa0], word ptr ES:[BX + 0xa2])",
+      "eol": "\"GetRxSrcPwrState(%d) = %d %s\""
+    }
+  },
+  {
+    "site": "00407e0f",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x1051, 0x406C, 0x0000)",
+      "eol": "\" \""
+    }
+  },
+  {
+    "site": "00407e38",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x1053, 0x406C, zero_extend8([SI]), word ptr ES:[BX + 0xb0], word ptr ES:[BX + 0xb2])",
+      "eol": "\"DP_PortList->PortId = %d %s\""
+    }
+  },
+  {
+    "site": "00407e61",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x106F, 0x406C, sign_extend8([SI + 0x4]), word ptr ES:[BX + 0x10], word ptr ES:[BX + 0x12])",
+      "eol": "\"DP_PortList->PortState_e = %d %s\""
+    }
+  },
+  {
+    "site": "00407e9f",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x1090, 0x406C, 0x0000, AX after CALLF 0x00404013 at 0x407E92)",
+      "eol": "\"GetRxCableState(%d) = %d\""
+    }
+  },
+  {
+    "site": "00407ec1",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x10A9, 0x406C, 0x0001, AX after CALLF 0x00404013 at 0x407EB4)",
+      "eol": "\"GetRxCableState(%d) = %d\""
+    }
+  },
+  {
+    "site": "00407f1b",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x10D7, 0x406C, zero_extend8([SI]), AX after CALLF 0x0040b57f at 0x407F0B)",
+      "eol": "\"HDMITX_IsSinkConnectedApp(%d) = %d\""
+    }
+  },
+  {
+    "site": "00407f33",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x10FA, 0x406C, zero_extend8([BX + 0x34]))",
+      "eol": "\"TX Cable Status = %d\""
+    }
+  },
+  {
+    "site": "00407f46",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x110F, 0x406C, sign_extend8(AL after CALLF 0x0041e588 at 0x407F3B))",
+      "eol": "\"DPTX_GetCableStatusIntFn() = %d\""
+    }
+  },
+  {
+    "site": "00407f59",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x10C2, 0x406C, zero_extend8(AL after CALLF [BX + 0x14b] at 0x407ED8))\n(0x112F, 0x406C, sign_extend8(AL after CALLF 0x0041ea2a at 0x407F4E))",
+      "eol": "\"RX Cable Status = %d\"\n\"Tx_Fe_HpdGetCableStatus() = %d \""
+    }
+  },
+  {
+    "site": "00407f90",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x114F, 0x406C, zero_extend8(AL after CALLF 0x00404717 at 0x407F83), word ptr ES:[BX + 0x20], word ptr ES:[BX + 0x22])",
+      "eol": "\"Power Status = %d %s\""
+    }
+  },
+  {
+    "site": "004082e9",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x01E3, 0x407F, 0x0000)",
+      "eol": "\"+++Lane number OOR. Setting to 0.\""
+    }
+  },
+  {
+    "site": "00408318",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0205, 0x407F, zero_extend8([BP + 0x8]))\n(0x022B, 0x407F, zero_extend8([BP + 0x8]))",
+      "eol": "\"#Bathtub curve for Lane %d with PRBS7\"\n\"#Bathtub curve for Lane %d with Video Stream\""
+    }
+  },
+  {
+    "site": "0040833c",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0258, 0x407F, word ptr [BP + -0x14], and16(word ptr [BP + -0xc], 0x0007), and16(word ptr [BP + -0x2c], 0x0007), and16(word ptr [BP + -0x28], 0x003F))",
+      "eol": "\"#AdjReg=0x%x / EQ=0x%x / FP=0x%x / CP=0x%x\""
+    }
+  },
+  {
+    "site": "004083b6",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0283, 0x407F, word ptr [BP + -0x24], word ptr [BP + -0x22])",
+      "eol": "\"##FP= 0x%x\""
+    }
+  },
+  {
+    "site": "004083f7",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x028E, 0x407F, word ptr [BP + -0x20], word ptr [BP + -0x1e])",
+      "eol": "\"##EQ=0x%x\""
+    }
+  },
+  {
+    "site": "004084bc",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0298, 0x407F, value in AX at push)\n(0x029C, 0x407F, 0x0000)",
+      "eol": "\" %d\"\n\"+++Error count is invalid\""
+    }
+  },
+  {
+    "site": "00408534",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x02B6, 0x407F, 0x0000)",
+      "eol": "\"END$$$$$$$$$$$$$$$$$$$$$$$\""
+    }
+  },
+  {
+    "site": "004086a1",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0640, 0x407F, value in SI at push, word ptr [BP + -0xe], value in AX at push)",
+      "eol": "\"LT Info: 0x%x / #AdjReg: 0x%x / Collection Period: %dms\""
+    }
+  },
+  {
+    "site": "004086c4",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0678, 0x407F, word ptr [BP + -0xc])\n(0x068C, 0x407F, word ptr [BP + -0xc])",
+      "eol": "\"#Bathtub with PRBS7\"\n\"#Bathtub with Video Stream\""
+    }
+  },
+  {
+    "site": "00408742",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x06A7, 0x407F, zero_extend8([BP + -0x7]))",
+      "eol": "\"Lane %d is under testing ......\""
+    }
+  },
+  {
+    "site": "004087df",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x06C7, 0x407F, zero_extend8([BP + -0x8]))",
+      "eol": "\"FP = %d\""
+    }
+  },
+  {
+    "site": "0040881b",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x06CF, 0x407F, zero_extend8([BP + -0x9]))",
+      "eol": "\"EQ = %d\""
+    }
+  },
+  {
+    "site": "00408869",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x06D7, 0x407F, zero_extend8(and16(AL, 0x003F)))",
+      "eol": "\"CPT = 0x%x\""
+    }
+  },
+  {
+    "site": "00408927",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x06E2, 0x407F, 0x0000)\n(0x06E9, 0x407F, value in AX at push)\n(0x06ED, 0x407F, 0x0000)\n(0x0707, 0x407F, 0x0000)",
+      "eol": "\"CPTrim\"\n\" %d\"\n\"+++Error count is invalid\"\n\"Skipped\""
+    }
+  },
+  {
+    "site": "00408990",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x070F, 0x407F, 0x0000)",
+      "eol": "\"End of the collection\""
+    }
+  },
+  {
+    "site": "00409000",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x02A3, 0x4089, value in AX at push)",
+      "eol": "\"hsyncWidth: %d\""
+    }
+  },
+  {
+    "site": "0040aa3a",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0022, 0x40A9, 0x0000)",
+      "eol": "\"WARNING!! No room to add 6-byte VSDB to EDID !!\\n\""
+    }
+  },
+  {
+    "site": "0040b1f3",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x04AB, 0x40AA, word ptr [BP + -0x2])",
+      "eol": "\"Init HDMI Tx%d\""
+    }
+  },
+  {
+    "site": "0040b3e9",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x093D, 0x40AA, zero_extend8([BP + 0x6]))",
+      "eol": "\"++++++Setup HDMI TX%d\""
+    }
+  },
+  {
+    "site": "0040b48f",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0A22, 0x40AA, zero_extend8([BP + 0x6]))",
+      "eol": "\"++++++Enable HDMI TX%d\""
+    }
+  },
+  {
+    "site": "0040b4ee",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0AA0, 0x40AA, zero_extend8([BP + 0x6]))",
+      "eol": "\"++++++Disable HDMI TX%d\""
+    }
+  },
+  {
+    "site": "0040c25e",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0030, 0x43AA, 0x0000)",
+      "eol": "\"HDCP Repeater Lib Version 0.8\""
+    }
+  },
+  {
+    "site": "0040c26c",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x053D, 0x40BD, 0x0000)",
+      "eol": "\"11:48:37  Sep 14 2015\""
+    }
+  },
+  {
+    "site": "00414b4f",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x7E7E, 0x40CC, 0x0000)",
+      "eol": "\"DPRX0_CRC_TEST\""
+    }
+  },
+  {
+    "site": "00414bb7",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x7E8D, 0x40CC, 0x0000)",
+      "eol": "\"DPRX1_CRC_TEST\""
+    }
+  },
+  {
+    "site": "0041a78d",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x00D1, 0x41A5, 0x0000)",
+      "eol": "\"@VC1 TO.\""
+    }
+  },
+  {
+    "site": "0041a7b8",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x00DA, 0x41A5, 0x0000)",
+      "eol": "\"VC1 ACT HANDLED\""
+    }
+  },
+  {
+    "site": "0041a8aa",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x00EA, 0x41A5, 0x0000)",
+      "eol": "\"@VC2 TO.\""
+    }
+  },
+  {
+    "site": "0041bd2c",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x175E, 0x41A5, zero_extend8([0xec0]))",
+      "eol": "\"Pwr = 0x%x\""
+    }
+  },
+  {
+    "site": "0041d255",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x2C52, 0x41A5, zero_extend8(ES:[BX]))",
+      "eol": "\"VGA_EDID_fail PortID=0x%x\""
+    }
+  },
+  {
+    "site": "0041dbef",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x33BB, 0x41A5, word ptr [BP + -0x1c])",
+      "eol": "\"  ==>> Cal: New Mvid = 0x%X lower 16\""
+    }
+  },
+  {
+    "site": "0041dbfe",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x33E0, 0x41A5, word ptr [BP + -0x1a])",
+      "eol": "\"  ==>> Cal: New Mvid = 0x%X upper 16\""
+    }
+  },
+  {
+    "site": "0041dc89",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x3709, 0x41A5, word ptr [0x1f38])",
+      "eol": "\"TxMstSstFeCommonData_ps lower %x\""
+    }
+  },
+  {
+    "site": "0041dc96",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x372A, 0x41A5, value in DS at push)",
+      "eol": "\"TxMstSstFeCommonData_ps upper %x\""
+    }
+  },
+  {
+    "site": "0041dcc0",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x374B, 0x41A5, word ptr [BP + -0x8])",
+      "eol": "\"RxLinkRate %x\""
+    }
+  },
+  {
+    "site": "0041dccf",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x3759, 0x41A5, word ptr [BP + -0xc])",
+      "eol": "\"TxLinkRate %x\""
+    }
+  },
+  {
+    "site": "0041e0b4",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x3B7A, 0x41A5, 0x0000)",
+      "eol": "\"I2C Clear\""
+    }
+  },
+  {
+    "site": "0041e15d",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0040, 0x43AF, 0x0000)",
+      "eol": "\"DP1.2 Pegasus Lib Version 0.25\""
+    }
+  },
+  {
+    "site": "0041e16b",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x003C, 0x41E1, 0x0000)",
+      "eol": "\"14:25:32  Aug 30 2021\""
+    }
+  },
+  {
+    "site": "0041fb31",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x18F5, 0x41E2, 0x0000)",
+      "eol": "\"**Video  Enabled ** \""
+    }
+  },
+  {
+    "site": "0041fb55",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x190A, 0x41E2, 0x0000)",
+      "eol": "\"+Video  Disabled+ \""
+    }
+  },
+  {
+    "site": "00420538",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x22A8, 0x41E2, 0x0000)",
+      "eol": "\"**DLR DPCD Re-write !!\""
+    }
+  },
+  {
+    "site": "00425c83",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x7A6B, 0x41E2, 0x0000)",
+      "eol": "\"SST KK\""
+    }
+  },
+  {
+    "site": "00429dd8",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x058C, 0x4298, zero_extend8([BP + -0x2]), zero_extend8([BP + -0x1]))",
+      "eol": "\"HDMITX Lib Version %d.%d\""
+    }
+  },
+  {
+    "site": "00429de6",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x05A5, 0x4298, 0x0000)",
+      "eol": "\"11:14:44  Dec 27 2019\""
+    }
+  },
+  {
+    "site": "00433dcf",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x012E, 0x433C, word ptr [BX + 0x12])",
+      "eol": "\"No DR free buffer %x\""
+    }
+  },
+  {
+    "site": "004342a4",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0470, 0x433C, 0x0000)",
+      "eol": "\"BU_I2CMccsRead\""
+    }
+  },
+  {
+    "site": "004383d8",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x036F, 0x4380, zero_extend8(ES:[BX]))",
+      "eol": "\"DP++ @%d\""
+    }
+  },
+  {
+    "site": "0043e18e",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0112, 0x43E0, 0x0000)",
+      "eol": "\"Sig OK\""
+    }
+  },
+  {
+    "site": "0043e27d",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0225, 0x43E0, zero_extend8([0xd07]))",
+      "eol": "\"ISP_Flash=%d\""
+    }
+  },
+  {
+    "site": "0043e799",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x01F3, 0x43E5, 0x0000)",
+      "eol": "\"Forced Execution enters\""
+    }
+  },
+  {
+    "site": "0043ef08",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x0020, 0x43F3)",
+      "eol": "\"Pegasus Boot Code v1.1\""
+    }
+  },
+  {
+    "site": "0043ef16",
+    "status": "verified",
+    "before": {
+      "pre": null,
+      "eol": null
+    },
+    "after": {
+      "pre": "(0x00E9, 0x43EE, 0x0000)",
+      "eol": "\"09:44:33  Feb  5 2016\""
+    }
+  }
+]

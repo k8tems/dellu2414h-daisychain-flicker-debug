@@ -1,0 +1,2929 @@
+[
+  {
+    "site": "00400780",
+    "offset": "0025",
+    "choices": [
+      {
+        "segment": "4007",
+        "address": "00400725",
+        "format": "14:26:23  Aug 30 2021"
+      }
+    ]
+  },
+  {
+    "site": "00400f70",
+    "offset": "06f6",
+    "choices": [
+      {
+        "segment": "4008",
+        "address": "00400ef6",
+        "format": "DisableHDMISignalOutput PortId_8 is not correct!"
+      }
+    ]
+  },
+  {
+    "site": "00400ff5",
+    "offset": "077a",
+    "choices": [
+      {
+        "segment": "4008",
+        "address": "00400f7a",
+        "format": "EnableHDMISignalOutput PortId_8 is not correct!"
+      }
+    ]
+  },
+  {
+    "site": "0040260c",
+    "offset": "00a9",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "004024a9",
+        "format": "===PrintDpPwrCheck(DpRx%d)==="
+      }
+    ]
+  },
+  {
+    "site": "0040262c",
+    "offset": "00c7",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "004024c7",
+        "format": "DpcdSetPwrDwn  :%d"
+      }
+    ]
+  },
+  {
+    "site": "0040264e",
+    "offset": "00da",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "004024da",
+        "format": "SrcPwrOverride :%d"
+      }
+    ]
+  },
+  {
+    "site": "00402667",
+    "offset": "00ed",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "004024ed",
+        "format": "SinkTesting    :%d"
+      }
+    ]
+  },
+  {
+    "site": "00402693",
+    "offset": "0100",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "00402500",
+        "format": "PwrState       :DP_PWR_PHYON"
+      }
+    ]
+  },
+  {
+    "site": "00402693",
+    "offset": "011d",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "0040251d",
+        "format": "PwrState       :DP_PWR_PHYOFF"
+      }
+    ]
+  },
+  {
+    "site": "004026d1",
+    "offset": "013b",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "0040253b",
+        "format": "SrcPower       :OFF"
+      }
+    ]
+  },
+  {
+    "site": "004026d1",
+    "offset": "014f",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "0040254f",
+        "format": "SrcPower       :LOSTING"
+      }
+    ]
+  },
+  {
+    "site": "004026d1",
+    "offset": "0167",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "00402567",
+        "format": "SrcPower       :DETECTING"
+      }
+    ]
+  },
+  {
+    "site": "004026d1",
+    "offset": "0181",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "00402581",
+        "format": "SrcPower       :ON"
+      }
+    ]
+  },
+  {
+    "site": "0040270f",
+    "offset": "0194",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "00402594",
+        "format": "CableState_Raw :DISCONNECTED"
+      }
+    ]
+  },
+  {
+    "site": "0040270f",
+    "offset": "01b1",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "004025b1",
+        "format": "CableState_Raw :PLUGGING"
+      }
+    ]
+  },
+  {
+    "site": "0040270f",
+    "offset": "01ca",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "004025ca",
+        "format": "CableState_Raw :CONNECTED"
+      }
+    ]
+  },
+  {
+    "site": "0040270f",
+    "offset": "01e4",
+    "choices": [
+      {
+        "segment": "4024",
+        "address": "004025e4",
+        "format": "CableState_Raw :UNPLUGGING"
+      }
+    ]
+  },
+  {
+    "site": "00404a66",
+    "offset": "0449",
+    "choices": [
+      {
+        "segment": "4046",
+        "address": "00404a49",
+        "format": "Ignore-Sleep"
+      }
+    ]
+  },
+  {
+    "site": "00404af0",
+    "offset": "048b",
+    "choices": [
+      {
+        "segment": "4046",
+        "address": "00404a8b",
+        "format": "->PM:Pwr-On"
+      }
+    ]
+  },
+  {
+    "site": "00404af0",
+    "offset": "0497",
+    "choices": [
+      {
+        "segment": "4046",
+        "address": "00404a97",
+        "format": "->PM:Pwr-Sleep"
+      }
+    ]
+  },
+  {
+    "site": "00404af0",
+    "offset": "04a6",
+    "choices": [
+      {
+        "segment": "4046",
+        "address": "00404aa6",
+        "format": "->PM:Pwr-Off"
+      }
+    ]
+  },
+  {
+    "site": "00405cf2",
+    "offset": "063f",
+    "choices": [
+      {
+        "segment": "4056",
+        "address": "00405c3f",
+        "format": "Here..... Power ON mode"
+      }
+    ]
+  },
+  {
+    "site": "00406648",
+    "offset": "0111",
+    "choices": [
+      {
+        "segment": "4065",
+        "address": "00406611",
+        "format": "Scheduler::Wrong module ID"
+      }
+    ]
+  },
+  {
+    "site": "004066ea",
+    "offset": "01ab",
+    "choices": [
+      {
+        "segment": "4065",
+        "address": "004066ab",
+        "format": "Scheduler Find Oldest ::Wrong module ID"
+      }
+    ]
+  },
+  {
+    "site": "004067d8",
+    "offset": "027f",
+    "choices": [
+      {
+        "segment": "4065",
+        "address": "0040677f",
+        "format": "*** Scheduler::Module(%d): Request(%d): Queue Full."
+      }
+    ]
+  },
+  {
+    "site": "00406849",
+    "offset": "031c",
+    "choices": [
+      {
+        "segment": "4065",
+        "address": "0040681c",
+        "format": "Scheduler::Wrong request"
+      }
+    ]
+  },
+  {
+    "site": "004069dd",
+    "offset": "0464",
+    "choices": [
+      {
+        "segment": "4065",
+        "address": "00406964",
+        "format": "MODULE_SYSTEM::REQ_DEBUG(%d)"
+      }
+    ]
+  },
+  {
+    "site": "004069dd",
+    "offset": "0481",
+    "choices": [
+      {
+        "segment": "4065",
+        "address": "00406981",
+        "format": "Unsupported Request(%d)"
+      }
+    ]
+  },
+  {
+    "site": "00407257",
+    "offset": "034b",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00406f4b",
+        "format": "1 <Rx0 enable> <Rx1 Enable>"
+      },
+      {
+        "segment": "406c",
+        "address": "00406f4b",
+        "format": "1 <Rx0 enable> <Rx1 Enable>"
+      },
+      {
+        "segment": "406c",
+        "address": "00406f4b",
+        "format": "1 <Rx0 enable> <Rx1 Enable>"
+      }
+    ]
+  },
+  {
+    "site": "0040726d",
+    "offset": "0385",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00406f85",
+        "format": "1 <Rx0 enable> <Rx1 Enable>"
+      }
+    ]
+  },
+  {
+    "site": "0040729e",
+    "offset": "03a1",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00406fa1",
+        "format": "Rx0 is Enabled"
+      }
+    ]
+  },
+  {
+    "site": "0040729e",
+    "offset": "03b0",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00406fb0",
+        "format": "Rx0 is disabled"
+      }
+    ]
+  },
+  {
+    "site": "004072bb",
+    "offset": "0367",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00406f67",
+        "format": "appstest 2 <Addr> <addr len> "
+      }
+    ]
+  },
+  {
+    "site": "004072bb",
+    "offset": "03c0",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00406fc0",
+        "format": "Rx1 is Enabled"
+      }
+    ]
+  },
+  {
+    "site": "004072bb",
+    "offset": "03cf",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00406fcf",
+        "format": "Rx1 is disabled"
+      }
+    ]
+  },
+  {
+    "site": "004072bb",
+    "offset": "0402",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407002",
+        "format": " Lane Count  %X"
+      }
+    ]
+  },
+  {
+    "site": "004072bb",
+    "offset": "04ba",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "004070ba",
+        "format": "DPTX_GetCableStatusIntFn = %d."
+      }
+    ]
+  },
+  {
+    "site": "004072bb",
+    "offset": "04d9",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "004070d9",
+        "format": "RxMstSstFeCommonData_ps->HpdAppStatus = %d."
+      }
+    ]
+  },
+  {
+    "site": "004072bb",
+    "offset": "05a8",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "004071a8",
+        "format": "DPTX1 QSES_Behaviors as_LogicalPort = %d."
+      }
+    ]
+  },
+  {
+    "site": "004072bb",
+    "offset": "05f9",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "004071f9",
+        "format": "Disable SPI flash cache."
+      }
+    ]
+  },
+  {
+    "site": "004072bb",
+    "offset": "0612",
+    "choices": [
+      {
+        "segment": "406a",
+        "address": "00407012",
+        "format": "CHIP Power OFF!!!"
+      },
+      {
+        "segment": "406c",
+        "address": "00407212",
+        "format": "Enable SPI flash cache."
+      }
+    ]
+  },
+  {
+    "site": "004072f1",
+    "offset": "03df",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00406fdf",
+        "format": " RX Port Number  %X"
+      }
+    ]
+  },
+  {
+    "site": "00407307",
+    "offset": "03f3",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00406ff3",
+        "format": " Link Rate  %X"
+      }
+    ]
+  },
+  {
+    "site": "00407325",
+    "offset": "0412",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407012",
+        "format": "CHIP Power OFF!!!"
+      }
+    ]
+  },
+  {
+    "site": "00407381",
+    "offset": "0424",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407024",
+        "format": "CHIP Power ON!!!"
+      }
+    ]
+  },
+  {
+    "site": "00407431",
+    "offset": "0435",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407035",
+        "format": "DC %x"
+      }
+    ]
+  },
+  {
+    "site": "00407447",
+    "offset": "043b",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "0040703b",
+        "format": "PE %x"
+      }
+    ]
+  },
+  {
+    "site": "0040745d",
+    "offset": "0441",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407041",
+        "format": "Eq %x"
+      }
+    ]
+  },
+  {
+    "site": "00407473",
+    "offset": "0447",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407047",
+        "format": "LC %x"
+      }
+    ]
+  },
+  {
+    "site": "00407486",
+    "offset": "044d",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "0040704d",
+        "format": "LR %x"
+      }
+    ]
+  },
+  {
+    "site": "00407531",
+    "offset": "0453",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407053",
+        "format": "Write to VR"
+      }
+    ]
+  },
+  {
+    "site": "00407543",
+    "offset": "045f",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "0040705f",
+        "format": "Addr=%x"
+      }
+    ]
+  },
+  {
+    "site": "00407550",
+    "offset": "0467",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407067",
+        "format": "Data=%x"
+      }
+    ]
+  },
+  {
+    "site": "00407562",
+    "offset": "046f",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "0040706f",
+        "format": "Action=%x"
+      }
+    ]
+  },
+  {
+    "site": "0040759c",
+    "offset": "0479",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407079",
+        "format": "Addr = %x"
+      }
+    ]
+  },
+  {
+    "site": "004075ae",
+    "offset": "0483",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407083",
+        "format": "Cnt = %d"
+      }
+    ]
+  },
+  {
+    "site": "004076af",
+    "offset": "0505",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407105",
+        "format": "EDID_BufPtr[1] = 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "004076d9",
+    "offset": "051b",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "0040711b",
+        "format": "DPSinkEdid[1] = 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "00407713",
+    "offset": "0530",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407130",
+        "format": "Read 0x%x_L = 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "0040775b",
+    "offset": "0556",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407156",
+        "format": "Write 0x%x_L = 0x%x"
+      },
+      {
+        "segment": "406c",
+        "address": "00407156",
+        "format": "Write 0x%x_L = 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "0040776b",
+    "offset": "0543",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407143",
+        "format": "Read 0x%x_H = 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "0040776b",
+    "offset": "056a",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "0040716a",
+        "format": "Write 0x%x_H = 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "00407854",
+    "offset": "057e",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "0040717e",
+        "format": "DPTX0 QSES_Behaviors as_LogicalPort = %d."
+      }
+    ]
+  },
+  {
+    "site": "00407895",
+    "offset": "048f",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "0040708f",
+        "format": "Param Err: 0=Rx0_MstPort, 1=Rx1_MstPort"
+      }
+    ]
+  },
+  {
+    "site": "00407895",
+    "offset": "05d2",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "004071d2",
+        "format": "Enable Auto Sleep."
+      }
+    ]
+  },
+  {
+    "site": "00407895",
+    "offset": "05e5",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "004071e5",
+        "format": "Disable Auto Sleep."
+      }
+    ]
+  },
+  {
+    "site": "00407da7",
+    "offset": "1018",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407c18",
+        "format": "GetRxCableState(%d) = %d %s"
+      }
+    ]
+  },
+  {
+    "site": "00407de2",
+    "offset": "1034",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407c34",
+        "format": "GetRxSrcPwrState(%d) = %d %s"
+      }
+    ]
+  },
+  {
+    "site": "00407e38",
+    "offset": "1053",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407c53",
+        "format": "DP_PortList->PortId = %d %s"
+      }
+    ]
+  },
+  {
+    "site": "00407e61",
+    "offset": "106f",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407c6f",
+        "format": "DP_PortList->PortState_e = %d %s"
+      }
+    ]
+  },
+  {
+    "site": "00407e9f",
+    "offset": "1090",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407c90",
+        "format": "GetRxCableState(%d) = %d"
+      }
+    ]
+  },
+  {
+    "site": "00407ec1",
+    "offset": "10a9",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407ca9",
+        "format": "GetRxCableState(%d) = %d"
+      }
+    ]
+  },
+  {
+    "site": "00407f1b",
+    "offset": "10d7",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407cd7",
+        "format": "HDMITX_IsSinkConnectedApp(%d) = %d"
+      }
+    ]
+  },
+  {
+    "site": "00407f33",
+    "offset": "10fa",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407cfa",
+        "format": "TX Cable Status = %d"
+      }
+    ]
+  },
+  {
+    "site": "00407f46",
+    "offset": "110f",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407d0f",
+        "format": "DPTX_GetCableStatusIntFn() = %d"
+      }
+    ]
+  },
+  {
+    "site": "00407f59",
+    "offset": "10c2",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407cc2",
+        "format": "RX Cable Status = %d"
+      }
+    ]
+  },
+  {
+    "site": "00407f59",
+    "offset": "112f",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407d2f",
+        "format": "Tx_Fe_HpdGetCableStatus() = %d "
+      }
+    ]
+  },
+  {
+    "site": "00407f90",
+    "offset": "114f",
+    "choices": [
+      {
+        "segment": "406c",
+        "address": "00407d4f",
+        "format": "Power Status = %d %s"
+      }
+    ]
+  },
+  {
+    "site": "004082e9",
+    "offset": "01e3",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "004080e3",
+        "format": "+++Lane number OOR. Setting to 0."
+      }
+    ]
+  },
+  {
+    "site": "00408318",
+    "offset": "0205",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "00408105",
+        "format": "#Bathtub curve for Lane %d with PRBS7"
+      }
+    ]
+  },
+  {
+    "site": "00408318",
+    "offset": "022b",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "0040812b",
+        "format": "#Bathtub curve for Lane %d with Video Stream"
+      }
+    ]
+  },
+  {
+    "site": "0040833c",
+    "offset": "0258",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "00408158",
+        "format": "#AdjReg=0x%x / EQ=0x%x / FP=0x%x / CP=0x%x"
+      }
+    ]
+  },
+  {
+    "site": "004083b6",
+    "offset": "0283",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "00408183",
+        "format": "##FP= 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "004083f7",
+    "offset": "028e",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "0040818e",
+        "format": "##EQ=0x%x"
+      }
+    ]
+  },
+  {
+    "site": "004084bc",
+    "offset": "029c",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "0040819c",
+        "format": "+++Error count is invalid"
+      }
+    ]
+  },
+  {
+    "site": "00408534",
+    "offset": "02b6",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "004081b6",
+        "format": "END$$$$$$$$$$$$$$$$$$$$$$$"
+      }
+    ]
+  },
+  {
+    "site": "004086a1",
+    "offset": "0640",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "00408540",
+        "format": "LT Info: 0x%x / #AdjReg: 0x%x / Collection Period: %dms"
+      }
+    ]
+  },
+  {
+    "site": "004086c4",
+    "offset": "0678",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "00408578",
+        "format": "#Bathtub with PRBS7"
+      }
+    ]
+  },
+  {
+    "site": "004086c4",
+    "offset": "068c",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "0040858c",
+        "format": "#Bathtub with Video Stream"
+      }
+    ]
+  },
+  {
+    "site": "00408742",
+    "offset": "06a7",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "004085a7",
+        "format": "Lane %d is under testing ......"
+      }
+    ]
+  },
+  {
+    "site": "004087df",
+    "offset": "06c7",
+    "choices": [
+      {
+        "segment": "401e",
+        "address": "004024c7",
+        "format": "DpcdSetPwrDwn  :%d"
+      },
+      {
+        "segment": "407f",
+        "address": "004085c7",
+        "format": "FP = %d"
+      }
+    ]
+  },
+  {
+    "site": "0040881b",
+    "offset": "06cf",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "004085cf",
+        "format": "EQ = %d"
+      }
+    ]
+  },
+  {
+    "site": "00408869",
+    "offset": "06d7",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "004085d7",
+        "format": "CPT = 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "00408927",
+    "offset": "06e2",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "004085e2",
+        "format": "CPTrim"
+      }
+    ]
+  },
+  {
+    "site": "00408927",
+    "offset": "06ed",
+    "choices": [
+      {
+        "segment": "401e",
+        "address": "004024ed",
+        "format": "SinkTesting    :%d"
+      },
+      {
+        "segment": "407f",
+        "address": "004085ed",
+        "format": "+++Error count is invalid"
+      }
+    ]
+  },
+  {
+    "site": "00408927",
+    "offset": "0707",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "00408607",
+        "format": "Skipped"
+      }
+    ]
+  },
+  {
+    "site": "00408990",
+    "offset": "070f",
+    "choices": [
+      {
+        "segment": "407f",
+        "address": "0040860f",
+        "format": "End of the collection"
+      }
+    ]
+  },
+  {
+    "site": "00409000",
+    "offset": "02a3",
+    "choices": [
+      {
+        "segment": "4089",
+        "address": "00408ba3",
+        "format": "hsyncWidth: %d"
+      }
+    ]
+  },
+  {
+    "site": "0040b1f3",
+    "offset": "04ab",
+    "choices": [
+      {
+        "segment": "40aa",
+        "address": "0040aeab",
+        "format": "Init HDMI Tx%d"
+      }
+    ]
+  },
+  {
+    "site": "0040b3e9",
+    "offset": "093d",
+    "choices": [
+      {
+        "segment": "40aa",
+        "address": "0040b33d",
+        "format": "++++++Setup HDMI TX%d"
+      }
+    ]
+  },
+  {
+    "site": "0040b48f",
+    "offset": "0a22",
+    "choices": [
+      {
+        "segment": "409f",
+        "address": "0040a922",
+        "format": "WARNING!! No room to add 6-byte VSDB to EDID !!\n"
+      },
+      {
+        "segment": "40aa",
+        "address": "0040b422",
+        "format": "++++++Enable HDMI TX%d"
+      }
+    ]
+  },
+  {
+    "site": "0040b4ee",
+    "offset": "0aa0",
+    "choices": [
+      {
+        "segment": "40aa",
+        "address": "0040b4a0",
+        "format": "++++++Disable HDMI TX%d"
+      }
+    ]
+  },
+  {
+    "site": "0040beb9",
+    "offset": "00e3",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040bde3",
+        "format": "Unauth**"
+      }
+    ]
+  },
+  {
+    "site": "0040beef",
+    "offset": "00ec",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040bdec",
+        "format": "Endis**"
+      }
+    ]
+  },
+  {
+    "site": "0040c02c",
+    "offset": "0235",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040bf35",
+        "format": "ReAuth"
+      }
+    ]
+  },
+  {
+    "site": "0040c0c5",
+    "offset": "023c",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040bf3c",
+        "format": "IstPhComp"
+      }
+    ]
+  },
+  {
+    "site": "0040c0e9",
+    "offset": "0246",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040bf46",
+        "format": "Linkfail"
+      }
+    ]
+  },
+  {
+    "site": "0040c10a",
+    "offset": "024f",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040bf4f",
+        "format": "2ndPhComp"
+      }
+    ]
+  },
+  {
+    "site": "0040c129",
+    "offset": "0259",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040bf59",
+        "format": "UnAuth"
+      }
+    ]
+  },
+  {
+    "site": "0040c26c",
+    "offset": "053d",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c23d",
+        "format": "11:48:37  Sep 14 2015"
+      }
+    ]
+  },
+  {
+    "site": "0040c301",
+    "offset": "059e",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c29e",
+        "format": "*TxUnauth*"
+      }
+    ]
+  },
+  {
+    "site": "0040c378",
+    "offset": "0621",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c321",
+        "format": "T21=%x"
+      }
+    ]
+  },
+  {
+    "site": "0040c38a",
+    "offset": "0628",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c328",
+        "format": "T22=%x"
+      }
+    ]
+  },
+  {
+    "site": "0040c3d4",
+    "offset": "062f",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c32f",
+        "format": "T11=%x"
+      }
+    ]
+  },
+  {
+    "site": "0040c3e6",
+    "offset": "0636",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c336",
+        "format": "T12=%x"
+      }
+    ]
+  },
+  {
+    "site": "0040c5f9",
+    "offset": "0873",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c573",
+        "format": "SA %x"
+      }
+    ]
+  },
+  {
+    "site": "0040c6f1",
+    "offset": "0879",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c579",
+        "format": "T1=%x"
+      }
+    ]
+  },
+  {
+    "site": "0040c704",
+    "offset": "087f",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c57f",
+        "format": "T2=%x"
+      }
+    ]
+  },
+  {
+    "site": "0040c958",
+    "offset": "0aac",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c7ac",
+        "format": "MaxKsvExceed"
+      }
+    ]
+  },
+  {
+    "site": "0040ca8a",
+    "offset": "0ab9",
+    "choices": [
+      {
+        "segment": "40bd",
+        "address": "0040c7b9",
+        "format": " BU Done"
+      }
+    ]
+  },
+  {
+    "site": "0040dd0e",
+    "offset": "10bf",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "0040dcbf",
+        "format": "No AIF"
+      }
+    ]
+  },
+  {
+    "site": "00413b14",
+    "offset": "6ded",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "004139ed",
+        "format": "DR=0x%x"
+      }
+    ]
+  },
+  {
+    "site": "00414b4f",
+    "offset": "7e7e",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "00414a7e",
+        "format": "DPRX0_CRC_TEST"
+      }
+    ]
+  },
+  {
+    "site": "00414bb7",
+    "offset": "7e8d",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "00414a8d",
+        "format": "DPRX1_CRC_TEST"
+      }
+    ]
+  },
+  {
+    "site": "00414df3",
+    "offset": "8157",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "00414d57",
+        "format": "ERROR! DPCD value"
+      }
+    ]
+  },
+  {
+    "site": "0041559d",
+    "offset": "8919",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "00415519",
+        "format": "HDCP R: Enable HDCP"
+      }
+    ]
+  },
+  {
+    "site": "0041562d",
+    "offset": "89e1",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "004155e1",
+        "format": "HDCP R: DISABLED_STATE"
+      }
+    ]
+  },
+  {
+    "site": "004157de",
+    "offset": "8b00",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "00415700",
+        "format": "HDCP R: DBG: READY bit is set"
+      }
+    ]
+  },
+  {
+    "site": "0041584b",
+    "offset": "8c15",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "00415815",
+        "format": "HDCP R: DBG: Binfo is written"
+      }
+    ]
+  },
+  {
+    "site": "0041588a",
+    "offset": "8c55",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "00415855",
+        "format": "HDCP R: DBG: Binfo is cleared"
+      }
+    ]
+  },
+  {
+    "site": "00415946",
+    "offset": "8c94",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "00415894",
+        "format": "**SST LP**"
+      }
+    ]
+  },
+  {
+    "site": "0041598a",
+    "offset": "8c9f",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "0041589f",
+        "format": "**SST SP**"
+      }
+    ]
+  },
+  {
+    "site": "00415ba3",
+    "offset": "8df2",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "004159f2",
+        "format": "Start Sha-1 %d"
+      }
+    ]
+  },
+  {
+    "site": "00415e14",
+    "offset": "91cb",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "00415dcb",
+        "format": "HDCP R: DBG: M0' is retrieved"
+      }
+    ]
+  },
+  {
+    "site": "004160da",
+    "offset": "947e",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "0041607e",
+        "format": "RxSA"
+      }
+    ]
+  },
+  {
+    "site": "00418781",
+    "offset": "bab5",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "004186b5",
+        "format": "LS, set DPRX_ENABLE, MST"
+      }
+    ]
+  },
+  {
+    "site": "00418781",
+    "offset": "bace",
+    "choices": [
+      {
+        "segment": "40cc",
+        "address": "004186ce",
+        "format": "LS, set DPRX_ENABLE, SST"
+      }
+    ]
+  },
+  {
+    "site": "0041a78d",
+    "offset": "00d1",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041a5d1",
+        "format": "@VC1 TO."
+      }
+    ]
+  },
+  {
+    "site": "0041a7b8",
+    "offset": "00da",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041a5da",
+        "format": "VC1 ACT HANDLED"
+      }
+    ]
+  },
+  {
+    "site": "0041a8aa",
+    "offset": "00ea",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041a5ea",
+        "format": "@VC2 TO."
+      }
+    ]
+  },
+  {
+    "site": "0041afc5",
+    "offset": "082b",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041ad2b",
+        "format": "SST in"
+      }
+    ]
+  },
+  {
+    "site": "0041b055",
+    "offset": "0832",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041ad32",
+        "format": "MstTx %x"
+      }
+    ]
+  },
+  {
+    "site": "0041bd2c",
+    "offset": "175e",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041bc5e",
+        "format": "Pwr = 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "0041c0ea",
+    "offset": "1aa1",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041bfa1",
+        "format": "RX %X"
+      }
+    ]
+  },
+  {
+    "site": "0041c3b3",
+    "offset": "1d83",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041c283",
+        "format": "Clear ECF %x"
+      }
+    ]
+  },
+  {
+    "site": "0041d255",
+    "offset": "2c52",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d152",
+        "format": "VGA_EDID_fail PortID=0x%x"
+      }
+    ]
+  },
+  {
+    "site": "0041d51b",
+    "offset": "2f31",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d431",
+        "format": "Mute=%d"
+      }
+    ]
+  },
+  {
+    "site": "0041d5eb",
+    "offset": "2f39",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d439",
+        "format": "UnMute=%d"
+      }
+    ]
+  },
+  {
+    "site": "0041d910",
+    "offset": "32f2",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d7f2",
+        "format": "Apply Small Mvid Patch ..."
+      }
+    ]
+  },
+  {
+    "site": "0041d9c7",
+    "offset": "330d",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d80d",
+        "format": "  RL Tx Nvid = 0x%X lower 16"
+      }
+    ]
+  },
+  {
+    "site": "0041d9d6",
+    "offset": "332a",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d82a",
+        "format": "  RL Tx Nvid = 0x%X upper 16"
+      }
+    ]
+  },
+  {
+    "site": "0041da22",
+    "offset": "3347",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d847",
+        "format": "  RL Tx Mvid = 0x%X lower 16"
+      }
+    ]
+  },
+  {
+    "site": "0041da31",
+    "offset": "3364",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d864",
+        "format": "  RL Tx Mvid = 0x%X upper 16"
+      }
+    ]
+  },
+  {
+    "site": "0041da52",
+    "offset": "3381",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d881",
+        "format": "   Sink_Mvid = 0x%X lower 16"
+      }
+    ]
+  },
+  {
+    "site": "0041da61",
+    "offset": "339e",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d89e",
+        "format": "   Sink_Mvid = 0x%X upper 16"
+      }
+    ]
+  },
+  {
+    "site": "0041dbef",
+    "offset": "33bb",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d8bb",
+        "format": "  ==>> Cal: New Mvid = 0x%X lower 16"
+      }
+    ]
+  },
+  {
+    "site": "0041dbfe",
+    "offset": "33e0",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041d8e0",
+        "format": "  ==>> Cal: New Mvid = 0x%X upper 16"
+      }
+    ]
+  },
+  {
+    "site": "0041dc89",
+    "offset": "3709",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041dc09",
+        "format": "TxMstSstFeCommonData_ps lower %x"
+      }
+    ]
+  },
+  {
+    "site": "0041dc96",
+    "offset": "372a",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041dc2a",
+        "format": "TxMstSstFeCommonData_ps upper %x"
+      }
+    ]
+  },
+  {
+    "site": "0041dcc0",
+    "offset": "374b",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041dc4b",
+        "format": "RxLinkRate %x"
+      }
+    ]
+  },
+  {
+    "site": "0041dccf",
+    "offset": "3759",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041dc59",
+        "format": "TxLinkRate %x"
+      }
+    ]
+  },
+  {
+    "site": "0041e0b4",
+    "offset": "3b7a",
+    "choices": [
+      {
+        "segment": "41a5",
+        "address": "0041e07a",
+        "format": "I2C Clear"
+      }
+    ]
+  },
+  {
+    "site": "0041e16b",
+    "offset": "003c",
+    "choices": [
+      {
+        "segment": "41e1",
+        "address": "0041e13c",
+        "format": "14:25:32  Aug 30 2021"
+      }
+    ]
+  },
+  {
+    "site": "0041e616",
+    "offset": "03b8",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "0041e5b8",
+        "format": "DPCD_REV_ID = 0x%x."
+      }
+    ]
+  },
+  {
+    "site": "0041e646",
+    "offset": "03cc",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "0041e5cc",
+        "format": "Tx Cable Tog %x"
+      }
+    ]
+  },
+  {
+    "site": "0041e6b3",
+    "offset": "0458",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "0041e658",
+        "format": "Cable Connected"
+      }
+    ]
+  },
+  {
+    "site": "0041e6b3",
+    "offset": "0468",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "0041e668",
+        "format": "Cable Disconnected"
+      }
+    ]
+  },
+  {
+    "site": "0041fb31",
+    "offset": "18f5",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "0041faf5",
+        "format": "**Video  Enabled ** "
+      }
+    ]
+  },
+  {
+    "site": "0041fb55",
+    "offset": "190a",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "0041fb0a",
+        "format": "+Video  Disabled+ "
+      }
+    ]
+  },
+  {
+    "site": "0042032b",
+    "offset": "20cc",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004202cc",
+        "format": "ConfigTbl-LT"
+      }
+    ]
+  },
+  {
+    "site": "004203c6",
+    "offset": "20d9",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004202d9",
+        "format": "LT Fail %d"
+      }
+    ]
+  },
+  {
+    "site": "004203db",
+    "offset": "20e4",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004202e4",
+        "format": "LTS %x"
+      }
+    ]
+  },
+  {
+    "site": "004204fa",
+    "offset": "229e",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "0042049e",
+        "format": "DLR Start"
+      }
+    ]
+  },
+  {
+    "site": "00420538",
+    "offset": "22a8",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004204a8",
+        "format": "**DLR DPCD Re-write !!"
+      }
+    ]
+  },
+  {
+    "site": "00420586",
+    "offset": "22bf",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004204bf",
+        "format": "DLR Failed PID(%d)"
+      }
+    ]
+  },
+  {
+    "site": "0042059f",
+    "offset": "22d2",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004204d2",
+        "format": "DLR LTS(PID=%d)"
+      }
+    ]
+  },
+  {
+    "site": "00420d66",
+    "offset": "2699",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "00420899",
+        "format": "Clear DPTX_LL_SPREAD_AMP_SET."
+      }
+    ]
+  },
+  {
+    "site": "00421265",
+    "offset": "26b7",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004208b7",
+        "format": "***LT OK 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "00421302",
+    "offset": "273c",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "0042093c",
+        "format": "**LT NG 0x%x"
+      }
+    ]
+  },
+  {
+    "site": "00421342",
+    "offset": "312e",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "0042132e",
+        "format": "DLR:Rollbk"
+      }
+    ]
+  },
+  {
+    "site": "00421ff4",
+    "offset": "3ba3",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "00421da3",
+        "format": "Turn off DP TX%d because of hdcp "
+      }
+    ]
+  },
+  {
+    "site": "004228a1",
+    "offset": "3bf3",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "00421df3",
+        "format": "*FE9"
+      }
+    ]
+  },
+  {
+    "site": "00423c6f",
+    "offset": "58b4",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "00423ab4",
+        "format": "invalid Tx AP state"
+      }
+    ]
+  },
+  {
+    "site": "0042430a",
+    "offset": "60b7",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004242b7",
+        "format": "HDCP: Bcaps not available"
+      }
+    ]
+  },
+  {
+    "site": "0042440e",
+    "offset": "60d1",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004242d1",
+        "format": "Unauthenticated"
+      }
+    ]
+  },
+  {
+    "site": "0042440e",
+    "offset": "60e1",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004242e1",
+        "format": "InValid Bksv"
+      }
+    ]
+  },
+  {
+    "site": "00425c83",
+    "offset": "7a6b",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "00425c6b",
+        "format": "SST KK"
+      }
+    ]
+  },
+  {
+    "site": "00426975",
+    "offset": "86fc",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "004268fc",
+        "format": "SS DP enable"
+      }
+    ]
+  },
+  {
+    "site": "004269be",
+    "offset": "8709",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "00426909",
+        "format": "SS DP disable"
+      }
+    ]
+  },
+  {
+    "site": "00427f32",
+    "offset": "9cb3",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "00427eb3",
+        "format": "PHY Automation is detected, and i am in"
+      }
+    ]
+  },
+  {
+    "site": "0042801b",
+    "offset": "9cdb",
+    "choices": [
+      {
+        "segment": "41e2",
+        "address": "00427edb",
+        "format": "The Test rate detected is= %x"
+      }
+    ]
+  },
+  {
+    "site": "00428b93",
+    "offset": "036c",
+    "choices": [
+      {
+        "segment": "4288",
+        "address": "00428b6c",
+        "format": "PortStruct Null"
+      }
+    ]
+  },
+  {
+    "site": "00428f3d",
+    "offset": "0112",
+    "choices": [
+      {
+        "segment": "428e",
+        "address": "00428f12",
+        "format": "RX changing to 1.2a"
+      }
+    ]
+  },
+  {
+    "site": "0042912c",
+    "offset": "00c9",
+    "choices": [
+      {
+        "segment": "4290",
+        "address": "004290c9",
+        "format": "InActive %x"
+      }
+    ]
+  },
+  {
+    "site": "004291bf",
+    "offset": "00d5",
+    "choices": [
+      {
+        "segment": "4290",
+        "address": "004290d5",
+        "format": "Active %x"
+      }
+    ]
+  },
+  {
+    "site": "004296a1",
+    "offset": "0004",
+    "choices": [
+      {
+        "segment": "4296",
+        "address": "00429604",
+        "format": "TO ISR"
+      }
+    ]
+  },
+  {
+    "site": "00429dd8",
+    "offset": "058c",
+    "choices": [
+      {
+        "segment": "4298",
+        "address": "00429d8c",
+        "format": "HDMITX Lib Version %d.%d"
+      }
+    ]
+  },
+  {
+    "site": "00429de6",
+    "offset": "05a5",
+    "choices": [
+      {
+        "segment": "4298",
+        "address": "00429da5",
+        "format": "11:14:44  Dec 27 2019"
+      }
+    ]
+  },
+  {
+    "site": "0042ba4b",
+    "offset": "00eb",
+    "choices": [
+      {
+        "segment": "42b8",
+        "address": "0042b8eb",
+        "format": "CRC Fail Calc %x"
+      }
+    ]
+  },
+  {
+    "site": "0042bbdc",
+    "offset": "0103",
+    "choices": [
+      {
+        "segment": "42b8",
+        "address": "0042b903",
+        "format": "T = %x"
+      }
+    ]
+  },
+  {
+    "site": "0042bcb0",
+    "offset": "00de",
+    "choices": [
+      {
+        "segment": "42ae",
+        "address": "0042aede",
+        "format": "EDID start = %d"
+      },
+      {
+        "segment": "42b8",
+        "address": "0042b8de",
+        "format": "WrongPort %x"
+      }
+    ]
+  },
+  {
+    "site": "0042bcb0",
+    "offset": "00fc",
+    "choices": [
+      {
+        "segment": "42b8",
+        "address": "0042b8fc",
+        "format": "MSG %x"
+      }
+    ]
+  },
+  {
+    "site": "0042bcb0",
+    "offset": "014a",
+    "choices": [
+      {
+        "segment": "42b8",
+        "address": "0042b94a",
+        "format": "MT CRC ERR"
+      }
+    ]
+  },
+  {
+    "site": "0042bcf1",
+    "offset": "04c1",
+    "choices": [
+      {
+        "segment": "42b8",
+        "address": "0042bcc1",
+        "format": "QP exec"
+      }
+    ]
+  },
+  {
+    "site": "0042d6a3",
+    "offset": "0388",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042d588",
+        "format": "***DEL DPCD TS Table of next BR***"
+      }
+    ]
+  },
+  {
+    "site": "0042decd",
+    "offset": "0c3b",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042de3b",
+        "format": "Deleting right to left clone"
+      }
+    ]
+  },
+  {
+    "site": "0042dee7",
+    "offset": "0c58",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042de58",
+        "format": "Deleting left to right clone"
+      }
+    ]
+  },
+  {
+    "site": "0042df79",
+    "offset": "0d1b",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042df1b",
+        "format": "Cloning from right to left"
+      }
+    ]
+  },
+  {
+    "site": "0042df9c",
+    "offset": "0d36",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042df36",
+        "format": "Cloning from left to right"
+      }
+    ]
+  },
+  {
+    "site": "0042e363",
+    "offset": "0ddc",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042dfdc",
+        "format": "\t   Deleting stream cloned on left"
+      }
+    ]
+  },
+  {
+    "site": "0042e395",
+    "offset": "0dff",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042dfff",
+        "format": "\t   Deleting right stream ==> clone left stream to right"
+      }
+    ]
+  },
+  {
+    "site": "0042e3c0",
+    "offset": "0e38",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042e038",
+        "format": "\t   Deleting stream cloned on right"
+      }
+    ]
+  },
+  {
+    "site": "0042e403",
+    "offset": "0e5c",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042e05c",
+        "format": "\t\t   Deleting left stream ==> clone right stream to left"
+      }
+    ]
+  },
+  {
+    "site": "0042e4a4",
+    "offset": "0e95",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042e095",
+        "format": "     Allocating a stream to right ==> delete clone of left to right"
+      }
+    ]
+  },
+  {
+    "site": "0042e4b6",
+    "offset": "0ed9",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042e0d9",
+        "format": "     Allocating a stream to left ==> delete clone of right to left"
+      }
+    ]
+  },
+  {
+    "site": "0042e56e",
+    "offset": "0f1c",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042e11c",
+        "format": "\t  Allocating a stream on right ==> no left stream so clone right to left"
+      }
+    ]
+  },
+  {
+    "site": "0042e59d",
+    "offset": "0f66",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042e166",
+        "format": "\t  Allocating a stream on left ==> no right stream so clone left to right"
+      }
+    ]
+  },
+  {
+    "site": "0042f3a9",
+    "offset": "1fc7",
+    "choices": [
+      {
+        "segment": "42d2",
+        "address": "0042f1c7",
+        "format": "Time Up"
+      }
+    ]
+  },
+  {
+    "site": "0043058a",
+    "offset": "0cb8",
+    "choices": [
+      {
+        "segment": "42f7",
+        "address": "004303b8",
+        "format": "********************************Mt_stopbit=0x%x"
+      }
+    ]
+  },
+  {
+    "site": "00430798",
+    "offset": "0ce8",
+    "choices": [
+      {
+        "segment": "42f7",
+        "address": "004303e8",
+        "format": "************************HPD long pulse"
+      }
+    ]
+  },
+  {
+    "site": "00431f2e",
+    "offset": "27fc",
+    "choices": [
+      {
+        "segment": "42f7",
+        "address": "00431efc",
+        "format": "NAK for UNKNOWN message"
+      }
+    ]
+  },
+  {
+    "site": "004327e2",
+    "offset": "292f",
+    "choices": [
+      {
+        "segment": "42f7",
+        "address": "0043202f",
+        "format": "Unknown Message Request (%d)"
+      }
+    ]
+  },
+  {
+    "site": "00432de9",
+    "offset": "365a",
+    "choices": [
+      {
+        "segment": "42f7",
+        "address": "00432d5a",
+        "format": "Internal coding error: Invalid BU_DeviceType"
+      }
+    ]
+  },
+  {
+    "site": "00433dcf",
+    "offset": "012e",
+    "choices": [
+      {
+        "segment": "433c",
+        "address": "00433d2e",
+        "format": "No DR free buffer %x"
+      }
+    ]
+  },
+  {
+    "site": "00433e6e",
+    "offset": "01d9",
+    "choices": [
+      {
+        "segment": "433c",
+        "address": "00433dd9",
+        "format": "No freeUp rep"
+      }
+    ]
+  },
+  {
+    "site": "00433ee6",
+    "offset": "0278",
+    "choices": [
+      {
+        "segment": "433c",
+        "address": "00433e78",
+        "format": "Invalif Buff Type"
+      }
+    ]
+  },
+  {
+    "site": "004342a4",
+    "offset": "0470",
+    "choices": [
+      {
+        "segment": "433c",
+        "address": "00434070",
+        "format": "BU_I2CMccsRead"
+      }
+    ]
+  },
+  {
+    "site": "00436ef9",
+    "offset": "000e",
+    "choices": [
+      {
+        "segment": "436e",
+        "address": "00436e0e",
+        "format": "Invalid DnReq Offset"
+      }
+    ]
+  },
+  {
+    "site": "0043713c",
+    "offset": "026a",
+    "choices": [
+      {
+        "segment": "436e",
+        "address": "0043706a",
+        "format": "Invalid UpReq Offset"
+      }
+    ]
+  },
+  {
+    "site": "004372a9",
+    "offset": "006c",
+    "choices": [
+      {
+        "segment": "4372",
+        "address": "0043726c",
+        "format": "Pointer to item to append invalid"
+      }
+    ]
+  },
+  {
+    "site": "004373d9",
+    "offset": "0111",
+    "choices": [
+      {
+        "segment": "4372",
+        "address": "00437311",
+        "format": "Nothing to delete"
+      }
+    ]
+  },
+  {
+    "site": "004373d9",
+    "offset": "0123",
+    "choices": [
+      {
+        "segment": "4372",
+        "address": "00437323",
+        "format": "Item to delete not found"
+      }
+    ]
+  },
+  {
+    "site": "0043761d",
+    "offset": "00a9",
+    "choices": [
+      {
+        "segment": "4374",
+        "address": "004374a9",
+        "format": "Err:BufferType wrong %x"
+      }
+    ]
+  },
+  {
+    "site": "004377d4",
+    "offset": "0354",
+    "choices": [
+      {
+        "segment": "4374",
+        "address": "00437754",
+        "format": "CRC Fail Retry"
+      }
+    ]
+  },
+  {
+    "site": "00437aff",
+    "offset": "0264",
+    "choices": [
+      {
+        "segment": "4378",
+        "address": "00437a64",
+        "format": "ParseFwdTXMsg(): Unable to obtain a free forward message buffer"
+      }
+    ]
+  },
+  {
+    "site": "00437d01",
+    "offset": "0309",
+    "choices": [
+      {
+        "segment": "4378",
+        "address": "00437b09",
+        "format": "SB_ParseFwdTXMsg(): Unable to obtain a free forward message buffer"
+      }
+    ]
+  },
+  {
+    "site": "00438210",
+    "offset": "00c2",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "004380c2",
+        "format": "L Prime Error"
+      }
+    ]
+  },
+  {
+    "site": "0043821e",
+    "offset": "00d0",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "004380d0",
+        "format": "*Reply*"
+      }
+    ]
+  },
+  {
+    "site": "0043823f",
+    "offset": "00d8",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "004380d8",
+        "format": "An %x"
+      }
+    ]
+  },
+  {
+    "site": "00438256",
+    "offset": "00de",
+    "choices": [
+      {
+        "segment": "42ae",
+        "address": "0042aede",
+        "format": "EDID start = %d"
+      },
+      {
+        "segment": "42b8",
+        "address": "0042b8de",
+        "format": "WrongPort %x"
+      }
+    ]
+  },
+  {
+    "site": "00438277",
+    "offset": "00e1",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "004380e1",
+        "format": "Bksv %x"
+      }
+    ]
+  },
+  {
+    "site": "004382ae",
+    "offset": "00ec",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "004380ec",
+        "format": "M0 %x"
+      }
+    ]
+  },
+  {
+    "site": "004382e6",
+    "offset": "00f5",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "004380f5",
+        "format": "V0 %x"
+      }
+    ]
+  },
+  {
+    "site": "00438319",
+    "offset": "00fe",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "004380fe",
+        "format": "Nonce %x"
+      }
+    ]
+  },
+  {
+    "site": "00438331",
+    "offset": "0107",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438107",
+        "format": "SS %x"
+      }
+    ]
+  },
+  {
+    "site": "00438343",
+    "offset": "010d",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "0043810d",
+        "format": "Streamid %x"
+      }
+    ]
+  },
+  {
+    "site": "00438361",
+    "offset": "0119",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438119",
+        "format": "!!L Match**** "
+      }
+    ]
+  },
+  {
+    "site": "004383d8",
+    "offset": "036f",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "0043836f",
+        "format": "DP++ @%d"
+      }
+    ]
+  },
+  {
+    "site": "004384e2",
+    "offset": "0378",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438378",
+        "format": "Hdcp Status %X"
+      }
+    ]
+  },
+  {
+    "site": "00438775",
+    "offset": "0387",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438387",
+        "format": "done %x"
+      }
+    ]
+  },
+  {
+    "site": "00438d87",
+    "offset": "0b8f",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438b8f",
+        "format": "invalid Stream ID"
+      }
+    ]
+  },
+  {
+    "site": "00438ea5",
+    "offset": "0dd8",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438dd8",
+        "format": "! %x"
+      }
+    ]
+  },
+  {
+    "site": "00438eca",
+    "offset": "0de2",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438de2",
+        "format": "* %x"
+      }
+    ]
+  },
+  {
+    "site": "00438fab",
+    "offset": "0de7",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438de7",
+        "format": "All reply false %x"
+      }
+    ]
+  },
+  {
+    "site": "00438fc9",
+    "offset": "0dfa",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438dfa",
+        "format": "All reply false -id %x"
+      }
+    ]
+  },
+  {
+    "site": "00438fe4",
+    "offset": "0e11",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438e11",
+        "format": "All reply false -Stream id %x"
+      }
+    ]
+  },
+  {
+    "site": "00439005",
+    "offset": "0e2f",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438e2f",
+        "format": "All reply false -id %x"
+      }
+    ]
+  },
+  {
+    "site": "00439055",
+    "offset": "0e46",
+    "choices": [
+      {
+        "segment": "4380",
+        "address": "00438e46",
+        "format": "All reply rxed "
+      }
+    ]
+  },
+  {
+    "site": "0043e18e",
+    "offset": "0112",
+    "choices": [
+      {
+        "segment": "43e0",
+        "address": "0043e112",
+        "format": "Sig OK"
+      }
+    ]
+  },
+  {
+    "site": "0043e27d",
+    "offset": "0225",
+    "choices": [
+      {
+        "segment": "43e0",
+        "address": "0043e225",
+        "format": "ISP_Flash=%d"
+      }
+    ]
+  },
+  {
+    "site": "0043e799",
+    "offset": "01f3",
+    "choices": [
+      {
+        "segment": "43e5",
+        "address": "0043e6f3",
+        "format": "Forced Execution enters"
+      }
+    ]
+  },
+  {
+    "site": "0043ef16",
+    "offset": "00e9",
+    "choices": [
+      {
+        "segment": "43ee",
+        "address": "0043eee9",
+        "format": "09:44:33  Feb  5 2016"
+      }
+    ]
+  }
+]

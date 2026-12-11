@@ -1,0 +1,6466 @@
+[
+  {
+    "site": "00400746",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0043a550",
+        "segment": "0x43A5",
+        "format": "/*USB_TYPEC_APPLICATION*/",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0050",
+          "0x43A5",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0050, 0x43A5, 0x0000)",
+    "eol": "\"/*USB_TYPEC_APPLICATION*/\""
+  },
+  {
+    "site": "00400764",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0043a530",
+        "segment": "0x43A5",
+        "format": "Pegasus Splitter App 0.60.21.40",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0030",
+          "0x43A5",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0030, 0x43A5, 0x0000)",
+    "eol": "\"Pegasus Splitter App 0.60.21.40\""
+  },
+  {
+    "site": "00400780",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00400725",
+        "segment": "0x4007",
+        "format": "14:26:23  Aug 30 2021",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0025",
+          "0x4007",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0025, 0x4007, 0x0000)",
+    "eol": "\"14:26:23  Aug 30 2021\""
+  },
+  {
+    "site": "00400f70",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00400ef6",
+        "segment": "0x4008",
+        "format": "DisableHDMISignalOutput PortId_8 is not correct!",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x06F6",
+          "0x4008",
+          "zero_extend8([BP + 0x6])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x06F6, 0x4008, zero_extend8([BP + 0x6]))",
+    "eol": "\"DisableHDMISignalOutput PortId_8 is not correct!\""
+  },
+  {
+    "site": "00400ff5",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00400f7a",
+        "segment": "0x4008",
+        "format": "EnableHDMISignalOutput PortId_8 is not correct!",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x077A",
+          "0x4008",
+          "zero_extend8([BP + 0x6])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x077A, 0x4008, zero_extend8([BP + 0x6]))",
+    "eol": "\"EnableHDMISignalOutput PortId_8 is not correct!\""
+  },
+  {
+    "site": "0040260c",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004024a9",
+        "segment": "0x4024",
+        "format": "===PrintDpPwrCheck(DpRx%d)===",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x00A9",
+          "0x4024",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x00A9, 0x4024, value in AX at push)",
+    "eol": "\"===PrintDpPwrCheck(DpRx%d)===\""
+  },
+  {
+    "site": "0040262c",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004024c7",
+        "segment": "0x4024",
+        "format": "DpcdSetPwrDwn  :%d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x00C7",
+          "0x4024",
+          "zero_extend8([BX + 0x30ba])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x00C7, 0x4024, zero_extend8([BX + 0x30ba]))",
+    "eol": "\"DpcdSetPwrDwn  :%d\""
+  },
+  {
+    "site": "0040264e",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004024da",
+        "segment": "0x4024",
+        "format": "SrcPwrOverride :%d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x00DA",
+          "0x4024",
+          "zero_extend8([BX + 0x30ba])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x00DA, 0x4024, zero_extend8([BX + 0x30ba]))",
+    "eol": "\"SrcPwrOverride :%d\""
+  },
+  {
+    "site": "00402667",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004024ed",
+        "segment": "0x4024",
+        "format": "SinkTesting    :%d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x00ED",
+          "0x4024",
+          "zero_extend8(AL after CALLF 0x00402913 at 0x40265A)"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x00ED, 0x4024, zero_extend8(AL after CALLF 0x00402913 at 0x40265A))",
+    "eol": "\"SinkTesting    :%d\""
+  },
+  {
+    "site": "00402693",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00402500",
+        "segment": "0x4024",
+        "format": "PwrState       :DP_PWR_PHYON",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0100",
+          "0x4024",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "0040251d",
+        "segment": "0x4024",
+        "format": "PwrState       :DP_PWR_PHYOFF",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x011D",
+          "0x4024",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0100, 0x4024, 0x0000)\n(0x011D, 0x4024, 0x0000)",
+    "eol": "\"PwrState       :DP_PWR_PHYON\"\n\"PwrState       :DP_PWR_PHYOFF\""
+  },
+  {
+    "site": "004026d1",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040253b",
+        "segment": "0x4024",
+        "format": "SrcPower       :OFF",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x013B",
+          "0x4024",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "0040254f",
+        "segment": "0x4024",
+        "format": "SrcPower       :LOSTING",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x014F",
+          "0x4024",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00402567",
+        "segment": "0x4024",
+        "format": "SrcPower       :DETECTING",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0167",
+          "0x4024",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00402581",
+        "segment": "0x4024",
+        "format": "SrcPower       :ON",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0181",
+          "0x4024",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x013B, 0x4024, 0x0000)\n(0x014F, 0x4024, 0x0000)\n(0x0167, 0x4024, 0x0000)\n(0x0181, 0x4024, 0x0000)",
+    "eol": "\"SrcPower       :OFF\"\n\"SrcPower       :LOSTING\"\n\"SrcPower       :DETECTING\"\n\"SrcPower       :ON\""
+  },
+  {
+    "site": "0040270f",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00402594",
+        "segment": "0x4024",
+        "format": "CableState_Raw :DISCONNECTED",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0194",
+          "0x4024",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "004025b1",
+        "segment": "0x4024",
+        "format": "CableState_Raw :PLUGGING",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x01B1",
+          "0x4024",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "004025ca",
+        "segment": "0x4024",
+        "format": "CableState_Raw :CONNECTED",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x01CA",
+          "0x4024",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "004025e4",
+        "segment": "0x4024",
+        "format": "CableState_Raw :UNPLUGGING",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x01E4",
+          "0x4024",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0194, 0x4024, 0x0000)\n(0x01B1, 0x4024, 0x0000)\n(0x01CA, 0x4024, 0x0000)\n(0x01E4, 0x4024, 0x0000)",
+    "eol": "\"CableState_Raw :DISCONNECTED\"\n\"CableState_Raw :PLUGGING\"\n\"CableState_Raw :CONNECTED\"\n\"CableState_Raw :UNPLUGGING\""
+  },
+  {
+    "site": "00404a66",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00404a49",
+        "segment": "0x4046",
+        "format": "Ignore-Sleep",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0449",
+          "0x4046",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0449, 0x4046, 0x0000)",
+    "eol": "\"Ignore-Sleep\""
+  },
+  {
+    "site": "00404af0",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00404a8b",
+        "segment": "0x4046",
+        "format": "->PM:Pwr-On",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x048B",
+          "0x4046",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00404a97",
+        "segment": "0x4046",
+        "format": "->PM:Pwr-Sleep",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0497",
+          "0x4046",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00404aa6",
+        "segment": "0x4046",
+        "format": "->PM:Pwr-Off",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x04A6",
+          "0x4046",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x048B, 0x4046, 0x0000)\n(0x0497, 0x4046, 0x0000)\n(0x04A6, 0x4046, 0x0000)",
+    "eol": "\"->PM:Pwr-On\"\n\"->PM:Pwr-Sleep\"\n\"->PM:Pwr-Off\""
+  },
+  {
+    "site": "00405cf2",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00405c3f",
+        "segment": "0x4056",
+        "format": "Here..... Power ON mode",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x063F",
+          "0x4056",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x063F, 0x4056, 0x0000)",
+    "eol": "\"Here..... Power ON mode\""
+  },
+  {
+    "site": "00406648",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00406611",
+        "segment": "0x4065",
+        "format": "Scheduler::Wrong module ID",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0111",
+          "0x4065",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0111, 0x4065, 0x0000)",
+    "eol": "\"Scheduler::Wrong module ID\""
+  },
+  {
+    "site": "004066ea",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004066ab",
+        "segment": "0x4065",
+        "format": "Scheduler Find Oldest ::Wrong module ID",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x01AB",
+          "0x4065",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x01AB, 0x4065, 0x0000)",
+    "eol": "\"Scheduler Find Oldest ::Wrong module ID\""
+  },
+  {
+    "site": "004067d8",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040677f",
+        "segment": "0x4065",
+        "format": "*** Scheduler::Module(%d): Request(%d): Queue Full.",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x027F",
+          "0x4065",
+          "value in SI at push",
+          "zero_extend8([BP + 0x8])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x027F, 0x4065, value in SI at push, zero_extend8([BP + 0x8]))",
+    "eol": "\"*** Scheduler::Module(%d): Request(%d): Queue Full.\""
+  },
+  {
+    "site": "00406849",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040681c",
+        "segment": "0x4065",
+        "format": "Scheduler::Wrong request",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x031C",
+          "0x4065",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x031C, 0x4065, 0x0000)",
+    "eol": "\"Scheduler::Wrong request\""
+  },
+  {
+    "site": "004069dd",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00406964",
+        "segment": "0x4065",
+        "format": "MODULE_SYSTEM::REQ_DEBUG(%d)",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0464",
+          "0x4065",
+          "word ptr [BP+0x08]"
+        ]
+      },
+      {
+        "address": "00406981",
+        "segment": "0x4065",
+        "format": "Unsupported Request(%d)",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0481",
+          "0x4065",
+          "zero_extend8([BP+0x06])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0464, 0x4065, word ptr [BP+0x08])\n(0x0481, 0x4065, zero_extend8([BP+0x06]))",
+    "eol": "\"MODULE_SYSTEM::REQ_DEBUG(%d)\"\n\"Unsupported Request(%d)\""
+  },
+  {
+    "site": "00407257",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00406f4b",
+        "segment": "0x406C",
+        "format": "1 <Rx0 enable> <Rx1 Enable>",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x034B",
+          "0x406C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x034B, 0x406C, 0x0000)",
+    "eol": "\"1 <Rx0 enable> <Rx1 Enable>\""
+  },
+  {
+    "site": "0040726d",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00406f85",
+        "segment": "0x406C",
+        "format": "1 <Rx0 enable> <Rx1 Enable>",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0385",
+          "0x406C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0385, 0x406C, 0x0000)",
+    "eol": "\"1 <Rx0 enable> <Rx1 Enable>\""
+  },
+  {
+    "site": "0040729e",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00406fa1",
+        "segment": "0x406C",
+        "format": "Rx0 is Enabled",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x03A1",
+          "0x406C",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00406fb0",
+        "segment": "0x406C",
+        "format": "Rx0 is disabled",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x03B0",
+          "0x406C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x03A1, 0x406C, 0x0000)\n(0x03B0, 0x406C, 0x0000)",
+    "eol": "\"Rx0 is Enabled\"\n\"Rx0 is disabled\""
+  },
+  {
+    "site": "004072bb",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00406f67",
+        "segment": "0x406C",
+        "format": "appstest 2 <Addr> <addr len> ",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0367",
+          "0x406C",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00406fc0",
+        "segment": "0x406C",
+        "format": "Rx1 is Enabled",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x03C0",
+          "0x406C",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00406fcf",
+        "segment": "0x406C",
+        "format": "Rx1 is disabled",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x03CF",
+          "0x406C",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00407002",
+        "segment": "0x406C",
+        "format": " Lane Count  %X",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0402",
+          "0x406C",
+          "zero_extend8(AL after CALL 0x00406ef5 at 0x407312)"
+        ]
+      },
+      {
+        "address": "004070b7",
+        "segment": "0x406C",
+        "format": "%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x04B7",
+          "0x406C",
+          "value in AX at push"
+        ]
+      },
+      {
+        "address": "004070ba",
+        "segment": "0x406C",
+        "format": "DPTX_GetCableStatusIntFn = %d.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x04BA",
+          "0x406C",
+          "value in AX at push"
+        ]
+      },
+      {
+        "address": "004070d9",
+        "segment": "0x406C",
+        "format": "RxMstSstFeCommonData_ps->HpdAppStatus = %d.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x04D9",
+          "0x406C",
+          "value in AX at push"
+        ]
+      },
+      {
+        "address": "004071a8",
+        "segment": "0x406C",
+        "format": "DPTX1 QSES_Behaviors as_LogicalPort = %d.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x05A8",
+          "0x406C",
+          "AX after CALLF 0x004230c7 at 0x407864"
+        ]
+      },
+      {
+        "address": "004071f9",
+        "segment": "0x406C",
+        "format": "Disable SPI flash cache.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x05F9",
+          "0x406C",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00407212",
+        "segment": "0x406C",
+        "format": "Enable SPI flash cache.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0612",
+          "0x406C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0367, 0x406C, 0x0000)\n(0x03C0, 0x406C, 0x0000)\n(0x03CF, 0x406C, 0x0000)\n(0x0402, 0x406C, zero_extend8(AL after CALL 0x00406ef5 at 0x407312))\n(0x04B7, 0x406C, value in AX at push)\n(0x04BA, 0x406C, value in AX at push)\n(0x04D9, 0x406C, value in AX at push)\n(0x05A8, 0x406C, AX after CALLF 0x004230c7 at 0x407864)\n(0x05F9, 0x406C, 0x0000)\n(0x0612, 0x406C, 0x0000)",
+    "eol": "\"appstest 2 <Addr> <addr len> \"\n\"Rx1 is Enabled\"\n\"Rx1 is disabled\"\n\" Lane Count  %X\"\n\"%x\"\n\"DPTX_GetCableStatusIntFn = %d.\"\n\"RxMstSstFeCommonData_ps->HpdAppStatus = %d.\"\n\"DPTX1 QSES_Behaviors as_LogicalPort = %d.\"\n\"Disable SPI flash cache.\"\n\"Enable SPI flash cache.\""
+  },
+  {
+    "site": "004072f1",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00406fdf",
+        "segment": "0x406C",
+        "format": " RX Port Number  %X",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x03DF",
+          "0x406C",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x03DF, 0x406C, value in AX at push)",
+    "eol": "\" RX Port Number  %X\""
+  },
+  {
+    "site": "00407307",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00406ff3",
+        "segment": "0x406C",
+        "format": " Link Rate  %X",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x03F3",
+          "0x406C",
+          "zero_extend8(AL after CALL 0x00406ef5 at 0x4072FC)"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x03F3, 0x406C, zero_extend8(AL after CALL 0x00406ef5 at 0x4072FC))",
+    "eol": "\" Link Rate  %X\""
+  },
+  {
+    "site": "00407325",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407012",
+        "segment": "0x406C",
+        "format": "CHIP Power OFF!!!",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0412",
+          "0x406C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0412, 0x406C, 0x0000)",
+    "eol": "\"CHIP Power OFF!!!\""
+  },
+  {
+    "site": "00407381",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407024",
+        "segment": "0x406C",
+        "format": "CHIP Power ON!!!",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0424",
+          "0x406C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0424, 0x406C, 0x0000)",
+    "eol": "\"CHIP Power ON!!!\""
+  },
+  {
+    "site": "00407431",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407035",
+        "segment": "0x406C",
+        "format": "DC %x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0435",
+          "0x406C",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0435, 0x406C, value in AX at push)",
+    "eol": "\"DC %x\""
+  },
+  {
+    "site": "00407447",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040703b",
+        "segment": "0x406C",
+        "format": "PE %x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x043B",
+          "0x406C",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x043B, 0x406C, value in AX at push)",
+    "eol": "\"PE %x\""
+  },
+  {
+    "site": "0040745d",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407041",
+        "segment": "0x406C",
+        "format": "Eq %x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0441",
+          "0x406C",
+          "and16(shr16(word ptr [BP + -0x4], 0x0008), 0x000F)"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0441, 0x406C, and16(shr16(word ptr [BP + -0x4], 0x0008), 0x000F))",
+    "eol": "\"Eq %x\""
+  },
+  {
+    "site": "00407473",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407047",
+        "segment": "0x406C",
+        "format": "LC %x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0447",
+          "0x406C",
+          "and16(shr16(word ptr [BP + -0x4], 0x000C), 0x0007)"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0447, 0x406C, and16(shr16(word ptr [BP + -0x4], 0x000C), 0x0007))",
+    "eol": "\"LC %x\""
+  },
+  {
+    "site": "00407486",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040704d",
+        "segment": "0x406C",
+        "format": "LR %x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x044D",
+          "0x406C",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x044D, 0x406C, value in AX at push)",
+    "eol": "\"LR %x\""
+  },
+  {
+    "site": "00407531",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407053",
+        "segment": "0x406C",
+        "format": "Write to VR",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0453",
+          "0x406C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0453, 0x406C, 0x0000)",
+    "eol": "\"Write to VR\""
+  },
+  {
+    "site": "00407543",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040705f",
+        "segment": "0x406C",
+        "format": "Addr=%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x045F",
+          "0x406C",
+          "zero_extend8([BP + -0x5])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x045F, 0x406C, zero_extend8([BP + -0x5]))",
+    "eol": "\"Addr=%x\""
+  },
+  {
+    "site": "00407550",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407067",
+        "segment": "0x406C",
+        "format": "Data=%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0467",
+          "0x406C",
+          "value in SI at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0467, 0x406C, value in SI at push)",
+    "eol": "\"Data=%x\""
+  },
+  {
+    "site": "00407562",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040706f",
+        "segment": "0x406C",
+        "format": "Action=%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x046F",
+          "0x406C",
+          "zero_extend8([BP + -0x6])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x046F, 0x406C, zero_extend8([BP + -0x6]))",
+    "eol": "\"Action=%x\""
+  },
+  {
+    "site": "0040759c",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407079",
+        "segment": "0x406C",
+        "format": "Addr = %x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0479",
+          "0x406C",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0479, 0x406C, value in AX at push)",
+    "eol": "\"Addr = %x\""
+  },
+  {
+    "site": "004075ae",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407083",
+        "segment": "0x406C",
+        "format": "Cnt = %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0483",
+          "0x406C",
+          "zero_extend8([BP + -0x7])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0483, 0x406C, zero_extend8([BP + -0x7]))",
+    "eol": "\"Cnt = %d\""
+  },
+  {
+    "site": "004075ce",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040708c",
+        "segment": "0x406C",
+        "format": "%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x048C",
+          "0x406C",
+          "AX after CALLF 0x00406463 at 0x4075C3"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x048C, 0x406C, AX after CALLF 0x00406463 at 0x4075C3)",
+    "eol": "\"%x\""
+  },
+  {
+    "site": "004076af",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407105",
+        "segment": "0x406C",
+        "format": "EDID_BufPtr[1] = 0x%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0505",
+          "0x406C",
+          "zero_extend8(ES:[BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0505, 0x406C, zero_extend8(ES:[BX]))",
+    "eol": "\"EDID_BufPtr[1] = 0x%x\""
+  },
+  {
+    "site": "004076d9",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040711b",
+        "segment": "0x406C",
+        "format": "DPSinkEdid[1] = 0x%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x051B",
+          "0x406C",
+          "zero_extend8([BX + 0x444e])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x051B, 0x406C, zero_extend8([BX + 0x444e]))",
+    "eol": "\"DPSinkEdid[1] = 0x%x\""
+  },
+  {
+    "site": "00407713",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407130",
+        "segment": "0x406C",
+        "format": "Read 0x%x_L = 0x%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0530",
+          "0x406C",
+          "value in SI at push",
+          "unknown"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0530, 0x406C, value in SI at push, unknown)",
+    "eol": "\"Read 0x%x_L = 0x%x\""
+  },
+  {
+    "site": "0040775b",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407156",
+        "segment": "0x406C",
+        "format": "Write 0x%x_L = 0x%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0556",
+          "0x406C",
+          "value in SI at push",
+          "unknown"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0556, 0x406C, value in SI at push, unknown)",
+    "eol": "\"Write 0x%x_L = 0x%x\""
+  },
+  {
+    "site": "0040776b",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407143",
+        "segment": "0x406C",
+        "format": "Read 0x%x_H = 0x%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0543",
+          "0x406C",
+          "value in SI at push",
+          "word ptr [BP + -0xc]"
+        ]
+      },
+      {
+        "address": "0040716a",
+        "segment": "0x406C",
+        "format": "Write 0x%x_H = 0x%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x056A",
+          "0x406C",
+          "value in SI at push",
+          "word ptr [BP + -0xc]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0543, 0x406C, value in SI at push, word ptr [BP + -0xc])\n(0x056A, 0x406C, value in SI at push, word ptr [BP + -0xc])",
+    "eol": "\"Read 0x%x_H = 0x%x\"\n\"Write 0x%x_H = 0x%x\""
+  },
+  {
+    "site": "00407854",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040717e",
+        "segment": "0x406C",
+        "format": "DPTX0 QSES_Behaviors as_LogicalPort = %d.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x057E",
+          "0x406C",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x057E, 0x406C, value in AX at push)",
+    "eol": "\"DPTX0 QSES_Behaviors as_LogicalPort = %d.\""
+  },
+  {
+    "site": "00407895",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040708f",
+        "segment": "0x406C",
+        "format": "Param Err: 0=Rx0_MstPort, 1=Rx1_MstPort",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x048F",
+          "0x406C"
+        ]
+      },
+      {
+        "address": "004071d2",
+        "segment": "0x406C",
+        "format": "Enable Auto Sleep.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x05D2",
+          "0x406C"
+        ]
+      },
+      {
+        "address": "004071e5",
+        "segment": "0x406C",
+        "format": "Disable Auto Sleep.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x05E5",
+          "0x406C"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x048F, 0x406C)\n(0x05D2, 0x406C)\n(0x05E5, 0x406C)",
+    "eol": "\"Param Err: 0=Rx0_MstPort, 1=Rx1_MstPort\"\n\"Enable Auto Sleep.\"\n\"Disable Auto Sleep.\""
+  },
+  {
+    "site": "00407da7",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407c18",
+        "segment": "0x406C",
+        "format": "GetRxCableState(%d) = %d %s",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x1018",
+          "0x406C",
+          "zero_extend8([BP + -0x1])",
+          "AX after CALLF 0x00404013 at 0x407D96",
+          "word ptr ES:[BX + 0x90]",
+          "word ptr ES:[BX + 0x92]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x1018, 0x406C, zero_extend8([BP + -0x1]), AX after CALLF 0x00404013 at 0x407D96, word ptr ES:[BX + 0x90], word ptr ES:[BX + 0x92])",
+    "eol": "\"GetRxCableState(%d) = %d %s\""
+  },
+  {
+    "site": "00407de2",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407c34",
+        "segment": "0x406C",
+        "format": "GetRxSrcPwrState(%d) = %d %s",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x1034",
+          "0x406C",
+          "zero_extend8([BP + -0x1])",
+          "AX after CALLF 0x004040cb at 0x407DD1",
+          "word ptr ES:[BX + 0xa0]",
+          "word ptr ES:[BX + 0xa2]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x1034, 0x406C, zero_extend8([BP + -0x1]), AX after CALLF 0x004040cb at 0x407DD1, word ptr ES:[BX + 0xa0], word ptr ES:[BX + 0xa2])",
+    "eol": "\"GetRxSrcPwrState(%d) = %d %s\""
+  },
+  {
+    "site": "00407e0f",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407c51",
+        "segment": "0x406C",
+        "format": " ",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x1051",
+          "0x406C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x1051, 0x406C, 0x0000)",
+    "eol": "\" \""
+  },
+  {
+    "site": "00407e38",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407c53",
+        "segment": "0x406C",
+        "format": "DP_PortList->PortId = %d %s",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x1053",
+          "0x406C",
+          "zero_extend8([SI])",
+          "word ptr ES:[BX + 0xb0]",
+          "word ptr ES:[BX + 0xb2]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x1053, 0x406C, zero_extend8([SI]), word ptr ES:[BX + 0xb0], word ptr ES:[BX + 0xb2])",
+    "eol": "\"DP_PortList->PortId = %d %s\""
+  },
+  {
+    "site": "00407e61",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407c6f",
+        "segment": "0x406C",
+        "format": "DP_PortList->PortState_e = %d %s",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x106F",
+          "0x406C",
+          "sign_extend8([SI + 0x4])",
+          "word ptr ES:[BX + 0x10]",
+          "word ptr ES:[BX + 0x12]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x106F, 0x406C, sign_extend8([SI + 0x4]), word ptr ES:[BX + 0x10], word ptr ES:[BX + 0x12])",
+    "eol": "\"DP_PortList->PortState_e = %d %s\""
+  },
+  {
+    "site": "00407e9f",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407c90",
+        "segment": "0x406C",
+        "format": "GetRxCableState(%d) = %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x1090",
+          "0x406C",
+          "0x0000",
+          "AX after CALLF 0x00404013 at 0x407E92"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x1090, 0x406C, 0x0000, AX after CALLF 0x00404013 at 0x407E92)",
+    "eol": "\"GetRxCableState(%d) = %d\""
+  },
+  {
+    "site": "00407ec1",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407ca9",
+        "segment": "0x406C",
+        "format": "GetRxCableState(%d) = %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x10A9",
+          "0x406C",
+          "0x0001",
+          "AX after CALLF 0x00404013 at 0x407EB4"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x10A9, 0x406C, 0x0001, AX after CALLF 0x00404013 at 0x407EB4)",
+    "eol": "\"GetRxCableState(%d) = %d\""
+  },
+  {
+    "site": "00407f1b",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407cd7",
+        "segment": "0x406C",
+        "format": "HDMITX_IsSinkConnectedApp(%d) = %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x10D7",
+          "0x406C",
+          "zero_extend8([SI])",
+          "AX after CALLF 0x0040b57f at 0x407F0B"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x10D7, 0x406C, zero_extend8([SI]), AX after CALLF 0x0040b57f at 0x407F0B)",
+    "eol": "\"HDMITX_IsSinkConnectedApp(%d) = %d\""
+  },
+  {
+    "site": "00407f33",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407cfa",
+        "segment": "0x406C",
+        "format": "TX Cable Status = %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x10FA",
+          "0x406C",
+          "zero_extend8([BX + 0x34])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x10FA, 0x406C, zero_extend8([BX + 0x34]))",
+    "eol": "\"TX Cable Status = %d\""
+  },
+  {
+    "site": "00407f46",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407d0f",
+        "segment": "0x406C",
+        "format": "DPTX_GetCableStatusIntFn() = %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x110F",
+          "0x406C",
+          "sign_extend8(AL after CALLF 0x0041e588 at 0x407F3B)"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x110F, 0x406C, sign_extend8(AL after CALLF 0x0041e588 at 0x407F3B))",
+    "eol": "\"DPTX_GetCableStatusIntFn() = %d\""
+  },
+  {
+    "site": "00407f59",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407cc2",
+        "segment": "0x406C",
+        "format": "RX Cable Status = %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x10C2",
+          "0x406C",
+          "zero_extend8(AL after CALLF [BX + 0x14b] at 0x407ED8)"
+        ]
+      },
+      {
+        "address": "00407d2f",
+        "segment": "0x406C",
+        "format": "Tx_Fe_HpdGetCableStatus() = %d ",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x112F",
+          "0x406C",
+          "sign_extend8(AL after CALLF 0x0041ea2a at 0x407F4E)"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x10C2, 0x406C, zero_extend8(AL after CALLF [BX + 0x14b] at 0x407ED8))\n(0x112F, 0x406C, sign_extend8(AL after CALLF 0x0041ea2a at 0x407F4E))",
+    "eol": "\"RX Cable Status = %d\"\n\"Tx_Fe_HpdGetCableStatus() = %d \""
+  },
+  {
+    "site": "00407f90",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00407d4f",
+        "segment": "0x406C",
+        "format": "Power Status = %d %s",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x114F",
+          "0x406C",
+          "zero_extend8(AL after CALLF 0x00404717 at 0x407F83)",
+          "word ptr ES:[BX + 0x20]",
+          "word ptr ES:[BX + 0x22]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x114F, 0x406C, zero_extend8(AL after CALLF 0x00404717 at 0x407F83), word ptr ES:[BX + 0x20], word ptr ES:[BX + 0x22])",
+    "eol": "\"Power Status = %d %s\""
+  },
+  {
+    "site": "004082e9",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004080e3",
+        "segment": "0x407F",
+        "format": "+++Lane number OOR. Setting to 0.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x01E3",
+          "0x407F",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x01E3, 0x407F, 0x0000)",
+    "eol": "\"+++Lane number OOR. Setting to 0.\""
+  },
+  {
+    "site": "00408318",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00408105",
+        "segment": "0x407F",
+        "format": "#Bathtub curve for Lane %d with PRBS7",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0205",
+          "0x407F",
+          "zero_extend8([BP + 0x8])"
+        ]
+      },
+      {
+        "address": "0040812b",
+        "segment": "0x407F",
+        "format": "#Bathtub curve for Lane %d with Video Stream",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x022B",
+          "0x407F",
+          "zero_extend8([BP + 0x8])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0205, 0x407F, zero_extend8([BP + 0x8]))\n(0x022B, 0x407F, zero_extend8([BP + 0x8]))",
+    "eol": "\"#Bathtub curve for Lane %d with PRBS7\"\n\"#Bathtub curve for Lane %d with Video Stream\""
+  },
+  {
+    "site": "0040833c",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00408158",
+        "segment": "0x407F",
+        "format": "#AdjReg=0x%x / EQ=0x%x / FP=0x%x / CP=0x%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0258",
+          "0x407F",
+          "word ptr [BP + -0x14]",
+          "and16(word ptr [BP + -0xc], 0x0007)",
+          "and16(word ptr [BP + -0x2c], 0x0007)",
+          "and16(word ptr [BP + -0x28], 0x003F)"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0258, 0x407F, word ptr [BP + -0x14], and16(word ptr [BP + -0xc], 0x0007), and16(word ptr [BP + -0x2c], 0x0007), and16(word ptr [BP + -0x28], 0x003F))",
+    "eol": "\"#AdjReg=0x%x / EQ=0x%x / FP=0x%x / CP=0x%x\""
+  },
+  {
+    "site": "004083b6",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00408183",
+        "segment": "0x407F",
+        "format": "##FP= 0x%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0283",
+          "0x407F",
+          "word ptr [BP + -0x24]",
+          "word ptr [BP + -0x22]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0283, 0x407F, word ptr [BP + -0x24], word ptr [BP + -0x22])",
+    "eol": "\"##FP= 0x%x\""
+  },
+  {
+    "site": "004083f7",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040818e",
+        "segment": "0x407F",
+        "format": "##EQ=0x%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x028E",
+          "0x407F",
+          "word ptr [BP + -0x20]",
+          "word ptr [BP + -0x1e]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x028E, 0x407F, word ptr [BP + -0x20], word ptr [BP + -0x1e])",
+    "eol": "\"##EQ=0x%x\""
+  },
+  {
+    "site": "004084bc",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00408198",
+        "segment": "0x407F",
+        "format": " %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0298",
+          "0x407F",
+          "value in AX at push"
+        ]
+      },
+      {
+        "address": "0040819c",
+        "segment": "0x407F",
+        "format": "+++Error count is invalid",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x029C",
+          "0x407F",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0298, 0x407F, value in AX at push)\n(0x029C, 0x407F, 0x0000)",
+    "eol": "\" %d\"\n\"+++Error count is invalid\""
+  },
+  {
+    "site": "00408534",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004081b6",
+        "segment": "0x407F",
+        "format": "END$$$$$$$$$$$$$$$$$$$$$$$",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x02B6",
+          "0x407F",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x02B6, 0x407F, 0x0000)",
+    "eol": "\"END$$$$$$$$$$$$$$$$$$$$$$$\""
+  },
+  {
+    "site": "004086a1",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00408540",
+        "segment": "0x407F",
+        "format": "LT Info: 0x%x / #AdjReg: 0x%x / Collection Period: %dms",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0640",
+          "0x407F",
+          "value in SI at push",
+          "word ptr [BP + -0xe]",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0640, 0x407F, value in SI at push, word ptr [BP + -0xe], value in AX at push)",
+    "eol": "\"LT Info: 0x%x / #AdjReg: 0x%x / Collection Period: %dms\""
+  },
+  {
+    "site": "004086c4",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00408578",
+        "segment": "0x407F",
+        "format": "#Bathtub with PRBS7",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0678",
+          "0x407F",
+          "word ptr [BP + -0xc]"
+        ]
+      },
+      {
+        "address": "0040858c",
+        "segment": "0x407F",
+        "format": "#Bathtub with Video Stream",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x068C",
+          "0x407F",
+          "word ptr [BP + -0xc]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0678, 0x407F, word ptr [BP + -0xc])\n(0x068C, 0x407F, word ptr [BP + -0xc])",
+    "eol": "\"#Bathtub with PRBS7\"\n\"#Bathtub with Video Stream\""
+  },
+  {
+    "site": "00408742",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004085a7",
+        "segment": "0x407F",
+        "format": "Lane %d is under testing ......",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x06A7",
+          "0x407F",
+          "zero_extend8([BP + -0x7])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x06A7, 0x407F, zero_extend8([BP + -0x7]))",
+    "eol": "\"Lane %d is under testing ......\""
+  },
+  {
+    "site": "004087df",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004085c7",
+        "segment": "0x407F",
+        "format": "FP = %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x06C7",
+          "0x407F",
+          "zero_extend8([BP + -0x8])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x06C7, 0x407F, zero_extend8([BP + -0x8]))",
+    "eol": "\"FP = %d\""
+  },
+  {
+    "site": "0040881b",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004085cf",
+        "segment": "0x407F",
+        "format": "EQ = %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x06CF",
+          "0x407F",
+          "zero_extend8([BP + -0x9])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x06CF, 0x407F, zero_extend8([BP + -0x9]))",
+    "eol": "\"EQ = %d\""
+  },
+  {
+    "site": "00408869",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004085d7",
+        "segment": "0x407F",
+        "format": "CPT = 0x%x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x06D7",
+          "0x407F",
+          "zero_extend8(and16(AL, 0x003F))"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x06D7, 0x407F, zero_extend8(and16(AL, 0x003F)))",
+    "eol": "\"CPT = 0x%x\""
+  },
+  {
+    "site": "00408927",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004085e2",
+        "segment": "0x407F",
+        "format": "CPTrim",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x06E2",
+          "0x407F",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "004085e9",
+        "segment": "0x407F",
+        "format": " %d",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x06E9",
+          "0x407F",
+          "value in AX at push"
+        ]
+      },
+      {
+        "address": "004085ed",
+        "segment": "0x407F",
+        "format": "+++Error count is invalid",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x06ED",
+          "0x407F",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00408607",
+        "segment": "0x407F",
+        "format": "Skipped",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0707",
+          "0x407F",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x06E2, 0x407F, 0x0000)\n(0x06E9, 0x407F, value in AX at push)\n(0x06ED, 0x407F, 0x0000)\n(0x0707, 0x407F, 0x0000)",
+    "eol": "\"CPTrim\"\n\" %d\"\n\"+++Error count is invalid\"\n\"Skipped\""
+  },
+  {
+    "site": "00408990",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040860f",
+        "segment": "0x407F",
+        "format": "End of the collection",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x070F",
+          "0x407F",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x070F, 0x407F, 0x0000)",
+    "eol": "\"End of the collection\""
+  },
+  {
+    "site": "00409000",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00408ba3",
+        "segment": "0x4089",
+        "format": "hsyncWidth: %d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x02A3",
+          "0x4089",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x02A3, 0x4089, value in AX at push)",
+    "eol": "\"hsyncWidth: %d\""
+  },
+  {
+    "site": "0040aa3a",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040a922",
+        "segment": "0x40A9",
+        "format": "WARNING!! No room to add 6-byte VSDB to EDID !!\n",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0022",
+          "0x40A9",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0022, 0x40A9, 0x0000)",
+    "eol": "\"WARNING!! No room to add 6-byte VSDB to EDID !!\\n\""
+  },
+  {
+    "site": "0040b1f3",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040aeab",
+        "segment": "0x40AA",
+        "format": "Init HDMI Tx%d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x04AB",
+          "0x40AA",
+          "word ptr [BP + -0x2]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x04AB, 0x40AA, word ptr [BP + -0x2])",
+    "eol": "\"Init HDMI Tx%d\""
+  },
+  {
+    "site": "0040b3e9",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040b33d",
+        "segment": "0x40AA",
+        "format": "++++++Setup HDMI TX%d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x093D",
+          "0x40AA",
+          "zero_extend8([BP + 0x6])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x093D, 0x40AA, zero_extend8([BP + 0x6]))",
+    "eol": "\"++++++Setup HDMI TX%d\""
+  },
+  {
+    "site": "0040b48f",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040b422",
+        "segment": "0x40AA",
+        "format": "++++++Enable HDMI TX%d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0A22",
+          "0x40AA",
+          "zero_extend8([BP + 0x6])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0A22, 0x40AA, zero_extend8([BP + 0x6]))",
+    "eol": "\"++++++Enable HDMI TX%d\""
+  },
+  {
+    "site": "0040b4ee",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040b4a0",
+        "segment": "0x40AA",
+        "format": "++++++Disable HDMI TX%d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0AA0",
+          "0x40AA",
+          "zero_extend8([BP + 0x6])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0AA0, 0x40AA, zero_extend8([BP + 0x6]))",
+    "eol": "\"++++++Disable HDMI TX%d\""
+  },
+  {
+    "site": "0040beb9",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040bde3",
+        "segment": "0x40BD",
+        "format": "Unauth**",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x00E3",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x00E3, 0x40BD, 0x0000)",
+    "eol": "\"Unauth**\""
+  },
+  {
+    "site": "0040beef",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040bdec",
+        "segment": "0x40BD",
+        "format": "Endis**",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x00EC",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x00EC, 0x40BD, 0x0000)",
+    "eol": "\"Endis**\""
+  },
+  {
+    "site": "0040c02c",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040bf35",
+        "segment": "0x40BD",
+        "format": "ReAuth",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0235",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0235, 0x40BD, 0x0000)",
+    "eol": "\"ReAuth\""
+  },
+  {
+    "site": "0040c0c5",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040bf3c",
+        "segment": "0x40BD",
+        "format": "IstPhComp",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x023C",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x023C, 0x40BD, 0x0000)",
+    "eol": "\"IstPhComp\""
+  },
+  {
+    "site": "0040c0e9",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040bf46",
+        "segment": "0x40BD",
+        "format": "Linkfail",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0246",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0246, 0x40BD, 0x0000)",
+    "eol": "\"Linkfail\""
+  },
+  {
+    "site": "0040c10a",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040bf4f",
+        "segment": "0x40BD",
+        "format": "2ndPhComp",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x024F",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x024F, 0x40BD, 0x0000)",
+    "eol": "\"2ndPhComp\""
+  },
+  {
+    "site": "0040c129",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040bf59",
+        "segment": "0x40BD",
+        "format": "UnAuth",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0259",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0259, 0x40BD, 0x0000)",
+    "eol": "\"UnAuth\""
+  },
+  {
+    "site": "0040c25e",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0043aa30",
+        "segment": "0x43AA",
+        "format": "HDCP Repeater Lib Version 0.8",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0030",
+          "0x43AA",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0030, 0x43AA, 0x0000)",
+    "eol": "\"HDCP Repeater Lib Version 0.8\""
+  },
+  {
+    "site": "0040c26c",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0040c23d",
+        "segment": "0x40BD",
+        "format": "11:48:37  Sep 14 2015",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x053D",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x053D, 0x40BD, 0x0000)",
+    "eol": "\"11:48:37  Sep 14 2015\""
+  },
+  {
+    "site": "0040c294",
+    "wrapper_target": null,
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0040c301",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040c29e",
+        "segment": "0x40BD",
+        "format": "*TxUnauth*",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x059E",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x059E, 0x40BD, 0x0000)",
+    "eol": "\"*TxUnauth*\""
+  },
+  {
+    "site": "0040c378",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040c321",
+        "segment": "0x40BD",
+        "format": "T21=%x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0621",
+          "0x40BD",
+          "AX after CALLF 0x00406c95 at 0x40C36E"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0621, 0x40BD, AX after CALLF 0x00406c95 at 0x40C36E)",
+    "eol": "\"T21=%x\""
+  },
+  {
+    "site": "0040c38a",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040c328",
+        "segment": "0x40BD",
+        "format": "T22=%x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0628",
+          "0x40BD",
+          "value in DX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0628, 0x40BD, value in DX at push)",
+    "eol": "\"T22=%x\""
+  },
+  {
+    "site": "0040c3d4",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040c32f",
+        "segment": "0x40BD",
+        "format": "T11=%x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x062F",
+          "0x40BD",
+          "AX after CALLF 0x00406c95 at 0x40C3CA"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x062F, 0x40BD, AX after CALLF 0x00406c95 at 0x40C3CA)",
+    "eol": "\"T11=%x\""
+  },
+  {
+    "site": "0040c3e6",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040c336",
+        "segment": "0x40BD",
+        "format": "T12=%x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0636",
+          "0x40BD",
+          "value in DX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0636, 0x40BD, value in DX at push)",
+    "eol": "\"T12=%x\""
+  },
+  {
+    "site": "0040c5f9",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040c573",
+        "segment": "0x40BD",
+        "format": "SA %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0873",
+          "0x40BD",
+          "word ptr [BX]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0873, 0x40BD, word ptr [BX])",
+    "eol": "\"SA %x\""
+  },
+  {
+    "site": "0040c6f1",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040c579",
+        "segment": "0x40BD",
+        "format": "T1=%x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0879",
+          "0x40BD",
+          "AX after CALLF 0x00406c95 at 0x40C6D7"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0879, 0x40BD, AX after CALLF 0x00406c95 at 0x40C6D7)",
+    "eol": "\"T1=%x\""
+  },
+  {
+    "site": "0040c704",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040c57f",
+        "segment": "0x40BD",
+        "format": "T2=%x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x087F",
+          "0x40BD",
+          "word ptr [BX + 0xe]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x087F, 0x40BD, word ptr [BX + 0xe])",
+    "eol": "\"T2=%x\""
+  },
+  {
+    "site": "0040c958",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040c7ac",
+        "segment": "0x40BD",
+        "format": "MaxKsvExceed",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0AAC",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0AAC, 0x40BD, 0x0000)",
+    "eol": "\"MaxKsvExceed\""
+  },
+  {
+    "site": "0040ca8a",
+    "wrapper_target": "0040c281",
+    "paths": [
+      {
+        "address": "0040c7b9",
+        "segment": "0x40BD",
+        "format": " BU Done",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0AB9",
+          "0x40BD",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0AB9, 0x40BD, 0x0000)",
+    "eol": "\" BU Done\""
+  },
+  {
+    "site": "0040dd0e",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0040dcbf",
+        "segment": "0x40CC",
+        "format": "No AIF",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x10BF",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x10BF, 0x40CC, 0x0000)",
+    "eol": "\"No AIF\""
+  },
+  {
+    "site": "00413b14",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004139ed",
+        "segment": "0x40CC",
+        "format": "DR=0x%x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x6DED",
+          "0x40CC",
+          "zero_extend8(AL after CALLF 0x004001b3 at 0x413B02)"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x6DED, 0x40CC, zero_extend8(AL after CALLF 0x004001b3 at 0x413B02))",
+    "eol": "\"DR=0x%x\""
+  },
+  {
+    "site": "00414b4f",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00414a7e",
+        "segment": "0x40CC",
+        "format": "DPRX0_CRC_TEST",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x7E7E",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x7E7E, 0x40CC, 0x0000)",
+    "eol": "\"DPRX0_CRC_TEST\""
+  },
+  {
+    "site": "00414bb7",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00414a8d",
+        "segment": "0x40CC",
+        "format": "DPRX1_CRC_TEST",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x7E8D",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x7E8D, 0x40CC, 0x0000)",
+    "eol": "\"DPRX1_CRC_TEST\""
+  },
+  {
+    "site": "00414df3",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00414d57",
+        "segment": "0x40CC",
+        "format": "ERROR! DPCD value",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x8157",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x8157, 0x40CC, 0x0000)",
+    "eol": "\"ERROR! DPCD value\""
+  },
+  {
+    "site": "0041559d",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00415519",
+        "segment": "0x40CC",
+        "format": "HDCP R: Enable HDCP",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x8919",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x8919, 0x40CC, 0x0000)",
+    "eol": "\"HDCP R: Enable HDCP\""
+  },
+  {
+    "site": "0041562d",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004155e1",
+        "segment": "0x40CC",
+        "format": "HDCP R: DISABLED_STATE",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x89E1",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x89E1, 0x40CC, 0x0000)",
+    "eol": "\"HDCP R: DISABLED_STATE\""
+  },
+  {
+    "site": "004157de",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00415700",
+        "segment": "0x40CC",
+        "format": "HDCP R: DBG: READY bit is set",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x8B00",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x8B00, 0x40CC, 0x0000)",
+    "eol": "\"HDCP R: DBG: READY bit is set\""
+  },
+  {
+    "site": "0041584b",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00415815",
+        "segment": "0x40CC",
+        "format": "HDCP R: DBG: Binfo is written",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x8C15",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x8C15, 0x40CC, 0x0000)",
+    "eol": "\"HDCP R: DBG: Binfo is written\""
+  },
+  {
+    "site": "0041588a",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00415855",
+        "segment": "0x40CC",
+        "format": "HDCP R: DBG: Binfo is cleared",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x8C55",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x8C55, 0x40CC, 0x0000)",
+    "eol": "\"HDCP R: DBG: Binfo is cleared\""
+  },
+  {
+    "site": "00415946",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00415894",
+        "segment": "0x40CC",
+        "format": "**SST LP**",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x8C94",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x8C94, 0x40CC, 0x0000)",
+    "eol": "\"**SST LP**\""
+  },
+  {
+    "site": "0041598a",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041589f",
+        "segment": "0x40CC",
+        "format": "**SST SP**",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x8C9F",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x8C9F, 0x40CC, 0x0000)",
+    "eol": "\"**SST SP**\""
+  },
+  {
+    "site": "00415ba3",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004159f2",
+        "segment": "0x40CC",
+        "format": "Start Sha-1 %d",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x8DF2",
+          "0x40CC",
+          "zero_extend8([BP + -0x19])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x8DF2, 0x40CC, zero_extend8([BP + -0x19]))",
+    "eol": "\"Start Sha-1 %d\""
+  },
+  {
+    "site": "00415e14",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00415dcb",
+        "segment": "0x40CC",
+        "format": "HDCP R: DBG: M0' is retrieved",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x91CB",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x91CB, 0x40CC, 0x0000)",
+    "eol": "\"HDCP R: DBG: M0' is retrieved\""
+  },
+  {
+    "site": "00416073",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00415f55",
+        "segment": "0x40CC",
+        "format": "*LF",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x9355",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x9355, 0x40CC, 0x0000)",
+    "eol": "\"*LF\""
+  },
+  {
+    "site": "004160da",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041607e",
+        "segment": "0x40CC",
+        "format": "RxSA",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x947E",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x947E, 0x40CC, 0x0000)",
+    "eol": "\"RxSA\""
+  },
+  {
+    "site": "00418781",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004186b5",
+        "segment": "0x40CC",
+        "format": "LS, set DPRX_ENABLE, MST",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0xBAB5",
+          "0x40CC",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "004186ce",
+        "segment": "0x40CC",
+        "format": "LS, set DPRX_ENABLE, SST",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0xBACE",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0xBAB5, 0x40CC, 0x0000)\n(0xBACE, 0x40CC, 0x0000)",
+    "eol": "\"LS, set DPRX_ENABLE, MST\"\n\"LS, set DPRX_ENABLE, SST\""
+  },
+  {
+    "site": "00419d5c",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00419a22",
+        "segment": "0x40CC",
+        "format": "*A",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0xCE22",
+          "0x40CC",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0xCE22, 0x40CC, 0x0000)",
+    "eol": "\"*A\""
+  },
+  {
+    "site": "0041a78d",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041a5d1",
+        "segment": "0x41A5",
+        "format": "@VC1 TO.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x00D1",
+          "0x41A5",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x00D1, 0x41A5, 0x0000)",
+    "eol": "\"@VC1 TO.\""
+  },
+  {
+    "site": "0041a7b8",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041a5da",
+        "segment": "0x41A5",
+        "format": "VC1 ACT HANDLED",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x00DA",
+          "0x41A5",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x00DA, 0x41A5, 0x0000)",
+    "eol": "\"VC1 ACT HANDLED\""
+  },
+  {
+    "site": "0041a8aa",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041a5ea",
+        "segment": "0x41A5",
+        "format": "@VC2 TO.",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x00EA",
+          "0x41A5",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x00EA, 0x41A5, 0x0000)",
+    "eol": "\"@VC2 TO.\""
+  },
+  {
+    "site": "0041aa39",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0041afc5",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041ad2b",
+        "segment": "0x41A5",
+        "format": "SST in",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x082B",
+          "0x41A5",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x082B, 0x41A5, 0x0000)",
+    "eol": "\"SST in\""
+  },
+  {
+    "site": "0041b055",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041ad32",
+        "segment": "0x41A5",
+        "format": "MstTx %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0832",
+          "0x41A5",
+          "zero_extend8([BX + 0x4a])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0832, 0x41A5, zero_extend8([BX + 0x4a]))",
+    "eol": "\"MstTx %x\""
+  },
+  {
+    "site": "0041b4de",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0041b8b1",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0041b8c7",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0041bd2c",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041bc5e",
+        "segment": "0x41A5",
+        "format": "Pwr = 0x%x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x175E",
+          "0x41A5",
+          "zero_extend8([0xec0])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x175E, 0x41A5, zero_extend8([0xec0]))",
+    "eol": "\"Pwr = 0x%x\""
+  },
+  {
+    "site": "0041c0ea",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041bfa1",
+        "segment": "0x41A5",
+        "format": "RX %X",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x1AA1",
+          "0x41A5",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x1AA1, 0x41A5, value in AX at push)",
+    "eol": "\"RX %X\""
+  },
+  {
+    "site": "0041c3b3",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041c283",
+        "segment": "0x41A5",
+        "format": "Clear ECF %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x1D83",
+          "0x41A5",
+          "word ptr [BX + 0xd4]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x1D83, 0x41A5, word ptr [BX + 0xd4])",
+    "eol": "\"Clear ECF %x\""
+  },
+  {
+    "site": "0041d255",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041d152",
+        "segment": "0x41A5",
+        "format": "VGA_EDID_fail PortID=0x%x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x2C52",
+          "0x41A5",
+          "zero_extend8(ES:[BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x2C52, 0x41A5, zero_extend8(ES:[BX]))",
+    "eol": "\"VGA_EDID_fail PortID=0x%x\""
+  },
+  {
+    "site": "0041d51b",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041d431",
+        "segment": "0x41A5",
+        "format": "Mute=%d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x2F31",
+          "0x41A5",
+          "zero_extend8(ES:[BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x2F31, 0x41A5, zero_extend8(ES:[BX]))",
+    "eol": "\"Mute=%d\""
+  },
+  {
+    "site": "0041d5eb",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041d439",
+        "segment": "0x41A5",
+        "format": "UnMute=%d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x2F39",
+          "0x41A5",
+          "zero_extend8(ES:[BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x2F39, 0x41A5, zero_extend8(ES:[BX]))",
+    "eol": "\"UnMute=%d\""
+  },
+  {
+    "site": "0041d910",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041d7f2",
+        "segment": "0x41A5",
+        "format": "Apply Small Mvid Patch ...",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x32F2",
+          "0x41A5",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 56,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "(0x32F2, 0x41A5, 0x0000)",
+    "eol": "\"Apply Small Mvid Patch ...\""
+  },
+  {
+    "site": "0041d9c7",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041d80d",
+        "segment": "0x41A5",
+        "format": "  RL Tx Nvid = 0x%X lower 16",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x330D",
+          "0x41A5",
+          "AX after CALL 0x0041d7a2 at 0x41D9B6"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x330D, 0x41A5, AX after CALL 0x0041d7a2 at 0x41D9B6)",
+    "eol": "\"  RL Tx Nvid = 0x%X lower 16\""
+  },
+  {
+    "site": "0041d9d6",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041d82a",
+        "segment": "0x41A5",
+        "format": "  RL Tx Nvid = 0x%X upper 16",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x332A",
+          "0x41A5",
+          "word ptr [BP + -0x6]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x332A, 0x41A5, word ptr [BP + -0x6])",
+    "eol": "\"  RL Tx Nvid = 0x%X upper 16\""
+  },
+  {
+    "site": "0041da22",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041d847",
+        "segment": "0x41A5",
+        "format": "  RL Tx Mvid = 0x%X lower 16",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x3347",
+          "0x41A5",
+          "AX after CALL 0x0041d7a2 at 0x41DA11"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x3347, 0x41A5, AX after CALL 0x0041d7a2 at 0x41DA11)",
+    "eol": "\"  RL Tx Mvid = 0x%X lower 16\""
+  },
+  {
+    "site": "0041da31",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041d864",
+        "segment": "0x41A5",
+        "format": "  RL Tx Mvid = 0x%X upper 16",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x3364",
+          "0x41A5",
+          "word ptr [BP + -0x2]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x3364, 0x41A5, word ptr [BP + -0x2])",
+    "eol": "\"  RL Tx Mvid = 0x%X upper 16\""
+  },
+  {
+    "site": "0041da52",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041d881",
+        "segment": "0x41A5",
+        "format": "   Sink_Mvid = 0x%X lower 16",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x3381",
+          "0x41A5",
+          "word ptr [BX + 0xac]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x3381, 0x41A5, word ptr [BX + 0xac])",
+    "eol": "\"   Sink_Mvid = 0x%X lower 16\""
+  },
+  {
+    "site": "0041da61",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041d89e",
+        "segment": "0x41A5",
+        "format": "   Sink_Mvid = 0x%X upper 16",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x339E",
+          "0x41A5",
+          "word ptr [BP + -0x2]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x339E, 0x41A5, word ptr [BP + -0x2])",
+    "eol": "\"   Sink_Mvid = 0x%X upper 16\""
+  },
+  {
+    "site": "0041dbef",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041d8bb",
+        "segment": "0x41A5",
+        "format": "  ==>> Cal: New Mvid = 0x%X lower 16",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x33BB",
+          "0x41A5",
+          "word ptr [BP + -0x1c]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x33BB, 0x41A5, word ptr [BP + -0x1c])",
+    "eol": "\"  ==>> Cal: New Mvid = 0x%X lower 16\""
+  },
+  {
+    "site": "0041dbfe",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041d8e0",
+        "segment": "0x41A5",
+        "format": "  ==>> Cal: New Mvid = 0x%X upper 16",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x33E0",
+          "0x41A5",
+          "word ptr [BP + -0x1a]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x33E0, 0x41A5, word ptr [BP + -0x1a])",
+    "eol": "\"  ==>> Cal: New Mvid = 0x%X upper 16\""
+  },
+  {
+    "site": "0041dc89",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041dc09",
+        "segment": "0x41A5",
+        "format": "TxMstSstFeCommonData_ps lower %x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x3709",
+          "0x41A5",
+          "word ptr [0x1f38]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x3709, 0x41A5, word ptr [0x1f38])",
+    "eol": "\"TxMstSstFeCommonData_ps lower %x\""
+  },
+  {
+    "site": "0041dc96",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041dc2a",
+        "segment": "0x41A5",
+        "format": "TxMstSstFeCommonData_ps upper %x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x372A",
+          "0x41A5",
+          "value in DS at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x372A, 0x41A5, value in DS at push)",
+    "eol": "\"TxMstSstFeCommonData_ps upper %x\""
+  },
+  {
+    "site": "0041dcc0",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041dc4b",
+        "segment": "0x41A5",
+        "format": "RxLinkRate %x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x374B",
+          "0x41A5",
+          "word ptr [BP + -0x8]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x374B, 0x41A5, word ptr [BP + -0x8])",
+    "eol": "\"RxLinkRate %x\""
+  },
+  {
+    "site": "0041dccf",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041dc59",
+        "segment": "0x41A5",
+        "format": "TxLinkRate %x",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x3759",
+          "0x41A5",
+          "word ptr [BP + -0xc]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x3759, 0x41A5, word ptr [BP + -0xc])",
+    "eol": "\"TxLinkRate %x\""
+  },
+  {
+    "site": "0041e0b4",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041e07a",
+        "segment": "0x41A5",
+        "format": "I2C Clear",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x3B7A",
+          "0x41A5",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x3B7A, 0x41A5, 0x0000)",
+    "eol": "\"I2C Clear\""
+  },
+  {
+    "site": "0041e15d",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0043af40",
+        "segment": "0x43AF",
+        "format": "DP1.2 Pegasus Lib Version 0.25",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0040",
+          "0x43AF",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0040, 0x43AF, 0x0000)",
+    "eol": "\"DP1.2 Pegasus Lib Version 0.25\""
+  },
+  {
+    "site": "0041e16b",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041e13c",
+        "segment": "0x41E1",
+        "format": "14:25:32  Aug 30 2021",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x003C",
+          "0x41E1",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x003C, 0x41E1, 0x0000)",
+    "eol": "\"14:25:32  Aug 30 2021\""
+  },
+  {
+    "site": "0041e616",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041e5b8",
+        "segment": "0x41E2",
+        "format": "DPCD_REV_ID = 0x%x.",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x03B8",
+          "0x41E2",
+          "zero_extend8(AL after CALLF 0x00424863 at 0x41E601)"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x03B8, 0x41E2, zero_extend8(AL after CALLF 0x00424863 at 0x41E601))",
+    "eol": "\"DPCD_REV_ID = 0x%x.\""
+  },
+  {
+    "site": "0041e646",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041e5cc",
+        "segment": "0x41E2",
+        "format": "Tx Cable Tog %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x03CC",
+          "0x41E2",
+          "zero_extend8([BP + -0x1])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x03CC, 0x41E2, zero_extend8([BP + -0x1]))",
+    "eol": "\"Tx Cable Tog %x\""
+  },
+  {
+    "site": "0041e6b3",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041e658",
+        "segment": "0x41E2",
+        "format": "Cable Connected",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0458",
+          "0x41E2",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "0041e668",
+        "segment": "0x41E2",
+        "format": "Cable Disconnected",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0468",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0458, 0x41E2, 0x0000)\n(0x0468, 0x41E2, 0x0000)",
+    "eol": "\"Cable Connected\"\n\"Cable Disconnected\""
+  },
+  {
+    "site": "0041fb31",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041faf5",
+        "segment": "0x41E2",
+        "format": "**Video  Enabled ** ",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x18F5",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x18F5, 0x41E2, 0x0000)",
+    "eol": "\"**Video  Enabled ** \""
+  },
+  {
+    "site": "0041fb55",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0041fb0a",
+        "segment": "0x41E2",
+        "format": "+Video  Disabled+ ",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x190A",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x190A, 0x41E2, 0x0000)",
+    "eol": "\"+Video  Disabled+ \""
+  },
+  {
+    "site": "0041fec1",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0041fb98",
+        "segment": "0x41E2",
+        "format": "LTF",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x1998",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x1998, 0x41E2, 0x0000)",
+    "eol": "\"LTF\""
+  },
+  {
+    "site": "0042032b",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004202cc",
+        "segment": "0x41E2",
+        "format": "ConfigTbl-LT",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x20CC",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x20CC, 0x41E2, 0x0000)",
+    "eol": "\"ConfigTbl-LT\""
+  },
+  {
+    "site": "004203c6",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004202d9",
+        "segment": "0x41E2",
+        "format": "LT Fail %d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x20D9",
+          "0x41E2",
+          "zero_extend8(ES:[BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x20D9, 0x41E2, zero_extend8(ES:[BX]))",
+    "eol": "\"LT Fail %d\""
+  },
+  {
+    "site": "004203db",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004202e4",
+        "segment": "0x41E2",
+        "format": "LTS %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x20E4",
+          "0x41E2",
+          "zero_extend8([BP + -0x1])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x20E4, 0x41E2, zero_extend8([BP + -0x1]))",
+    "eol": "\"LTS %x\""
+  },
+  {
+    "site": "004204fa",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042049e",
+        "segment": "0x41E2",
+        "format": "DLR Start",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x229E",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x229E, 0x41E2, 0x0000)",
+    "eol": "\"DLR Start\""
+  },
+  {
+    "site": "00420538",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "004204a8",
+        "segment": "0x41E2",
+        "format": "**DLR DPCD Re-write !!",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x22A8",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x22A8, 0x41E2, 0x0000)",
+    "eol": "\"**DLR DPCD Re-write !!\""
+  },
+  {
+    "site": "00420586",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004204bf",
+        "segment": "0x41E2",
+        "format": "DLR Failed PID(%d)",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x22BF",
+          "0x41E2",
+          "zero_extend8(ES:[BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x22BF, 0x41E2, zero_extend8(ES:[BX]))",
+    "eol": "\"DLR Failed PID(%d)\""
+  },
+  {
+    "site": "0042059f",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004204d2",
+        "segment": "0x41E2",
+        "format": "DLR LTS(PID=%d)",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x22D2",
+          "0x41E2",
+          "zero_extend8(ES:[BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x22D2, 0x41E2, zero_extend8(ES:[BX]))",
+    "eol": "\"DLR LTS(PID=%d)\""
+  },
+  {
+    "site": "00420d66",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00420899",
+        "segment": "0x41E2",
+        "format": "Clear DPTX_LL_SPREAD_AMP_SET.",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x2699",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x2699, 0x41E2, 0x0000)",
+    "eol": "\"Clear DPTX_LL_SPREAD_AMP_SET.\""
+  },
+  {
+    "site": "00421265",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004208b7",
+        "segment": "0x41E2",
+        "format": "***LT OK 0x%x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x26B7",
+          "0x41E2",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x26B7, 0x41E2, value in AX at push)",
+    "eol": "\"***LT OK 0x%x\""
+  },
+  {
+    "site": "00421302",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042093c",
+        "segment": "0x41E2",
+        "format": "**LT NG 0x%x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x273C",
+          "0x41E2",
+          "value in AX at push"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x273C, 0x41E2, value in AX at push)",
+    "eol": "\"**LT NG 0x%x\""
+  },
+  {
+    "site": "00421342",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042132e",
+        "segment": "0x41E2",
+        "format": "DLR:Rollbk",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x312E",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x312E, 0x41E2, 0x0000)",
+    "eol": "\"DLR:Rollbk\""
+  },
+  {
+    "site": "00421cc5",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00421faa",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00421ff4",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00421da3",
+        "segment": "0x41E2",
+        "format": "Turn off DP TX%d because of hdcp ",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x3BA3",
+          "0x41E2",
+          "zero_extend8([BP + -0x1])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x3BA3, 0x41E2, zero_extend8([BP + -0x1]))",
+    "eol": "\"Turn off DP TX%d because of hdcp \""
+  },
+  {
+    "site": "0042213a",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "004221c4",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0042229a",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "004222f8",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00422358",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00422429",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0042253a",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00422609",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "004228a1",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00421df3",
+        "segment": "0x41E2",
+        "format": "*FE9",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x3BF3",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x3BF3, 0x41E2, 0x0000)",
+    "eol": "\"*FE9\""
+  },
+  {
+    "site": "00422945",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00422966",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00422d72",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00422dcf",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00422ddf",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00422e0c",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00423c6f",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00423ab4",
+        "segment": "0x41E2",
+        "format": "invalid Tx AP state",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x58B4",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x58B4, 0x41E2, 0x0000)",
+    "eol": "\"invalid Tx AP state\""
+  },
+  {
+    "site": "0042430a",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004242b7",
+        "segment": "0x41E2",
+        "format": "HDCP: Bcaps not available",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x60B7",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x60B7, 0x41E2, 0x0000)",
+    "eol": "\"HDCP: Bcaps not available\""
+  },
+  {
+    "site": "0042440e",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004242d1",
+        "segment": "0x41E2",
+        "format": "Unauthenticated",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x60D1",
+          "0x41E2",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "004242e1",
+        "segment": "0x41E2",
+        "format": "InValid Bksv",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x60E1",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x60D1, 0x41E2, 0x0000)\n(0x60E1, 0x41E2, 0x0000)",
+    "eol": "\"Unauthenticated\"\n\"InValid Bksv\""
+  },
+  {
+    "site": "00425c83",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00425c6b",
+        "segment": "0x41E2",
+        "format": "SST KK",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x7A6B",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x7A6B, 0x41E2, 0x0000)",
+    "eol": "\"SST KK\""
+  },
+  {
+    "site": "00426975",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004268fc",
+        "segment": "0x41E2",
+        "format": "SS DP enable",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x86FC",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x86FC, 0x41E2, 0x0000)",
+    "eol": "\"SS DP enable\""
+  },
+  {
+    "site": "004269be",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00426909",
+        "segment": "0x41E2",
+        "format": "SS DP disable",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x8709",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x8709, 0x41E2, 0x0000)",
+    "eol": "\"SS DP disable\""
+  },
+  {
+    "site": "00427f32",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00427eb3",
+        "segment": "0x41E2",
+        "format": "PHY Automation is detected, and i am in",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x9CB3",
+          "0x41E2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x9CB3, 0x41E2, 0x0000)",
+    "eol": "\"PHY Automation is detected, and i am in\""
+  },
+  {
+    "site": "0042801b",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00427edb",
+        "segment": "0x41E2",
+        "format": "The Test rate detected is= %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x9CDB",
+          "0x41E2",
+          "word ptr [BP + -0x4]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x9CDB, 0x41E2, word ptr [BP + -0x4])",
+    "eol": "\"The Test rate detected is= %x\""
+  },
+  {
+    "site": "00428b93",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00428b6c",
+        "segment": "0x4288",
+        "format": "PortStruct Null",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x036C",
+          "0x4288",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x036C, 0x4288, 0x0000)",
+    "eol": "\"PortStruct Null\""
+  },
+  {
+    "site": "00428f3d",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00428f12",
+        "segment": "0x428E",
+        "format": "RX changing to 1.2a",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0112",
+          "0x428E",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0112, 0x428E, 0x0000)",
+    "eol": "\"RX changing to 1.2a\""
+  },
+  {
+    "site": "0042912c",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004290c9",
+        "segment": "0x4290",
+        "format": "InActive %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x00C9",
+          "0x4290",
+          "sign_extend8(ES:[BX + 0x2])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x00C9, 0x4290, sign_extend8(ES:[BX + 0x2]))",
+    "eol": "\"InActive %x\""
+  },
+  {
+    "site": "004291bf",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004290d5",
+        "segment": "0x4290",
+        "format": "Active %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x00D5",
+          "0x4290",
+          "sign_extend8(ES:[BX + 0x2])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x00D5, 0x4290, sign_extend8(ES:[BX + 0x2]))",
+    "eol": "\"Active %x\""
+  },
+  {
+    "site": "004296a1",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00429604",
+        "segment": "0x4296",
+        "format": "TO ISR",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0004",
+          "0x4296",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0004, 0x4296, 0x0000)",
+    "eol": "\"TO ISR\""
+  },
+  {
+    "site": "004297c8",
+    "wrapper_target": null,
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00429dd8",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00429d8c",
+        "segment": "0x4298",
+        "format": "HDMITX Lib Version %d.%d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x058C",
+          "0x4298",
+          "zero_extend8([BP + -0x2])",
+          "zero_extend8([BP + -0x1])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x058C, 0x4298, zero_extend8([BP + -0x2]), zero_extend8([BP + -0x1]))",
+    "eol": "\"HDMITX Lib Version %d.%d\""
+  },
+  {
+    "site": "00429de6",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00429da5",
+        "segment": "0x4298",
+        "format": "11:14:44  Dec 27 2019",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x05A5",
+          "0x4298",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x05A5, 0x4298, 0x0000)",
+    "eol": "\"11:14:44  Dec 27 2019\""
+  },
+  {
+    "site": "0042ba4b",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042b8eb",
+        "segment": "0x42B8",
+        "format": "CRC Fail Calc %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x00EB",
+          "0x42B8",
+          "zero_extend8(AL after CALLF 0x00437f62 at 0x42BA1B)"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x00EB, 0x42B8, zero_extend8(AL after CALLF 0x00437f62 at 0x42BA1B))",
+    "eol": "\"CRC Fail Calc %x\""
+  },
+  {
+    "site": "0042bbdc",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042b903",
+        "segment": "0x42B8",
+        "format": "T = %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0103",
+          "0x42B8",
+          "sign_extend8([BP + 0xa])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0103, 0x42B8, sign_extend8([BP + 0xa]))",
+    "eol": "\"T = %x\""
+  },
+  {
+    "site": "0042bcb0",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042b8de",
+        "segment": "0x42B8",
+        "format": "WrongPort %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x00DE",
+          "0x42B8",
+          "zero_extend8(ES:[BX + 0x34])"
+        ]
+      },
+      {
+        "address": "0042b8fc",
+        "segment": "0x42B8",
+        "format": "MSG %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x00FC",
+          "0x42B8",
+          "zero_extend8([BP + -0x7])"
+        ]
+      },
+      {
+        "address": "0042b94a",
+        "segment": "0x42B8",
+        "format": "MT CRC ERR",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x014A",
+          "0x42B8",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x00DE, 0x42B8, zero_extend8(ES:[BX + 0x34]))\n(0x00FC, 0x42B8, zero_extend8([BP + -0x7]))\n(0x014A, 0x42B8, 0x0000)",
+    "eol": "\"WrongPort %x\"\n\"MSG %x\"\n\"MT CRC ERR\""
+  },
+  {
+    "site": "0042bcf1",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042bcc1",
+        "segment": "0x42B8",
+        "format": "QP exec",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x04C1",
+          "0x42B8",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x04C1, 0x42B8, 0x0000)",
+    "eol": "\"QP exec\""
+  },
+  {
+    "site": "0042d6a3",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042d588",
+        "segment": "0x42D2",
+        "format": "***DEL DPCD TS Table of next BR***",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0388",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0388, 0x42D2, 0x0000)",
+    "eol": "\"***DEL DPCD TS Table of next BR***\""
+  },
+  {
+    "site": "0042decd",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042de3b",
+        "segment": "0x42D2",
+        "format": "Deleting right to left clone",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0C3B",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0C3B, 0x42D2, 0x0000)",
+    "eol": "\"Deleting right to left clone\""
+  },
+  {
+    "site": "0042dee7",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042de58",
+        "segment": "0x42D2",
+        "format": "Deleting left to right clone",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0C58",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0C58, 0x42D2, 0x0000)",
+    "eol": "\"Deleting left to right clone\""
+  },
+  {
+    "site": "0042df79",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042df1b",
+        "segment": "0x42D2",
+        "format": "Cloning from right to left",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0D1B",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0D1B, 0x42D2, 0x0000)",
+    "eol": "\"Cloning from right to left\""
+  },
+  {
+    "site": "0042df9c",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042df36",
+        "segment": "0x42D2",
+        "format": "Cloning from left to right",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0D36",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0D36, 0x42D2, 0x0000)",
+    "eol": "\"Cloning from left to right\""
+  },
+  {
+    "site": "0042e363",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042dfdc",
+        "segment": "0x42D2",
+        "format": "\t   Deleting stream cloned on left",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0DDC",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0DDC, 0x42D2, 0x0000)",
+    "eol": "\"\\t   Deleting stream cloned on left\""
+  },
+  {
+    "site": "0042e395",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042dfff",
+        "segment": "0x42D2",
+        "format": "\t   Deleting right stream ==> clone left stream to right",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0DFF",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0DFF, 0x42D2, 0x0000)",
+    "eol": "\"\\t   Deleting right stream ==> clone left stream to right\""
+  },
+  {
+    "site": "0042e3c0",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042e038",
+        "segment": "0x42D2",
+        "format": "\t   Deleting stream cloned on right",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0E38",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0E38, 0x42D2, 0x0000)",
+    "eol": "\"\\t   Deleting stream cloned on right\""
+  },
+  {
+    "site": "0042e403",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042e05c",
+        "segment": "0x42D2",
+        "format": "\t\t   Deleting left stream ==> clone right stream to left",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0E5C",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0E5C, 0x42D2, 0x0000)",
+    "eol": "\"\\t\\t   Deleting left stream ==> clone right stream to left\""
+  },
+  {
+    "site": "0042e4a4",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042e095",
+        "segment": "0x42D2",
+        "format": "     Allocating a stream to right ==> delete clone of left to right",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0E95",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0E95, 0x42D2, 0x0000)",
+    "eol": "\"     Allocating a stream to right ==> delete clone of left to right\""
+  },
+  {
+    "site": "0042e4b6",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042e0d9",
+        "segment": "0x42D2",
+        "format": "     Allocating a stream to left ==> delete clone of right to left",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0ED9",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0ED9, 0x42D2, 0x0000)",
+    "eol": "\"     Allocating a stream to left ==> delete clone of right to left\""
+  },
+  {
+    "site": "0042e56e",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042e11c",
+        "segment": "0x42D2",
+        "format": "\t  Allocating a stream on right ==> no left stream so clone right to left",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0F1C",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0F1C, 0x42D2, 0x0000)",
+    "eol": "\"\\t  Allocating a stream on right ==> no left stream so clone right to left\""
+  },
+  {
+    "site": "0042e59d",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042e166",
+        "segment": "0x42D2",
+        "format": "\t  Allocating a stream on left ==> no right stream so clone left to right",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0F66",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0F66, 0x42D2, 0x0000)",
+    "eol": "\"\\t  Allocating a stream on left ==> no right stream so clone left to right\""
+  },
+  {
+    "site": "0042eb0c",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0042ed83",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0042f3a9",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0042f1c7",
+        "segment": "0x42D2",
+        "format": "Time Up",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x1FC7",
+          "0x42D2",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x1FC7, 0x42D2, 0x0000)",
+    "eol": "\"Time Up\""
+  },
+  {
+    "site": "00430574",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0043058a",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004303b8",
+        "segment": "0x42F7",
+        "format": "********************************Mt_stopbit=0x%x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0CB8",
+          "0x42F7",
+          "zero_extend8([BX + 0x38])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0CB8, 0x42F7, zero_extend8([BX + 0x38]))",
+    "eol": "\"********************************Mt_stopbit=0x%x\""
+  },
+  {
+    "site": "00430798",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004303e8",
+        "segment": "0x42F7",
+        "format": "************************HPD long pulse",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0CE8",
+          "0x42F7",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0CE8, 0x42F7, 0x0000)",
+    "eol": "\"************************HPD long pulse\""
+  },
+  {
+    "site": "00431f2e",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00431efc",
+        "segment": "0x42F7",
+        "format": "NAK for UNKNOWN message",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x27FC",
+          "0x42F7",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x27FC, 0x42F7, 0x0000)",
+    "eol": "\"NAK for UNKNOWN message\""
+  },
+  {
+    "site": "004323ee",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "0043279d",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "004327e2",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0043202f",
+        "segment": "0x42F7",
+        "format": "Unknown Message Request (%d)",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x292F",
+          "0x42F7",
+          "word ptr [BP + -0xe]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x292F, 0x42F7, word ptr [BP + -0xe])",
+    "eol": "\"Unknown Message Request (%d)\""
+  },
+  {
+    "site": "00432afa",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004328d6",
+        "segment": "0x42F7",
+        "format": "DataPtr =%x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x31D6",
+          "0x42F7",
+          "word ptr [BP + 0x6]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x31D6, 0x42F7, word ptr [BP + 0x6])",
+    "eol": "\"DataPtr =%x\""
+  },
+  {
+    "site": "00432d4a",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00432bd0",
+        "segment": "0x42F7",
+        "format": "Resource Status Notify Construct",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x34D0",
+          "0x42F7",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x34D0, 0x42F7, 0x0000)",
+    "eol": "\"Resource Status Notify Construct\""
+  },
+  {
+    "site": "00432de9",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00432d5a",
+        "segment": "0x42F7",
+        "format": "Internal coding error: Invalid BU_DeviceType",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x365A",
+          "0x42F7",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x365A, 0x42F7, 0x0000)",
+    "eol": "\"Internal coding error: Invalid BU_DeviceType\""
+  },
+  {
+    "site": "00432f80",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00432fa3",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00433dcf",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00433d2e",
+        "segment": "0x433C",
+        "format": "No DR free buffer %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x012E",
+          "0x433C",
+          "word ptr [BX + 0x12]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x012E, 0x433C, word ptr [BX + 0x12])",
+    "eol": "\"No DR free buffer %x\""
+  },
+  {
+    "site": "00433e6e",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00433dd9",
+        "segment": "0x433C",
+        "format": "No freeUp rep",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x01D9",
+          "0x433C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x01D9, 0x433C, 0x0000)",
+    "eol": "\"No freeUp rep\""
+  },
+  {
+    "site": "00433ee6",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00433e78",
+        "segment": "0x433C",
+        "format": "Invalif Buff Type",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0278",
+          "0x433C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0278, 0x433C, 0x0000)",
+    "eol": "\"Invalif Buff Type\""
+  },
+  {
+    "site": "004342a4",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "00434070",
+        "segment": "0x433C",
+        "format": "BU_I2CMccsRead",
+        "basis": "diagnostic group",
+        "string_arguments": [],
+        "values": [
+          "0x0470",
+          "0x433C",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0470, 0x433C, 0x0000)",
+    "eol": "\"BU_I2CMccsRead\""
+  },
+  {
+    "site": "00436ef9",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00436e0e",
+        "segment": "0x436E",
+        "format": "Invalid DnReq Offset",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x000E",
+          "0x436E",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x000E, 0x436E, 0x0000)",
+    "eol": "\"Invalid DnReq Offset\""
+  },
+  {
+    "site": "0043713c",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0043706a",
+        "segment": "0x436E",
+        "format": "Invalid UpReq Offset",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x026A",
+          "0x436E",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x026A, 0x436E, 0x0000)",
+    "eol": "\"Invalid UpReq Offset\""
+  },
+  {
+    "site": "004372a9",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0043726c",
+        "segment": "0x4372",
+        "format": "Pointer to item to append invalid",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x006C",
+          "0x4372",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x006C, 0x4372, 0x0000)",
+    "eol": "\"Pointer to item to append invalid\""
+  },
+  {
+    "site": "004373d9",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00437311",
+        "segment": "0x4372",
+        "format": "Nothing to delete",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0111",
+          "0x4372",
+          "0x0000"
+        ]
+      },
+      {
+        "address": "00437323",
+        "segment": "0x4372",
+        "format": "Item to delete not found",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0123",
+          "0x4372",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0111, 0x4372, 0x0000)\n(0x0123, 0x4372, 0x0000)",
+    "eol": "\"Nothing to delete\"\n\"Item to delete not found\""
+  },
+  {
+    "site": "0043761d",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004374a9",
+        "segment": "0x4374",
+        "format": "Err:BufferType wrong %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x00A9",
+          "0x4374",
+          "sign_extend8([BP + 0x6])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x00A9, 0x4374, sign_extend8([BP + 0x6]))",
+    "eol": "\"Err:BufferType wrong %x\""
+  },
+  {
+    "site": "004377d4",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00437754",
+        "segment": "0x4374",
+        "format": "CRC Fail Retry",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0354",
+          "0x4374",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0354, 0x4374, 0x0000)",
+    "eol": "\"CRC Fail Retry\""
+  },
+  {
+    "site": "00437aff",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00437a64",
+        "segment": "0x4378",
+        "format": "ParseFwdTXMsg(): Unable to obtain a free forward message buffer",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0264",
+          "0x4378",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0264, 0x4378, 0x0000)",
+    "eol": "\"ParseFwdTXMsg(): Unable to obtain a free forward message buffer\""
+  },
+  {
+    "site": "00437d01",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00437b09",
+        "segment": "0x4378",
+        "format": "SB_ParseFwdTXMsg(): Unable to obtain a free forward message buffer",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0309",
+          "0x4378",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0309, 0x4378, 0x0000)",
+    "eol": "\"SB_ParseFwdTXMsg(): Unable to obtain a free forward message buffer\""
+  },
+  {
+    "site": "00438210",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004380c2",
+        "segment": "0x4380",
+        "format": "L Prime Error",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x00C2",
+          "0x4380",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x00C2, 0x4380, 0x0000)",
+    "eol": "\"L Prime Error\""
+  },
+  {
+    "site": "0043821e",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004380d0",
+        "segment": "0x4380",
+        "format": "*Reply*",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x00D0",
+          "0x4380",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x00D0, 0x4380, 0x0000)",
+    "eol": "\"*Reply*\""
+  },
+  {
+    "site": "0043823f",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004380d8",
+        "segment": "0x4380",
+        "format": "An %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x00D8",
+          "0x4380",
+          "zero_extend8([BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x00D8, 0x4380, zero_extend8([BX]))",
+    "eol": "\"An %x\""
+  },
+  {
+    "site": "00438256",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00438277",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004380e1",
+        "segment": "0x4380",
+        "format": "Bksv %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x00E1",
+          "0x4380",
+          "zero_extend8([BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x00E1, 0x4380, zero_extend8([BX]))",
+    "eol": "\"Bksv %x\""
+  },
+  {
+    "site": "0043828e",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "004382ae",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004380ec",
+        "segment": "0x4380",
+        "format": "M0 %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x00EC",
+          "0x4380",
+          "word ptr [BX]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x00EC, 0x4380, word ptr [BX])",
+    "eol": "\"M0 %x\""
+  },
+  {
+    "site": "004382c5",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "004382e6",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004380f5",
+        "segment": "0x4380",
+        "format": "V0 %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x00F5",
+          "0x4380",
+          "zero_extend8([BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x00F5, 0x4380, zero_extend8([BX]))",
+    "eol": "\"V0 %x\""
+  },
+  {
+    "site": "004382fd",
+    "wrapper_target": "004297b5",
+    "paths": [],
+    "unresolved_paths": 1,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "one or more format pointers need review"
+    ],
+    "pre": "",
+    "eol": ""
+  },
+  {
+    "site": "00438319",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "004380fe",
+        "segment": "0x4380",
+        "format": "Nonce %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x00FE",
+          "0x4380",
+          "zero_extend8([BX + SI])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x00FE, 0x4380, zero_extend8([BX + SI]))",
+    "eol": "\"Nonce %x\""
+  },
+  {
+    "site": "00438331",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438107",
+        "segment": "0x4380",
+        "format": "SS %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0107",
+          "0x4380",
+          "word ptr [BP + 0x6]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0107, 0x4380, word ptr [BP + 0x6])",
+    "eol": "\"SS %x\""
+  },
+  {
+    "site": "00438343",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "0043810d",
+        "segment": "0x4380",
+        "format": "Streamid %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x010D",
+          "0x4380",
+          "zero_extend8([BP + 0xa])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x010D, 0x4380, zero_extend8([BP + 0xa]))",
+    "eol": "\"Streamid %x\""
+  },
+  {
+    "site": "00438361",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438119",
+        "segment": "0x4380",
+        "format": "!!L Match**** ",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0119",
+          "0x4380",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0119, 0x4380, 0x0000)",
+    "eol": "\"!!L Match**** \""
+  },
+  {
+    "site": "004383d8",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0043836f",
+        "segment": "0x4380",
+        "format": "DP++ @%d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x036F",
+          "0x4380",
+          "zero_extend8(ES:[BX])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x036F, 0x4380, zero_extend8(ES:[BX]))",
+    "eol": "\"DP++ @%d\""
+  },
+  {
+    "site": "004384e2",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438378",
+        "segment": "0x4380",
+        "format": "Hdcp Status %X",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0378",
+          "0x4380",
+          "AX after CALLF 0x00422ede at 0x4384D6"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0378, 0x4380, AX after CALLF 0x00422ede at 0x4384D6)",
+    "eol": "\"Hdcp Status %X\""
+  },
+  {
+    "site": "00438775",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438387",
+        "segment": "0x4380",
+        "format": "done %x",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0387",
+          "0x4380",
+          "zero_extend8([BP + 0xc])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0387, 0x4380, zero_extend8([BP + 0xc]))",
+    "eol": "\"done %x\""
+  },
+  {
+    "site": "00438d87",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438b8f",
+        "segment": "0x4380",
+        "format": "invalid Stream ID",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0B8F",
+          "0x4380",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes"
+    ],
+    "pre": "(0x0B8F, 0x4380, 0x0000)",
+    "eol": "\"invalid Stream ID\""
+  },
+  {
+    "site": "00438ea5",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438dd8",
+        "segment": "0x4380",
+        "format": "! %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0DD8",
+          "0x4380",
+          "zero_extend8(ES:[BX + 0x1])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0DD8, 0x4380, zero_extend8(ES:[BX + 0x1]))",
+    "eol": "\"! %x\""
+  },
+  {
+    "site": "00438eca",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438de2",
+        "segment": "0x4380",
+        "format": "* %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0DE2",
+          "0x4380",
+          "word ptr [BP + -0x8]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0DE2, 0x4380, word ptr [BP + -0x8])",
+    "eol": "\"* %x\""
+  },
+  {
+    "site": "00438fab",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438de7",
+        "segment": "0x4380",
+        "format": "All reply false %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0DE7",
+          "0x4380",
+          "word ptr [BP + -0x12]"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0DE7, 0x4380, word ptr [BP + -0x12])",
+    "eol": "\"All reply false %x\""
+  },
+  {
+    "site": "00438fc9",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438dfa",
+        "segment": "0x4380",
+        "format": "All reply false -id %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0DFA",
+          "0x4380",
+          "zero_extend8([BX + DI + 0xc])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0DFA, 0x4380, zero_extend8([BX + DI + 0xc]))",
+    "eol": "\"All reply false -id %x\""
+  },
+  {
+    "site": "00438fe4",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438e11",
+        "segment": "0x4380",
+        "format": "All reply false -Stream id %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0E11",
+          "0x4380",
+          "zero_extend8([BX + DI + 0xd])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0E11, 0x4380, zero_extend8([BX + DI + 0xd]))",
+    "eol": "\"All reply false -Stream id %x\""
+  },
+  {
+    "site": "00439005",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438e2f",
+        "segment": "0x4380",
+        "format": "All reply false -id %x",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0E2F",
+          "0x4380",
+          "zero_extend8([BX + DI + 0xc])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0E2F, 0x4380, zero_extend8([BX + DI + 0xc]))",
+    "eol": "\"All reply false -id %x\""
+  },
+  {
+    "site": "00439055",
+    "wrapper_target": "004297b5",
+    "paths": [
+      {
+        "address": "00438e46",
+        "segment": "0x4380",
+        "format": "All reply rxed ",
+        "basis": "unique printable candidate",
+        "string_arguments": [],
+        "values": [
+          "0x0E46",
+          "0x4380",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [
+      "requires a live direct reference with matching bytes",
+      "selector has only a printable-string match"
+    ],
+    "pre": "(0x0E46, 0x4380, 0x0000)",
+    "eol": "\"All reply rxed \""
+  },
+  {
+    "site": "0043e18e",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0043e112",
+        "segment": "0x43E0",
+        "format": "Sig OK",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0112",
+          "0x43E0",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0112, 0x43E0, 0x0000)",
+    "eol": "\"Sig OK\""
+  },
+  {
+    "site": "0043e27d",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0043e225",
+        "segment": "0x43E0",
+        "format": "ISP_Flash=%d",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0225",
+          "0x43E0",
+          "zero_extend8([0xd07])"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0225, 0x43E0, zero_extend8([0xd07]))",
+    "eol": "\"ISP_Flash=%d\""
+  },
+  {
+    "site": "0043e799",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0043e6f3",
+        "segment": "0x43E5",
+        "format": "Forced Execution enters",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x01F3",
+          "0x43E5",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x01F3, 0x43E5, 0x0000)",
+    "eol": "\"Forced Execution enters\""
+  },
+  {
+    "site": "0043ef08",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0043f320",
+        "segment": "0x43F3",
+        "format": "Pegasus Boot Code v1.1",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x0020",
+          "0x43F3"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x0020, 0x43F3)",
+    "eol": "\"Pegasus Boot Code v1.1\""
+  },
+  {
+    "site": "0043ef16",
+    "wrapper_target": null,
+    "paths": [
+      {
+        "address": "0043eee9",
+        "segment": "0x43EE",
+        "format": "09:44:33  Feb  5 2016",
+        "string_arguments": [],
+        "basis": "traced",
+        "values": [
+          "0x00E9",
+          "0x43EE",
+          "0x0000"
+        ]
+      }
+    ],
+    "unresolved_paths": 0,
+    "hold_reasons": [],
+    "pre": "(0x00E9, 0x43EE, 0x0000)",
+    "eol": "\"09:44:33  Feb  5 2016\""
+  }
+]
