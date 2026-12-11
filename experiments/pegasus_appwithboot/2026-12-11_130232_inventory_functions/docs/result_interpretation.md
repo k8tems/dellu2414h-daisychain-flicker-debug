@@ -32,7 +32,9 @@ tracing the interrupt path.
 
 **27 direct call targets are absent from the live Ghidra function list.**
 All 27 also match one of the two prologues and have the corresponding
-reachable far-return epilogue. In the CSV their `ghidra_name` is empty,
+reachable far-return epilogue. [All 27 candidates](missing_functions.md)
+
+In the CSV their `ghidra_name` is empty,
 `entry_support` starts with `direct call`, and `matching_epilogue` is
 `True`.
 
@@ -52,7 +54,9 @@ sites. [Ghidra spot checks](../artifacts/ghidra_spot_checks.json)
 The review list identifies 325 additional pattern candidates with a
 reachable return and one without a verified return. They lack the
 independent support of a discovered direct call or an existing listing
-entry. Five existing Ghidra entries are flagged, including three in FF
+entry. [List of 325 lower-confidence candidates](low_confidence_functions.md)
+
+Five existing Ghidra entries are flagged, including three in FF
 fill and two case labels that fall inside instructions decoded from
 another entry. A boundary conflict records competing evidence for manual
 review.
