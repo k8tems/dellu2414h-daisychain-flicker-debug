@@ -62,6 +62,7 @@ docs/
    │     │  ├─ main_loop.md
    │     │  └─ interrupts.md
    │     └─ pegasus_appwithboot/
+   │        ├─ chip_debug_app_ktdpisp.md
    │        └─ sections.md
    └─ xtw100/
       ├─ pin_alignment.md
@@ -103,6 +104,7 @@ clear subject grouping improves navigation.
 | Review Ubuntu/nouveau DP 1.2 MST initialization behavior | `dell_u2414h/daisychain_experiments/ubuntu_nouveau.md` | The linked experiment result interpretation and artifacts |
 | Analyze the Dell U2414H firmware image | `dell_u2414h/firmware/a25l040a/firmware.md` | The focused firmware document matching the question |
 | Locate application code, boot code, initialized data, or EDIDs in the Pegasus image | [Pegasus firmware sections](dell_u2414h/firmware/pegasus_appwithboot/sections.md) | The linked region-mapping experiment |
+| Look up Pegasus DPCD, GProbe, or ISP mailbox addresses used by KtdpIsp.exe | [Pegasus chip debug accesses](dell_u2414h/firmware/pegasus_appwithboot/chip_debug_app_ktdpisp.md) | The linked host tool analysis |
 | Resolve Turbo186 far transfers or map PM25LD020 flash offsets | [Segmented addressing](firmware/pm25ld020/segmented_addressing.md) | The linked base-address experiment |
 | Investigate unresolved `FF00` calls in the PM25LD020 image | [Segmented addressing](firmware/pm25ld020/segmented_addressing.md) | [STDP4320 internal ROM investigation](firmware/pm25ld020/STDP4320_ROM.md) |
 | Review or annotate PM25LD020 debug formatter calls | [Debug string comment convention](firmware/pm25ld020/debug_string_comment_convention.md) | The linked annotation experiment |
