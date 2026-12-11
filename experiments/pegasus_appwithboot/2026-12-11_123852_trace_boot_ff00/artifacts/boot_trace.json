@@ -1,0 +1,6152 @@
+{
+  "entry": 4456384,
+  "boot_ranges": [
+    [
+      4448192,
+      4452128
+    ],
+    [
+      4456384,
+      4456404
+    ]
+  ],
+  "state_count": 216,
+  "max_call_depth": 24,
+  "decoded": [
+    {
+      "address": 4456384,
+      "bytes": "b8 00 00",
+      "mnemonic": "MOV",
+      "text": "MOV AX,0x0",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4456387,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4456387,
+      "bytes": "8e d8",
+      "mnemonic": "MOV",
+      "text": "MOV DS,AX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4456389,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4456389,
+      "bytes": "c7 06 c0 c9 3a 04",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [0xc9c0],0x43a",
+      "size": 6,
+      "targets": [],
+      "fallthrough": 4456395,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4456395,
+      "bytes": "90",
+      "mnemonic": "NOP",
+      "text": "NOP",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4456396,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4456396,
+      "bytes": "90",
+      "mnemonic": "NOP",
+      "text": "NOP",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4456397,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4456397,
+      "bytes": "90",
+      "mnemonic": "NOP",
+      "text": "NOP",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4456398,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4456398,
+      "bytes": "90",
+      "mnemonic": "NOP",
+      "text": "NOP",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4456399,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4456399,
+      "bytes": "ea 1e 00 e0 43",
+      "mnemonic": "JMPF",
+      "text": "JMPF 0x0043e01e",
+      "size": 5,
+      "targets": [
+        4448286
+      ],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": 17376,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448286,
+      "bytes": "b8 00 00",
+      "mnemonic": "MOV",
+      "text": "MOV AX,0x0",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448289,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448289,
+      "bytes": "8e d0",
+      "mnemonic": "MOV",
+      "text": "MOV SS,AX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448291,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448291,
+      "bytes": "8e d8",
+      "mnemonic": "MOV",
+      "text": "MOV DS,AX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448293,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448293,
+      "bytes": "8e c0",
+      "mnemonic": "MOV",
+      "text": "MOV ES,AX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448295,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448295,
+      "bytes": "bc 00 80",
+      "mnemonic": "MOV",
+      "text": "MOV SP,0x8000",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448298,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448298,
+      "bytes": "b8 f0 43",
+      "mnemonic": "MOV",
+      "text": "MOV AX,0x43f0",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448301,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448301,
+      "bytes": "8e d8",
+      "mnemonic": "MOV",
+      "text": "MOV DS,AX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448303,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448303,
+      "bytes": "be 00 00",
+      "mnemonic": "MOV",
+      "text": "MOV SI,0x0",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448306,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448306,
+      "bytes": "bf 00 0d",
+      "mnemonic": "MOV",
+      "text": "MOV DI,0xd00",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448309,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448309,
+      "bytes": "b9 02 0d",
+      "mnemonic": "MOV",
+      "text": "MOV CX,0xd02",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448312,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448312,
+      "bytes": "2b cf",
+      "mnemonic": "SUB",
+      "text": "SUB CX,DI",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448314,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448314,
+      "bytes": "d1 e9",
+      "mnemonic": "SHR",
+      "text": "SHR CX,0x1",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448316,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448316,
+      "bytes": "f3 a5",
+      "mnemonic": "MOVSW.REP",
+      "text": "MOVSW.REP ES:DI,SI",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448318,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448318,
+      "bytes": "33 c0",
+      "mnemonic": "XOR",
+      "text": "XOR AX,AX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448320,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448320,
+      "bytes": "bf 02 0d",
+      "mnemonic": "MOV",
+      "text": "MOV DI,0xd02",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448323,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448323,
+      "bytes": "8b cc",
+      "mnemonic": "MOV",
+      "text": "MOV CX,SP",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448325,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448325,
+      "bytes": "83 e9 01",
+      "mnemonic": "SUB",
+      "text": "SUB CX,0x1",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448328,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448328,
+      "bytes": "2b cf",
+      "mnemonic": "SUB",
+      "text": "SUB CX,DI",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448330,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448330,
+      "bytes": "d1 e9",
+      "mnemonic": "SHR",
+      "text": "SHR CX,0x1",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448332,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448332,
+      "bytes": "e3 02",
+      "mnemonic": "JCXZ",
+      "text": "JCXZ 0x0043e050",
+      "size": 2,
+      "targets": [
+        4448336
+      ],
+      "fallthrough": 4448334,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448336,
+      "bytes": "b8 00 00",
+      "mnemonic": "MOV",
+      "text": "MOV AX,0x0",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448339,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448334,
+      "bytes": "f3 ab",
+      "mnemonic": "STOSW.REP",
+      "text": "STOSW.REP ES:DI",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448336,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448339,
+      "bytes": "8e d8",
+      "mnemonic": "MOV",
+      "text": "MOV DS,AX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448341,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448341,
+      "bytes": "fd",
+      "mnemonic": "STD",
+      "text": "STD",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448342,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448342,
+      "bytes": "b8 55 55",
+      "mnemonic": "MOV",
+      "text": "MOV AX,0x5555",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448345,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448345,
+      "bytes": "bf fe 7f",
+      "mnemonic": "MOV",
+      "text": "MOV DI,0x7ffe",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448348,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448348,
+      "bytes": "b9 00 04",
+      "mnemonic": "MOV",
+      "text": "MOV CX,0x400",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448351,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448351,
+      "bytes": "f3 ab",
+      "mnemonic": "STOSW.REP",
+      "text": "STOSW.REP ES:DI",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448353,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448353,
+      "bytes": "fc",
+      "mnemonic": "CLD",
+      "text": "CLD",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448354,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448354,
+      "bytes": "bd 00 00",
+      "mnemonic": "MOV",
+      "text": "MOV BP,0x0",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448357,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448357,
+      "bytes": "9a 99 02 e0 43",
+      "mnemonic": "CALLF",
+      "text": "CALLF 0x0043e299",
+      "size": 5,
+      "targets": [
+        4448921
+      ],
+      "fallthrough": 4448362,
+      "is_call": true,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": 17376,
+      "pcode_store_count": 2
+    },
+    {
+      "address": 4448921,
+      "bytes": "c8 04 00 00",
+      "mnemonic": "ENTER",
+      "text": "ENTER 0x4,0x0",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448925,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448925,
+      "bytes": "c7 46 fe 00 43",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [BP + -0x2],0x4300",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448930,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448930,
+      "bytes": "c7 46 fc f0 df",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [BP + -0x4],0xdff0",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448935,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448935,
+      "bytes": "ff 76 fe",
+      "mnemonic": "PUSH",
+      "text": "PUSH word ptr [BP + -0x2]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448938,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448938,
+      "bytes": "ff 76 fc",
+      "mnemonic": "PUSH",
+      "text": "PUSH word ptr [BP + -0x4]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448941,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448941,
+      "bytes": "0e",
+      "mnemonic": "PUSH",
+      "text": "PUSH CS",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448942,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448942,
+      "bytes": "e8 68 fe",
+      "mnemonic": "CALL",
+      "text": "CALL 0x0043e119",
+      "size": 3,
+      "targets": [
+        4448537
+      ],
+      "fallthrough": 4448945,
+      "is_call": true,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448537,
+      "bytes": "c8 10 00 00",
+      "mnemonic": "ENTER",
+      "text": "ENTER 0x10,0x0",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448541,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448541,
+      "bytes": "56",
+      "mnemonic": "PUSH",
+      "text": "PUSH SI",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448542,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448542,
+      "bytes": "57",
+      "mnemonic": "PUSH",
+      "text": "PUSH DI",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448543,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448543,
+      "bytes": "8d 46 f6",
+      "mnemonic": "LEA",
+      "text": "LEA AX,[BP + -0xa]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448546,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448546,
+      "bytes": "16",
+      "mnemonic": "PUSH",
+      "text": "PUSH SS",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448547,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448547,
+      "bytes": "50",
+      "mnemonic": "PUSH",
+      "text": "PUSH AX",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448548,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448548,
+      "bytes": "0e",
+      "mnemonic": "PUSH",
+      "text": "PUSH CS",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448549,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448549,
+      "bytes": "68 08 01",
+      "mnemonic": "PUSH",
+      "text": "PUSH 0x108",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448552,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448552,
+      "bytes": "b9 08 00",
+      "mnemonic": "MOV",
+      "text": "MOV CX,0x8",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448555,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448555,
+      "bytes": "9a 7e 00 e0 43",
+      "mnemonic": "CALLF",
+      "text": "CALLF 0x0043e07e",
+      "size": 5,
+      "targets": [
+        4448382
+      ],
+      "fallthrough": 4448560,
+      "is_call": true,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": 17376,
+      "pcode_store_count": 2
+    },
+    {
+      "address": 4448382,
+      "bytes": "55",
+      "mnemonic": "PUSH",
+      "text": "PUSH BP",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448383,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448383,
+      "bytes": "8b ec",
+      "mnemonic": "MOV",
+      "text": "MOV BP,SP",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448385,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448385,
+      "bytes": "56",
+      "mnemonic": "PUSH",
+      "text": "PUSH SI",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448386,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448386,
+      "bytes": "57",
+      "mnemonic": "PUSH",
+      "text": "PUSH DI",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448387,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448387,
+      "bytes": "1e",
+      "mnemonic": "PUSH",
+      "text": "PUSH DS",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448388,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448388,
+      "bytes": "c5 76 06",
+      "mnemonic": "LDS",
+      "text": "LDS SI,[BP + 0x6]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448391,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448391,
+      "bytes": "c4 7e 0a",
+      "mnemonic": "LES",
+      "text": "LES DI,[BP + 0xa]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448394,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448394,
+      "bytes": "fc",
+      "mnemonic": "CLD",
+      "text": "CLD",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448395,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448395,
+      "bytes": "d1 e9",
+      "mnemonic": "SHR",
+      "text": "SHR CX,0x1",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448397,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448397,
+      "bytes": "f3 a5",
+      "mnemonic": "MOVSW.REP",
+      "text": "MOVSW.REP ES:DI,SI",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448399,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448399,
+      "bytes": "13 c9",
+      "mnemonic": "ADC",
+      "text": "ADC CX,CX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448401,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448401,
+      "bytes": "f3 a4",
+      "mnemonic": "MOVSB.REP",
+      "text": "MOVSB.REP ES:DI,SI",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448403,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448403,
+      "bytes": "1f",
+      "mnemonic": "POP",
+      "text": "POP DS",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448404,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448404,
+      "bytes": "5f",
+      "mnemonic": "POP",
+      "text": "POP DI",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448405,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448405,
+      "bytes": "5e",
+      "mnemonic": "POP",
+      "text": "POP SI",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448406,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448406,
+      "bytes": "5d",
+      "mnemonic": "POP",
+      "text": "POP BP",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448407,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448407,
+      "bytes": "ca 08 00",
+      "mnemonic": "RETF",
+      "text": "RETF 0x8",
+      "size": 3,
+      "targets": [],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": true,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448560,
+      "bytes": "8b 56 08",
+      "mnemonic": "MOV",
+      "text": "MOV DX,word ptr [BP + 0x8]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448563,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448563,
+      "bytes": "8b 46 06",
+      "mnemonic": "MOV",
+      "text": "MOV AX,word ptr [BP + 0x6]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448566,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448566,
+      "bytes": "89 56 f4",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [BP + -0xc],DX",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448569,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448569,
+      "bytes": "89 46 f2",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [BP + -0xe],AX",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448572,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448572,
+      "bytes": "2e a1 10 01",
+      "mnemonic": "MOV",
+      "text": "MOV AX,CS:[0x110]",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448576,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448576,
+      "bytes": "89 46 f0",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [BP + -0x10],AX",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448579,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448579,
+      "bytes": "c6 46 ff 00",
+      "mnemonic": "MOV",
+      "text": "MOV byte ptr [BP + -0x1],0x0",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448583,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448583,
+      "bytes": "c4 5e f2",
+      "mnemonic": "LES",
+      "text": "LES BX,[BP + -0xe]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448586,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448586,
+      "bytes": "26 80 3f 50",
+      "mnemonic": "CMP",
+      "text": "CMP byte ptr ES:[BX],0x50",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448590,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448590,
+      "bytes": "75 46",
+      "mnemonic": "JNZ",
+      "text": "JNZ 0x0043e196",
+      "size": 2,
+      "targets": [
+        4448662
+      ],
+      "fallthrough": 4448592,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448662,
+      "bytes": "c7 46 f4 00 47",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [BP + -0xc],0x4700",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448667,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448592,
+      "bytes": "26 80 7f 01 45",
+      "mnemonic": "CMP",
+      "text": "CMP byte ptr ES:[BX + 0x1],0x45",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448597,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448667,
+      "bytes": "c7 46 f2 f0 df",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [BP + -0xe],0xdff0",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448672,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448597,
+      "bytes": "75 3f",
+      "mnemonic": "JNZ",
+      "text": "JNZ 0x0043e196",
+      "size": 2,
+      "targets": [
+        4448662
+      ],
+      "fallthrough": 4448599,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448672,
+      "bytes": "fe 46 ff",
+      "mnemonic": "INC",
+      "text": "INC byte ptr [BP + -0x1]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448675,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448599,
+      "bytes": "26 80 7f 02 47",
+      "mnemonic": "CMP",
+      "text": "CMP byte ptr ES:[BX + 0x2],0x47",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448604,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448675,
+      "bytes": "80 7e ff 02",
+      "mnemonic": "CMP",
+      "text": "CMP byte ptr [BP + -0x1],0x2",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448679,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448604,
+      "bytes": "75 38",
+      "mnemonic": "JNZ",
+      "text": "JNZ 0x0043e196",
+      "size": 2,
+      "targets": [
+        4448662
+      ],
+      "fallthrough": 4448606,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448679,
+      "bytes": "72 9e",
+      "mnemonic": "JC",
+      "text": "JC 0x0043e147",
+      "size": 2,
+      "targets": [
+        4448583
+      ],
+      "fallthrough": 4448681,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448606,
+      "bytes": "26 80 7f 03 47",
+      "mnemonic": "CMP",
+      "text": "CMP byte ptr ES:[BX + 0x3],0x47",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448611,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448681,
+      "bytes": "8b 46 f6",
+      "mnemonic": "MOV",
+      "text": "MOV AX,word ptr [BP + -0xa]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448684,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448611,
+      "bytes": "75 31",
+      "mnemonic": "JNZ",
+      "text": "JNZ 0x0043e196",
+      "size": 2,
+      "targets": [
+        4448662
+      ],
+      "fallthrough": 4448613,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448684,
+      "bytes": "0b 46 f8",
+      "mnemonic": "OR",
+      "text": "OR AX,word ptr [BP + -0x8]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448687,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448613,
+      "bytes": "8a 46 ff",
+      "mnemonic": "MOV",
+      "text": "MOV AL,byte ptr [BP + -0x1]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448616,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448687,
+      "bytes": "74 38",
+      "mnemonic": "JZ",
+      "text": "JZ 0x0043e1e9",
+      "size": 2,
+      "targets": [
+        4448745
+      ],
+      "fallthrough": 4448689,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448616,
+      "bytes": "b4 00",
+      "mnemonic": "MOV",
+      "text": "MOV AH,0x0",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448618,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448745,
+      "bytes": "8b 46 f6",
+      "mnemonic": "MOV",
+      "text": "MOV AX,word ptr [BP + -0xa]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448748,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448689,
+      "bytes": "8b 46 fa",
+      "mnemonic": "MOV",
+      "text": "MOV AX,word ptr [BP + -0x6]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448692,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448618,
+      "bytes": "8b f8",
+      "mnemonic": "MOV",
+      "text": "MOV DI,AX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448620,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448748,
+      "bytes": "0b 46 f8",
+      "mnemonic": "OR",
+      "text": "OR AX,word ptr [BP + -0x8]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448751,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448692,
+      "bytes": "0b 46 fc",
+      "mnemonic": "OR",
+      "text": "OR AX,word ptr [BP + -0x4]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448695,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448620,
+      "bytes": "c1 e0 02",
+      "mnemonic": "SHL",
+      "text": "SHL AX,0x2",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448623,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448751,
+      "bytes": "75 d0",
+      "mnemonic": "JNZ",
+      "text": "JNZ 0x0043e1c1",
+      "size": 2,
+      "targets": [
+        4448705
+      ],
+      "fallthrough": 4448753,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448695,
+      "bytes": "74 30",
+      "mnemonic": "JZ",
+      "text": "JZ 0x0043e1e9",
+      "size": 2,
+      "targets": [
+        4448745
+      ],
+      "fallthrough": 4448697,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448623,
+      "bytes": "8d 56 f6",
+      "mnemonic": "LEA",
+      "text": "LEA DX,[BP + -0xa]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448626,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448705,
+      "bytes": "b1 00",
+      "mnemonic": "MOV",
+      "text": "MOV CL,0x0",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448707,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448753,
+      "bytes": "8b 46 fa",
+      "mnemonic": "MOV",
+      "text": "MOV AX,word ptr [BP + -0x6]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448756,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448697,
+      "bytes": "8a 46 f0",
+      "mnemonic": "MOV",
+      "text": "MOV AL,byte ptr [BP + -0x10]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448700,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448626,
+      "bytes": "03 c2",
+      "mnemonic": "ADD",
+      "text": "ADD AX,DX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448628,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448707,
+      "bytes": "eb 3a",
+      "mnemonic": "JMP",
+      "text": "JMP 0x0043e1ff",
+      "size": 2,
+      "targets": [
+        4448767
+      ],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448756,
+      "bytes": "0b 46 fc",
+      "mnemonic": "OR",
+      "text": "OR AX,word ptr [BP + -0x4]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448759,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448700,
+      "bytes": "3a 46 f1",
+      "mnemonic": "CMP",
+      "text": "CMP AL,byte ptr [BP + -0xf]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448703,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448628,
+      "bytes": "8b 56 f4",
+      "mnemonic": "MOV",
+      "text": "MOV DX,word ptr [BP + -0xc]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448631,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448767,
+      "bytes": "0a c9",
+      "mnemonic": "OR",
+      "text": "OR CL,CL",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448769,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448759,
+      "bytes": "74 04",
+      "mnemonic": "JZ",
+      "text": "JZ 0x0043e1fd",
+      "size": 2,
+      "targets": [
+        4448765
+      ],
+      "fallthrough": 4448761,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448703,
+      "bytes": "75 04",
+      "mnemonic": "JNZ",
+      "text": "JNZ 0x0043e1c5",
+      "size": 2,
+      "targets": [
+        4448709
+      ],
+      "fallthrough": 4448705,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448631,
+      "bytes": "8b f0",
+      "mnemonic": "MOV",
+      "text": "MOV SI,AX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448633,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448769,
+      "bytes": "74 05",
+      "mnemonic": "JZ",
+      "text": "JZ 0x0043e208",
+      "size": 2,
+      "targets": [
+        4448776
+      ],
+      "fallthrough": 4448771,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448765,
+      "bytes": "b1 ff",
+      "mnemonic": "MOV",
+      "text": "MOV CL,0xff",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448767,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448761,
+      "bytes": "b1 01",
+      "mnemonic": "MOV",
+      "text": "MOV CL,0x1",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448763,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448709,
+      "bytes": "8a 46 f0",
+      "mnemonic": "MOV",
+      "text": "MOV AL,byte ptr [BP + -0x10]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448712,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448633,
+      "bytes": "89 54 02",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [SI + 0x2],DX",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448636,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448776,
+      "bytes": "8a c1",
+      "mnemonic": "MOV",
+      "text": "MOV AL,CL",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448778,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448771,
+      "bytes": "80 f9 01",
+      "mnemonic": "CMP",
+      "text": "CMP CL,0x1",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448774,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448763,
+      "bytes": "eb 02",
+      "mnemonic": "JMP",
+      "text": "JMP 0x0043e1ff",
+      "size": 2,
+      "targets": [
+        4448767
+      ],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448712,
+      "bytes": "3a 46 f1",
+      "mnemonic": "CMP",
+      "text": "CMP AL,byte ptr [BP + -0xf]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448715,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448636,
+      "bytes": "89 1c",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [SI],BX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448638,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448778,
+      "bytes": "b4 00",
+      "mnemonic": "MOV",
+      "text": "MOV AH,0x0",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448780,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448774,
+      "bytes": "75 12",
+      "mnemonic": "JNZ",
+      "text": "JNZ 0x0043e21a",
+      "size": 2,
+      "targets": [
+        4448794
+      ],
+      "fallthrough": 4448776,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448715,
+      "bytes": "76 0e",
+      "mnemonic": "JBE",
+      "text": "JBE 0x0043e1db",
+      "size": 2,
+      "targets": [
+        4448731
+      ],
+      "fallthrough": 4448717,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448638,
+      "bytes": "c4 5e f2",
+      "mnemonic": "LES",
+      "text": "LES BX,[BP + -0xe]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448641,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448780,
+      "bytes": "8d 56 f0",
+      "mnemonic": "LEA",
+      "text": "LEA DX,[BP + -0x10]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448783,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448794,
+      "bytes": "c6 06 06 0d 00",
+      "mnemonic": "MOV",
+      "text": "MOV byte ptr [0xd06],0x0",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448799,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448731,
+      "bytes": "80 7e f1 fe",
+      "mnemonic": "CMP",
+      "text": "CMP byte ptr [BP + -0xf],0xfe",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448735,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448717,
+      "bytes": "80 7e f0 fe",
+      "mnemonic": "CMP",
+      "text": "CMP byte ptr [BP + -0x10],0xfe",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448721,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448641,
+      "bytes": "26 8a 47 04",
+      "mnemonic": "MOV",
+      "text": "MOV AL,byte ptr ES:[BX + 0x4]",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448645,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448783,
+      "bytes": "03 c2",
+      "mnemonic": "ADD",
+      "text": "ADD AX,DX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448785,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448799,
+      "bytes": "8a c1",
+      "mnemonic": "MOV",
+      "text": "MOV AL,CL",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448801,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448735,
+      "bytes": "72 18",
+      "mnemonic": "JC",
+      "text": "JC 0x0043e1f9",
+      "size": 2,
+      "targets": [
+        4448761
+      ],
+      "fallthrough": 4448737,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448721,
+      "bytes": "72 ee",
+      "mnemonic": "JC",
+      "text": "JC 0x0043e1c1",
+      "size": 2,
+      "targets": [
+        4448705
+      ],
+      "fallthrough": 4448723,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448645,
+      "bytes": "88 43 f0",
+      "mnemonic": "MOV",
+      "text": "MOV byte ptr [BP + DI + -0x10],AL",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448648,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448785,
+      "bytes": "8b d8",
+      "mnemonic": "MOV",
+      "text": "MOV BX,AX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448787,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448801,
+      "bytes": "5f",
+      "mnemonic": "POP",
+      "text": "POP DI",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448802,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448737,
+      "bytes": "80 7e f0 01",
+      "mnemonic": "CMP",
+      "text": "CMP byte ptr [BP + -0x10],0x1",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448741,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448723,
+      "bytes": "80 7e f1 01",
+      "mnemonic": "CMP",
+      "text": "CMP byte ptr [BP + -0xf],0x1",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448727,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448648,
+      "bytes": "6a 00",
+      "mnemonic": "PUSH",
+      "text": "PUSH 0x0",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448650,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448787,
+      "bytes": "8a 07",
+      "mnemonic": "MOV",
+      "text": "MOV AL,byte ptr [BX]",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448789,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448802,
+      "bytes": "5e",
+      "mnemonic": "POP",
+      "text": "POP SI",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448803,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448741,
+      "bytes": "77 12",
+      "mnemonic": "JA",
+      "text": "JA 0x0043e1f9",
+      "size": 2,
+      "targets": [
+        4448761
+      ],
+      "fallthrough": 4448743,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448727,
+      "bytes": "77 e8",
+      "mnemonic": "JA",
+      "text": "JA 0x0043e1c1",
+      "size": 2,
+      "targets": [
+        4448705
+      ],
+      "fallthrough": 4448729,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448650,
+      "bytes": "0e",
+      "mnemonic": "PUSH",
+      "text": "PUSH CS",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448651,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448789,
+      "bytes": "a2 06 0d",
+      "mnemonic": "MOV",
+      "text": "MOV [0xd06],AL",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448792,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448803,
+      "bytes": "c9",
+      "mnemonic": "LEAVE",
+      "text": "LEAVE",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448804,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448743,
+      "bytes": "eb d8",
+      "mnemonic": "JMP",
+      "text": "JMP 0x0043e1c1",
+      "size": 2,
+      "targets": [
+        4448705
+      ],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448729,
+      "bytes": "eb 1e",
+      "mnemonic": "JMP",
+      "text": "JMP 0x0043e1f9",
+      "size": 2,
+      "targets": [
+        4448761
+      ],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448651,
+      "bytes": "68 12 01",
+      "mnemonic": "PUSH",
+      "text": "PUSH 0x112",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448654,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448792,
+      "bytes": "eb 05",
+      "mnemonic": "JMP",
+      "text": "JMP 0x0043e21f",
+      "size": 2,
+      "targets": [
+        4448799
+      ],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448804,
+      "bytes": "cb",
+      "mnemonic": "RETF",
+      "text": "RETF",
+      "size": 1,
+      "targets": [],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": true,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448654,
+      "bytes": "9a 63 00 00 ff",
+      "mnemonic": "CALLF",
+      "text": "CALLF 0x00ff0063",
+      "size": 5,
+      "targets": [
+        16711779
+      ],
+      "fallthrough": 4448659,
+      "is_call": true,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": 65280,
+      "pcode_store_count": 2
+    },
+    {
+      "address": 4448945,
+      "bytes": "83 c4 04",
+      "mnemonic": "ADD",
+      "text": "ADD SP,0x4",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448948,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448948,
+      "bytes": "8a d8",
+      "mnemonic": "MOV",
+      "text": "MOV BL,AL",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448950,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448950,
+      "bytes": "0a db",
+      "mnemonic": "OR",
+      "text": "OR BL,BL",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448952,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448952,
+      "bytes": "74 05",
+      "mnemonic": "JZ",
+      "text": "JZ 0x0043e2bf",
+      "size": 2,
+      "targets": [
+        4448959
+      ],
+      "fallthrough": 4448954,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448959,
+      "bytes": "8b 56 fe",
+      "mnemonic": "MOV",
+      "text": "MOV DX,word ptr [BP + -0x2]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448962,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448954,
+      "bytes": "80 fb 01",
+      "mnemonic": "CMP",
+      "text": "CMP BL,0x1",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448957,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448962,
+      "bytes": "8b 46 fc",
+      "mnemonic": "MOV",
+      "text": "MOV AX,word ptr [BP + -0x4]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448965,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448957,
+      "bytes": "75 24",
+      "mnemonic": "JNZ",
+      "text": "JNZ 0x0043e2e3",
+      "size": 2,
+      "targets": [
+        4448995
+      ],
+      "fallthrough": 4448959,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448965,
+      "bytes": "24 00",
+      "mnemonic": "AND",
+      "text": "AND AL,0x0",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448967,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448995,
+      "bytes": "b0 00",
+      "mnemonic": "MOV",
+      "text": "MOV AL,0x0",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448997,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448967,
+      "bytes": "0c c0",
+      "mnemonic": "OR",
+      "text": "OR AL,0xc0",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448969,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448997,
+      "bytes": "c9",
+      "mnemonic": "LEAVE",
+      "text": "LEAVE",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448998,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448969,
+      "bytes": "89 16 04 0d",
+      "mnemonic": "MOV",
+      "text": "MOV word ptr [0xd04],DX",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448973,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448998,
+      "bytes": "cb",
+      "mnemonic": "RETF",
+      "text": "RETF",
+      "size": 1,
+      "targets": [],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": true,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448973,
+      "bytes": "a3 02 0d",
+      "mnemonic": "MOV",
+      "text": "MOV [0xd02],AX",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448976,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448362,
+      "bytes": "3d 00 00",
+      "mnemonic": "CMP",
+      "text": "CMP AX,0x0",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448365,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448976,
+      "bytes": "68 00 01",
+      "mnemonic": "PUSH",
+      "text": "PUSH 0x100",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448979,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448365,
+      "bytes": "74 04",
+      "mnemonic": "JZ",
+      "text": "JZ 0x0043e073",
+      "size": 2,
+      "targets": [
+        4448371
+      ],
+      "fallthrough": 4448367,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448979,
+      "bytes": "8a c3",
+      "mnemonic": "MOV",
+      "text": "MOV AL,BL",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448981,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448371,
+      "bytes": "c6 06 fc 06 64",
+      "mnemonic": "MOV",
+      "text": "MOV byte ptr [0x6fc],0x64",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448376,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448367,
+      "bytes": "ff 2e 02 0d",
+      "mnemonic": "JMPF",
+      "text": "JMPF [0xd02]",
+      "size": 4,
+      "targets": [],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": false,
+      "is_computed": true,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448981,
+      "bytes": "b4 00",
+      "mnemonic": "MOV",
+      "text": "MOV AH,0x0",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448983,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448376,
+      "bytes": "ea 44 02 ec 43",
+      "mnemonic": "JMPF",
+      "text": "JMPF 0x0043ee44",
+      "size": 5,
+      "targets": [
+        4451908
+      ],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": 17388,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448983,
+      "bytes": "50",
+      "mnemonic": "PUSH",
+      "text": "PUSH AX",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448984,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4451908,
+      "bytes": "55",
+      "mnemonic": "PUSH",
+      "text": "PUSH BP",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4451909,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448984,
+      "bytes": "0e",
+      "mnemonic": "PUSH",
+      "text": "PUSH CS",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448985,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4451909,
+      "bytes": "8b ec",
+      "mnemonic": "MOV",
+      "text": "MOV BP,SP",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4451911,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448985,
+      "bytes": "e8 ec fd",
+      "mnemonic": "CALL",
+      "text": "CALL 0x0043e0c8",
+      "size": 3,
+      "targets": [
+        4448456
+      ],
+      "fallthrough": 4448988,
+      "is_call": true,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4451911,
+      "bytes": "9a 84 00 00 ff",
+      "mnemonic": "CALLF",
+      "text": "CALLF 0x00ff0084",
+      "size": 5,
+      "targets": [
+        16711812
+      ],
+      "fallthrough": 4451916,
+      "is_call": true,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": 65280,
+      "pcode_store_count": 2
+    },
+    {
+      "address": 4448456,
+      "bytes": "55",
+      "mnemonic": "PUSH",
+      "text": "PUSH BP",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448457,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448457,
+      "bytes": "8b ec",
+      "mnemonic": "MOV",
+      "text": "MOV BP,SP",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448459,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448459,
+      "bytes": "8b 46 08",
+      "mnemonic": "MOV",
+      "text": "MOV AX,word ptr [BP + 0x8]",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448462,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448462,
+      "bytes": "c1 e8 06",
+      "mnemonic": "SHR",
+      "text": "SHR AX,0x6",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448465,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448465,
+      "bytes": "c1 e0 05",
+      "mnemonic": "SHL",
+      "text": "SHL AX,0x5",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448468,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448468,
+      "bytes": "8b 16 88 80",
+      "mnemonic": "MOV",
+      "text": "MOV DX,word ptr [0x8088]",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448472,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448472,
+      "bytes": "81 e2 1f f8",
+      "mnemonic": "AND",
+      "text": "AND DX,0xf81f",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448476,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448476,
+      "bytes": "0b c2",
+      "mnemonic": "OR",
+      "text": "OR AX,DX",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448478,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448478,
+      "bytes": "a3 88 80",
+      "mnemonic": "MOV",
+      "text": "MOV [0x8088],AX",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448481,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448481,
+      "bytes": "83 7e 06 01",
+      "mnemonic": "CMP",
+      "text": "CMP word ptr [BP + 0x6],0x1",
+      "size": 4,
+      "targets": [],
+      "fallthrough": 4448485,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448485,
+      "bytes": "75 07",
+      "mnemonic": "JNZ",
+      "text": "JNZ 0x0043e0ee",
+      "size": 2,
+      "targets": [
+        4448494
+      ],
+      "fallthrough": 4448487,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448494,
+      "bytes": "80 26 88 80 ef",
+      "mnemonic": "AND",
+      "text": "AND byte ptr [0x8088],0xef",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448499,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448487,
+      "bytes": "80 0e 88 80 10",
+      "mnemonic": "OR",
+      "text": "OR byte ptr [0x8088],0x10",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448492,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448499,
+      "bytes": "80 0e 88 80 08",
+      "mnemonic": "OR",
+      "text": "OR byte ptr [0x8088],0x8",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448504,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448492,
+      "bytes": "eb 05",
+      "mnemonic": "JMP",
+      "text": "JMP 0x0043e0f3",
+      "size": 2,
+      "targets": [
+        4448499
+      ],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448504,
+      "bytes": "80 0e 96 80 02",
+      "mnemonic": "OR",
+      "text": "OR byte ptr [0x8096],0x2",
+      "size": 5,
+      "targets": [],
+      "fallthrough": 4448509,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 1
+    },
+    {
+      "address": 4448509,
+      "bytes": "b0 00",
+      "mnemonic": "MOV",
+      "text": "MOV AL,0x0",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448511,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448511,
+      "bytes": "fe c0",
+      "mnemonic": "INC",
+      "text": "INC AL",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448513,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448513,
+      "bytes": "3c fa",
+      "mnemonic": "CMP",
+      "text": "CMP AL,0xfa",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448515,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448515,
+      "bytes": "72 fa",
+      "mnemonic": "JC",
+      "text": "JC 0x0043e0ff",
+      "size": 2,
+      "targets": [
+        4448511
+      ],
+      "fallthrough": 4448517,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": true,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448517,
+      "bytes": "5d",
+      "mnemonic": "POP",
+      "text": "POP BP",
+      "size": 1,
+      "targets": [],
+      "fallthrough": 4448518,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448518,
+      "bytes": "cb",
+      "mnemonic": "RETF",
+      "text": "RETF",
+      "size": 1,
+      "targets": [],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": true,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448988,
+      "bytes": "83 c4 04",
+      "mnemonic": "ADD",
+      "text": "ADD SP,0x4",
+      "size": 3,
+      "targets": [],
+      "fallthrough": 4448991,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448991,
+      "bytes": "b0 01",
+      "mnemonic": "MOV",
+      "text": "MOV AL,0x1",
+      "size": 2,
+      "targets": [],
+      "fallthrough": 4448993,
+      "is_call": false,
+      "is_jump": false,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    },
+    {
+      "address": 4448993,
+      "bytes": "eb 02",
+      "mnemonic": "JMP",
+      "text": "JMP 0x0043e2e5",
+      "size": 2,
+      "targets": [
+        4448997
+      ],
+      "fallthrough": null,
+      "is_call": false,
+      "is_jump": true,
+      "is_conditional": false,
+      "is_computed": false,
+      "is_return": false,
+      "far_segment": null,
+      "pcode_store_count": 0
+    }
+  ],
+  "edges": [
+    [
+      4448286,
+      4448289
+    ],
+    [
+      4448289,
+      4448291
+    ],
+    [
+      4448291,
+      4448293
+    ],
+    [
+      4448293,
+      4448295
+    ],
+    [
+      4448295,
+      4448298
+    ],
+    [
+      4448298,
+      4448301
+    ],
+    [
+      4448301,
+      4448303
+    ],
+    [
+      4448303,
+      4448306
+    ],
+    [
+      4448306,
+      4448309
+    ],
+    [
+      4448309,
+      4448312
+    ],
+    [
+      4448312,
+      4448314
+    ],
+    [
+      4448314,
+      4448316
+    ],
+    [
+      4448316,
+      4448318
+    ],
+    [
+      4448318,
+      4448320
+    ],
+    [
+      4448320,
+      4448323
+    ],
+    [
+      4448323,
+      4448325
+    ],
+    [
+      4448325,
+      4448328
+    ],
+    [
+      4448328,
+      4448330
+    ],
+    [
+      4448330,
+      4448332
+    ],
+    [
+      4448332,
+      4448334
+    ],
+    [
+      4448332,
+      4448336
+    ],
+    [
+      4448334,
+      4448336
+    ],
+    [
+      4448336,
+      4448339
+    ],
+    [
+      4448339,
+      4448341
+    ],
+    [
+      4448341,
+      4448342
+    ],
+    [
+      4448342,
+      4448345
+    ],
+    [
+      4448345,
+      4448348
+    ],
+    [
+      4448348,
+      4448351
+    ],
+    [
+      4448351,
+      4448353
+    ],
+    [
+      4448353,
+      4448354
+    ],
+    [
+      4448354,
+      4448357
+    ],
+    [
+      4448357,
+      4448921
+    ],
+    [
+      4448362,
+      4448365
+    ],
+    [
+      4448365,
+      4448367
+    ],
+    [
+      4448365,
+      4448371
+    ],
+    [
+      4448371,
+      4448376
+    ],
+    [
+      4448376,
+      4451908
+    ],
+    [
+      4448382,
+      4448383
+    ],
+    [
+      4448383,
+      4448385
+    ],
+    [
+      4448385,
+      4448386
+    ],
+    [
+      4448386,
+      4448387
+    ],
+    [
+      4448387,
+      4448388
+    ],
+    [
+      4448388,
+      4448391
+    ],
+    [
+      4448391,
+      4448394
+    ],
+    [
+      4448394,
+      4448395
+    ],
+    [
+      4448395,
+      4448397
+    ],
+    [
+      4448397,
+      4448399
+    ],
+    [
+      4448399,
+      4448401
+    ],
+    [
+      4448401,
+      4448403
+    ],
+    [
+      4448403,
+      4448404
+    ],
+    [
+      4448404,
+      4448405
+    ],
+    [
+      4448405,
+      4448406
+    ],
+    [
+      4448406,
+      4448407
+    ],
+    [
+      4448407,
+      4448560
+    ],
+    [
+      4448456,
+      4448457
+    ],
+    [
+      4448457,
+      4448459
+    ],
+    [
+      4448459,
+      4448462
+    ],
+    [
+      4448462,
+      4448465
+    ],
+    [
+      4448465,
+      4448468
+    ],
+    [
+      4448468,
+      4448472
+    ],
+    [
+      4448472,
+      4448476
+    ],
+    [
+      4448476,
+      4448478
+    ],
+    [
+      4448478,
+      4448481
+    ],
+    [
+      4448481,
+      4448485
+    ],
+    [
+      4448485,
+      4448487
+    ],
+    [
+      4448485,
+      4448494
+    ],
+    [
+      4448487,
+      4448492
+    ],
+    [
+      4448492,
+      4448499
+    ],
+    [
+      4448494,
+      4448499
+    ],
+    [
+      4448499,
+      4448504
+    ],
+    [
+      4448504,
+      4448509
+    ],
+    [
+      4448509,
+      4448511
+    ],
+    [
+      4448511,
+      4448513
+    ],
+    [
+      4448513,
+      4448515
+    ],
+    [
+      4448515,
+      4448511
+    ],
+    [
+      4448515,
+      4448517
+    ],
+    [
+      4448517,
+      4448518
+    ],
+    [
+      4448518,
+      4448988
+    ],
+    [
+      4448537,
+      4448541
+    ],
+    [
+      4448541,
+      4448542
+    ],
+    [
+      4448542,
+      4448543
+    ],
+    [
+      4448543,
+      4448546
+    ],
+    [
+      4448546,
+      4448547
+    ],
+    [
+      4448547,
+      4448548
+    ],
+    [
+      4448548,
+      4448549
+    ],
+    [
+      4448549,
+      4448552
+    ],
+    [
+      4448552,
+      4448555
+    ],
+    [
+      4448555,
+      4448382
+    ],
+    [
+      4448560,
+      4448563
+    ],
+    [
+      4448563,
+      4448566
+    ],
+    [
+      4448566,
+      4448569
+    ],
+    [
+      4448569,
+      4448572
+    ],
+    [
+      4448572,
+      4448576
+    ],
+    [
+      4448576,
+      4448579
+    ],
+    [
+      4448579,
+      4448583
+    ],
+    [
+      4448583,
+      4448586
+    ],
+    [
+      4448586,
+      4448590
+    ],
+    [
+      4448590,
+      4448592
+    ],
+    [
+      4448590,
+      4448662
+    ],
+    [
+      4448592,
+      4448597
+    ],
+    [
+      4448597,
+      4448599
+    ],
+    [
+      4448597,
+      4448662
+    ],
+    [
+      4448599,
+      4448604
+    ],
+    [
+      4448604,
+      4448606
+    ],
+    [
+      4448604,
+      4448662
+    ],
+    [
+      4448606,
+      4448611
+    ],
+    [
+      4448611,
+      4448613
+    ],
+    [
+      4448611,
+      4448662
+    ],
+    [
+      4448613,
+      4448616
+    ],
+    [
+      4448616,
+      4448618
+    ],
+    [
+      4448618,
+      4448620
+    ],
+    [
+      4448620,
+      4448623
+    ],
+    [
+      4448623,
+      4448626
+    ],
+    [
+      4448626,
+      4448628
+    ],
+    [
+      4448628,
+      4448631
+    ],
+    [
+      4448631,
+      4448633
+    ],
+    [
+      4448633,
+      4448636
+    ],
+    [
+      4448636,
+      4448638
+    ],
+    [
+      4448638,
+      4448641
+    ],
+    [
+      4448641,
+      4448645
+    ],
+    [
+      4448645,
+      4448648
+    ],
+    [
+      4448648,
+      4448650
+    ],
+    [
+      4448650,
+      4448651
+    ],
+    [
+      4448651,
+      4448654
+    ],
+    [
+      4448662,
+      4448667
+    ],
+    [
+      4448667,
+      4448672
+    ],
+    [
+      4448672,
+      4448675
+    ],
+    [
+      4448675,
+      4448679
+    ],
+    [
+      4448679,
+      4448583
+    ],
+    [
+      4448679,
+      4448681
+    ],
+    [
+      4448681,
+      4448684
+    ],
+    [
+      4448684,
+      4448687
+    ],
+    [
+      4448687,
+      4448689
+    ],
+    [
+      4448687,
+      4448745
+    ],
+    [
+      4448689,
+      4448692
+    ],
+    [
+      4448692,
+      4448695
+    ],
+    [
+      4448695,
+      4448697
+    ],
+    [
+      4448695,
+      4448745
+    ],
+    [
+      4448697,
+      4448700
+    ],
+    [
+      4448700,
+      4448703
+    ],
+    [
+      4448703,
+      4448705
+    ],
+    [
+      4448703,
+      4448709
+    ],
+    [
+      4448705,
+      4448707
+    ],
+    [
+      4448707,
+      4448767
+    ],
+    [
+      4448709,
+      4448712
+    ],
+    [
+      4448712,
+      4448715
+    ],
+    [
+      4448715,
+      4448717
+    ],
+    [
+      4448715,
+      4448731
+    ],
+    [
+      4448717,
+      4448721
+    ],
+    [
+      4448721,
+      4448705
+    ],
+    [
+      4448721,
+      4448723
+    ],
+    [
+      4448723,
+      4448727
+    ],
+    [
+      4448727,
+      4448705
+    ],
+    [
+      4448727,
+      4448729
+    ],
+    [
+      4448729,
+      4448761
+    ],
+    [
+      4448731,
+      4448735
+    ],
+    [
+      4448735,
+      4448737
+    ],
+    [
+      4448735,
+      4448761
+    ],
+    [
+      4448737,
+      4448741
+    ],
+    [
+      4448741,
+      4448743
+    ],
+    [
+      4448741,
+      4448761
+    ],
+    [
+      4448743,
+      4448705
+    ],
+    [
+      4448745,
+      4448748
+    ],
+    [
+      4448748,
+      4448751
+    ],
+    [
+      4448751,
+      4448705
+    ],
+    [
+      4448751,
+      4448753
+    ],
+    [
+      4448753,
+      4448756
+    ],
+    [
+      4448756,
+      4448759
+    ],
+    [
+      4448759,
+      4448761
+    ],
+    [
+      4448759,
+      4448765
+    ],
+    [
+      4448761,
+      4448763
+    ],
+    [
+      4448763,
+      4448767
+    ],
+    [
+      4448765,
+      4448767
+    ],
+    [
+      4448767,
+      4448769
+    ],
+    [
+      4448769,
+      4448771
+    ],
+    [
+      4448769,
+      4448776
+    ],
+    [
+      4448771,
+      4448774
+    ],
+    [
+      4448774,
+      4448776
+    ],
+    [
+      4448774,
+      4448794
+    ],
+    [
+      4448776,
+      4448778
+    ],
+    [
+      4448778,
+      4448780
+    ],
+    [
+      4448780,
+      4448783
+    ],
+    [
+      4448783,
+      4448785
+    ],
+    [
+      4448785,
+      4448787
+    ],
+    [
+      4448787,
+      4448789
+    ],
+    [
+      4448789,
+      4448792
+    ],
+    [
+      4448792,
+      4448799
+    ],
+    [
+      4448794,
+      4448799
+    ],
+    [
+      4448799,
+      4448801
+    ],
+    [
+      4448801,
+      4448802
+    ],
+    [
+      4448802,
+      4448803
+    ],
+    [
+      4448803,
+      4448804
+    ],
+    [
+      4448804,
+      4448945
+    ],
+    [
+      4448921,
+      4448925
+    ],
+    [
+      4448925,
+      4448930
+    ],
+    [
+      4448930,
+      4448935
+    ],
+    [
+      4448935,
+      4448938
+    ],
+    [
+      4448938,
+      4448941
+    ],
+    [
+      4448941,
+      4448942
+    ],
+    [
+      4448942,
+      4448537
+    ],
+    [
+      4448945,
+      4448948
+    ],
+    [
+      4448948,
+      4448950
+    ],
+    [
+      4448950,
+      4448952
+    ],
+    [
+      4448952,
+      4448954
+    ],
+    [
+      4448952,
+      4448959
+    ],
+    [
+      4448954,
+      4448957
+    ],
+    [
+      4448957,
+      4448959
+    ],
+    [
+      4448957,
+      4448995
+    ],
+    [
+      4448959,
+      4448962
+    ],
+    [
+      4448962,
+      4448965
+    ],
+    [
+      4448965,
+      4448967
+    ],
+    [
+      4448967,
+      4448969
+    ],
+    [
+      4448969,
+      4448973
+    ],
+    [
+      4448973,
+      4448976
+    ],
+    [
+      4448976,
+      4448979
+    ],
+    [
+      4448979,
+      4448981
+    ],
+    [
+      4448981,
+      4448983
+    ],
+    [
+      4448983,
+      4448984
+    ],
+    [
+      4448984,
+      4448985
+    ],
+    [
+      4448985,
+      4448456
+    ],
+    [
+      4448988,
+      4448991
+    ],
+    [
+      4448991,
+      4448993
+    ],
+    [
+      4448993,
+      4448997
+    ],
+    [
+      4448995,
+      4448997
+    ],
+    [
+      4448997,
+      4448998
+    ],
+    [
+      4448998,
+      4448362
+    ],
+    [
+      4451908,
+      4451909
+    ],
+    [
+      4451909,
+      4451911
+    ],
+    [
+      4456384,
+      4456387
+    ],
+    [
+      4456387,
+      4456389
+    ],
+    [
+      4456389,
+      4456395
+    ],
+    [
+      4456395,
+      4456396
+    ],
+    [
+      4456396,
+      4456397
+    ],
+    [
+      4456397,
+      4456398
+    ],
+    [
+      4456398,
+      4456399
+    ],
+    [
+      4456399,
+      4448286
+    ]
+  ],
+  "stops": [
+    {
+      "address": 4448654,
+      "reason": "direct_ff00",
+      "target": 16711779,
+      "instructions_before_stop": 104,
+      "path": [
+        4456384,
+        4456387,
+        4456389,
+        4456395,
+        4456396,
+        4456397,
+        4456398,
+        4456399,
+        4448286,
+        4448289,
+        4448291,
+        4448293,
+        4448295,
+        4448298,
+        4448301,
+        4448303,
+        4448306,
+        4448309,
+        4448312,
+        4448314,
+        4448316,
+        4448318,
+        4448320,
+        4448323,
+        4448325,
+        4448328,
+        4448330,
+        4448332,
+        4448336,
+        4448339,
+        4448341,
+        4448342,
+        4448345,
+        4448348,
+        4448351,
+        4448353,
+        4448354,
+        4448357,
+        4448921,
+        4448925,
+        4448930,
+        4448935,
+        4448938,
+        4448941,
+        4448942,
+        4448537,
+        4448541,
+        4448542,
+        4448543,
+        4448546,
+        4448547,
+        4448548,
+        4448549,
+        4448552,
+        4448555,
+        4448382,
+        4448383,
+        4448385,
+        4448386,
+        4448387,
+        4448388,
+        4448391,
+        4448394,
+        4448395,
+        4448397,
+        4448399,
+        4448401,
+        4448403,
+        4448404,
+        4448405,
+        4448406,
+        4448407,
+        4448560,
+        4448563,
+        4448566,
+        4448569,
+        4448572,
+        4448576,
+        4448579,
+        4448583,
+        4448586,
+        4448590,
+        4448592,
+        4448597,
+        4448599,
+        4448604,
+        4448606,
+        4448611,
+        4448613,
+        4448616,
+        4448618,
+        4448620,
+        4448623,
+        4448626,
+        4448628,
+        4448631,
+        4448633,
+        4448636,
+        4448638,
+        4448641,
+        4448645,
+        4448648,
+        4448650,
+        4448651,
+        4448654
+      ]
+    },
+    {
+      "address": 4448367,
+      "reason": "unresolved_jump",
+      "target": null,
+      "instructions_before_stop": 116,
+      "path": [
+        4456384,
+        4456387,
+        4456389,
+        4456395,
+        4456396,
+        4456397,
+        4456398,
+        4456399,
+        4448286,
+        4448289,
+        4448291,
+        4448293,
+        4448295,
+        4448298,
+        4448301,
+        4448303,
+        4448306,
+        4448309,
+        4448312,
+        4448314,
+        4448316,
+        4448318,
+        4448320,
+        4448323,
+        4448325,
+        4448328,
+        4448330,
+        4448332,
+        4448336,
+        4448339,
+        4448341,
+        4448342,
+        4448345,
+        4448348,
+        4448351,
+        4448353,
+        4448354,
+        4448357,
+        4448921,
+        4448925,
+        4448930,
+        4448935,
+        4448938,
+        4448941,
+        4448942,
+        4448537,
+        4448541,
+        4448542,
+        4448543,
+        4448546,
+        4448547,
+        4448548,
+        4448549,
+        4448552,
+        4448555,
+        4448382,
+        4448383,
+        4448385,
+        4448386,
+        4448387,
+        4448388,
+        4448391,
+        4448394,
+        4448395,
+        4448397,
+        4448399,
+        4448401,
+        4448403,
+        4448404,
+        4448405,
+        4448406,
+        4448407,
+        4448560,
+        4448563,
+        4448566,
+        4448569,
+        4448572,
+        4448576,
+        4448579,
+        4448583,
+        4448586,
+        4448590,
+        4448662,
+        4448667,
+        4448672,
+        4448675,
+        4448679,
+        4448681,
+        4448684,
+        4448687,
+        4448745,
+        4448748,
+        4448751,
+        4448705,
+        4448707,
+        4448767,
+        4448769,
+        4448771,
+        4448774,
+        4448794,
+        4448799,
+        4448801,
+        4448802,
+        4448803,
+        4448804,
+        4448945,
+        4448948,
+        4448950,
+        4448952,
+        4448954,
+        4448957,
+        4448995,
+        4448997,
+        4448998,
+        4448362,
+        4448365,
+        4448367
+      ]
+    },
+    {
+      "address": 4451911,
+      "reason": "direct_ff00",
+      "target": 16711812,
+      "instructions_before_stop": 120,
+      "path": [
+        4456384,
+        4456387,
+        4456389,
+        4456395,
+        4456396,
+        4456397,
+        4456398,
+        4456399,
+        4448286,
+        4448289,
+        4448291,
+        4448293,
+        4448295,
+        4448298,
+        4448301,
+        4448303,
+        4448306,
+        4448309,
+        4448312,
+        4448314,
+        4448316,
+        4448318,
+        4448320,
+        4448323,
+        4448325,
+        4448328,
+        4448330,
+        4448332,
+        4448336,
+        4448339,
+        4448341,
+        4448342,
+        4448345,
+        4448348,
+        4448351,
+        4448353,
+        4448354,
+        4448357,
+        4448921,
+        4448925,
+        4448930,
+        4448935,
+        4448938,
+        4448941,
+        4448942,
+        4448537,
+        4448541,
+        4448542,
+        4448543,
+        4448546,
+        4448547,
+        4448548,
+        4448549,
+        4448552,
+        4448555,
+        4448382,
+        4448383,
+        4448385,
+        4448386,
+        4448387,
+        4448388,
+        4448391,
+        4448394,
+        4448395,
+        4448397,
+        4448399,
+        4448401,
+        4448403,
+        4448404,
+        4448405,
+        4448406,
+        4448407,
+        4448560,
+        4448563,
+        4448566,
+        4448569,
+        4448572,
+        4448576,
+        4448579,
+        4448583,
+        4448586,
+        4448590,
+        4448662,
+        4448667,
+        4448672,
+        4448675,
+        4448679,
+        4448681,
+        4448684,
+        4448687,
+        4448745,
+        4448748,
+        4448751,
+        4448705,
+        4448707,
+        4448767,
+        4448769,
+        4448771,
+        4448774,
+        4448794,
+        4448799,
+        4448801,
+        4448802,
+        4448803,
+        4448804,
+        4448945,
+        4448948,
+        4448950,
+        4448952,
+        4448954,
+        4448957,
+        4448995,
+        4448997,
+        4448998,
+        4448362,
+        4448365,
+        4448371,
+        4448376,
+        4451908,
+        4451909,
+        4451911
+      ]
+    }
+  ],
+  "traversal_seconds": 0.288387,
+  "raw_direct_ff00_candidates": [
+    {
+      "address": 4195282,
+      "bytes": "9a 93 00 00 ff",
+      "target": 16711827,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195287,
+      "bytes": "9a 89 79 00 ff",
+      "target": 16742793,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195298,
+      "bytes": "9a 8d 00 00 ff",
+      "target": 16711821,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195312,
+      "bytes": "9a 90 00 00 ff",
+      "target": 16711824,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195337,
+      "bytes": "9a 8a 00 00 ff",
+      "target": 16711818,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195347,
+      "bytes": "9a 89 79 00 ff",
+      "target": 16742793,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195364,
+      "bytes": "9a ad 63 00 ff",
+      "target": 16737197,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195393,
+      "bytes": "9a df 7f 00 ff",
+      "target": 16744415,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195398,
+      "bytes": "9a a0 23 00 ff",
+      "target": 16720800,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195403,
+      "bytes": "9a 17 06 00 ff",
+      "target": 16713239,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195408,
+      "bytes": "9a a7 05 00 ff",
+      "target": 16713127,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195413,
+      "bytes": "9a cd 7d 00 ff",
+      "target": 16743885,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195550,
+      "bytes": "9a 51 12 00 ff",
+      "target": 16716369,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195558,
+      "bytes": "9a 51 12 00 ff",
+      "target": 16716369,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195637,
+      "bytes": "9a f2 0f 00 ff",
+      "target": 16715762,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195681,
+      "bytes": "9a 6c 00 00 ff",
+      "target": 16711788,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195717,
+      "bytes": "9a f2 0f 00 ff",
+      "target": 16715762,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195729,
+      "bytes": "9a 7f 0c 00 ff",
+      "target": 16714879,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195739,
+      "bytes": "9a 68 0b 00 ff",
+      "target": 16714600,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4195854,
+      "bytes": "9a b1 00 00 ff",
+      "target": 16711857,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4196058,
+      "bytes": "9a 81 00 00 ff",
+      "target": 16711809,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4196070,
+      "bytes": "9a a5 00 00 ff",
+      "target": 16711845,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4196082,
+      "bytes": "9a a8 00 00 ff",
+      "target": 16711848,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4196166,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4196180,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4196196,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4196210,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4196224,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4196238,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4198256,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4198389,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4204044,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4204076,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4204110,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4204135,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4204179,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4204241,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4204303,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4204630,
+      "bytes": "9a 87 00 00 ff",
+      "target": 16711815,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4204681,
+      "bytes": "9a 87 00 00 ff",
+      "target": 16711815,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4205570,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4205705,
+      "bytes": "9a 87 00 00 ff",
+      "target": 16711815,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4211560,
+      "bytes": "9a 0f 00 00 ff",
+      "target": 16711695,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4211582,
+      "bytes": "9a 66 00 00 ff",
+      "target": 16711782,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4211738,
+      "bytes": "9a 6e 11 00 ff",
+      "target": 16716142,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4211777,
+      "bytes": "9a 17 0d 00 ff",
+      "target": 16715031,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4211826,
+      "bytes": "9a 17 0d 00 ff",
+      "target": 16715031,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4211846,
+      "bytes": "9a d4 11 00 ff",
+      "target": 16716244,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4211860,
+      "bytes": "9a 33 12 00 ff",
+      "target": 16716339,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4211960,
+      "bytes": "9a 6e 11 00 ff",
+      "target": 16716142,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4212001,
+      "bytes": "9a 17 0d 00 ff",
+      "target": 16715031,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4212266,
+      "bytes": "9a 17 0d 00 ff",
+      "target": 16715031,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4212286,
+      "bytes": "9a d4 11 00 ff",
+      "target": 16716244,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4212300,
+      "bytes": "9a 33 12 00 ff",
+      "target": 16716339,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4213350,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4213488,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4213502,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4216572,
+      "bytes": "9a 9c 00 00 ff",
+      "target": 16711836,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4216582,
+      "bytes": "9a c6 53 00 ff",
+      "target": 16733126,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4216598,
+      "bytes": "9a ab 00 00 ff",
+      "target": 16711851,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4218098,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4220488,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4220650,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4220658,
+      "bytes": "9a 87 00 00 ff",
+      "target": 16711815,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4220888,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4220934,
+      "bytes": "9a 87 00 00 ff",
+      "target": 16711815,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4221001,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4221405,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4222104,
+      "bytes": "9a 87 00 00 ff",
+      "target": 16711815,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4222669,
+      "bytes": "9a f2 0f 00 ff",
+      "target": 16715762,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223575,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223597,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223646,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223675,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223729,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223751,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223781,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223817,
+      "bytes": "9a 8d 00 00 ff",
+      "target": 16711821,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223831,
+      "bytes": "9a 90 00 00 ff",
+      "target": 16711824,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223856,
+      "bytes": "9a 8a 00 00 ff",
+      "target": 16711818,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223873,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223899,
+      "bytes": "9a 90 00 00 ff",
+      "target": 16711824,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4223913,
+      "bytes": "9a 8d 00 00 ff",
+      "target": 16711821,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224049,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224071,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224093,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224115,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224134,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224305,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224323,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224336,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224354,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224412,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224430,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224462,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224687,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224729,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224787,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224859,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4224875,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4225108,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4225173,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226471,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226530,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226575,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226616,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226657,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226719,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226753,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226843,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226867,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226886,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226905,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4226960,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4227251,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4227817,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4227864,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4227900,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4228022,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4228087,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4228120,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4228232,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4228284,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4228404,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4228746,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4228769,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4228804,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4228930,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4229087,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4229147,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4229195,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4229225,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4229354,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4229415,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4229520,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4231168,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4235492,
+      "bytes": "9a 87 00 00 ff",
+      "target": 16711815,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4235820,
+      "bytes": "9a 87 00 00 ff",
+      "target": 16711815,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4237403,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4237882,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4238039,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4239859,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4240361,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4240527,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4240622,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4244062,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4244076,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4244116,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4279119,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4279223,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4302733,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4302776,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4303018,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4308268,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4313685,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4316143,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4316158,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4316297,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4316310,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4316352,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4316367,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4317364,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4317533,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4317547,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4324145,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4324181,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4326712,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4333556,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4349059,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4364232,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4365784,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4365798,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4406735,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4407972,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4424664,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": false
+    },
+    {
+      "address": 4448654,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4448893,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4449792,
+      "bytes": "9a 66 00 00 ff",
+      "target": 16711782,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4449872,
+      "bytes": "9a 66 00 00 ff",
+      "target": 16711782,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4449919,
+      "bytes": "9a 66 00 00 ff",
+      "target": 16711782,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4449931,
+      "bytes": "9a b1 00 00 ff",
+      "target": 16711857,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4449941,
+      "bytes": "9a c6 53 00 ff",
+      "target": 16733126,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4449970,
+      "bytes": "9a 66 00 00 ff",
+      "target": 16711782,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4449985,
+      "bytes": "9a 7b 00 00 ff",
+      "target": 16711803,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450017,
+      "bytes": "9a 66 00 00 ff",
+      "target": 16711782,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450080,
+      "bytes": "9a 8d 01 00 ff",
+      "target": 16712077,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450100,
+      "bytes": "9a 93 00 00 ff",
+      "target": 16711827,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450201,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450274,
+      "bytes": "9a 60 00 00 ff",
+      "target": 16711776,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450300,
+      "bytes": "9a 60 00 00 ff",
+      "target": 16711776,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450326,
+      "bytes": "9a 60 00 00 ff",
+      "target": 16711776,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450349,
+      "bytes": "9a 00 41 00 ff",
+      "target": 16728320,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450378,
+      "bytes": "9a 51 12 00 ff",
+      "target": 16716369,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450481,
+      "bytes": "9a f0 32 00 ff",
+      "target": 16724720,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450520,
+      "bytes": "9a 99 00 00 ff",
+      "target": 16711833,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450588,
+      "bytes": "9a 0f 00 00 ff",
+      "target": 16711695,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450611,
+      "bytes": "9a f0 32 00 ff",
+      "target": 16724720,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450676,
+      "bytes": "9a 5e 7b 00 ff",
+      "target": 16743262,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450691,
+      "bytes": "9a 99 00 00 ff",
+      "target": 16711833,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450712,
+      "bytes": "9a f5 7a 00 ff",
+      "target": 16743157,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450727,
+      "bytes": "9a 0f 00 00 ff",
+      "target": 16711695,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4450968,
+      "bytes": "9a 66 00 00 ff",
+      "target": 16711782,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4451107,
+      "bytes": "9a 99 00 00 ff",
+      "target": 16711833,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4451335,
+      "bytes": "9a 60 00 00 ff",
+      "target": 16711776,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4451343,
+      "bytes": "9a 60 00 00 ff",
+      "target": 16711776,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4451351,
+      "bytes": "9a 60 00 00 ff",
+      "target": 16711776,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4451435,
+      "bytes": "9a 99 00 00 ff",
+      "target": 16711833,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4451777,
+      "bytes": "9a 6e 11 00 ff",
+      "target": 16716142,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4451874,
+      "bytes": "9a d4 11 00 ff",
+      "target": 16716244,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4451911,
+      "bytes": "9a 84 00 00 ff",
+      "target": 16711812,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4451920,
+      "bytes": "9a 7f 0c 00 ff",
+      "target": 16714879,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4451943,
+      "bytes": "9a f2 0f 00 ff",
+      "target": 16715762,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4452104,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": true
+    },
+    {
+      "address": 4452118,
+      "bytes": "9a 63 00 00 ff",
+      "target": 16711779,
+      "in_boot_ranges": true
+    }
+  ],
+  "analysis_wall_seconds": 9.559617
+}
