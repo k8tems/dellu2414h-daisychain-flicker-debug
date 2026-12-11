@@ -9,8 +9,9 @@ outputs and use the first output whose branch ID matches `PEGGG` or
 Implement separate GProbe register and memory reads,
 with memory requests restricted to `0x400000–0xFFFFFF` inclusive.
 
-The first user-run attempt read `Dp4320` from display `0x80061082` and
-stopped during discovery. GProbe memory readback remains unverified.
+The user reported successful 16-byte reads at `0xFF0063` and
+`0xFF7704` from the `Dp4320` branch on display `0x80061082`.
+Multi-block readback remains unverified.
 
 ## Inputs and provenance
 
@@ -62,17 +63,17 @@ python read_pegasus.py memory 0x43FFEC 11
    v2.0 chip revision reported by the tool.
 3. `memory` uses opcode `0x52` with the address and byte count encoded
    most-significant byte first, as in KtdpIsp.exe function `0x0044FAD0`.
-   It checks the reply's framing, opcode and XOR. A valid reply with a
-   different data count prints a warning and returns the bytes received.
+   It checks the reply's framing, opcode and XOR. The block reader
+   warns if a valid reply has a different data count. The range reader
+   stops at that block and reports its address.
    For the trailer check, expect 11 data bytes and the four-byte `PEGG`
    marker at offsets 4–7. The installed Dell App v0.41 can contain
    different version bytes from the bundled image.
-4. The whole memory span must be in `0x400000–0xFFFFFF`. Each invocation
-   sends one GProbe memory command and accepts 1–122 data bytes. The
-   seven-bit DDC reply length counts five framing bytes, so 128 data
-   bytes cannot fit in one reply. Argument validation happens before
-   the NVIDIA library is loaded. Actual device acceptance of large or
-   cross-boundary reads remains to be checked.
+4. The whole memory span must be in `0x400000–0xFFFFFF`. Argument
+   validation happens before the NVIDIA library is loaded. The planner
+   splits the range at 64 KiB boundaries and caps each request at 100
+   bytes as a precaution. The DDC framing limit is 122 data bytes per
+   reply. The range reader joins complete blocks in address order.
 
 The 16-byte `I2C_WRITE` for a memory read sends opcode `0x52`, the
 address, and the count to endpoint `0x60`. The opcode requests a read.
@@ -90,6 +91,8 @@ From the experiment directory, run `python -m unittest test_read_pegasus`
 after review. The tests supply a mock transfer callable directly.
 `main()` initializes NVAPI through `aux_initialize()` for live runs.
 The tests compare prepared register and memory packets against the prior
-trace and check display selection, the branch probe, AUX receive sequence, decoded data,
-short-reply warning, and checksum rejection using synthetic replies.
+trace and check display selection, the branch probe, AUX receive sequence,
+decoded data, short-reply warning, and checksum rejection using synthetic
+replies. They also check the range planner, block order, and early stop
+on an incomplete block.
 

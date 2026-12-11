@@ -74,3 +74,11 @@
     family and I²C destination as `PEGGG` and reaches the same trailer
     reader. Added `Dp4320` to discovery and covered the observed ID with
     a mock test. Did not rerun the reader or tests.
+15. The user reported successful 16-byte GProbe memory reads from
+    `0xFF0063` and `0xFF7704` on display `0x80061082`.
+16. Implemented a range planner and a single-request block reader.
+    Per user direction, limited requests to 100 bytes and kept that
+    limit separate from the 122-byte framing ceiling. The planner splits
+    at 64 KiB boundaries and the wrapper stops on a size mismatch. Added
+    offline tests for planning, assembly, and early stop. Reviewed the
+    changes without running the reader or tests.

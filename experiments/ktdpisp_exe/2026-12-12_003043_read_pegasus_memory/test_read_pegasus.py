@@ -13,7 +13,9 @@ from read_pegasus import (
     aux_probe_port,
     aux_read_gprobe_frame,
     gprobe_read_memory,
+    gprobe_read_memory_block,
     gprobe_read_register,
+    plan_memory_reads,
     prepare_aux_packet,
 )
 
@@ -36,7 +38,7 @@ class PrepareAuxPacketTests(TestCase):
         self.assertEqual(packet.frame, REGISTER_REQUEST)
 
     def test_memory_guard_checks_both_ends_of_read(self):
-        for address, count in ((0x8004, 2), (0xFFFFFF, 2), (0x43FFEC, 123)):
+        for address, count in ((0x8004, 2), (0xFFFFFF, 2), (0x400000, 101)):
             with self.subTest(address=address, count=count), self.assertRaises(ValueError):
                 prepare_aux_packet(GPROBE_READ_MEMORY, address, count)
         packet = prepare_aux_packet(GPROBE_READ_MEMORY, 0xFFFFFF, 1)
@@ -45,6 +47,41 @@ class PrepareAuxPacketTests(TestCase):
     def test_register_address_must_fit_in_16_bits(self):
         with self.assertRaises(ValueError):
             prepare_aux_packet(GPROBE_READ_REGISTER, 0x10000)
+
+
+class MemoryRangeTests(TestCase):
+    def test_plan_splits_at_boundary_and_honors_100_byte_cap(self):
+        self.assertEqual(plan_memory_reads(0x40FFFA, 207), [
+            (0x40FFFA, 6), (0x410000, 100), (0x410064, 100), (0x4100C8, 1),
+        ])
+
+    def test_read_rejects_invalid_range_before_any_transfer(self):
+        transfer = Mock()
+        with self.assertRaises(ValueError):
+            gprobe_read_memory(transfer, 0xFFFF00, 257)
+        transfer.assert_not_called()
+
+    @patch("read_pegasus.gprobe_read_memory_block")
+    def test_read_joins_blocks_in_address_order(self, read_block):
+        transfer = Mock()
+        read_block.side_effect = [b"a" * 100, b"b" * 25]
+        self.assertEqual(
+            gprobe_read_memory(transfer, 0x400000, 125),
+            b"a" * 100 + b"b" * 25,
+        )
+        self.assertEqual(read_block.call_args_list, [
+            call(transfer, 0x400000, 100), call(transfer, 0x400064, 25),
+        ])
+
+    @patch("read_pegasus.gprobe_read_memory_block")
+    def test_read_stops_on_short_block(self, read_block):
+        transfer = Mock()
+        read_block.side_effect = [b"a" * 100, b"b" * 99]
+        with self.assertRaisesRegex(AuxError, "0x00400064.*received 99"):
+            gprobe_read_memory(transfer, 0x400000, 201)
+        self.assertEqual(read_block.call_args_list, [
+            call(transfer, 0x400000, 100), call(transfer, 0x400064, 100),
+        ])
 
 
 class GProbeTransferTests(TestCase):
@@ -128,7 +165,7 @@ class GProbeTransferTests(TestCase):
         ]
         stderr = StringIO()
         with redirect_stderr(stderr):
-            self.assertEqual(gprobe_read_memory(self.transfer, 0x43FFEC, 12), TRAILER_DATA)
+            self.assertEqual(gprobe_read_memory_block(self.transfer, 0x43FFEC, 12), TRAILER_DATA)
         self.assertIn("requested 12 bytes, received 11", stderr.getvalue())
 
     @patch("read_pegasus.sleep")

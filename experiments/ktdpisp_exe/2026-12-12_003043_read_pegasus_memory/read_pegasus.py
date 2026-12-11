@@ -16,7 +16,10 @@ I2C_ADDRESS = 0x60
 MIN_MEMORY_ADDRESS = 0x400000
 MAX_MEMORY_ADDRESS = 0xFFFFFF
 # The DDC reply's 7-bit length includes five bytes of framing.
-MAX_MEMORY_COUNT = 0x7F - 5
+MAX_GPROBE_MEMORY_REPLY = 0x7F - 5
+# Keep requests below the framing limit to be cautious on this device.
+MAX_MEMORY_REQUEST_SIZE = min(100, MAX_GPROBE_MEMORY_REPLY)
+MEMORY_BOUNDARY_SIZE = 0x10000
 AUX_CHUNK_SIZE = 16
 
 NVAPI_INITIALIZE = 0x0150E828
@@ -229,6 +232,10 @@ def prepare_aux_packet(opcode, address, count=None):
         if count is None:
             raise ValueError("A memory read requires a byte count")
         validate_memory_range(address, count)
+        if count > MAX_MEMORY_REQUEST_SIZE:
+            raise ValueError(
+                f"One memory request may read at most {MAX_MEMORY_REQUEST_SIZE} bytes"
+            )
         request = (
             bytes([0x0B, opcode])
             + address.to_bytes(4, "big")
@@ -274,14 +281,26 @@ def gprobe_read_register(transfer, register):
 
 
 def validate_memory_range(address, count):
-    if not 1 <= count <= MAX_MEMORY_COUNT:
-        raise ValueError(f"One GProbe reply can carry 1–{MAX_MEMORY_COUNT} memory bytes")
+    if count < 1:
+        raise ValueError("Memory read size must be positive")
     last_address = address + count - 1
     if address < MIN_MEMORY_ADDRESS or last_address > MAX_MEMORY_ADDRESS:
         raise ValueError("The entire memory read must fit within 0x400000–0xFFFFFF")
 
 
-def gprobe_read_memory(transfer, address, count):
+def plan_memory_reads(address, count):
+    validate_memory_range(address, count)
+    blocks = []
+    while count:
+        bytes_to_boundary = MEMORY_BOUNDARY_SIZE - (address % MEMORY_BOUNDARY_SIZE)
+        block_size = min(count, MAX_MEMORY_REQUEST_SIZE, bytes_to_boundary)
+        blocks.append((address, block_size))
+        address += block_size
+        count -= block_size
+    return blocks
+
+
+def gprobe_read_memory_block(transfer, address, count):
     # Memory reads might reach some registers, but we haven't verified that on
     # Pegasus. Play it safe and use gprobe_read_register() for register addresses.
     packet = prepare_aux_packet(GPROBE_READ_MEMORY, address, count)
@@ -294,6 +313,19 @@ def gprobe_read_memory(transfer, address, count):
             file=sys.stderr,
         )
     return data
+
+
+def gprobe_read_memory(transfer, address, count):
+    data = bytearray()
+    for block_address, block_size in plan_memory_reads(address, count):
+        block = gprobe_read_memory_block(transfer, block_address, block_size)
+        if len(block) != block_size:
+            raise AuxError(
+                f"Incomplete memory range at 0x{block_address:08X}: "
+                f"expected {block_size} bytes, received {len(block)}"
+            )
+        data.extend(block)
+    return bytes(data)
 
 
 def parse_args():
