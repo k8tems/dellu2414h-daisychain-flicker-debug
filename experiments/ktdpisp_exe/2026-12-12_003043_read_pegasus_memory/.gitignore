@@ -1,1 +1,3 @@
 artifacts/*.db
+artifacts/*.bin
+artifacts/*.json
