@@ -12,14 +12,11 @@ import db
 from dp_aux import AuxError
 from read_pegasus import (
     AUX_PACKET_REPLY_DELAY,
-    GPROBE_READ_MEMORY,
-    GPROBE_READ_REGISTER,
     export_capture,
     get_pegasus_aux_ids,
     gprobe_read_frame,
     gprobe_read_memory,
     gprobe_read_memory_block,
-    gprobe_read_register,
     main,
     plan_memory_reads,
     prepare_gprobe_packet,
@@ -30,32 +27,25 @@ from read_pegasus import (
 
 DISPLAY_ID = 0x80061082
 TRAILER_REQUEST = bytes.fromhex("51 8d c2 00 00 0b 52 00 43 ff ec 00 00 00 0b 7c")
-REGISTER_REQUEST = bytes.fromhex("51 87 c2 00 00 05 06 80 04 f3")
 # Synthetic replies. The trailer data comes from the local Pegasus image.
 TRAILER_REPLY = bytes.fromhex("60 90 c2 00 00 0e 52 01 01 00 00 50 45 47 47 bc ff ff 97")
-REGISTER_REPLY = bytes.fromhex("60 89 c2 00 00 07 06 80 04 00 20 de")
+WRONG_OPCODE_REPLY = bytes.fromhex("60 89 c2 00 00 07 06 80 04 00 20 de")
 TRAILER_DATA = bytes.fromhex("01 01 00 00 50 45 47 47 bc ff ff")
 
 
 class PrepareAuxPacketTests(TestCase):
     def test_memory_packet_matches_vendor_trace(self):
-        packet = prepare_gprobe_packet(GPROBE_READ_MEMORY, 0x43FFEC, 11)
-        self.assertEqual(packet.frame, TRAILER_REQUEST)
-
-    def test_register_packet_matches_vendor_trace(self):
-        packet = prepare_gprobe_packet(GPROBE_READ_REGISTER, 0x8004)
-        self.assertEqual(packet.frame, REGISTER_REQUEST)
+        self.assertEqual(prepare_gprobe_packet(0x43FFEC, 11), TRAILER_REQUEST)
 
     def test_memory_guard_checks_both_ends_of_read(self):
-        for address, count in ((0x8004, 2), (0xFFFFFF, 2), (0x400000, 101)):
+        for address, count in ((-1, 2), (0xFFFFFFFF, 2), (0x400000, 101)):
             with self.subTest(address=address, count=count), self.assertRaises(ValueError):
-                prepare_gprobe_packet(GPROBE_READ_MEMORY, address, count)
-        packet = prepare_gprobe_packet(GPROBE_READ_MEMORY, 0xFFFFFF, 1)
-        self.assertEqual(packet.frame[7:15], bytes.fromhex("00 ff ff ff 00 00 00 01"))
+                prepare_gprobe_packet(address, count)
+        packet = prepare_gprobe_packet(0xFFFFFFFF, 1)
+        self.assertEqual(packet[7:15], bytes.fromhex("ff ff ff ff 00 00 00 01"))
 
-    def test_register_address_must_fit_in_16_bits(self):
-        with self.assertRaises(ValueError):
-            prepare_gprobe_packet(GPROBE_READ_REGISTER, 0x10000)
+    def test_memory_packet_accepts_address_zero(self):
+        self.assertEqual(prepare_gprobe_packet(0, 16)[7:15], bytes.fromhex("00 00 00 00 00 00 00 10"))
 
 
 class MemoryRangeTests(TestCase):
@@ -66,7 +56,7 @@ class MemoryRangeTests(TestCase):
 
     def test_read_rejects_invalid_range_before_any_transfer(self):
         with patch("dp_aux.aux_transfer") as transfer, self.assertRaises(ValueError):
-            gprobe_read_memory(DISPLAY_ID, 0xFFFF00, 257)
+            gprobe_read_memory(DISPLAY_ID, 0xFFFFFF00, 257)
         transfer.assert_not_called()
 
     @patch("read_pegasus.gprobe_read_memory_block")
@@ -258,17 +248,6 @@ class GProbeTransferTests(TestCase):
         mock_sleep.assert_called_once_with(AUX_PACKET_REPLY_DELAY)
 
     @patch("read_pegasus.sleep")
-    def test_register_read_returns_big_endian_value(self, mock_sleep):
-        self.transfer.side_effect = [b"", REGISTER_REPLY[:2], REGISTER_REPLY[2:]]
-        self.assertEqual(gprobe_read_register(DISPLAY_ID, 0x8004), 0x0020)
-        self.assertEqual(self.transfer.call_args_list, [
-            call(DISPLAY_ID, 2, 0x60, 10, REGISTER_REQUEST),
-            call(DISPLAY_ID, 6, 0x60, 2),
-            call(DISPLAY_ID, 3, 0x60, 10),
-        ])
-        mock_sleep.assert_called_once_with(AUX_PACKET_REPLY_DELAY)
-
-    @patch("read_pegasus.sleep")
     def test_short_valid_memory_reply_warns_and_returns_data(self, _mock_sleep):
         self.transfer.side_effect = [
             b"", TRAILER_REPLY[:2], TRAILER_REPLY[2:18], TRAILER_REPLY[18:],
@@ -289,6 +268,6 @@ class GProbeTransferTests(TestCase):
 
     @patch("read_pegasus.sleep")
     def test_valid_frame_with_wrong_opcode_is_rejected(self, _mock_sleep):
-        self.transfer.side_effect = [b"", REGISTER_REPLY[:2], REGISTER_REPLY[2:]]
+        self.transfer.side_effect = [b"", WRONG_OPCODE_REPLY[:2], WRONG_OPCODE_REPLY[2:]]
         with self.assertRaisesRegex(AuxError, "opcode 0x06, expected 0x52"):
             gprobe_read_memory(DISPLAY_ID, 0x43FFEC, 11)

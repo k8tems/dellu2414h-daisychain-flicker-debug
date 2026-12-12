@@ -142,3 +142,8 @@
     saved blocks. New requests cover only gaps in the requested range.
     Export clips saved blocks to the selected run's range. Added
     an offline regression test for migration and shifted-range reuse.
+32. Removed the register-read CLI and opcode encoder after the user
+    reported successful memory reads in the `0x0–0x400` region. Kept
+    low addresses enabled and reject spans that cannot be represented
+    by the request's unsigned 32-bit address field. Updated the packet
+    fixtures and retained rejection of a reply with a different opcode.
