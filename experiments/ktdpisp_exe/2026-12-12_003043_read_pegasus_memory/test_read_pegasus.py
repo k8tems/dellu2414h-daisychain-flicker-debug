@@ -16,7 +16,7 @@ from read_pegasus import (
     GPROBE_READ_REGISTER,
     aux_find_pegasus,
     aux_probe_port,
-    aux_read_gprobe_frame,
+    aux_read_gprobe_reply,
     export_capture,
     gprobe_read_memory,
     gprobe_read_memory_block,
@@ -199,11 +199,11 @@ class GProbeTransferTests(TestCase):
         self.assertIn("Dp1.4", stderr.getvalue())
         self.transfer.assert_called_once_with(0x1111, 1, 0x00503, 6)
 
-    def test_read_gprobe_frame_assembles_aux_transfers(self):
+    def test_read_gprobe_reply_assembles_and_decodes_aux_transfers(self):
         self.transfer.side_effect = [
             TRAILER_REPLY[:2], TRAILER_REPLY[2:18], TRAILER_REPLY[18:],
         ]
-        self.assertEqual(aux_read_gprobe_frame(DISPLAY_ID), TRAILER_REPLY)
+        self.assertEqual(aux_read_gprobe_reply(DISPLAY_ID), TRAILER_REPLY[5:-1])
         self.assertEqual(self.transfer.call_args_list, [
             call(DISPLAY_ID, 6, 0x60, 2),
             call(DISPLAY_ID, 6, 0x60, 16),
@@ -252,4 +252,10 @@ class GProbeTransferTests(TestCase):
             b"", TRAILER_REPLY[:2], TRAILER_REPLY[2:18], bad_checksum,
         ]
         with self.assertRaisesRegex(AuxError, "checksum mismatch"):
+            gprobe_read_memory(DISPLAY_ID, 0x43FFEC, 11)
+
+    @patch("read_pegasus.sleep")
+    def test_valid_frame_with_wrong_opcode_is_rejected(self, _mock_sleep):
+        self.transfer.side_effect = [b"", REGISTER_REPLY[:2], REGISTER_REPLY[2:]]
+        with self.assertRaisesRegex(AuxError, "opcode 0x06, expected 0x52"):
             gprobe_read_memory(DISPLAY_ID, 0x43FFEC, 11)

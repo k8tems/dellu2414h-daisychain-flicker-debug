@@ -213,9 +213,10 @@ def aux_find_pegasus(display_ids):
     raise AuxError("No supported Pegasus branch found on connected NVIDIA DisplayPort outputs")
 
 
-def aux_read_gprobe_frame(display_id):
+def aux_read_gprobe_reply(display_id):
+    """Read a complete DDC frame and return its decoded GProbe body."""
     header = aux_transfer(display_id, I2C_READ_MOT, I2C_ADDRESS, 2)
-    if header[0] != I2C_ADDRESS or not (header[1] & 0x80):
+    if len(header) != 2 or header[0] != I2C_ADDRESS or not (header[1] & 0x80):
         raise AuxError(f"Unexpected GProbe DDC reply header: {header.hex(' ')}")
     remaining = (header[1] & 0x7F) + 1
     frame = bytearray(header)
@@ -224,13 +225,27 @@ def aux_read_gprobe_frame(display_id):
         remaining -= count
         command = I2C_READ_MOT if remaining else I2C_READ
         frame.extend(aux_transfer(display_id, command, I2C_ADDRESS, count))
-    return bytes(frame)
+    return decode_gprobe_frame(bytes(frame))
 
 
 def xor_bytes(initial, data):
     for value in data:
         initial ^= value
     return initial
+
+
+def decode_gprobe_frame(reply):
+    if len(reply) < 8 or reply[2:5] != GPROBE_PREFIX:
+        raise AuxError(f"Unexpected GProbe DDC reply prefix: {reply.hex(' ')}")
+    # The response checksum covers the inner bytes and excludes the prefix.
+    reply_seed = I2C_ADDRESS ^ 0x92 ^ reply[1]
+    if xor_bytes(reply_seed, reply[5:]) != 0:
+        raise AuxError(f"GProbe DDC reply checksum mismatch: {reply.hex(' ')}")
+
+    body = reply[5:-1]
+    if body[0] != len(body) + 1:
+        raise AuxError(f"Unexpected GProbe reply size: {body.hex(' ')}")
+    return body
 
 
 def prepare_aux_packet(opcode, address, count=None):
@@ -267,17 +282,11 @@ def gprobe_exchange(display_id, packet):
     aux_transfer(display_id, I2C_WRITE, I2C_ADDRESS, len(packet.frame), packet.frame)
     sleep(AUX_PACKET_REPLY_DELAY)
 
-    reply = aux_read_gprobe_frame(display_id)
-    if len(reply) < 8 or reply[2:5] != GPROBE_PREFIX:
-        raise AuxError(f"Unexpected GProbe DDC reply prefix: {reply.hex(' ')}")
-    # The response checksum covers the inner bytes and excludes the prefix.
-    reply_seed = I2C_ADDRESS ^ 0x92 ^ reply[1]
-    if xor_bytes(reply_seed, reply[5:]) != 0:
-        raise AuxError(f"GProbe DDC reply checksum mismatch: {reply.hex(' ')}")
-
-    body = reply[5:-1]
-    if body[0] != len(body) + 1 or body[1] != packet.opcode:
-        raise AuxError(f"Unexpected GProbe reply size or opcode: {body.hex(' ')}")
+    body = aux_read_gprobe_reply(display_id)
+    if body[1] != packet.opcode:
+        raise AuxError(
+            f"Unexpected GProbe reply opcode 0x{body[1]:02X}, expected 0x{packet.opcode:02X}"
+        )
     return body
 
 

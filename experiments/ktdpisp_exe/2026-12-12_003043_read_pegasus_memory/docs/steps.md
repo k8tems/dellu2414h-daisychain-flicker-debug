@@ -120,3 +120,9 @@
 25. Reviewed the user's shared 30 ms GProbe reply delay and updated
     the two offline test assertions that still expected separate delays
     for register and memory reads.
+26. Moved prefix, checksum, and inner length checks into a frame decoder
+    called by the AUX reply reader. Kept request-opcode matching in
+    `gprobe_exchange()`. Updated the frame test and added a case for
+    a valid frame carrying the wrong reply opcode.
+27. Renamed the AUX reply reader to `aux_read_gprobe_reply()` to
+    reflect that it returns the decoded reply body.
