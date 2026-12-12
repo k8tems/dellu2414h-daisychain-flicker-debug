@@ -1,0 +1,359 @@
+{
+  "matched_ghidra_memory_windows": {
+    "application": 7,
+    "low_memory": 4,
+    "high_memory": 8
+  },
+  "function_entry_counts": {
+    "application": 1387,
+    "low_memory": 0,
+    "high_memory": 0
+  },
+  "highest_application_function_entry": 4387062,
+  "startup_copy": {
+    "source": 4387328,
+    "source_end_exclusive": 4391232,
+    "destination": 3328,
+    "destination_end_exclusive": 7232,
+    "size": 3904,
+    "equal_bytes_in_low_capture": 784,
+    "identical_edid_size": 128
+  },
+  "high_memory_jump_table": [
+    {
+      "address": 16711680,
+      "target": 16732241
+    },
+    {
+      "address": 16711683,
+      "target": 16732061
+    },
+    {
+      "address": 16711686,
+      "target": 16732814
+    },
+    {
+      "address": 16711689,
+      "target": 16732819
+    },
+    {
+      "address": 16711692,
+      "target": 16732922
+    },
+    {
+      "address": 16711695,
+      "target": 16737218
+    },
+    {
+      "address": 16711698,
+      "target": 16732814
+    },
+    {
+      "address": 16711701,
+      "target": 16731604
+    },
+    {
+      "address": 16711704,
+      "target": 16725657
+    },
+    {
+      "address": 16711707,
+      "target": 16725880
+    },
+    {
+      "address": 16711710,
+      "target": 16732814
+    },
+    {
+      "address": 16711713,
+      "target": 16732814
+    },
+    {
+      "address": 16711716,
+      "target": 16731516
+    },
+    {
+      "address": 16711719,
+      "target": 16731505
+    },
+    {
+      "address": 16711722,
+      "target": 16731527
+    },
+    {
+      "address": 16711725,
+      "target": 16731558
+    },
+    {
+      "address": 16711728,
+      "target": 16731583
+    },
+    {
+      "address": 16711731,
+      "target": 16732814
+    },
+    {
+      "address": 16711734,
+      "target": 16732814
+    },
+    {
+      "address": 16711737,
+      "target": 16732814
+    },
+    {
+      "address": 16711740,
+      "target": 16732814
+    },
+    {
+      "address": 16711743,
+      "target": 16713247
+    },
+    {
+      "address": 16711746,
+      "target": 16713268
+    },
+    {
+      "address": 16711749,
+      "target": 16713289
+    },
+    {
+      "address": 16711752,
+      "target": 16713336
+    },
+    {
+      "address": 16711755,
+      "target": 16713388
+    },
+    {
+      "address": 16711758,
+      "target": 16713411
+    },
+    {
+      "address": 16711761,
+      "target": 16713434
+    },
+    {
+      "address": 16711764,
+      "target": 16713458
+    },
+    {
+      "address": 16711767,
+      "target": 16713482
+    },
+    {
+      "address": 16711770,
+      "target": 16733633
+    },
+    {
+      "address": 16711773,
+      "target": 16734891
+    },
+    {
+      "address": 16711776,
+      "target": 16735026
+    },
+    {
+      "address": 16711779,
+      "target": 16742148
+    },
+    {
+      "address": 16711782,
+      "target": 16737342
+    },
+    {
+      "address": 16711785,
+      "target": 16732814
+    },
+    {
+      "address": 16711788,
+      "target": 16733463
+    },
+    {
+      "address": 16711791,
+      "target": 16712039
+    },
+    {
+      "address": 16711794,
+      "target": 16712468
+    },
+    {
+      "address": 16711797,
+      "target": 16712479
+    },
+    {
+      "address": 16711800,
+      "target": 16712463
+    },
+    {
+      "address": 16711803,
+      "target": 16726159
+    },
+    {
+      "address": 16711806,
+      "target": 16726265
+    },
+    {
+      "address": 16711809,
+      "target": 16742971
+    },
+    {
+      "address": 16711812,
+      "target": 16713004
+    },
+    {
+      "address": 16711815,
+      "target": 16725206
+    },
+    {
+      "address": 16711818,
+      "target": 16724540
+    },
+    {
+      "address": 16711821,
+      "target": 16725495
+    },
+    {
+      "address": 16711824,
+      "target": 16725607
+    },
+    {
+      "address": 16711827,
+      "target": 16743890
+    },
+    {
+      "address": 16711830,
+      "target": 16737049
+    },
+    {
+      "address": 16711833,
+      "target": 16737466
+    },
+    {
+      "address": 16711836,
+      "target": 16733746
+    },
+    {
+      "address": 16711839,
+      "target": 16736013
+    },
+    {
+      "address": 16711842,
+      "target": 16742038
+    },
+    {
+      "address": 16711845,
+      "target": 16742129
+    },
+    {
+      "address": 16711848,
+      "target": 16735107
+    },
+    {
+      "address": 16711851,
+      "target": 16733142
+    },
+    {
+      "address": 16711854,
+      "target": 16735133
+    },
+    {
+      "address": 16711857,
+      "target": 16741448
+    },
+    {
+      "address": 16711860,
+      "target": 16715948
+    },
+    {
+      "address": 16711863,
+      "target": 16715814
+    }
+  ],
+  "low_memory_initial_vector_slots": [
+    {
+      "slot": 0,
+      "address": 0,
+      "target": 16744475
+    },
+    {
+      "slot": 1,
+      "address": 4,
+      "target": 16744506
+    },
+    {
+      "slot": 2,
+      "address": 8,
+      "target": 16744537
+    },
+    {
+      "slot": 3,
+      "address": 12,
+      "target": 16744580
+    },
+    {
+      "slot": 4,
+      "address": 16,
+      "target": 16744611
+    },
+    {
+      "slot": 5,
+      "address": 20,
+      "target": 16744642
+    },
+    {
+      "slot": 6,
+      "address": 24,
+      "target": 16744673
+    },
+    {
+      "slot": 7,
+      "address": 28,
+      "target": 16744704
+    },
+    {
+      "slot": 12,
+      "address": 48,
+      "target": 16744735
+    },
+    {
+      "slot": 13,
+      "address": 52,
+      "target": 4196125
+    },
+    {
+      "slot": 14,
+      "address": 56,
+      "target": 16744900
+    },
+    {
+      "slot": 15,
+      "address": 60,
+      "target": 4199830
+    },
+    {
+      "slot": 16,
+      "address": 64,
+      "target": 16745028
+    },
+    {
+      "slot": 19,
+      "address": 76,
+      "target": 16725410
+    },
+    {
+      "slot": 20,
+      "address": 80,
+      "target": 16723691
+    },
+    {
+      "slot": 21,
+      "address": 84,
+      "target": 16745059
+    },
+    {
+      "slot": 31,
+      "address": 124,
+      "target": 16711680
+    }
+  ]
+}

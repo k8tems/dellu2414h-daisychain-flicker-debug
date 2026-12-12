@@ -1,0 +1,2956 @@
+{
+  "application": {
+    "filename": "PM25LD020_C.bin",
+    "size": 262144,
+    "sha256": "3ef10551ba65d2f060e6bd3592276b1510cf98638ff63b5295151072bdc969d6",
+    "image_base": 4194304,
+    "fill_minimum_bytes": 64,
+    "fill_runs": [
+      {
+        "start": 192902,
+        "end_exclusive": 193024,
+        "value": 255
+      },
+      {
+        "start": 193308,
+        "end_exclusive": 195328,
+        "value": 0
+      },
+      {
+        "start": 195364,
+        "end_exclusive": 196924,
+        "value": 0
+      },
+      {
+        "start": 196928,
+        "end_exclusive": 197120,
+        "value": 255
+      },
+      {
+        "start": 197120,
+        "end_exclusive": 197376,
+        "value": 0
+      },
+      {
+        "start": 199628,
+        "end_exclusive": 261888,
+        "value": 255
+      },
+      {
+        "start": 261888,
+        "end_exclusive": 262080,
+        "value": 0
+      }
+    ],
+    "kib_statistics": [
+      {
+        "offset": 0,
+        "ff": 9,
+        "zero": 51,
+        "entropy_bits_per_byte": 6.6829
+      },
+      {
+        "offset": 1024,
+        "ff": 31,
+        "zero": 111,
+        "entropy_bits_per_byte": 6.14743
+      },
+      {
+        "offset": 2048,
+        "ff": 26,
+        "zero": 69,
+        "entropy_bits_per_byte": 6.08504
+      },
+      {
+        "offset": 3072,
+        "ff": 15,
+        "zero": 40,
+        "entropy_bits_per_byte": 6.25025
+      },
+      {
+        "offset": 4096,
+        "ff": 24,
+        "zero": 41,
+        "entropy_bits_per_byte": 6.41365
+      },
+      {
+        "offset": 5120,
+        "ff": 14,
+        "zero": 68,
+        "entropy_bits_per_byte": 6.49844
+      },
+      {
+        "offset": 6144,
+        "ff": 12,
+        "zero": 51,
+        "entropy_bits_per_byte": 6.32775
+      },
+      {
+        "offset": 7168,
+        "ff": 18,
+        "zero": 47,
+        "entropy_bits_per_byte": 6.45502
+      },
+      {
+        "offset": 8192,
+        "ff": 7,
+        "zero": 76,
+        "entropy_bits_per_byte": 6.26251
+      },
+      {
+        "offset": 9216,
+        "ff": 27,
+        "zero": 92,
+        "entropy_bits_per_byte": 6.14933
+      },
+      {
+        "offset": 10240,
+        "ff": 14,
+        "zero": 69,
+        "entropy_bits_per_byte": 6.36339
+      },
+      {
+        "offset": 11264,
+        "ff": 16,
+        "zero": 57,
+        "entropy_bits_per_byte": 6.2198
+      },
+      {
+        "offset": 12288,
+        "ff": 22,
+        "zero": 66,
+        "entropy_bits_per_byte": 6.43295
+      },
+      {
+        "offset": 13312,
+        "ff": 22,
+        "zero": 84,
+        "entropy_bits_per_byte": 6.34737
+      },
+      {
+        "offset": 14336,
+        "ff": 9,
+        "zero": 86,
+        "entropy_bits_per_byte": 5.98109
+      },
+      {
+        "offset": 15360,
+        "ff": 14,
+        "zero": 86,
+        "entropy_bits_per_byte": 6.35147
+      },
+      {
+        "offset": 16384,
+        "ff": 17,
+        "zero": 83,
+        "entropy_bits_per_byte": 6.58129
+      },
+      {
+        "offset": 17408,
+        "ff": 31,
+        "zero": 117,
+        "entropy_bits_per_byte": 6.04371
+      },
+      {
+        "offset": 18432,
+        "ff": 19,
+        "zero": 75,
+        "entropy_bits_per_byte": 6.18578
+      },
+      {
+        "offset": 19456,
+        "ff": 15,
+        "zero": 80,
+        "entropy_bits_per_byte": 6.15073
+      },
+      {
+        "offset": 20480,
+        "ff": 15,
+        "zero": 64,
+        "entropy_bits_per_byte": 6.29847
+      },
+      {
+        "offset": 21504,
+        "ff": 5,
+        "zero": 80,
+        "entropy_bits_per_byte": 6.46957
+      },
+      {
+        "offset": 22528,
+        "ff": 22,
+        "zero": 64,
+        "entropy_bits_per_byte": 6.21013
+      },
+      {
+        "offset": 23552,
+        "ff": 9,
+        "zero": 45,
+        "entropy_bits_per_byte": 6.17723
+      },
+      {
+        "offset": 24576,
+        "ff": 26,
+        "zero": 42,
+        "entropy_bits_per_byte": 6.27463
+      },
+      {
+        "offset": 25600,
+        "ff": 18,
+        "zero": 58,
+        "entropy_bits_per_byte": 6.4038
+      },
+      {
+        "offset": 26624,
+        "ff": 6,
+        "zero": 89,
+        "entropy_bits_per_byte": 6.2911
+      },
+      {
+        "offset": 27648,
+        "ff": 8,
+        "zero": 89,
+        "entropy_bits_per_byte": 6.32792
+      },
+      {
+        "offset": 28672,
+        "ff": 21,
+        "zero": 71,
+        "entropy_bits_per_byte": 6.13551
+      },
+      {
+        "offset": 29696,
+        "ff": 19,
+        "zero": 74,
+        "entropy_bits_per_byte": 6.23822
+      },
+      {
+        "offset": 30720,
+        "ff": 17,
+        "zero": 66,
+        "entropy_bits_per_byte": 6.28636
+      },
+      {
+        "offset": 31744,
+        "ff": 14,
+        "zero": 96,
+        "entropy_bits_per_byte": 5.99762
+      },
+      {
+        "offset": 32768,
+        "ff": 12,
+        "zero": 91,
+        "entropy_bits_per_byte": 6.36688
+      },
+      {
+        "offset": 33792,
+        "ff": 7,
+        "zero": 52,
+        "entropy_bits_per_byte": 6.30151
+      },
+      {
+        "offset": 34816,
+        "ff": 16,
+        "zero": 32,
+        "entropy_bits_per_byte": 6.25567
+      },
+      {
+        "offset": 35840,
+        "ff": 17,
+        "zero": 44,
+        "entropy_bits_per_byte": 6.30369
+      },
+      {
+        "offset": 36864,
+        "ff": 24,
+        "zero": 107,
+        "entropy_bits_per_byte": 6.19695
+      },
+      {
+        "offset": 37888,
+        "ff": 20,
+        "zero": 63,
+        "entropy_bits_per_byte": 6.30171
+      },
+      {
+        "offset": 38912,
+        "ff": 15,
+        "zero": 71,
+        "entropy_bits_per_byte": 6.16684
+      },
+      {
+        "offset": 39936,
+        "ff": 37,
+        "zero": 78,
+        "entropy_bits_per_byte": 6.24892
+      },
+      {
+        "offset": 40960,
+        "ff": 23,
+        "zero": 75,
+        "entropy_bits_per_byte": 6.08748
+      },
+      {
+        "offset": 41984,
+        "ff": 42,
+        "zero": 50,
+        "entropy_bits_per_byte": 5.94417
+      },
+      {
+        "offset": 43008,
+        "ff": 37,
+        "zero": 69,
+        "entropy_bits_per_byte": 6.184
+      },
+      {
+        "offset": 44032,
+        "ff": 40,
+        "zero": 60,
+        "entropy_bits_per_byte": 6.15213
+      },
+      {
+        "offset": 45056,
+        "ff": 32,
+        "zero": 61,
+        "entropy_bits_per_byte": 6.49011
+      },
+      {
+        "offset": 46080,
+        "ff": 14,
+        "zero": 70,
+        "entropy_bits_per_byte": 6.3727
+      },
+      {
+        "offset": 47104,
+        "ff": 19,
+        "zero": 59,
+        "entropy_bits_per_byte": 6.08531
+      },
+      {
+        "offset": 48128,
+        "ff": 34,
+        "zero": 69,
+        "entropy_bits_per_byte": 6.2758
+      },
+      {
+        "offset": 49152,
+        "ff": 4,
+        "zero": 34,
+        "entropy_bits_per_byte": 5.79837
+      },
+      {
+        "offset": 50176,
+        "ff": 16,
+        "zero": 58,
+        "entropy_bits_per_byte": 6.25948
+      },
+      {
+        "offset": 51200,
+        "ff": 23,
+        "zero": 56,
+        "entropy_bits_per_byte": 6.24129
+      },
+      {
+        "offset": 52224,
+        "ff": 32,
+        "zero": 69,
+        "entropy_bits_per_byte": 6.39626
+      },
+      {
+        "offset": 53248,
+        "ff": 32,
+        "zero": 59,
+        "entropy_bits_per_byte": 6.34061
+      },
+      {
+        "offset": 54272,
+        "ff": 24,
+        "zero": 56,
+        "entropy_bits_per_byte": 6.43983
+      },
+      {
+        "offset": 55296,
+        "ff": 4,
+        "zero": 45,
+        "entropy_bits_per_byte": 5.76603
+      },
+      {
+        "offset": 56320,
+        "ff": 4,
+        "zero": 75,
+        "entropy_bits_per_byte": 5.86704
+      },
+      {
+        "offset": 57344,
+        "ff": 21,
+        "zero": 54,
+        "entropy_bits_per_byte": 6.12249
+      },
+      {
+        "offset": 58368,
+        "ff": 11,
+        "zero": 89,
+        "entropy_bits_per_byte": 6.21899
+      },
+      {
+        "offset": 59392,
+        "ff": 9,
+        "zero": 55,
+        "entropy_bits_per_byte": 6.23251
+      },
+      {
+        "offset": 60416,
+        "ff": 8,
+        "zero": 95,
+        "entropy_bits_per_byte": 5.93072
+      },
+      {
+        "offset": 61440,
+        "ff": 29,
+        "zero": 96,
+        "entropy_bits_per_byte": 6.23933
+      },
+      {
+        "offset": 62464,
+        "ff": 27,
+        "zero": 65,
+        "entropy_bits_per_byte": 6.41044
+      },
+      {
+        "offset": 63488,
+        "ff": 49,
+        "zero": 68,
+        "entropy_bits_per_byte": 6.21087
+      },
+      {
+        "offset": 64512,
+        "ff": 20,
+        "zero": 57,
+        "entropy_bits_per_byte": 6.10286
+      },
+      {
+        "offset": 65536,
+        "ff": 11,
+        "zero": 73,
+        "entropy_bits_per_byte": 6.18673
+      },
+      {
+        "offset": 66560,
+        "ff": 9,
+        "zero": 70,
+        "entropy_bits_per_byte": 6.05821
+      },
+      {
+        "offset": 67584,
+        "ff": 17,
+        "zero": 74,
+        "entropy_bits_per_byte": 5.92868
+      },
+      {
+        "offset": 68608,
+        "ff": 20,
+        "zero": 58,
+        "entropy_bits_per_byte": 6.24032
+      },
+      {
+        "offset": 69632,
+        "ff": 18,
+        "zero": 63,
+        "entropy_bits_per_byte": 6.12129
+      },
+      {
+        "offset": 70656,
+        "ff": 27,
+        "zero": 72,
+        "entropy_bits_per_byte": 6.38298
+      },
+      {
+        "offset": 71680,
+        "ff": 13,
+        "zero": 56,
+        "entropy_bits_per_byte": 6.34817
+      },
+      {
+        "offset": 72704,
+        "ff": 23,
+        "zero": 62,
+        "entropy_bits_per_byte": 6.52371
+      },
+      {
+        "offset": 73728,
+        "ff": 22,
+        "zero": 38,
+        "entropy_bits_per_byte": 6.14166
+      },
+      {
+        "offset": 74752,
+        "ff": 55,
+        "zero": 53,
+        "entropy_bits_per_byte": 6.3948
+      },
+      {
+        "offset": 75776,
+        "ff": 43,
+        "zero": 56,
+        "entropy_bits_per_byte": 6.48766
+      },
+      {
+        "offset": 76800,
+        "ff": 24,
+        "zero": 63,
+        "entropy_bits_per_byte": 6.51058
+      },
+      {
+        "offset": 77824,
+        "ff": 37,
+        "zero": 62,
+        "entropy_bits_per_byte": 6.2436
+      },
+      {
+        "offset": 78848,
+        "ff": 40,
+        "zero": 36,
+        "entropy_bits_per_byte": 6.25139
+      },
+      {
+        "offset": 79872,
+        "ff": 16,
+        "zero": 74,
+        "entropy_bits_per_byte": 6.41834
+      },
+      {
+        "offset": 80896,
+        "ff": 18,
+        "zero": 61,
+        "entropy_bits_per_byte": 6.23244
+      },
+      {
+        "offset": 81920,
+        "ff": 7,
+        "zero": 68,
+        "entropy_bits_per_byte": 5.91718
+      },
+      {
+        "offset": 82944,
+        "ff": 11,
+        "zero": 59,
+        "entropy_bits_per_byte": 6.02536
+      },
+      {
+        "offset": 83968,
+        "ff": 6,
+        "zero": 62,
+        "entropy_bits_per_byte": 5.69155
+      },
+      {
+        "offset": 84992,
+        "ff": 18,
+        "zero": 74,
+        "entropy_bits_per_byte": 5.93277
+      },
+      {
+        "offset": 86016,
+        "ff": 13,
+        "zero": 61,
+        "entropy_bits_per_byte": 5.94933
+      },
+      {
+        "offset": 87040,
+        "ff": 11,
+        "zero": 70,
+        "entropy_bits_per_byte": 5.55379
+      },
+      {
+        "offset": 88064,
+        "ff": 16,
+        "zero": 45,
+        "entropy_bits_per_byte": 5.90719
+      },
+      {
+        "offset": 89088,
+        "ff": 20,
+        "zero": 53,
+        "entropy_bits_per_byte": 5.3225
+      },
+      {
+        "offset": 90112,
+        "ff": 11,
+        "zero": 29,
+        "entropy_bits_per_byte": 5.21067
+      },
+      {
+        "offset": 91136,
+        "ff": 13,
+        "zero": 64,
+        "entropy_bits_per_byte": 5.14953
+      },
+      {
+        "offset": 92160,
+        "ff": 17,
+        "zero": 43,
+        "entropy_bits_per_byte": 5.64948
+      },
+      {
+        "offset": 93184,
+        "ff": 13,
+        "zero": 95,
+        "entropy_bits_per_byte": 6.10156
+      },
+      {
+        "offset": 94208,
+        "ff": 21,
+        "zero": 78,
+        "entropy_bits_per_byte": 6.20197
+      },
+      {
+        "offset": 95232,
+        "ff": 23,
+        "zero": 105,
+        "entropy_bits_per_byte": 6.03699
+      },
+      {
+        "offset": 96256,
+        "ff": 18,
+        "zero": 53,
+        "entropy_bits_per_byte": 5.84312
+      },
+      {
+        "offset": 97280,
+        "ff": 29,
+        "zero": 54,
+        "entropy_bits_per_byte": 5.44286
+      },
+      {
+        "offset": 98304,
+        "ff": 17,
+        "zero": 54,
+        "entropy_bits_per_byte": 5.78902
+      },
+      {
+        "offset": 99328,
+        "ff": 28,
+        "zero": 47,
+        "entropy_bits_per_byte": 6.01561
+      },
+      {
+        "offset": 100352,
+        "ff": 12,
+        "zero": 54,
+        "entropy_bits_per_byte": 6.18525
+      },
+      {
+        "offset": 101376,
+        "ff": 4,
+        "zero": 50,
+        "entropy_bits_per_byte": 5.88064
+      },
+      {
+        "offset": 102400,
+        "ff": 24,
+        "zero": 77,
+        "entropy_bits_per_byte": 5.93271
+      },
+      {
+        "offset": 103424,
+        "ff": 5,
+        "zero": 76,
+        "entropy_bits_per_byte": 5.92381
+      },
+      {
+        "offset": 104448,
+        "ff": 7,
+        "zero": 88,
+        "entropy_bits_per_byte": 5.84034
+      },
+      {
+        "offset": 105472,
+        "ff": 11,
+        "zero": 64,
+        "entropy_bits_per_byte": 5.65681
+      },
+      {
+        "offset": 106496,
+        "ff": 20,
+        "zero": 77,
+        "entropy_bits_per_byte": 6.14905
+      },
+      {
+        "offset": 107520,
+        "ff": 5,
+        "zero": 61,
+        "entropy_bits_per_byte": 5.81111
+      },
+      {
+        "offset": 108544,
+        "ff": 20,
+        "zero": 85,
+        "entropy_bits_per_byte": 6.00179
+      },
+      {
+        "offset": 109568,
+        "ff": 13,
+        "zero": 82,
+        "entropy_bits_per_byte": 5.98818
+      },
+      {
+        "offset": 110592,
+        "ff": 7,
+        "zero": 67,
+        "entropy_bits_per_byte": 6.10249
+      },
+      {
+        "offset": 111616,
+        "ff": 17,
+        "zero": 79,
+        "entropy_bits_per_byte": 5.75712
+      },
+      {
+        "offset": 112640,
+        "ff": 30,
+        "zero": 71,
+        "entropy_bits_per_byte": 6.00449
+      },
+      {
+        "offset": 113664,
+        "ff": 34,
+        "zero": 70,
+        "entropy_bits_per_byte": 5.8067
+      },
+      {
+        "offset": 114688,
+        "ff": 6,
+        "zero": 20,
+        "entropy_bits_per_byte": 4.55417
+      },
+      {
+        "offset": 115712,
+        "ff": 9,
+        "zero": 29,
+        "entropy_bits_per_byte": 4.88548
+      },
+      {
+        "offset": 116736,
+        "ff": 20,
+        "zero": 49,
+        "entropy_bits_per_byte": 5.84304
+      },
+      {
+        "offset": 117760,
+        "ff": 10,
+        "zero": 64,
+        "entropy_bits_per_byte": 5.90295
+      },
+      {
+        "offset": 118784,
+        "ff": 14,
+        "zero": 51,
+        "entropy_bits_per_byte": 5.97424
+      },
+      {
+        "offset": 119808,
+        "ff": 24,
+        "zero": 62,
+        "entropy_bits_per_byte": 6.20985
+      },
+      {
+        "offset": 120832,
+        "ff": 18,
+        "zero": 34,
+        "entropy_bits_per_byte": 5.65768
+      },
+      {
+        "offset": 121856,
+        "ff": 10,
+        "zero": 82,
+        "entropy_bits_per_byte": 5.71618
+      },
+      {
+        "offset": 122880,
+        "ff": 17,
+        "zero": 59,
+        "entropy_bits_per_byte": 6.00801
+      },
+      {
+        "offset": 123904,
+        "ff": 17,
+        "zero": 66,
+        "entropy_bits_per_byte": 6.18765
+      },
+      {
+        "offset": 124928,
+        "ff": 15,
+        "zero": 108,
+        "entropy_bits_per_byte": 5.92413
+      },
+      {
+        "offset": 125952,
+        "ff": 27,
+        "zero": 55,
+        "entropy_bits_per_byte": 5.85447
+      },
+      {
+        "offset": 126976,
+        "ff": 45,
+        "zero": 102,
+        "entropy_bits_per_byte": 5.8408
+      },
+      {
+        "offset": 128000,
+        "ff": 17,
+        "zero": 82,
+        "entropy_bits_per_byte": 6.12532
+      },
+      {
+        "offset": 129024,
+        "ff": 4,
+        "zero": 119,
+        "entropy_bits_per_byte": 5.67759
+      },
+      {
+        "offset": 130048,
+        "ff": 8,
+        "zero": 96,
+        "entropy_bits_per_byte": 5.78137
+      },
+      {
+        "offset": 131072,
+        "ff": 24,
+        "zero": 56,
+        "entropy_bits_per_byte": 6.18379
+      },
+      {
+        "offset": 132096,
+        "ff": 22,
+        "zero": 56,
+        "entropy_bits_per_byte": 5.93795
+      },
+      {
+        "offset": 133120,
+        "ff": 4,
+        "zero": 87,
+        "entropy_bits_per_byte": 5.74786
+      },
+      {
+        "offset": 134144,
+        "ff": 5,
+        "zero": 37,
+        "entropy_bits_per_byte": 5.85949
+      },
+      {
+        "offset": 135168,
+        "ff": 16,
+        "zero": 65,
+        "entropy_bits_per_byte": 6.19355
+      },
+      {
+        "offset": 136192,
+        "ff": 10,
+        "zero": 48,
+        "entropy_bits_per_byte": 5.83493
+      },
+      {
+        "offset": 137216,
+        "ff": 7,
+        "zero": 79,
+        "entropy_bits_per_byte": 5.6178
+      },
+      {
+        "offset": 138240,
+        "ff": 23,
+        "zero": 78,
+        "entropy_bits_per_byte": 6.15642
+      },
+      {
+        "offset": 139264,
+        "ff": 5,
+        "zero": 99,
+        "entropy_bits_per_byte": 5.82276
+      },
+      {
+        "offset": 140288,
+        "ff": 25,
+        "zero": 74,
+        "entropy_bits_per_byte": 6.28012
+      },
+      {
+        "offset": 141312,
+        "ff": 10,
+        "zero": 101,
+        "entropy_bits_per_byte": 6.16135
+      },
+      {
+        "offset": 142336,
+        "ff": 10,
+        "zero": 78,
+        "entropy_bits_per_byte": 6.14921
+      },
+      {
+        "offset": 143360,
+        "ff": 11,
+        "zero": 93,
+        "entropy_bits_per_byte": 6.17484
+      },
+      {
+        "offset": 144384,
+        "ff": 12,
+        "zero": 85,
+        "entropy_bits_per_byte": 5.82542
+      },
+      {
+        "offset": 145408,
+        "ff": 12,
+        "zero": 113,
+        "entropy_bits_per_byte": 5.94223
+      },
+      {
+        "offset": 146432,
+        "ff": 19,
+        "zero": 85,
+        "entropy_bits_per_byte": 5.98346
+      },
+      {
+        "offset": 147456,
+        "ff": 22,
+        "zero": 91,
+        "entropy_bits_per_byte": 6.06908
+      },
+      {
+        "offset": 148480,
+        "ff": 18,
+        "zero": 93,
+        "entropy_bits_per_byte": 6.14286
+      },
+      {
+        "offset": 149504,
+        "ff": 23,
+        "zero": 48,
+        "entropy_bits_per_byte": 6.26235
+      },
+      {
+        "offset": 150528,
+        "ff": 20,
+        "zero": 91,
+        "entropy_bits_per_byte": 5.35983
+      },
+      {
+        "offset": 151552,
+        "ff": 21,
+        "zero": 84,
+        "entropy_bits_per_byte": 6.23987
+      },
+      {
+        "offset": 152576,
+        "ff": 28,
+        "zero": 105,
+        "entropy_bits_per_byte": 6.26755
+      },
+      {
+        "offset": 153600,
+        "ff": 25,
+        "zero": 112,
+        "entropy_bits_per_byte": 6.00138
+      },
+      {
+        "offset": 154624,
+        "ff": 12,
+        "zero": 128,
+        "entropy_bits_per_byte": 5.30399
+      },
+      {
+        "offset": 155648,
+        "ff": 12,
+        "zero": 99,
+        "entropy_bits_per_byte": 5.9806
+      },
+      {
+        "offset": 156672,
+        "ff": 21,
+        "zero": 76,
+        "entropy_bits_per_byte": 5.89253
+      },
+      {
+        "offset": 157696,
+        "ff": 21,
+        "zero": 66,
+        "entropy_bits_per_byte": 6.04287
+      },
+      {
+        "offset": 158720,
+        "ff": 4,
+        "zero": 46,
+        "entropy_bits_per_byte": 5.28096
+      },
+      {
+        "offset": 159744,
+        "ff": 20,
+        "zero": 84,
+        "entropy_bits_per_byte": 6.13866
+      },
+      {
+        "offset": 160768,
+        "ff": 14,
+        "zero": 26,
+        "entropy_bits_per_byte": 5.12537
+      },
+      {
+        "offset": 161792,
+        "ff": 13,
+        "zero": 75,
+        "entropy_bits_per_byte": 5.79281
+      },
+      {
+        "offset": 162816,
+        "ff": 14,
+        "zero": 89,
+        "entropy_bits_per_byte": 5.60448
+      },
+      {
+        "offset": 163840,
+        "ff": 23,
+        "zero": 41,
+        "entropy_bits_per_byte": 5.81038
+      },
+      {
+        "offset": 164864,
+        "ff": 31,
+        "zero": 74,
+        "entropy_bits_per_byte": 6.21057
+      },
+      {
+        "offset": 165888,
+        "ff": 21,
+        "zero": 72,
+        "entropy_bits_per_byte": 5.94193
+      },
+      {
+        "offset": 166912,
+        "ff": 13,
+        "zero": 73,
+        "entropy_bits_per_byte": 6.02301
+      },
+      {
+        "offset": 167936,
+        "ff": 11,
+        "zero": 51,
+        "entropy_bits_per_byte": 6.26489
+      },
+      {
+        "offset": 168960,
+        "ff": 5,
+        "zero": 81,
+        "entropy_bits_per_byte": 5.76988
+      },
+      {
+        "offset": 169984,
+        "ff": 10,
+        "zero": 73,
+        "entropy_bits_per_byte": 6.19837
+      },
+      {
+        "offset": 171008,
+        "ff": 8,
+        "zero": 105,
+        "entropy_bits_per_byte": 5.93994
+      },
+      {
+        "offset": 172032,
+        "ff": 4,
+        "zero": 63,
+        "entropy_bits_per_byte": 6.18178
+      },
+      {
+        "offset": 173056,
+        "ff": 11,
+        "zero": 57,
+        "entropy_bits_per_byte": 5.6456
+      },
+      {
+        "offset": 174080,
+        "ff": 8,
+        "zero": 88,
+        "entropy_bits_per_byte": 6.06666
+      },
+      {
+        "offset": 175104,
+        "ff": 8,
+        "zero": 55,
+        "entropy_bits_per_byte": 6.00707
+      },
+      {
+        "offset": 176128,
+        "ff": 19,
+        "zero": 46,
+        "entropy_bits_per_byte": 5.72094
+      },
+      {
+        "offset": 177152,
+        "ff": 42,
+        "zero": 66,
+        "entropy_bits_per_byte": 6.02326
+      },
+      {
+        "offset": 178176,
+        "ff": 22,
+        "zero": 74,
+        "entropy_bits_per_byte": 6.35737
+      },
+      {
+        "offset": 179200,
+        "ff": 32,
+        "zero": 70,
+        "entropy_bits_per_byte": 5.89297
+      },
+      {
+        "offset": 180224,
+        "ff": 54,
+        "zero": 77,
+        "entropy_bits_per_byte": 5.74416
+      },
+      {
+        "offset": 181248,
+        "ff": 10,
+        "zero": 80,
+        "entropy_bits_per_byte": 5.85865
+      },
+      {
+        "offset": 182272,
+        "ff": 17,
+        "zero": 67,
+        "entropy_bits_per_byte": 6.34404
+      },
+      {
+        "offset": 183296,
+        "ff": 38,
+        "zero": 54,
+        "entropy_bits_per_byte": 6.13556
+      },
+      {
+        "offset": 184320,
+        "ff": 16,
+        "zero": 70,
+        "entropy_bits_per_byte": 6.22038
+      },
+      {
+        "offset": 185344,
+        "ff": 21,
+        "zero": 83,
+        "entropy_bits_per_byte": 5.56059
+      },
+      {
+        "offset": 186368,
+        "ff": 19,
+        "zero": 49,
+        "entropy_bits_per_byte": 6.10144
+      },
+      {
+        "offset": 187392,
+        "ff": 26,
+        "zero": 39,
+        "entropy_bits_per_byte": 5.98121
+      },
+      {
+        "offset": 188416,
+        "ff": 27,
+        "zero": 75,
+        "entropy_bits_per_byte": 6.25256
+      },
+      {
+        "offset": 189440,
+        "ff": 29,
+        "zero": 63,
+        "entropy_bits_per_byte": 6.21712
+      },
+      {
+        "offset": 190464,
+        "ff": 16,
+        "zero": 72,
+        "entropy_bits_per_byte": 6.22472
+      },
+      {
+        "offset": 191488,
+        "ff": 18,
+        "zero": 59,
+        "entropy_bits_per_byte": 6.20198
+      },
+      {
+        "offset": 192512,
+        "ff": 146,
+        "zero": 353,
+        "entropy_bits_per_byte": 4.58894
+      },
+      {
+        "offset": 193536,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 194560,
+        "ff": 0,
+        "zero": 990,
+        "entropy_bits_per_byte": 0.33078
+      },
+      {
+        "offset": 195584,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 196608,
+        "ff": 229,
+        "zero": 605,
+        "entropy_bits_per_byte": 2.42563
+      },
+      {
+        "offset": 197632,
+        "ff": 138,
+        "zero": 413,
+        "entropy_bits_per_byte": 4.35646
+      },
+      {
+        "offset": 198656,
+        "ff": 117,
+        "zero": 150,
+        "entropy_bits_per_byte": 6.16143
+      },
+      {
+        "offset": 199680,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 200704,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 201728,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 202752,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 203776,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 204800,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 205824,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 206848,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 207872,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 208896,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 209920,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 210944,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 211968,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 212992,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 214016,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 215040,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 216064,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 217088,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 218112,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 219136,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 220160,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 221184,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 222208,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 223232,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 224256,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 225280,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 226304,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 227328,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 228352,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 229376,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 230400,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 231424,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 232448,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 233472,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 234496,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 235520,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 236544,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 237568,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 238592,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 239616,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 240640,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 241664,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 242688,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 243712,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 244736,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 245760,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 246784,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 247808,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 248832,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 249856,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 250880,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 251904,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 252928,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 253952,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 254976,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 256000,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 257024,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 258048,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 259072,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 260096,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 261120,
+        "ff": 775,
+        "zero": 227,
+        "entropy_bits_per_byte": 0.98914
+      }
+    ],
+    "edid_candidates": [
+      {
+        "offset": 193117,
+        "extensions_declared": 0,
+        "monitor_names": [
+          "DELL 1704FPT"
+        ],
+        "blocks": [
+          {
+            "offset": 193117,
+            "complete": true,
+            "checksum_ok": true,
+            "tag": null
+          }
+        ],
+        "valid_checksums": true
+      },
+      {
+        "offset": 197472,
+        "extensions_declared": 1,
+        "monitor_names": [
+          "M220MV"
+        ],
+        "blocks": [
+          {
+            "offset": 197472,
+            "complete": true,
+            "checksum_ok": true,
+            "tag": null
+          },
+          {
+            "offset": 197600,
+            "complete": true,
+            "checksum_ok": true,
+            "tag": 2
+          }
+        ],
+        "valid_checksums": true
+      }
+    ],
+    "pegg_offsets": [
+      262128
+    ],
+    "tail_far_jump_candidates": [
+      {
+        "offset": 262095,
+        "segment": 16384,
+        "displacement": 0,
+        "target_address": 4194304,
+        "target_offset": 0,
+        "target_in_image": true
+      }
+    ],
+    "identification_strings": [
+      {
+        "offset": 197392,
+        "text": "Pegasus Splitter App 0.41"
+      },
+      {
+        "offset": 197424,
+        "text": "Pegasus Splitter App 0.41.TestRel 8"
+      },
+      {
+        "offset": 198342,
+        "text": "Pegasus Lib Version 0.16"
+      }
+    ],
+    "first_64_bytes_hex": "b8 00 00 8e d0 8e d8 8e c0 bc 00 80 b8 f2 42 8e d8 be 00 00 bf 00 0d b9 40 1c 2b cf d1 e9 f3 a5 33 c0 bf 40 1c 8b cc 83 e9 01 2b cf d1 e9 e3 02 f3 ab b8 00 00 8e d8 fd b8 55 55 bf fe 7f b9 00",
+    "last_64_bytes_hex": "b8 00 00 8e d8 c7 06 c0 c9 00 04 90 90 90 90 ea 00 00 00 40 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1e 00 00 00 40 00 00 00 00 00 00 00 50 45 47 47 ff ff ff ff ff ff ff 00 21 10 00 00"
+  },
+  "low_memory": {
+    "filename": "0000.bin",
+    "size": 65536,
+    "sha256": "8e7002788363eec46bf429a384a4864a2b90146f350f1e8ab61c42047d99cf03",
+    "image_base": 0,
+    "fill_minimum_bytes": 64,
+    "fill_runs": [
+      {
+        "start": 288,
+        "end_exclusive": 537,
+        "value": 0
+      },
+      {
+        "start": 575,
+        "end_exclusive": 792,
+        "value": 0
+      },
+      {
+        "start": 827,
+        "end_exclusive": 908,
+        "value": 0
+      },
+      {
+        "start": 912,
+        "end_exclusive": 1559,
+        "value": 0
+      },
+      {
+        "start": 1932,
+        "end_exclusive": 2076,
+        "value": 0
+      },
+      {
+        "start": 2380,
+        "end_exclusive": 3298,
+        "value": 0
+      },
+      {
+        "start": 7032,
+        "end_exclusive": 7212,
+        "value": 0
+      },
+      {
+        "start": 7773,
+        "end_exclusive": 7910,
+        "value": 0
+      },
+      {
+        "start": 7946,
+        "end_exclusive": 8134,
+        "value": 0
+      },
+      {
+        "start": 8156,
+        "end_exclusive": 8704,
+        "value": 0
+      },
+      {
+        "start": 8830,
+        "end_exclusive": 8911,
+        "value": 0
+      },
+      {
+        "start": 9230,
+        "end_exclusive": 9778,
+        "value": 0
+      },
+      {
+        "start": 9904,
+        "end_exclusive": 9985,
+        "value": 0
+      },
+      {
+        "start": 10311,
+        "end_exclusive": 10380,
+        "value": 0
+      },
+      {
+        "start": 10748,
+        "end_exclusive": 10815,
+        "value": 0
+      },
+      {
+        "start": 10945,
+        "end_exclusive": 11599,
+        "value": 0
+      },
+      {
+        "start": 11622,
+        "end_exclusive": 11750,
+        "value": 0
+      },
+      {
+        "start": 11778,
+        "end_exclusive": 24576,
+        "value": 0
+      },
+      {
+        "start": 24588,
+        "end_exclusive": 30720,
+        "value": 0
+      },
+      {
+        "start": 33064,
+        "end_exclusive": 33284,
+        "value": 0
+      },
+      {
+        "start": 33307,
+        "end_exclusive": 34816,
+        "value": 0
+      },
+      {
+        "start": 34871,
+        "end_exclusive": 35072,
+        "value": 0
+      },
+      {
+        "start": 35497,
+        "end_exclusive": 35844,
+        "value": 0
+      },
+      {
+        "start": 35885,
+        "end_exclusive": 35968,
+        "value": 0
+      },
+      {
+        "start": 36013,
+        "end_exclusive": 36096,
+        "value": 0
+      },
+      {
+        "start": 36233,
+        "end_exclusive": 36357,
+        "value": 0
+      },
+      {
+        "start": 36373,
+        "end_exclusive": 36872,
+        "value": 0
+      },
+      {
+        "start": 36875,
+        "end_exclusive": 37000,
+        "value": 0
+      },
+      {
+        "start": 37047,
+        "end_exclusive": 37120,
+        "value": 0
+      },
+      {
+        "start": 37466,
+        "end_exclusive": 37632,
+        "value": 0
+      },
+      {
+        "start": 37725,
+        "end_exclusive": 37800,
+        "value": 0
+      },
+      {
+        "start": 37808,
+        "end_exclusive": 37888,
+        "value": 0
+      },
+      {
+        "start": 38173,
+        "end_exclusive": 38272,
+        "value": 0
+      },
+      {
+        "start": 38307,
+        "end_exclusive": 38421,
+        "value": 0
+      },
+      {
+        "start": 38495,
+        "end_exclusive": 38656,
+        "value": 0
+      },
+      {
+        "start": 38790,
+        "end_exclusive": 38916,
+        "value": 0
+      },
+      {
+        "start": 39026,
+        "end_exclusive": 39120,
+        "value": 0
+      },
+      {
+        "start": 39258,
+        "end_exclusive": 39448,
+        "value": 0
+      },
+      {
+        "start": 39512,
+        "end_exclusive": 39592,
+        "value": 0
+      },
+      {
+        "start": 39596,
+        "end_exclusive": 39680,
+        "value": 0
+      },
+      {
+        "start": 39965,
+        "end_exclusive": 40064,
+        "value": 0
+      },
+      {
+        "start": 40099,
+        "end_exclusive": 40213,
+        "value": 0
+      },
+      {
+        "start": 40287,
+        "end_exclusive": 40448,
+        "value": 0
+      },
+      {
+        "start": 40582,
+        "end_exclusive": 43540,
+        "value": 0
+      },
+      {
+        "start": 43609,
+        "end_exclusive": 47636,
+        "value": 0
+      },
+      {
+        "start": 47705,
+        "end_exclusive": 49228,
+        "value": 0
+      },
+      {
+        "start": 49257,
+        "end_exclusive": 49408,
+        "value": 0
+      },
+      {
+        "start": 49929,
+        "end_exclusive": 50240,
+        "value": 0
+      },
+      {
+        "start": 50361,
+        "end_exclusive": 50456,
+        "value": 0
+      },
+      {
+        "start": 50457,
+        "end_exclusive": 50528,
+        "value": 0
+      },
+      {
+        "start": 50561,
+        "end_exclusive": 50644,
+        "value": 0
+      },
+      {
+        "start": 50722,
+        "end_exclusive": 51040,
+        "value": 0
+      },
+      {
+        "start": 51045,
+        "end_exclusive": 51276,
+        "value": 0
+      },
+      {
+        "start": 51305,
+        "end_exclusive": 51456,
+        "value": 0
+      },
+      {
+        "start": 51977,
+        "end_exclusive": 52288,
+        "value": 0
+      },
+      {
+        "start": 52409,
+        "end_exclusive": 52488,
+        "value": 0
+      },
+      {
+        "start": 52505,
+        "end_exclusive": 52576,
+        "value": 0
+      },
+      {
+        "start": 52609,
+        "end_exclusive": 52692,
+        "value": 0
+      },
+      {
+        "start": 52770,
+        "end_exclusive": 53088,
+        "value": 0
+      },
+      {
+        "start": 53093,
+        "end_exclusive": 53260,
+        "value": 0
+      },
+      {
+        "start": 53562,
+        "end_exclusive": 53692,
+        "value": 0
+      },
+      {
+        "start": 53701,
+        "end_exclusive": 53770,
+        "value": 0
+      },
+      {
+        "start": 53943,
+        "end_exclusive": 54272,
+        "value": 0
+      },
+      {
+        "start": 54366,
+        "end_exclusive": 54528,
+        "value": 0
+      },
+      {
+        "start": 54846,
+        "end_exclusive": 54972,
+        "value": 0
+      },
+      {
+        "start": 54981,
+        "end_exclusive": 55050,
+        "value": 0
+      },
+      {
+        "start": 55223,
+        "end_exclusive": 55552,
+        "value": 0
+      },
+      {
+        "start": 55646,
+        "end_exclusive": 55808,
+        "value": 0
+      },
+      {
+        "start": 55809,
+        "end_exclusive": 56320,
+        "value": 0
+      },
+      {
+        "start": 56321,
+        "end_exclusive": 56576,
+        "value": 0
+      },
+      {
+        "start": 56577,
+        "end_exclusive": 57356,
+        "value": 0
+      },
+      {
+        "start": 57357,
+        "end_exclusive": 57600,
+        "value": 0
+      },
+      {
+        "start": 57621,
+        "end_exclusive": 57780,
+        "value": 0
+      },
+      {
+        "start": 57783,
+        "end_exclusive": 57860,
+        "value": 0
+      },
+      {
+        "start": 57868,
+        "end_exclusive": 58036,
+        "value": 0
+      },
+      {
+        "start": 58039,
+        "end_exclusive": 58112,
+        "value": 0
+      },
+      {
+        "start": 58127,
+        "end_exclusive": 58232,
+        "value": 0
+      },
+      {
+        "start": 58931,
+        "end_exclusive": 59136,
+        "value": 0
+      },
+      {
+        "start": 59151,
+        "end_exclusive": 59256,
+        "value": 0
+      },
+      {
+        "start": 59955,
+        "end_exclusive": 64016,
+        "value": 0
+      },
+      {
+        "start": 64255,
+        "end_exclusive": 65536,
+        "value": 0
+      }
+    ],
+    "kib_statistics": [
+      {
+        "offset": 0,
+        "ff": 36,
+        "zero": 776,
+        "entropy_bits_per_byte": 2.33962
+      },
+      {
+        "offset": 1024,
+        "ff": 8,
+        "zero": 897,
+        "entropy_bits_per_byte": 1.1815
+      },
+      {
+        "offset": 2048,
+        "ff": 9,
+        "zero": 955,
+        "entropy_bits_per_byte": 0.6478
+      },
+      {
+        "offset": 3072,
+        "ff": 9,
+        "zero": 384,
+        "entropy_bits_per_byte": 4.84145
+      },
+      {
+        "offset": 4096,
+        "ff": 3,
+        "zero": 82,
+        "entropy_bits_per_byte": 5.82557
+      },
+      {
+        "offset": 5120,
+        "ff": 17,
+        "zero": 96,
+        "entropy_bits_per_byte": 6.01738
+      },
+      {
+        "offset": 6144,
+        "ff": 10,
+        "zero": 198,
+        "entropy_bits_per_byte": 5.62147
+      },
+      {
+        "offset": 7168,
+        "ff": 4,
+        "zero": 758,
+        "entropy_bits_per_byte": 2.371
+      },
+      {
+        "offset": 8192,
+        "ff": 3,
+        "zero": 884,
+        "entropy_bits_per_byte": 1.32541
+      },
+      {
+        "offset": 9216,
+        "ff": 1,
+        "zero": 893,
+        "entropy_bits_per_byte": 1.25689
+      },
+      {
+        "offset": 10240,
+        "ff": 8,
+        "zero": 651,
+        "entropy_bits_per_byte": 3.20664
+      },
+      {
+        "offset": 11264,
+        "ff": 0,
+        "zero": 1006,
+        "entropy_bits_per_byte": 0.1931
+      },
+      {
+        "offset": 12288,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 13312,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 14336,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 15360,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 16384,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 17408,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 18432,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 19456,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 20480,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 21504,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 22528,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 23552,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 24576,
+        "ff": 0,
+        "zero": 1015,
+        "entropy_bits_per_byte": 0.10051
+      },
+      {
+        "offset": 25600,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 26624,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 27648,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 28672,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 29696,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 30720,
+        "ff": 0,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 31744,
+        "ff": 19,
+        "zero": 270,
+        "entropy_bits_per_byte": 5.41223
+      },
+      {
+        "offset": 32768,
+        "ff": 14,
+        "zero": 956,
+        "entropy_bits_per_byte": 0.65204
+      },
+      {
+        "offset": 33792,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 34816,
+        "ff": 2,
+        "zero": 973,
+        "entropy_bits_per_byte": 0.48538
+      },
+      {
+        "offset": 35840,
+        "ff": 2,
+        "zero": 977,
+        "entropy_bits_per_byte": 0.41339
+      },
+      {
+        "offset": 36864,
+        "ff": 3,
+        "zero": 910,
+        "entropy_bits_per_byte": 1.1171
+      },
+      {
+        "offset": 37888,
+        "ff": 1,
+        "zero": 955,
+        "entropy_bits_per_byte": 0.67731
+      },
+      {
+        "offset": 38912,
+        "ff": 5,
+        "zero": 954,
+        "entropy_bits_per_byte": 0.69255
+      },
+      {
+        "offset": 39936,
+        "ff": 1,
+        "zero": 982,
+        "entropy_bits_per_byte": 0.41353
+      },
+      {
+        "offset": 40960,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 41984,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 43008,
+        "ff": 0,
+        "zero": 1019,
+        "entropy_bits_per_byte": 0.05586
+      },
+      {
+        "offset": 44032,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 45056,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 46080,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 47104,
+        "ff": 0,
+        "zero": 1019,
+        "entropy_bits_per_byte": 0.05586
+      },
+      {
+        "offset": 48128,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 49152,
+        "ff": 4,
+        "zero": 982,
+        "entropy_bits_per_byte": 0.41891
+      },
+      {
+        "offset": 50176,
+        "ff": 4,
+        "zero": 987,
+        "entropy_bits_per_byte": 0.38369
+      },
+      {
+        "offset": 51200,
+        "ff": 4,
+        "zero": 982,
+        "entropy_bits_per_byte": 0.41891
+      },
+      {
+        "offset": 52224,
+        "ff": 4,
+        "zero": 986,
+        "entropy_bits_per_byte": 0.39871
+      },
+      {
+        "offset": 53248,
+        "ff": 6,
+        "zero": 960,
+        "entropy_bits_per_byte": 0.64501
+      },
+      {
+        "offset": 54272,
+        "ff": 6,
+        "zero": 935,
+        "entropy_bits_per_byte": 0.87831
+      },
+      {
+        "offset": 55296,
+        "ff": 0,
+        "zero": 1010,
+        "entropy_bits_per_byte": 0.1524
+      },
+      {
+        "offset": 56320,
+        "ff": 0,
+        "zero": 1022,
+        "entropy_bits_per_byte": 0.02039
+      },
+      {
+        "offset": 57344,
+        "ff": 2,
+        "zero": 975,
+        "entropy_bits_per_byte": 0.48788
+      },
+      {
+        "offset": 58368,
+        "ff": 8,
+        "zero": 855,
+        "entropy_bits_per_byte": 1.44822
+      },
+      {
+        "offset": 59392,
+        "ff": 8,
+        "zero": 901,
+        "entropy_bits_per_byte": 1.0485
+      },
+      {
+        "offset": 60416,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 61440,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 62464,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 63488,
+        "ff": 4,
+        "zero": 979,
+        "entropy_bits_per_byte": 0.46016
+      },
+      {
+        "offset": 64512,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      }
+    ],
+    "edid_candidates": [
+      {
+        "offset": 3421,
+        "extensions_declared": 0,
+        "monitor_names": [
+          "DELL 1704FPT"
+        ],
+        "blocks": [
+          {
+            "offset": 3421,
+            "complete": true,
+            "checksum_ok": true,
+            "tag": null
+          }
+        ],
+        "valid_checksums": true
+      },
+      {
+        "offset": 10381,
+        "extensions_declared": 1,
+        "monitor_names": [
+          "DELL U2414H"
+        ],
+        "blocks": [
+          {
+            "offset": 10381,
+            "complete": true,
+            "checksum_ok": true,
+            "tag": null
+          },
+          {
+            "offset": 10509,
+            "complete": true,
+            "checksum_ok": true,
+            "tag": 2
+          }
+        ],
+        "valid_checksums": true
+      }
+    ],
+    "pegg_offsets": [
+      1629
+    ],
+    "tail_far_jump_candidates": [],
+    "identification_strings": [
+      {
+        "offset": 31918,
+        "text": "IROMNACK"
+      }
+    ],
+    "first_64_bytes_hex": "1b 80 00 ff 3a 80 00 ff 59 80 00 ff 84 80 00 ff a3 80 00 ff c2 80 00 ff e1 80 00 ff 00 81 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1f 81 00 ff 1d 00 07 40 c4 81 00 ff 96 0d 08 40",
+    "last_64_bytes_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  "high_memory": {
+    "filename": "FF00.bin",
+    "size": 65536,
+    "sha256": "ec1d1b270e864a2c51a70ce4898ca3e7992379bf2a7ad48606321ffc855e25c2",
+    "image_base": 16711680,
+    "fill_minimum_bytes": 64,
+    "fill_runs": [
+      {
+        "start": 34362,
+        "end_exclusive": 34560,
+        "value": 255
+      },
+      {
+        "start": 34565,
+        "end_exclusive": 35922,
+        "value": 0
+      },
+      {
+        "start": 35974,
+        "end_exclusive": 36096,
+        "value": 255
+      },
+      {
+        "start": 36096,
+        "end_exclusive": 36352,
+        "value": 0
+      },
+      {
+        "start": 36352,
+        "end_exclusive": 65280,
+        "value": 255
+      },
+      {
+        "start": 65280,
+        "end_exclusive": 65504,
+        "value": 0
+      }
+    ],
+    "kib_statistics": [
+      {
+        "offset": 0,
+        "ff": 28,
+        "zero": 106,
+        "entropy_bits_per_byte": 6.38067
+      },
+      {
+        "offset": 1024,
+        "ff": 39,
+        "zero": 91,
+        "entropy_bits_per_byte": 6.22021
+      },
+      {
+        "offset": 2048,
+        "ff": 18,
+        "zero": 44,
+        "entropy_bits_per_byte": 5.97771
+      },
+      {
+        "offset": 3072,
+        "ff": 29,
+        "zero": 130,
+        "entropy_bits_per_byte": 5.92828
+      },
+      {
+        "offset": 4096,
+        "ff": 31,
+        "zero": 74,
+        "entropy_bits_per_byte": 6.21667
+      },
+      {
+        "offset": 5120,
+        "ff": 58,
+        "zero": 68,
+        "entropy_bits_per_byte": 6.15482
+      },
+      {
+        "offset": 6144,
+        "ff": 8,
+        "zero": 75,
+        "entropy_bits_per_byte": 6.09929
+      },
+      {
+        "offset": 7168,
+        "ff": 14,
+        "zero": 59,
+        "entropy_bits_per_byte": 6.2927
+      },
+      {
+        "offset": 8192,
+        "ff": 26,
+        "zero": 82,
+        "entropy_bits_per_byte": 6.31098
+      },
+      {
+        "offset": 9216,
+        "ff": 21,
+        "zero": 88,
+        "entropy_bits_per_byte": 6.11527
+      },
+      {
+        "offset": 10240,
+        "ff": 39,
+        "zero": 80,
+        "entropy_bits_per_byte": 6.2921
+      },
+      {
+        "offset": 11264,
+        "ff": 33,
+        "zero": 95,
+        "entropy_bits_per_byte": 6.18161
+      },
+      {
+        "offset": 12288,
+        "ff": 33,
+        "zero": 81,
+        "entropy_bits_per_byte": 6.20019
+      },
+      {
+        "offset": 13312,
+        "ff": 17,
+        "zero": 74,
+        "entropy_bits_per_byte": 6.0884
+      },
+      {
+        "offset": 14336,
+        "ff": 20,
+        "zero": 55,
+        "entropy_bits_per_byte": 5.99977
+      },
+      {
+        "offset": 15360,
+        "ff": 36,
+        "zero": 69,
+        "entropy_bits_per_byte": 6.02713
+      },
+      {
+        "offset": 16384,
+        "ff": 42,
+        "zero": 101,
+        "entropy_bits_per_byte": 6.15005
+      },
+      {
+        "offset": 17408,
+        "ff": 25,
+        "zero": 80,
+        "entropy_bits_per_byte": 6.36754
+      },
+      {
+        "offset": 18432,
+        "ff": 37,
+        "zero": 63,
+        "entropy_bits_per_byte": 6.23445
+      },
+      {
+        "offset": 19456,
+        "ff": 21,
+        "zero": 136,
+        "entropy_bits_per_byte": 5.9273
+      },
+      {
+        "offset": 20480,
+        "ff": 20,
+        "zero": 80,
+        "entropy_bits_per_byte": 6.22772
+      },
+      {
+        "offset": 21504,
+        "ff": 22,
+        "zero": 82,
+        "entropy_bits_per_byte": 6.08082
+      },
+      {
+        "offset": 22528,
+        "ff": 30,
+        "zero": 55,
+        "entropy_bits_per_byte": 5.99463
+      },
+      {
+        "offset": 23552,
+        "ff": 13,
+        "zero": 37,
+        "entropy_bits_per_byte": 5.67022
+      },
+      {
+        "offset": 24576,
+        "ff": 20,
+        "zero": 47,
+        "entropy_bits_per_byte": 5.70921
+      },
+      {
+        "offset": 25600,
+        "ff": 25,
+        "zero": 57,
+        "entropy_bits_per_byte": 5.86472
+      },
+      {
+        "offset": 26624,
+        "ff": 26,
+        "zero": 70,
+        "entropy_bits_per_byte": 6.09422
+      },
+      {
+        "offset": 27648,
+        "ff": 42,
+        "zero": 31,
+        "entropy_bits_per_byte": 5.67253
+      },
+      {
+        "offset": 28672,
+        "ff": 42,
+        "zero": 109,
+        "entropy_bits_per_byte": 6.18377
+      },
+      {
+        "offset": 29696,
+        "ff": 39,
+        "zero": 79,
+        "entropy_bits_per_byte": 6.03898
+      },
+      {
+        "offset": 30720,
+        "ff": 25,
+        "zero": 106,
+        "entropy_bits_per_byte": 6.32141
+      },
+      {
+        "offset": 31744,
+        "ff": 46,
+        "zero": 146,
+        "entropy_bits_per_byte": 5.7265
+      },
+      {
+        "offset": 32768,
+        "ff": 19,
+        "zero": 74,
+        "entropy_bits_per_byte": 6.19553
+      },
+      {
+        "offset": 33792,
+        "ff": 215,
+        "zero": 278,
+        "entropy_bits_per_byte": 4.84157
+      },
+      {
+        "offset": 34816,
+        "ff": 0,
+        "zero": 1024,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 35840,
+        "ff": 635,
+        "zero": 366,
+        "entropy_bits_per_byte": 1.16944
+      },
+      {
+        "offset": 36864,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 37888,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 38912,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 39936,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 40960,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 41984,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 43008,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 44032,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 45056,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 46080,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 47104,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 48128,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 49152,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 50176,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 51200,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 52224,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 53248,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 54272,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 55296,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 56320,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 57344,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 58368,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 59392,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 60416,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 61440,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 62464,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 63488,
+        "ff": 1024,
+        "zero": 0,
+        "entropy_bits_per_byte": -0.0
+      },
+      {
+        "offset": 64512,
+        "ff": 796,
+        "zero": 226,
+        "entropy_bits_per_byte": 0.78309
+      }
+    ],
+    "edid_candidates": [],
+    "pegg_offsets": [
+      35933
+    ],
+    "tail_far_jump_candidates": [
+      {
+        "offset": 65504,
+        "segment": 65280,
+        "displacement": 187,
+        "target_address": 16711867,
+        "target_offset": 187,
+        "target_in_image": true
+      }
+    ],
+    "identification_strings": [
+      {
+        "offset": 1193,
+        "text": "Pegasus IROM2.0"
+      },
+      {
+        "offset": 25777,
+        "text": "IROMNACK"
+      }
+    ],
+    "first_64_bytes_hex": "e9 4e 50 e9 97 4f e9 85 52 e9 87 52 e9 eb 52 e9 b0 63 e9 79 52 e9 bc 4d e9 7e 36 e9 5a 37 e9 6d 52 e9 6a 52 e9 55 4d e9 47 4d e9 5a 4d e9 76 4d e9 8c 4d e9 58 52 e9 55 52 e9 52 52 e9 4f 52 e9",
+    "last_64_bytes_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ea bb 00 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  }
+}
