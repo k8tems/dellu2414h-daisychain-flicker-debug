@@ -4,8 +4,13 @@ import argparse
 import ctypes
 from dataclasses import dataclass
 from functools import partial
+from hashlib import sha256
+import json
+from pathlib import Path
 import sys
 from time import sleep
+
+import db
 
 
 BRANCH_ID_ADDRESS = 0x00503
@@ -20,6 +25,7 @@ MAX_GPROBE_MEMORY_REPLY = 0x7F - 5
 # Keep requests below the framing limit to be cautious on this device.
 MAX_MEMORY_REQUEST_SIZE = min(100, MAX_GPROBE_MEMORY_REPLY)
 MEMORY_BOUNDARY_SIZE = 0x10000
+DUMP_FILL_BYTE = 0xFF
 AUX_CHUNK_SIZE = 16
 
 NVAPI_INITIALIZE = 0x0150E828
@@ -328,18 +334,102 @@ def gprobe_read_memory(transfer, address, count):
     return bytes(data)
 
 
+def iter_verified_blocks(transfer, plan):
+    for address, size in plan:
+        try:
+            data = gprobe_read_memory_block(transfer, address, size)
+        except AuxError as error:
+            print(f"Memory block at 0x{address:08X}: {error}", file=sys.stderr)
+            continue
+        # The block reader already warns when the reply length differs.
+        if len(data) == size:
+            yield address, size, data
+
+
+def export_capture(saved, path, address, count, plan):
+    image = bytearray([DUMP_FILL_BYTE]) * count
+    missing = []
+    for start, size in plan:
+        offset = start - address
+        block = saved.get((start, size))
+        if block is None:
+            if missing and missing[-1]["address"] + missing[-1]["size"] == start:
+                missing[-1]["size"] += size
+            else:
+                missing.append({"address": start, "size": size})
+        else:
+            image[offset:offset + size] = block
+
+    binary = path.with_suffix(".bin")
+    gaps = path.with_suffix(".missing.json")
+    binary.write_bytes(image)
+    gaps.write_text(json.dumps({
+        "address": address,
+        "size": count,
+        "fill_byte": DUMP_FILL_BYTE,
+        "binary_sha256": sha256(image).hexdigest(),
+        "missing": missing,
+    }, indent=2) + "\n", encoding="utf-8")
+    print(f"Exported {binary} ({sum(gap['size'] for gap in missing)} missing bytes)")
+    print(f"Missing ranges: {gaps}")
+    return bool(missing)
+
+
+def connect_pegasus(probe_only=False):
+    transfer, display_ids = aux_initialize()
+    display_id, branch_id = aux_find_pegasus(transfer, display_ids)
+    branch_name = branch_id.rstrip(b"\0").decode("ascii", errors="backslashreplace")
+    print(
+        f"Display 0x{display_id:08X}: branch ID {branch_name}",
+        file=sys.stdout if probe_only else sys.stderr,
+    )
+    return partial(transfer, display_id)
+
+
+def run_capture(command, address, count):
+    plan = plan_memory_reads(address, count)
+    metadata = (address, count, MAX_MEMORY_REQUEST_SIZE, MEMORY_BOUNDARY_SIZE)
+    artifacts = Path(__file__).resolve().parent / "artifacts"
+    path = artifacts / f"pegasus_{address:06X}_{count:X}.sqlite3"
+    if command == "export":
+        with db.open_capture(path, read_only=True) as connection:
+            cursor = connection.cursor()
+            db.validate_capture(cursor, metadata)
+            return int(export_capture(db.load_blocks(cursor), path, address, count, plan))
+
+    artifacts.mkdir(exist_ok=True)
+    with db.open_capture(path) as connection:
+        cursor = connection.cursor()
+        with connection:
+            db.initialize_capture(cursor, metadata)
+            db.validate_capture(cursor, metadata)
+        missing = list(db.iter_missing_blocks(cursor, plan))
+        print(f"Capture: {path} ({len(missing)} of {len(plan)} blocks to read)", flush=True)
+        if missing:
+            transfer = connect_pegasus()
+            for block in iter_verified_blocks(transfer, missing):
+                with connection:
+                    db.store_blocks(cursor, (block,))
+        return int(export_capture(db.load_blocks(cursor), path, address, count, plan))
+
+
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("probe", help="read the DPCD branch ID")
     register = commands.add_parser("register", help="issue a GProbe register read")
     register.add_argument("address", type=lambda value: int(value, 0))
-    memory = commands.add_parser("memory", help="issue a bounded GProbe memory read")
-    memory.add_argument("address", type=lambda value: int(value, 0))
-    memory.add_argument("count", type=lambda value: int(value, 0))
+    for name, help_text in (
+        ("memory", "read a complete GProbe memory range to stdout"),
+        ("dump", "capture or resume a GProbe memory range in SQLite"),
+        ("export", "export an existing capture without opening NVAPI"),
+    ):
+        command = commands.add_parser(name, help=help_text)
+        command.add_argument("address", type=lambda value: int(value, 0))
+        command.add_argument("count", type=lambda value: int(value, 0))
     args = parser.parse_args()
     try:
-        if args.command == "memory":
+        if args.command in ("memory", "dump", "export"):
             validate_memory_range(args.address, args.count)
         if args.command == "register" and not 0 <= args.address <= 0xFFFF:
             raise ValueError("Register address must fit in 16 bits")
@@ -351,14 +441,9 @@ def parse_args():
 def main():
     args = parse_args()
     try:
-        transfer, display_ids = aux_initialize()
-        display_id, branch_id = aux_find_pegasus(transfer, display_ids)
-        branch_name = branch_id.rstrip(b"\0").decode("ascii", errors="backslashreplace")
-        print(
-            f"Display 0x{display_id:08X}: branch ID {branch_name}",
-            file=sys.stdout if args.command == "probe" else sys.stderr,
-        )
-        transfer = partial(transfer, display_id)
+        if args.command in ("dump", "export"):
+            return run_capture(args.command, args.address, args.count)
+        transfer = connect_pegasus(probe_only=args.command == "probe")
 
         if args.command == "register":
             value = gprobe_read_register(transfer, args.address)
@@ -366,7 +451,7 @@ def main():
         elif args.command == "memory":
             data = gprobe_read_memory(transfer, args.address, args.count)
             print(data.hex(" "))
-    except (AuxError, OSError) as error:
+    except (AuxError, OSError, ValueError, db.CaptureError) as error:
         print(error, file=sys.stderr)
         return 1
     return 0

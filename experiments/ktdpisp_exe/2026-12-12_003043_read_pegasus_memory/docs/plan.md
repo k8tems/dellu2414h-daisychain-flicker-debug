@@ -85,6 +85,25 @@ The script prints the probe result, register value, or memory bytes on
 success. Save any experiment output you want to retain under
 `artifacts/`. The reader does not collect a transfer trace.
 
+## Resumable dump
+
+```powershell
+python read_pegasus.py dump 0xFF0000 0x10000
+python read_pegasus.py export 0xFF0000 0x10000
+```
+
+`db.py` handles SQLite storage. `dump` uses
+`artifacts/pegasus_FF0000_10000.sqlite3` for this range and
+commits each complete block. Failed and short replies leave missing
+blocks. Rerun the same dump command against the same monitor to read
+only those blocks. A finished pass exports a `.bin` and
+`.missing.json`. The latter lists any `0xFF`-filled ranges and the
+binary's SHA-256. An incomplete export exits with status 1.
+
+After an interruption, `export` rebuilds both output files from the
+saved blocks without opening NVAPI. The SQLite capture remains the
+source for future resumes and exports.
+
 ## Offline tests
 
 From the experiment directory, run `python -m unittest test_read_pegasus`
@@ -94,5 +113,6 @@ The tests compare prepared register and memory packets against the prior
 trace and check display selection, the branch probe, AUX receive sequence,
 decoded data, short-reply warning, and checksum rejection using synthetic
 replies. They also check the range planner, block order, and early stop
-on an incomplete block.
+on an incomplete block. The capture test also checks gap export,
+offline consolidation, and resuming only missing blocks.
 

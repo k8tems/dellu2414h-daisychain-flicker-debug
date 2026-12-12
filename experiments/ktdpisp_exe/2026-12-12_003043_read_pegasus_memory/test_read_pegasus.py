@@ -2,6 +2,9 @@
 
 from contextlib import redirect_stderr
 from io import StringIO
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest import TestCase
 from unittest.mock import Mock, call, patch
 
@@ -17,6 +20,7 @@ from read_pegasus import (
     gprobe_read_register,
     plan_memory_reads,
     prepare_aux_packet,
+    run_capture,
 )
 
 
@@ -82,6 +86,38 @@ class MemoryRangeTests(TestCase):
         self.assertEqual(read_block.call_args_list, [
             call(transfer, 0x400000, 100), call(transfer, 0x400064, 100),
         ])
+
+
+class CaptureTests(TestCase):
+    @patch("read_pegasus.gprobe_read_memory_block")
+    @patch("read_pegasus.connect_pegasus")
+    def test_capture_exports_gaps_and_resumes_only_missing_blocks(self, connect, read_block):
+        transfer = Mock()
+        connect.return_value = transfer
+        read_block.side_effect = [b"a" * 100, AuxError("read failed"), b"x" * 4]
+        with TemporaryDirectory() as directory:
+            script = Path(directory) / "read_pegasus.py"
+            capture = Path(directory) / "artifacts" / "pegasus_400000_CD"
+            with patch("read_pegasus.__file__", str(script)), redirect_stderr(StringIO()):
+                self.assertEqual(run_capture("dump", 0x400000, 205), 1)
+                self.assertEqual(capture.with_suffix(".bin").read_bytes(),
+                                 b"a" * 100 + b"\xFF" * 105)
+                report = json.loads(capture.with_suffix(".missing.json").read_bytes())
+                self.assertEqual(report["missing"], [{"address": 0x400064, "size": 105}])
+                connect.reset_mock()
+                self.assertEqual(run_capture("export", 0x400000, 205), 1)
+                connect.assert_not_called()
+
+                read_block.reset_mock()
+                read_block.side_effect = [b"b" * 100, b"c" * 5]
+                self.assertEqual(run_capture("dump", 0x400000, 205), 0)
+                self.assertEqual(read_block.call_args_list, [
+                    call(transfer, 0x400064, 100), call(transfer, 0x4000C8, 5),
+                ])
+                self.assertEqual(capture.with_suffix(".bin").read_bytes(),
+                                 b"a" * 100 + b"b" * 100 + b"c" * 5)
+                report = json.loads(capture.with_suffix(".missing.json").read_bytes())
+                self.assertEqual(report["missing"], [])
 
 
 class GProbeTransferTests(TestCase):

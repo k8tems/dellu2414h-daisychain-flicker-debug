@@ -82,3 +82,12 @@
     at 64 KiB boundaries and the wrapper stops on a size mismatch. Added
     offline tests for planning, assembly, and early stop. Reviewed the
     changes without running the reader or tests.
+17. Replaced the persistence TODO with `dump` and `export` commands.
+    Kept the block plan independent of SQLite. The dump uses the plan
+    and saved block keys to find missing work, commits verified blocks,
+    and exports a binary and gap map. Export can also run separately
+    without initializing NVAPI. Added an offline test covering failed
+    and short blocks, export, and resume.
+18. Moved SQLite connections, schema, and queries into `db.py`.
+    Kept the per-block commit in the capture loop and passed saved
+    blocks into export without a database cursor.
