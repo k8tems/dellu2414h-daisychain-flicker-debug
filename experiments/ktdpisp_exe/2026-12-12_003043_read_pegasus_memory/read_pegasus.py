@@ -390,6 +390,9 @@ def run_capture(command, address, count):
     plan = plan_memory_reads(address, count)
     metadata = (address, count, MAX_MEMORY_REQUEST_SIZE, MEMORY_BOUNDARY_SIZE)
     artifacts = Path(__file__).resolve().parent / "artifacts"
+    if not artifacts.exists():
+        raise RuntimeError()
+
     path = artifacts / f"pegasus_{address:06X}_{count:X}.sqlite3"
     if command == "export":
         with db.open_capture(path, read_only=True) as connection:
@@ -397,7 +400,6 @@ def run_capture(command, address, count):
             db.validate_capture(cursor, metadata)
             return int(export_capture(db.load_blocks(cursor), path, address, count, plan))
 
-    artifacts.mkdir(exist_ok=True)
     with db.open_capture(path) as connection:
         cursor = connection.cursor()
         with connection:
