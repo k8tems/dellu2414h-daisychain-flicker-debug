@@ -338,7 +338,10 @@ def gprobe_read_memory(transfer, address, count):
     return bytes(data)
 
 
-def iter_verified_blocks(transfer, plan):
+def iter_verified_blocks(connect, plan):
+    if not plan:
+        return
+    transfer = connect()
     for address, size in plan:
         try:
             data = gprobe_read_memory_block(transfer, address, size)
@@ -350,26 +353,34 @@ def iter_verified_blocks(transfer, plan):
             yield address, size, data
 
 
+def find_missing_regions(address, count, saved_ranges):
+    if not 1 <= count <= MAX_MEMORY_ADDRESS - MIN_MEMORY_ADDRESS + 1:
+        raise ValueError("Invalid capture size in database")
+    end = address + count
+    next_address = address
+    missing = []
+    for start, size in sorted(saved_ranges):
+        if size <= 0 or start < next_address or start + size > end:
+            raise ValueError(f"Invalid or overlapping capture block at 0x{start:08X}")
+        if start > next_address:
+            missing.append({"address": next_address, "size": start - next_address})
+        next_address = start + size
+    if next_address < end:
+        missing.append({"address": next_address, "size": end - next_address})
+    return missing
+
+
 def export_capture(path):
     with db.open_capture(path, read_only=True) as connection:
         cursor = connection.cursor()
-        address, count, block_limit, boundary_size = db.load_capture_metadata(cursor)
+        address, count, _, _ = db.load_capture_metadata(cursor)
         saved = db.load_blocks(cursor)
-    plan = plan_memory_reads(
-        address, count, block_limit=block_limit, boundary_size=boundary_size
-    )
+
+    missing = find_missing_regions(address, count, saved)
     image = bytearray([DUMP_FILL_BYTE]) * count
-    missing = []
-    for start, size in plan:
+    for (start, size), block in saved.items():
         offset = start - address
-        block = saved.get((start, size))
-        if block is None:
-            if missing and missing[-1]["address"] + missing[-1]["size"] == start:
-                missing[-1]["size"] += size
-            else:
-                missing.append({"address": start, "size": size})
-        else:
-            image[offset:offset + size] = block
+        image[offset:offset + size] = block
 
     binary = path.with_suffix(".bin")
     gaps = path.with_suffix(".missing.json")
@@ -413,32 +424,31 @@ def run_capture(path, address, count):
             db.validate_capture(cursor, metadata)
         missing = list(db.iter_missing_blocks(cursor, plan))
         print(f"Capture: {path} ({len(missing)} of {len(plan)} blocks to read)", flush=True)
-        # ideally, iter_verified_blocks should immediately stop iteration if missing is empty
-        # so maybe we can just remove the if condition in that case
-        if missing:
-            transfer = connect_pegasus()
-            for block in iter_verified_blocks(transfer, missing):
-                with connection:
-                    db.store_blocks(cursor, (block,))
+        for block in iter_verified_blocks(connect_pegasus, missing):
+            with connection:
+                db.store_blocks(cursor, (block,))
 
 
 def parse_args():
+    def integer(value):
+        return int(value, 0)
+
+    def add_memory_range_arguments(command):
+        command.add_argument("address", type=integer)
+        command.add_argument("count", type=integer)
+
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("probe", help="read the DPCD branch ID")
     register = commands.add_parser("register", help="issue a GProbe register read")
-    register.add_argument("address", type=lambda value: int(value, 0))
+    register.add_argument("address", type=integer)
 
-    # probably easier to understand if we just flatten this and wrap address, count parameters as small inline functions
-    for name, help_text in (
-        ("memory", "read a complete GProbe memory range to stdout"),
-        ("dump", "capture or resume a GProbe memory range in SQLite"),
-    ):
-        command = commands.add_parser(name, help=help_text)
-        command.add_argument("address", type=lambda value: int(value, 0))
-        command.add_argument("count", type=lambda value: int(value, 0))
-        if name == "dump":
-            command.add_argument("database", type=Path)
+    memory = commands.add_parser("memory", help="read a complete GProbe memory range to stdout")
+    add_memory_range_arguments(memory)
+    dump = commands.add_parser("dump", help="capture or resume a GProbe memory range in SQLite")
+    add_memory_range_arguments(dump)
+    dump.add_argument("database", type=Path)
+
     export = commands.add_parser("export", help="export a capture without opening NVAPI")
     export.add_argument("database", type=Path)
     args = parser.parse_args()

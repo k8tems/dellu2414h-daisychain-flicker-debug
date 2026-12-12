@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest import TestCase
 from unittest.mock import Mock, call, patch
 
+import db
 from read_pegasus import (
     AuxError,
     GPROBE_READ_MEMORY,
@@ -91,6 +92,29 @@ class MemoryRangeTests(TestCase):
 
 
 class CaptureTests(TestCase):
+    def test_export_uses_saved_extents_without_replanning(self):
+        with TemporaryDirectory() as directory:
+            capture = Path(directory) / "capture.sqlite3"
+            with db.open_capture(capture) as connection, connection:
+                cursor = connection.cursor()
+                db.initialize_capture(cursor, (0x400000, 12, 100, 0x10000))
+                db.store_blocks(cursor, [
+                    (0x400007, 2, b"de"), (0x400002, 3, b"abc"),
+                ])
+
+            with patch("read_pegasus.plan_memory_reads", side_effect=AssertionError):
+                self.assertTrue(export_capture(capture))
+            self.assertEqual(
+                capture.with_suffix(".bin").read_bytes(),
+                b"\xFF\xFFabc\xFF\xFFde\xFF\xFF\xFF",
+            )
+            report = json.loads(capture.with_suffix(".missing.json").read_bytes())
+            self.assertEqual(report["missing"], [
+                {"address": 0x400000, "size": 2},
+                {"address": 0x400005, "size": 2},
+                {"address": 0x400009, "size": 3},
+            ])
+
     @patch("read_pegasus.gprobe_read_memory_block")
     @patch("read_pegasus.connect_pegasus")
     def test_capture_exports_gaps_and_resumes_only_missing_blocks(self, connect, read_block):
@@ -124,6 +148,11 @@ class CaptureTests(TestCase):
                                  b"a" * 100 + b"b" * 100 + b"c" * 5)
                 report = json.loads(capture.with_suffix(".missing.json").read_bytes())
                 self.assertEqual(report["missing"], [])
+                connect.reset_mock()
+                read_block.reset_mock()
+                run_capture(capture, 0x400000, 205)
+                connect.assert_not_called()
+                read_block.assert_not_called()
 
 
 class GProbeTransferTests(TestCase):

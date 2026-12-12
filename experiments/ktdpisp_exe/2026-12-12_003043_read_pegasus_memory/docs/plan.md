@@ -101,8 +101,9 @@ latter lists any `0xFF`-filled ranges and the binary's SHA-256. An
 incomplete export exits with status 1.
 
 After an interruption, pass only the database path to `export`.
-It uses the saved address, length, and block plan to rebuild both
-output files without opening NVAPI.
+It uses the saved range and stored block extents to rebuild both
+output files without opening NVAPI. A repeated `dump` with a complete
+database also skips NVAPI.
 
 ## Offline tests
 

@@ -96,3 +96,8 @@
     after a normal dump pass in the CLI. Export reads the saved range
     and block plan directly. Live reads still check the requested
     address range. Updated the offline capture test for the new CLI.
+20. Addressed the reader TODOs. Export now computes gaps from stored
+    block extents, and the block iterator skips opening the monitor
+    connection when the capture is complete. Flattened the CLI parser
+    declarations with a shared argument helper. Extended the offline
+    tests for irregular saved extents and complete captures.
