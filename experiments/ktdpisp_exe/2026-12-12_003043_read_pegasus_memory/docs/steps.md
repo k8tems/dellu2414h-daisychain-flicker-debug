@@ -147,3 +147,8 @@
     low addresses enabled and reject spans that cannot be represented
     by the request's unsigned 32-bit address field. Updated the packet
     fixtures and retained rejection of a reply with a different opcode.
+33. Switched database captures to aligned 1 KiB pages. Each page uses
+    the existing protocol block planner and is saved only after all
+    subrequests return complete data. Failed pages are reported and
+    skipped. Removed the block schema and migration code as requested.
+    Updated the offline checks for alignment, page assembly, and resume.

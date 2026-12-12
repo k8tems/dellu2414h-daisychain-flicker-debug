@@ -88,13 +88,12 @@ python read_pegasus.py dump 0xFF0000 0x10000 artifacts/pegasus_rom.sqlite3
 python read_pegasus.py export artifacts/pegasus_rom.sqlite3
 ```
 
-`db.py` handles SQLite storage. Each `dump` invocation appends its
-range and block settings to the capture history and commits each
-complete block. Use the same database for reads from the same monitor,
-including shifted or overlapping ranges. The reader subtracts saved
-coverage from the requested range before planning new requests. Failed
-and short replies leave gaps for a later run. The first dump on an
-older database preserves its original capture entry and saved bytes.
+`dump` requires a start address and byte count aligned to 1 KiB
+(`0x400`). Use a new SQLite database for the page format. Each run
+records its range, then skips pages already saved for the same monitor.
+Each new page uses ten 100-byte GProbe requests and one 24-byte request.
+A failed or short request leaves the whole page unread. The reader
+reports its address and continues to the next page.
 
 After the capture pass, the CLI exports a `.bin` and `.missing.json`
 for that run's range alongside the database. The
@@ -102,8 +101,8 @@ latter lists any `0xFF`-filled ranges and the binary's SHA-256. An
 incomplete export exits with status 1.
 
 After an interruption, pass only the database path to `export`.
-It uses the latest range in the capture history and the stored block
-extents to rebuild both output files without opening NVAPI. A `dump`
+It uses the latest range in the capture history and the stored pages
+to rebuild both output files without opening NVAPI. A `dump`
 whose requested range is already covered also skips NVAPI.
 
 ## Offline tests
@@ -116,6 +115,6 @@ The tests compare prepared memory packets against the prior
 trace and check display selection, the branch probe, AUX receive sequence,
 decoded data, short-reply warning, and checksum rejection using synthetic
 replies. They also check the range planner, block order, and early stop
-on an incomplete block. The capture test also checks gap export,
-offline consolidation, and resuming only missing blocks.
+on an incomplete block. The capture tests cover alignment, page-sized
+storage, gap export, and resuming only unread pages.
 

@@ -8,7 +8,6 @@ from tempfile import TemporaryDirectory
 from unittest import TestCase
 from unittest.mock import call, patch
 
-import db
 from dp_aux import AuxError
 from read_pegasus import (
     AUX_PACKET_REPLY_DELAY,
@@ -21,6 +20,7 @@ from read_pegasus import (
     plan_memory_reads,
     prepare_gprobe_packet,
     read_aux_branch_id,
+    read_one_page,
     run_capture,
 )
 
@@ -81,105 +81,62 @@ class MemoryRangeTests(TestCase):
 
 
 class CaptureTests(TestCase):
-    @patch("read_pegasus.gprobe_read_memory_block", return_value=b"e")
+    @patch("read_pegasus.gprobe_read_memory_block")
+    def test_read_one_page_uses_ten_full_blocks_and_one_tail(self, read_block):
+        read_block.side_effect = lambda _display, _address, count: b"a" * count
+        self.assertEqual(read_one_page(DISPLAY_ID, 0x400000), b"a" * 1024)
+        self.assertEqual(read_block.call_args_list, [
+            call(DISPLAY_ID, 0x400000 + index * 100, 100) for index in range(10)
+        ] + [call(DISPLAY_ID, 0x4003E8, 24)])
+
+    @patch("read_pegasus.connect_pegasus")
+    def test_dump_rejects_unaligned_address_or_count(self, connect):
+        with TemporaryDirectory() as directory:
+            capture = Path(directory) / "dump.sqlite3"
+            for address, count in ((0x400001, 0x400), (0x400000, 0x401)):
+                with self.subTest(address=address, count=count):
+                    with self.assertRaisesRegex(ValueError, "multiples of 0x400"):
+                        run_capture(capture, address, count)
+            self.assertFalse(capture.exists())
+            connect.assert_not_called()
+
+    @patch("read_pegasus.read_one_page")
     @patch("read_pegasus.connect_pegasus", return_value=DISPLAY_ID)
-    def test_shifted_range_reuses_legacy_blocks(self, connect, read_block):
-        with TemporaryDirectory() as directory:
-            capture = Path(directory) / "legacy.sqlite3"
-            with db.open_capture(capture) as connection, connection:
-                cursor = connection.cursor()
-                cursor.execute("""
-                    CREATE TABLE capture (
-                        id INTEGER PRIMARY KEY CHECK (id = 1),
-                        address INTEGER, size INTEGER, block_limit INTEGER, boundary_size INTEGER
-                    )
-                """)
-                cursor.execute("INSERT INTO capture VALUES (1, 4194304, 4, 100, 65536)")
-                cursor.execute("""
-                    CREATE TABLE blocks (
-                        address INTEGER, size INTEGER, data BLOB, PRIMARY KEY (address, size)
-                    )
-                """)
-                db.store_blocks(cursor, [(0x400000, 4, b"abcd")])
-
-            self.assertFalse(export_capture(capture))
-            capture_id = run_capture(capture, 0x400001, 4)
-            self.assertEqual(capture_id, 2)
-            connect.assert_called_once_with()
-            read_block.assert_called_once_with(DISPLAY_ID, 0x400004, 1)
-            self.assertFalse(export_capture(capture))
-            self.assertEqual(capture.with_suffix(".bin").read_bytes(), b"bcde")
-            with db.open_capture(capture, read_only=True) as connection:
-                cursor = connection.cursor()
-                self.assertEqual(db.load_capture_metadata(cursor, 1)[:2], (0x400000, 4))
-                self.assertEqual(db.load_capture_metadata(cursor, 2)[:2], (0x400001, 4))
-
-    def test_export_uses_saved_extents_without_replanning(self):
-        with TemporaryDirectory() as directory:
-            capture = Path(directory) / "capture.sqlite3"
-            with db.open_capture(capture) as connection, connection:
-                cursor = connection.cursor()
-                db.record_capture(cursor, (0x400000, 12, 100, 0x10000))
-                db.store_blocks(cursor, [
-                    (0x400007, 2, b"de"), (0x400002, 3, b"abc"),
-                ])
-
-            with patch("read_pegasus.plan_memory_reads", side_effect=AssertionError):
-                self.assertTrue(export_capture(capture))
+    def test_dump_leaves_failed_page_unread_and_reuses_saved_pages(self, connect, read_page):
+        read_page.side_effect = [b"a" * 1024, AuxError("short block"), b"c" * 1024]
+        with TemporaryDirectory() as directory, redirect_stderr(StringIO()) as stderr:
+            capture = Path(directory) / "dump.sqlite3"
+            first_capture = run_capture(capture, 0x400000, 0xC00)
+            self.assertEqual(read_page.call_args_list, [
+                call(DISPLAY_ID, 0x400000), call(DISPLAY_ID, 0x400400), call(DISPLAY_ID, 0x400800),
+            ])
+            self.assertIn("Unread page at 0x00400400", stderr.getvalue())
+            connect.reset_mock()
+            with patch("sys.argv", ["read_pegasus.py", "export", str(capture)]):
+                self.assertEqual(main(), 1)
+            connect.assert_not_called()
             self.assertEqual(
-                capture.with_suffix(".bin").read_bytes(),
-                b"\xFF\xFFabc\xFF\xFFde\xFF\xFF\xFF",
+                capture.with_suffix(".bin").read_bytes(), b"a" * 1024 + b"\xFF" * 1024 + b"c" * 1024,
             )
             report = json.loads(capture.with_suffix(".missing.json").read_bytes())
-            self.assertEqual(report["missing"], [
-                {"address": 0x400000, "size": 2},
-                {"address": 0x400005, "size": 2},
-                {"address": 0x400009, "size": 3},
-            ])
+            self.assertEqual(report["missing"], [{"address": 0x400400, "size": 1024}])
 
-    @patch("read_pegasus.gprobe_read_memory_block")
-    @patch("dp_aux.aux_initialize")
-    @patch("dp_aux.aux_transfer", return_value=b"Dp4320")
-    def test_capture_exports_gaps_and_resumes_only_missing_blocks(self, transfer, initialize, read_block):
-        initialize.return_value = [DISPLAY_ID]
-        read_block.side_effect = [b"a" * 100, AuxError("read failed"), b"x" * 4]
-        with TemporaryDirectory() as directory:
-            capture = Path(directory) / "custom_dump.sqlite3"
-            with redirect_stderr(StringIO()):
-                run_capture(capture, 0x400000, 205)
-                initialize.assert_called_once_with()
-                transfer.assert_called_once_with(DISPLAY_ID, 1, 0x00503, 6)
-                self.assertTrue(capture.is_file())
-                self.assertFalse(capture.with_suffix(".bin").exists())
-                initialize.reset_mock()
-                with patch("sys.argv", ["read_pegasus.py", "export", str(capture)]):
-                    self.assertEqual(main(), 1)
-                initialize.assert_not_called()
-                self.assertEqual(capture.with_suffix(".bin").read_bytes(),
-                                 b"a" * 100 + b"\xFF" * 105)
-                report = json.loads(capture.with_suffix(".missing.json").read_bytes())
-                self.assertEqual((report["address"], report["size"]), (0x400000, 205))
-                self.assertEqual(report["missing"], [{"address": 0x400064, "size": 105}])
+            read_page.reset_mock()
+            read_page.side_effect = [b"b" * 1024]
+            run_capture(capture, 0x400400, 0x800)
+            read_page.assert_called_once_with(DISPLAY_ID, 0x400400)
+            self.assertFalse(export_capture(capture))
+            self.assertEqual(capture.with_suffix(".bin").read_bytes(), b"b" * 1024 + b"c" * 1024)
+            self.assertFalse(export_capture(capture, first_capture))
+            self.assertEqual(
+                capture.with_suffix(".bin").read_bytes(), b"a" * 1024 + b"b" * 1024 + b"c" * 1024,
+            )
 
-                read_block.reset_mock()
-                read_block.side_effect = [b"b" * 100, b"c" * 5]
-                run_capture(capture, 0x400000, 205)
-                initialize.assert_called_once_with()
-                self.assertFalse(export_capture(capture))
-                self.assertEqual(read_block.call_args_list, [
-                    call(DISPLAY_ID, 0x400064, 100), call(DISPLAY_ID, 0x4000C8, 5),
-                ])
-                self.assertEqual(capture.with_suffix(".bin").read_bytes(),
-                                 b"a" * 100 + b"b" * 100 + b"c" * 5)
-                report = json.loads(capture.with_suffix(".missing.json").read_bytes())
-                self.assertEqual(report["missing"], [])
-                initialize.reset_mock()
-                transfer.reset_mock()
-                read_block.reset_mock()
-                run_capture(capture, 0x400000, 205)
-                initialize.assert_not_called()
-                transfer.assert_not_called()
-                read_block.assert_not_called()
+            connect.reset_mock()
+            read_page.reset_mock()
+            run_capture(capture, 0x400000, 0xC00)
+            connect.assert_not_called()
+            read_page.assert_not_called()
 
 
 class GProbeTransferTests(TestCase):

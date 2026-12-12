@@ -19,6 +19,7 @@ I2C_ADDRESS = 0x60
 
 MAX_GPROBE_ADDRESS = 0xFFFFFFFF
 MAX_CAPTURE_SIZE = 0xC00000
+DUMP_PAGE_SIZE = 0x400
 # The DDC reply's 7-bit length includes five bytes of framing.
 MAX_GPROBE_MEMORY_REPLY = 0x7F - 5
 # Keep requests below the framing limit to be cautious on this device.
@@ -156,64 +157,54 @@ def gprobe_read_memory(display_id, address, count):
         total=count, desc="Reading memory", unit="B", unit_scale=True,
         file=sys.stderr, disable=None,
     ) as progress:
-        for block_address, block_size in plan:
-            block = gprobe_read_memory_block(display_id, block_address, block_size)
-            if len(block) != block_size:
-                raise AuxError(
-                    f"Incomplete memory range at 0x{block_address:08X}: "
-                    f"expected {block_size} bytes, received {len(block)}"
-                )
+        for block in iter_complete_blocks(display_id, plan):
             data.extend(block)
             progress.update(len(block))
     return bytes(data)
 
 
-def iter_verified_blocks(display_id, plan):
+def iter_complete_blocks(display_id, plan):
     for address, size in plan:
-        try:
-            data = gprobe_read_memory_block(display_id, address, size)
-        except AuxError as error:
-            print(f"Memory block at 0x{address:08X}: {error}", file=sys.stderr)
-            continue
-        # The block reader already warns when the reply length differs.
-        if len(data) == size:
-            yield address, size, data
+        data = gprobe_read_memory_block(display_id, address, size)
+        if len(data) != size:
+            raise AuxError(
+                f"Incomplete memory range at 0x{address:08X}: "
+                f"expected {size} bytes, received {len(data)}"
+            )
+        yield data
 
 
-def find_missing_regions(address, count, saved_ranges):
-    if not 1 <= count <= MAX_CAPTURE_SIZE:
-        raise ValueError("Invalid capture size in database")
-    end = address + count
-    next_address = address
-    missing = []
-    for start, size in sorted(saved_ranges):
-        if size <= 0:
-            raise ValueError(f"Invalid capture block at 0x{start:08X}")
-        covered_start = max(address, start)
-        covered_end = min(end, start + size)
-        if covered_end <= covered_start:
-            continue
-        if covered_start > next_address:
-            missing.append({"address": next_address, "size": covered_start - next_address})
-        next_address = max(next_address, covered_end)
-    if next_address < end:
-        missing.append({"address": next_address, "size": end - next_address})
-    return missing
+def validate_capture_range(address, count):
+    validate_memory_range(address, count)
+    if address % DUMP_PAGE_SIZE or count % DUMP_PAGE_SIZE:
+        raise ValueError("Dump address and count must be multiples of 0x400 (1024 bytes)")
+    if count > MAX_CAPTURE_SIZE:
+        raise ValueError(f"Capture size must be at most 0x{MAX_CAPTURE_SIZE:X} bytes")
+
+
+def read_one_page(display_id, address):
+    plan = plan_memory_reads(address, DUMP_PAGE_SIZE)
+    return b"".join(iter_complete_blocks(display_id, plan))
 
 
 def export_capture(path, capture_id=None):
     with db.open_capture(path, read_only=True) as connection:
         cursor = connection.cursor()
-        address, count, _, _ = db.load_capture_metadata(cursor, capture_id)
-        saved = db.load_blocks(cursor)
+        address, count = db.load_capture_metadata(cursor, capture_id)
+        validate_capture_range(address, count)
+        saved = db.load_pages(cursor, address, count)
 
-    missing = find_missing_regions(address, count, saved)
     image = bytearray([DUMP_FILL_BYTE]) * count
-    for (start, size), block in sorted(saved.items()):
-        first = max(address, start)
-        end = min(address + count, start + size)
-        if first < end:
-            image[first - address:end - address] = block[first - start:end - start]
+    missing = []
+    for page_address in range(address, address + count, DUMP_PAGE_SIZE):
+        page = saved.get(page_address)
+        if page is not None:
+            offset = page_address - address
+            image[offset:offset + DUMP_PAGE_SIZE] = page
+        elif missing and missing[-1]["address"] + missing[-1]["size"] == page_address:
+            missing[-1]["size"] += DUMP_PAGE_SIZE
+        else:
+            missing.append({"address": page_address, "size": DUMP_PAGE_SIZE})
 
     binary = path.with_suffix(".bin")
     gaps = path.with_suffix(".missing.json")
@@ -242,43 +233,38 @@ def connect_pegasus(*, probe_only=False):
     return display_id
 
 
-def get_missing_blocks(cursor, address, count):
-    saved = db.load_block_ranges(cursor, address, count)
+def get_missing_pages(cursor, address, count):
+    saved = db.load_pages(cursor, address, count)
     return [
-        block
-        for gap in find_missing_regions(address, count, saved)
-        for block in plan_memory_reads(gap["address"], gap["size"])
+        page_address
+        for page_address in range(address, address + count, DUMP_PAGE_SIZE)
+        if page_address not in saved
     ]
 
 
 def run_capture(path, address, count):
-    validate_memory_range(address, count)
-    if count > MAX_CAPTURE_SIZE:
-        raise ValueError(f"Capture size must be at most 0x{MAX_CAPTURE_SIZE:X} bytes")
-    metadata = (address, count, MAX_MEMORY_REQUEST_SIZE, MEMORY_BOUNDARY_SIZE)
+    validate_capture_range(address, count)
     if not path.parent.is_dir():
         raise ValueError(f"Capture directory does not exist: {path.parent}")
     with db.open_capture(path) as connection:
         cursor = connection.cursor()
         with connection:
             cursor.execute("BEGIN IMMEDIATE")
-            capture_id = db.record_capture(cursor, metadata)
-        missing = get_missing_blocks(cursor, address, count)
-        print(f"Capture {capture_id}: {path} ({len(missing)} blocks to read)", flush=True)
-        if not missing:
+            capture_id = db.record_capture(cursor, address, count)
+        pages_to_read = get_missing_pages(cursor, address, count)
+        print(f"Capture {capture_id}: {path} ({len(pages_to_read)} pages to read)", flush=True)
+        if not pages_to_read:
             return capture_id
+
         display_id = connect_pegasus()
-        for start, size, data in iter_verified_blocks(display_id, missing):
+        for page_address in pages_to_read:
+            try:
+                page = read_one_page(display_id, page_address)
+            except AuxError as error:
+                print(f"Unread page at 0x{page_address:08X}: {error}", file=sys.stderr)
+                continue
             with connection:
-                # Another dump may have saved part of this block during the read.
-                cursor.execute("BEGIN IMMEDIATE")
-                saved = db.load_block_ranges(cursor, start, size)
-                unread = []
-                for gap in find_missing_regions(start, size, saved):
-                    offset = gap["address"] - start
-                    gap_size = gap["size"]
-                    unread.append((gap["address"], gap_size, data[offset:offset + gap_size]))
-                db.store_blocks(cursor, unread)
+                db.store_page(cursor, page_address, page)
         return capture_id
 
 
@@ -304,7 +290,9 @@ def parse_args():
     export.add_argument("database", type=Path)
     args = parser.parse_args()
     try:
-        if args.command in ("memory", "dump"):
+        if args.command == "dump":
+            validate_capture_range(args.address, args.count)
+        elif args.command == "memory":
             validate_memory_range(args.address, args.count)
     except ValueError as error:
         parser.error(str(error))
