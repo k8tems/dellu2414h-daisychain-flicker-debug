@@ -3,7 +3,6 @@
 import argparse
 import ctypes
 from dataclasses import dataclass
-from functools import partial
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -49,6 +48,8 @@ GPROBE_READ_REGISTER = 0x06
 GPROBE_READ_MEMORY = 0x52
 GPROBE_PREFIX = b"\xC2\x00\x00"
 
+_nvapi_aux_control = None
+
 
 class AuxError(RuntimeError):
     pass
@@ -84,6 +85,7 @@ class NvGpuDisplayId(ctypes.Structure):
 
 
 def aux_initialize():
+    global _nvapi_aux_control
     if sys.platform != "win32" or ctypes.sizeof(ctypes.c_void_p) != 8:
         raise AuxError("This experiment requires 64-bit Python on Windows")
     if ctypes.sizeof(NvAuxRequest) != NV_DP_AUX_REQUEST_SIZE:
@@ -109,7 +111,8 @@ def aux_initialize():
     status = initialize()
     if status != 0:
         raise AuxError(f"NvAPI_Initialize returned {status}")
-    return partial(aux_transfer, aux_control), aux_connected_display_ids(query)
+    _nvapi_aux_control = aux_control
+    return aux_connected_display_ids(query)
 
 
 def aux_connected_display_ids(query):
@@ -159,7 +162,9 @@ def aux_connected_display_ids(query):
     return list(dict.fromkeys(display_ids))
 
 
-def aux_transfer(aux_control, display_id, command, address, count, payload=b""):
+def aux_transfer(display_id, command, address, count, payload=b""):
+    if _nvapi_aux_control is None:
+        raise AuxError("NVAPI AUX is not initialized")
     if not 1 <= count <= AUX_CHUNK_SIZE:
         raise ValueError("An AUX transfer must be 1–16 bytes")
     if payload and len(payload) != count:
@@ -174,7 +179,7 @@ def aux_transfer(aux_control, display_id, command, address, count, payload=b""):
         request.length_minus_one = count - 1
         if payload:
             request.data[:count] = payload
-        status = aux_control(
+        status = _nvapi_aux_control(
             display_id, ctypes.byref(request), NV_DP_AUX_REQUEST_SIZE
         )
         if status != 0:
@@ -188,14 +193,14 @@ def aux_transfer(aux_control, display_id, command, address, count, payload=b""):
         sleep(0.3)
 
 
-def aux_probe_port(transfer):
-    return transfer(NATIVE_AUX_READ, BRANCH_ID_ADDRESS, 6)
+def aux_probe_port(display_id):
+    return aux_transfer(display_id, NATIVE_AUX_READ, BRANCH_ID_ADDRESS, 6)
 
 
-def aux_find_pegasus(transfer, display_ids):
+def aux_find_pegasus(display_ids):
     for display_id in display_ids:
         try:
-            branch_id = aux_probe_port(partial(transfer, display_id))
+            branch_id = aux_probe_port(display_id)
         except AuxError as error:
             print(
                 f"Display 0x{display_id:08X}: branch ID read failed ({error})",
@@ -208,8 +213,8 @@ def aux_find_pegasus(transfer, display_ids):
     raise AuxError("No supported Pegasus branch found on connected NVIDIA DisplayPort outputs")
 
 
-def aux_read_gprobe_frame(transfer):
-    header = transfer(I2C_READ_MOT, I2C_ADDRESS, 2)
+def aux_read_gprobe_frame(display_id):
+    header = aux_transfer(display_id, I2C_READ_MOT, I2C_ADDRESS, 2)
     if header[0] != I2C_ADDRESS or not (header[1] & 0x80):
         raise AuxError(f"Unexpected GProbe DDC reply header: {header.hex(' ')}")
     remaining = (header[1] & 0x7F) + 1
@@ -218,7 +223,7 @@ def aux_read_gprobe_frame(transfer):
         count = min(remaining, AUX_CHUNK_SIZE)
         remaining -= count
         command = I2C_READ_MOT if remaining else I2C_READ
-        frame.extend(transfer(command, I2C_ADDRESS, count))
+        frame.extend(aux_transfer(display_id, command, I2C_ADDRESS, count))
     return bytes(frame)
 
 
@@ -259,12 +264,12 @@ def prepare_aux_packet(opcode, address, count=None):
     return GProbePacket(opcode, frame, reply_delay)
 
 
-def gprobe_exchange(transfer, packet):
+def gprobe_exchange(display_id, packet):
     # Send the GProbe read command over I²C before fetching its reply.
-    transfer(I2C_WRITE, I2C_ADDRESS, len(packet.frame), packet.frame)
+    aux_transfer(display_id, I2C_WRITE, I2C_ADDRESS, len(packet.frame), packet.frame)
     sleep(packet.reply_delay)
 
-    reply = aux_read_gprobe_frame(transfer)
+    reply = aux_read_gprobe_frame(display_id)
     if len(reply) < 8 or reply[2:5] != GPROBE_PREFIX:
         raise AuxError(f"Unexpected GProbe DDC reply prefix: {reply.hex(' ')}")
     # The response checksum covers the inner bytes and excludes the prefix.
@@ -278,9 +283,9 @@ def gprobe_exchange(transfer, packet):
     return body
 
 
-def gprobe_read_register(transfer, register):
+def gprobe_read_register(display_id, register):
     packet = prepare_aux_packet(GPROBE_READ_REGISTER, register)
-    reply = gprobe_exchange(transfer, packet)
+    reply = gprobe_exchange(display_id, packet)
     if len(reply) < 6:
         raise AuxError(f"GProbe register reply is too short: {reply.hex(' ')}")
     return int.from_bytes(reply[4:6], "big")
@@ -310,11 +315,11 @@ def plan_memory_reads(
     return blocks
 
 
-def gprobe_read_memory_block(transfer, address, count):
+def gprobe_read_memory_block(display_id, address, count):
     # Memory reads might reach some registers, but we haven't verified that on
     # Pegasus. Play it safe and use gprobe_read_register() for register addresses.
     packet = prepare_aux_packet(GPROBE_READ_MEMORY, address, count)
-    reply = gprobe_exchange(transfer, packet)
+    reply = gprobe_exchange(display_id, packet)
     data = reply[2:]
     if len(data) != count:
         print(
@@ -325,10 +330,10 @@ def gprobe_read_memory_block(transfer, address, count):
     return data
 
 
-def gprobe_read_memory(transfer, address, count):
+def gprobe_read_memory(display_id, address, count):
     data = bytearray()
     for block_address, block_size in plan_memory_reads(address, count):
-        block = gprobe_read_memory_block(transfer, block_address, block_size)
+        block = gprobe_read_memory_block(display_id, block_address, block_size)
         if len(block) != block_size:
             raise AuxError(
                 f"Incomplete memory range at 0x{block_address:08X}: "
@@ -338,10 +343,10 @@ def gprobe_read_memory(transfer, address, count):
     return bytes(data)
 
 
-def iter_verified_blocks(transfer, plan):
+def iter_verified_blocks(display_id, plan):
     for address, size in plan:
         try:
-            data = gprobe_read_memory_block(transfer, address, size)
+            data = gprobe_read_memory_block(display_id, address, size)
         except AuxError as error:
             print(f"Memory block at 0x{address:08X}: {error}", file=sys.stderr)
             continue
@@ -396,15 +401,14 @@ def export_capture(path):
     return bool(missing)
 
 
-def connect_pegasus(probe_only=False):
-    transfer, display_ids = aux_initialize()
-    display_id, branch_id = aux_find_pegasus(transfer, display_ids)
+def connect_pegasus(*, probe_only=False):
+    display_id, branch_id = aux_find_pegasus(aux_initialize())
     branch_name = branch_id.rstrip(b"\0").decode("ascii", errors="backslashreplace")
     print(
         f"Display 0x{display_id:08X}: branch ID {branch_name}",
         file=sys.stdout if probe_only else sys.stderr,
     )
-    return partial(transfer, display_id)
+    return display_id
 
 
 def get_missing_blocks(cursor, plan):
@@ -426,8 +430,8 @@ def run_capture(path, address, count):
             db.validate_capture(cursor, metadata)
         missing = get_missing_blocks(cursor, plan)
         print(f"Capture: {path} ({len(missing)} of {len(plan)} blocks to read)", flush=True)
-        transfer = connect_pegasus()
-        for block in iter_verified_blocks(transfer, missing):
+        display_id = connect_pegasus()
+        for block in iter_verified_blocks(display_id, missing):
             with connection:
                 db.store_blocks(cursor, (block,))
 
@@ -472,13 +476,13 @@ def main():
             run_capture(args.database, args.address, args.count)
         if args.command in ("dump", "export"):
             return int(export_capture(args.database))
-        transfer = connect_pegasus(probe_only=args.command == "probe")
+        display_id = connect_pegasus(probe_only=args.command == "probe")
 
         if args.command == "register":
-            value = gprobe_read_register(transfer, args.address)
+            value = gprobe_read_register(display_id, args.address)
             print(f"0x{value:04X}")
         elif args.command == "memory":
-            data = gprobe_read_memory(transfer, args.address, args.count)
+            data = gprobe_read_memory(display_id, args.address, args.count)
             print(data.hex(" "))
     except (AuxError, OSError, ValueError, db.CaptureError) as error:
         print(error, file=sys.stderr)

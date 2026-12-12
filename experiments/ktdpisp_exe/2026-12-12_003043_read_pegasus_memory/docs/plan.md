@@ -108,8 +108,9 @@ database also skips NVAPI.
 ## Offline tests
 
 From the experiment directory, run `python -m unittest test_read_pegasus`
-after review. The tests supply a mock transfer callable directly.
-`main()` initializes NVAPI through `aux_initialize()` for live runs.
+after review. The tests patch the module-level `aux_transfer()`.
+`connect_pegasus()` initializes NVAPI for live reads and returns the
+display ID used by the GProbe functions.
 The tests compare prepared register and memory packets against the prior
 trace and check display selection, the branch probe, AUX receive sequence,
 decoded data, short-reply warning, and checksum rejection using synthetic

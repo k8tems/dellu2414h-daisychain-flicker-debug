@@ -108,3 +108,12 @@
 22. Moved the connection decision into `run_capture()`, where the
     missing-block list is already available. The block iterator again
     takes the initialized transfer callable directly.
+23. Separated display selection from NVAPI initialization.
+    `connect_pegasus()` returns the selected display ID, and the read
+    helpers pass it explicitly to the transfer callable. The offline
+    tests assert the display ID on register and memory transfers.
+24. Removed the transfer callable from the upper-layer signatures.
+    `connect_pegasus()` binds NVAPI on demand and returns only the
+    display ID. GProbe exchange and reply collection call the
+    module-level `aux_transfer()` directly. The offline tests patch
+    that function at the transport boundary.
