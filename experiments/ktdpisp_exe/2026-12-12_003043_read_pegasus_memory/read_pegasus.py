@@ -259,11 +259,13 @@ def run_capture(path, address, count):
             return capture_id
 
         display_id = connect_pegasus()
-        for page_address in pages_to_read:
+        for page_address in tqdm(
+            pages_to_read, desc="Processing pages", unit="page", file=sys.stderr, disable=False,
+        ):
             try:
                 page = read_one_page(display_id, page_address)
             except AuxError as error:
-                print(f"Unread page at 0x{page_address:08X}: {error}", file=sys.stderr)
+                tqdm.write(f"Unread page at 0x{page_address:08X}: {error}", file=sys.stderr)
                 continue
             with connection:
                 db.store_page(cursor, page_address, page)

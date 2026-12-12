@@ -152,3 +152,9 @@
     subrequests return complete data. Failed pages are reported and
     skipped. Removed the block schema and migration code as requested.
     Updated the offline checks for alignment, page assembly, and resume.
+34. Added a separate progress bar for `dump` after the user reported
+    that the memory-read bar did not appear on the page capture path.
+    It counts pages attempted in the current pass.
+35. Kept the dump progress bar enabled when stderr is reported as
+    noninteractive so the initial page count appears before a read
+    completes.
