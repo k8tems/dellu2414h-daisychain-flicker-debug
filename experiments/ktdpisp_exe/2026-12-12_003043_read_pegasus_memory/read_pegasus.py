@@ -162,6 +162,9 @@ def plan_memory_reads(
 
 
 def gprobe_read_memory_block(display_id, address, count):
+    # Each memory block is constrained to 122 bytes max.
+    # if you want to read more, you need to wrap this function and iterate
+    
     # Memory reads might reach some registers, but we haven't verified that on
     # Pegasus. Play it safe and use gprobe_read_register() for register addresses.
     packet = prepare_gprobe_packet(GPROBE_READ_MEMORY, address, count)
@@ -202,6 +205,7 @@ def iter_verified_blocks(display_id, plan):
 
 
 def find_missing_regions(address, count, saved_ranges):
+    # obtain regions in the target region that have not been processed
     if not 1 <= count <= MAX_MEMORY_ADDRESS - MIN_MEMORY_ADDRESS + 1:
         raise ValueError("Invalid capture size in database")
     end = address + count
