@@ -26,6 +26,7 @@ MAX_MEMORY_REQUEST_SIZE = min(100, MAX_GPROBE_MEMORY_REPLY)
 MEMORY_BOUNDARY_SIZE = 0x10000
 DUMP_FILL_BYTE = 0xFF
 AUX_CHUNK_SIZE = 16
+AUX_PACKET_REPLY_DELAY = 0.03
 
 NVAPI_INITIALIZE = 0x0150E828
 NVAPI_ENUM_PHYSICAL_GPUS = 0xE5AC921F
@@ -59,7 +60,6 @@ class AuxError(RuntimeError):
 class GProbePacket:
     opcode: int
     frame: bytes
-    reply_delay: float
 
 
 class NvAuxRequest(ctypes.Structure):
@@ -238,7 +238,6 @@ def prepare_aux_packet(opcode, address, count=None):
         if count is not None or not 0 <= address <= 0xFFFF:
             raise ValueError("A register read takes only a 16-bit address")
         request = bytes([5, opcode]) + address.to_bytes(2, "big")
-        reply_delay = 0.010
     elif opcode == GPROBE_READ_MEMORY:
         if count is None:
             raise ValueError("A memory read requires a byte count")
@@ -252,7 +251,6 @@ def prepare_aux_packet(opcode, address, count=None):
             + address.to_bytes(4, "big")
             + count.to_bytes(4, "big")
         )
-        reply_delay = 0.020
     else:
         raise ValueError(f"Unsupported GProbe read opcode: 0x{opcode:02X}")
 
@@ -261,13 +259,13 @@ def prepare_aux_packet(opcode, address, count=None):
     length_byte = 0x80 | (request[0] + 2)
     frame = bytes([0x51, length_byte]) + GPROBE_PREFIX + request
     frame += bytes([xor_bytes(I2C_ADDRESS, frame)])
-    return GProbePacket(opcode, frame, reply_delay)
+    return GProbePacket(opcode, frame)
 
 
 def gprobe_exchange(display_id, packet):
     # Send the GProbe read command over I²C before fetching its reply.
     aux_transfer(display_id, I2C_WRITE, I2C_ADDRESS, len(packet.frame), packet.frame)
-    sleep(packet.reply_delay)
+    sleep(AUX_PACKET_REPLY_DELAY)
 
     reply = aux_read_gprobe_frame(display_id)
     if len(reply) < 8 or reply[2:5] != GPROBE_PREFIX:

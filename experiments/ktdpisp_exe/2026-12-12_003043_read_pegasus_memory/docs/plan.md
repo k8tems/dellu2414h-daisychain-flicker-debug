@@ -77,7 +77,8 @@ python read_pegasus.py memory 0x43FFEC 11
 
 The 16-byte `I2C_WRITE` for a memory read sends opcode `0x52`, the
 address, and the count to endpoint `0x60`. The opcode requests a read.
-The NVIDIA transport then reads the reply header and collects the rest
+Both memory and register reads wait 30 ms before reading the reply.
+The NVIDIA transport reads the reply header and collects the rest
 in AUX transfers of up to 16 bytes. Each transfer gets one retry after
 300 ms if NVAPI reports AUX result `2`.
 

@@ -117,3 +117,6 @@
     display ID. GProbe exchange and reply collection call the
     module-level `aux_transfer()` directly. The offline tests patch
     that function at the transport boundary.
+25. Reviewed the user's shared 30 ms GProbe reply delay and updated
+    the two offline test assertions that still expected separate delays
+    for register and memory reads.

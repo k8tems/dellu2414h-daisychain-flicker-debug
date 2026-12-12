@@ -10,6 +10,7 @@ from unittest.mock import call, patch
 
 import db
 from read_pegasus import (
+    AUX_PACKET_REPLY_DELAY,
     AuxError,
     GPROBE_READ_MEMORY,
     GPROBE_READ_REGISTER,
@@ -221,7 +222,7 @@ class GProbeTransferTests(TestCase):
             call(DISPLAY_ID, 6, 0x60, 16),
             call(DISPLAY_ID, 3, 0x60, 1),
         ])
-        mock_sleep.assert_called_once_with(0.020)
+        mock_sleep.assert_called_once_with(AUX_PACKET_REPLY_DELAY)
 
     @patch("read_pegasus.sleep")
     def test_register_read_returns_big_endian_value(self, mock_sleep):
@@ -232,7 +233,7 @@ class GProbeTransferTests(TestCase):
             call(DISPLAY_ID, 6, 0x60, 2),
             call(DISPLAY_ID, 3, 0x60, 10),
         ])
-        mock_sleep.assert_called_once_with(0.010)
+        mock_sleep.assert_called_once_with(AUX_PACKET_REPLY_DELAY)
 
     @patch("read_pegasus.sleep")
     def test_short_valid_memory_reply_warns_and_returns_data(self, _mock_sleep):
