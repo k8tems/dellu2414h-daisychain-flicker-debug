@@ -188,6 +188,8 @@ def read_one_page(display_id, address):
 
 
 def export_capture(path, capture_id=None):
+    """consolidate the pages saved in the db to a .bin file"""
+
     with db.open_capture(path, read_only=True) as connection:
         cursor = connection.cursor()
         address, count = db.load_capture_metadata(cursor, capture_id)
