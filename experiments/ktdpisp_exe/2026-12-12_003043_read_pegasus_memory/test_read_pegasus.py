@@ -91,12 +91,45 @@ class MemoryRangeTests(TestCase):
 
 
 class CaptureTests(TestCase):
+    @patch("read_pegasus.gprobe_read_memory_block", return_value=b"e")
+    @patch("read_pegasus.connect_pegasus", return_value=DISPLAY_ID)
+    def test_shifted_range_reuses_legacy_blocks(self, connect, read_block):
+        with TemporaryDirectory() as directory:
+            capture = Path(directory) / "legacy.sqlite3"
+            with db.open_capture(capture) as connection, connection:
+                cursor = connection.cursor()
+                cursor.execute("""
+                    CREATE TABLE capture (
+                        id INTEGER PRIMARY KEY CHECK (id = 1),
+                        address INTEGER, size INTEGER, block_limit INTEGER, boundary_size INTEGER
+                    )
+                """)
+                cursor.execute("INSERT INTO capture VALUES (1, 4194304, 4, 100, 65536)")
+                cursor.execute("""
+                    CREATE TABLE blocks (
+                        address INTEGER, size INTEGER, data BLOB, PRIMARY KEY (address, size)
+                    )
+                """)
+                db.store_blocks(cursor, [(0x400000, 4, b"abcd")])
+
+            self.assertFalse(export_capture(capture))
+            capture_id = run_capture(capture, 0x400001, 4)
+            self.assertEqual(capture_id, 2)
+            connect.assert_called_once_with()
+            read_block.assert_called_once_with(DISPLAY_ID, 0x400004, 1)
+            self.assertFalse(export_capture(capture))
+            self.assertEqual(capture.with_suffix(".bin").read_bytes(), b"bcde")
+            with db.open_capture(capture, read_only=True) as connection:
+                cursor = connection.cursor()
+                self.assertEqual(db.load_capture_metadata(cursor, 1)[:2], (0x400000, 4))
+                self.assertEqual(db.load_capture_metadata(cursor, 2)[:2], (0x400001, 4))
+
     def test_export_uses_saved_extents_without_replanning(self):
         with TemporaryDirectory() as directory:
             capture = Path(directory) / "capture.sqlite3"
             with db.open_capture(capture) as connection, connection:
                 cursor = connection.cursor()
-                db.initialize_capture(cursor, (0x400000, 12, 100, 0x10000))
+                db.record_capture(cursor, (0x400000, 12, 100, 0x10000))
                 db.store_blocks(cursor, [
                     (0x400007, 2, b"de"), (0x400002, 3, b"abc"),
                 ])

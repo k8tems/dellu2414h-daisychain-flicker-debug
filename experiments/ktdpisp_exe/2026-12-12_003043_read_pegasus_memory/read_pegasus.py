@@ -164,7 +164,7 @@ def plan_memory_reads(
 def gprobe_read_memory_block(display_id, address, count):
     # Each memory block is constrained to 122 bytes max.
     # if you want to read more, you need to wrap this function and iterate
-    
+
     # Memory reads might reach some registers, but we haven't verified that on
     # Pegasus. Play it safe and use gprobe_read_register() for register addresses.
     packet = prepare_gprobe_packet(GPROBE_READ_MEMORY, address, count)
@@ -205,34 +205,39 @@ def iter_verified_blocks(display_id, plan):
 
 
 def find_missing_regions(address, count, saved_ranges):
-    # obtain regions in the target region that have not been processed
     if not 1 <= count <= MAX_MEMORY_ADDRESS - MIN_MEMORY_ADDRESS + 1:
         raise ValueError("Invalid capture size in database")
     end = address + count
     next_address = address
     missing = []
     for start, size in sorted(saved_ranges):
-        if size <= 0 or start < next_address or start + size > end:
-            raise ValueError(f"Invalid or overlapping capture block at 0x{start:08X}")
-        if start > next_address:
-            missing.append({"address": next_address, "size": start - next_address})
-        next_address = start + size
+        if size <= 0:
+            raise ValueError(f"Invalid capture block at 0x{start:08X}")
+        covered_start = max(address, start)
+        covered_end = min(end, start + size)
+        if covered_end <= covered_start:
+            continue
+        if covered_start > next_address:
+            missing.append({"address": next_address, "size": covered_start - next_address})
+        next_address = max(next_address, covered_end)
     if next_address < end:
         missing.append({"address": next_address, "size": end - next_address})
     return missing
 
 
-def export_capture(path):
+def export_capture(path, capture_id=None):
     with db.open_capture(path, read_only=True) as connection:
         cursor = connection.cursor()
-        address, count, _, _ = db.load_capture_metadata(cursor)
+        address, count, _, _ = db.load_capture_metadata(cursor, capture_id)
         saved = db.load_blocks(cursor)
 
     missing = find_missing_regions(address, count, saved)
     image = bytearray([DUMP_FILL_BYTE]) * count
-    for (start, size), block in saved.items():
-        offset = start - address
-        image[offset:offset + size] = block
+    for (start, size), block in sorted(saved.items()):
+        first = max(address, start)
+        end = min(address + count, start + size)
+        if first < end:
+            image[first - address:end - address] = block[first - start:end - start]
 
     binary = path.with_suffix(".bin")
     gaps = path.with_suffix(".missing.json")
@@ -261,29 +266,42 @@ def connect_pegasus(*, probe_only=False):
     return display_id
 
 
-def get_missing_blocks(cursor, plan):
-    saved = db.load_blocks(cursor).keys()
-    return [block for block in plan if block not in saved]
+def get_missing_blocks(cursor, address, count):
+    saved = db.load_block_ranges(cursor, address, count)
+    return [
+        block
+        for gap in find_missing_regions(address, count, saved)
+        for block in plan_memory_reads(gap["address"], gap["size"])
+    ]
 
 
 def run_capture(path, address, count):
+    validate_memory_range(address, count)
     metadata = (address, count, MAX_MEMORY_REQUEST_SIZE, MEMORY_BOUNDARY_SIZE)
-    plan = plan_memory_reads(
-        address, count, block_limit=MAX_MEMORY_REQUEST_SIZE, boundary_size=MEMORY_BOUNDARY_SIZE
-    )
     if not path.parent.is_dir():
         raise ValueError(f"Capture directory does not exist: {path.parent}")
     with db.open_capture(path) as connection:
         cursor = connection.cursor()
         with connection:
-            db.initialize_capture(cursor, metadata)
-            db.validate_capture(cursor, metadata)
-        missing = get_missing_blocks(cursor, plan)
-        print(f"Capture: {path} ({len(missing)} of {len(plan)} blocks to read)", flush=True)
+            cursor.execute("BEGIN IMMEDIATE")
+            capture_id = db.record_capture(cursor, metadata)
+        missing = get_missing_blocks(cursor, address, count)
+        print(f"Capture {capture_id}: {path} ({len(missing)} blocks to read)", flush=True)
+        if not missing:
+            return capture_id
         display_id = connect_pegasus()
-        for block in iter_verified_blocks(display_id, missing):
+        for start, size, data in iter_verified_blocks(display_id, missing):
             with connection:
-                db.store_blocks(cursor, (block,))
+                # Another dump may have saved part of this block during the read.
+                cursor.execute("BEGIN IMMEDIATE")
+                saved = db.load_block_ranges(cursor, start, size)
+                unread = []
+                for gap in find_missing_regions(start, size, saved):
+                    offset = gap["address"] - start
+                    gap_size = gap["size"]
+                    unread.append((gap["address"], gap_size, data[offset:offset + gap_size]))
+                db.store_blocks(cursor, unread)
+        return capture_id
 
 
 def parse_args():
@@ -323,8 +341,9 @@ def main():
     args = parse_args()
     try:
         if args.command == "dump":
-            run_capture(args.database, args.address, args.count)
-        if args.command in ("dump", "export"):
+            capture_id = run_capture(args.database, args.address, args.count)
+            return int(export_capture(args.database, capture_id))
+        if args.command == "export":
             return int(export_capture(args.database))
         display_id = connect_pegasus(probe_only=args.command == "probe")
 

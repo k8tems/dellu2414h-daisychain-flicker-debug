@@ -136,3 +136,9 @@
     filename even with an extension. Kept the branch ID reader,
     Pegasus discovery and GProbe logic in `read_pegasus.py`. Updated
     the offline tests to patch the transport in the new module.
+31. Turned the single capture row into a run history and removed
+    exact-parameter validation on resume. The first write migrates
+    the existing capture row within a transaction and keeps all
+    saved blocks. New requests cover only gaps in the requested range.
+    Export clips saved blocks to the selected run's range. Added
+    an offline regression test for migration and shifted-range reuse.

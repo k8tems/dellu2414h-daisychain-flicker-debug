@@ -93,18 +93,23 @@ python read_pegasus.py dump 0xFF0000 0x10000 artifacts/pegasus_rom.sqlite3
 python read_pegasus.py export artifacts/pegasus_rom.sqlite3
 ```
 
-`db.py` handles SQLite storage. `dump` writes to the database path
-you supply and commits each complete block. Failed and short replies
-leave missing blocks. Rerun the same dump command against the same
-monitor to read only those blocks. After the capture pass, the CLI
-exports a `.bin` and `.missing.json` alongside the database. The
+`db.py` handles SQLite storage. Each `dump` invocation appends its
+range and block settings to the capture history and commits each
+complete block. Use the same database for reads from the same monitor,
+including shifted or overlapping ranges. The reader subtracts saved
+coverage from the requested range before planning new requests. Failed
+and short replies leave gaps for a later run. The first dump on an
+older database preserves its original capture entry and saved bytes.
+
+After the capture pass, the CLI exports a `.bin` and `.missing.json`
+for that run's range alongside the database. The
 latter lists any `0xFF`-filled ranges and the binary's SHA-256. An
 incomplete export exits with status 1.
 
 After an interruption, pass only the database path to `export`.
-It uses the saved range and stored block extents to rebuild both
-output files without opening NVAPI. A repeated `dump` with a complete
-database also skips NVAPI.
+It uses the latest range in the capture history and the stored block
+extents to rebuild both output files without opening NVAPI. A `dump`
+whose requested range is already covered also skips NVAPI.
 
 ## Offline tests
 
