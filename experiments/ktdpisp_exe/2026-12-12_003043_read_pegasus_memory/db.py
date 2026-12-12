@@ -59,11 +59,6 @@ def validate_capture(cursor, metadata):
         raise CaptureError("Capture database does not match the requested range and block plan")
 
 
-def iter_missing_blocks(cursor, plan):
-    saved = set(cursor.execute("SELECT address, size FROM blocks").fetchall())
-    return (block for block in plan if block not in saved)
-
-
 def store_blocks(cursor, blocks):
     cursor.executemany(
         "INSERT INTO blocks VALUES (?, ?, ?) ON CONFLICT(address, size) DO NOTHING",

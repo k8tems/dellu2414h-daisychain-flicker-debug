@@ -407,6 +407,11 @@ def connect_pegasus(probe_only=False):
     return partial(transfer, display_id)
 
 
+def get_missing_blocks(cursor, plan):
+    saved = db.load_blocks(cursor).keys()
+    return [block for block in plan if block not in saved]
+
+
 def run_capture(path, address, count):
     metadata = (address, count, MAX_MEMORY_REQUEST_SIZE, MEMORY_BOUNDARY_SIZE)
     plan = plan_memory_reads(
@@ -419,10 +424,8 @@ def run_capture(path, address, count):
         with connection:
             db.initialize_capture(cursor, metadata)
             db.validate_capture(cursor, metadata)
-        missing = list(db.iter_missing_blocks(cursor, plan))
+        missing = get_missing_blocks(cursor, plan)
         print(f"Capture: {path} ({len(missing)} of {len(plan)} blocks to read)", flush=True)
-        if not missing:
-            return
         transfer = connect_pegasus()
         for block in iter_verified_blocks(transfer, missing):
             with connection:
