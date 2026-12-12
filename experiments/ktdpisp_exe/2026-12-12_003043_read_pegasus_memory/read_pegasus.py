@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 import sys
 from time import sleep
-
+from tqdm import tqdm
 import db
 import dp_aux as aux
 from dp_aux import AuxError
@@ -180,15 +180,22 @@ def gprobe_read_memory_block(display_id, address, count):
 
 
 def gprobe_read_memory(display_id, address, count):
+    plan = plan_memory_reads(address, count)
+
     data = bytearray()
-    for block_address, block_size in plan_memory_reads(address, count):
-        block = gprobe_read_memory_block(display_id, block_address, block_size)
-        if len(block) != block_size:
-            raise AuxError(
-                f"Incomplete memory range at 0x{block_address:08X}: "
-                f"expected {block_size} bytes, received {len(block)}"
-            )
-        data.extend(block)
+    with tqdm(
+        total=count, desc="Reading memory", unit="B", unit_scale=True,
+        file=sys.stderr, disable=None,
+    ) as progress:
+        for block_address, block_size in plan:
+            block = gprobe_read_memory_block(display_id, block_address, block_size)
+            if len(block) != block_size:
+                raise AuxError(
+                    f"Incomplete memory range at 0x{block_address:08X}: "
+                    f"expected {block_size} bytes, received {len(block)}"
+                )
+            data.extend(block)
+            progress.update(len(block))
     return bytes(data)
 
 
