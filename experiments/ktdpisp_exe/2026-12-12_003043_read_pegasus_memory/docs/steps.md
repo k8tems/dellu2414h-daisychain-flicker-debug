@@ -91,3 +91,8 @@
 18. Moved SQLite connections, schema, and queries into `db.py`.
     Kept the per-block commit in the capture loop and passed saved
     blocks into export without a database cursor.
+19. Made the database path explicit for `dump` and `export`.
+    Moved export out of `run_capture()` and kept automatic export
+    after a normal dump pass in the CLI. Export reads the saved range
+    and block plan directly. Live reads still check the requested
+    address range. Updated the offline capture test for the new CLI.

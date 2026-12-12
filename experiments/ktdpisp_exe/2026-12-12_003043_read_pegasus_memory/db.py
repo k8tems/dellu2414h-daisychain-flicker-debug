@@ -12,7 +12,7 @@ class CaptureError(RuntimeError):
 def open_capture(path, *, read_only=False):
     try:
         if read_only:
-            connection = sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)
+            connection = sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
         else:
             connection = sqlite3.connect(path)
         with closing(connection):
@@ -45,11 +45,17 @@ def initialize_capture(cursor, metadata):
     )
 
 
-def validate_capture(cursor, metadata):
-    actual = cursor.execute(
+def load_capture_metadata(cursor):
+    metadata = cursor.execute(
         "SELECT address, size, block_limit, boundary_size FROM capture WHERE id = 1"
     ).fetchone()
-    if actual != metadata:
+    if metadata is None:
+        raise CaptureError("Capture database has no range metadata")
+    return metadata
+
+
+def validate_capture(cursor, metadata):
+    if load_capture_metadata(cursor) != metadata:
         raise CaptureError("Capture database does not match the requested range and block plan")
 
 

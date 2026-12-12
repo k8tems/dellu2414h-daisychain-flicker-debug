@@ -15,9 +15,11 @@ from read_pegasus import (
     aux_find_pegasus,
     aux_probe_port,
     aux_read_gprobe_frame,
+    export_capture,
     gprobe_read_memory,
     gprobe_read_memory_block,
     gprobe_read_register,
+    main,
     plan_memory_reads,
     prepare_aux_packet,
     run_capture,
@@ -96,21 +98,25 @@ class CaptureTests(TestCase):
         connect.return_value = transfer
         read_block.side_effect = [b"a" * 100, AuxError("read failed"), b"x" * 4]
         with TemporaryDirectory() as directory:
-            script = Path(directory) / "read_pegasus.py"
-            capture = Path(directory) / "artifacts" / "pegasus_400000_CD"
-            with patch("read_pegasus.__file__", str(script)), redirect_stderr(StringIO()):
-                self.assertEqual(run_capture("dump", 0x400000, 205), 1)
+            capture = Path(directory) / "custom_dump.sqlite3"
+            with redirect_stderr(StringIO()):
+                run_capture(capture, 0x400000, 205)
+                self.assertTrue(capture.is_file())
+                self.assertFalse(capture.with_suffix(".bin").exists())
+                connect.reset_mock()
+                with patch("sys.argv", ["read_pegasus.py", "export", str(capture)]):
+                    self.assertEqual(main(), 1)
+                connect.assert_not_called()
                 self.assertEqual(capture.with_suffix(".bin").read_bytes(),
                                  b"a" * 100 + b"\xFF" * 105)
                 report = json.loads(capture.with_suffix(".missing.json").read_bytes())
+                self.assertEqual((report["address"], report["size"]), (0x400000, 205))
                 self.assertEqual(report["missing"], [{"address": 0x400064, "size": 105}])
-                connect.reset_mock()
-                self.assertEqual(run_capture("export", 0x400000, 205), 1)
-                connect.assert_not_called()
 
                 read_block.reset_mock()
                 read_block.side_effect = [b"b" * 100, b"c" * 5]
-                self.assertEqual(run_capture("dump", 0x400000, 205), 0)
+                run_capture(capture, 0x400000, 205)
+                self.assertFalse(export_capture(capture))
                 self.assertEqual(read_block.call_args_list, [
                     call(transfer, 0x400064, 100), call(transfer, 0x4000C8, 5),
                 ])

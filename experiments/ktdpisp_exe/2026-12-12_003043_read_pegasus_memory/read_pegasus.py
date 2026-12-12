@@ -294,12 +294,16 @@ def validate_memory_range(address, count):
         raise ValueError("The entire memory read must fit within 0x400000–0xFFFFFF")
 
 
-def plan_memory_reads(address, count):
+def plan_memory_reads(
+    address, count, *, block_limit=MAX_MEMORY_REQUEST_SIZE, boundary_size=MEMORY_BOUNDARY_SIZE
+):
     validate_memory_range(address, count)
+    if block_limit < 1 or boundary_size < 1:
+        raise ValueError("Block limit and boundary size must be positive")
     blocks = []
     while count:
-        bytes_to_boundary = MEMORY_BOUNDARY_SIZE - (address % MEMORY_BOUNDARY_SIZE)
-        block_size = min(count, MAX_MEMORY_REQUEST_SIZE, bytes_to_boundary)
+        bytes_to_boundary = boundary_size - (address % boundary_size)
+        block_size = min(count, block_limit, bytes_to_boundary)
         blocks.append((address, block_size))
         address += block_size
         count -= block_size
@@ -346,7 +350,14 @@ def iter_verified_blocks(transfer, plan):
             yield address, size, data
 
 
-def export_capture(saved, path, address, count, plan):
+def export_capture(path):
+    with db.open_capture(path, read_only=True) as connection:
+        cursor = connection.cursor()
+        address, count, block_limit, boundary_size = db.load_capture_metadata(cursor)
+        saved = db.load_blocks(cursor)
+    plan = plan_memory_reads(
+        address, count, block_limit=block_limit, boundary_size=boundary_size
+    )
     image = bytearray([DUMP_FILL_BYTE]) * count
     missing = []
     for start, size in plan:
@@ -362,6 +373,8 @@ def export_capture(saved, path, address, count, plan):
 
     binary = path.with_suffix(".bin")
     gaps = path.with_suffix(".missing.json")
+    if path.resolve() in (binary.resolve(), gaps.resolve()):
+        raise ValueError("The capture database path conflicts with an export file")
     binary.write_bytes(image)
     gaps.write_text(json.dumps({
         "address": address,
@@ -386,20 +399,13 @@ def connect_pegasus(probe_only=False):
     return partial(transfer, display_id)
 
 
-def run_capture(command, address, count):
-    plan = plan_memory_reads(address, count)
+def run_capture(path, address, count):
     metadata = (address, count, MAX_MEMORY_REQUEST_SIZE, MEMORY_BOUNDARY_SIZE)
-    artifacts = Path(__file__).resolve().parent / "artifacts"
-    if not artifacts.exists():
-        raise RuntimeError()
-
-    path = artifacts / f"pegasus_{address:06X}_{count:X}.sqlite3"
-    if command == "export":
-        with db.open_capture(path, read_only=True) as connection:
-            cursor = connection.cursor()
-            db.validate_capture(cursor, metadata)
-            return int(export_capture(db.load_blocks(cursor), path, address, count, plan))
-
+    plan = plan_memory_reads(
+        address, count, block_limit=MAX_MEMORY_REQUEST_SIZE, boundary_size=MEMORY_BOUNDARY_SIZE
+    )
+    if not path.parent.is_dir():
+        raise ValueError(f"Capture directory does not exist: {path.parent}")
     with db.open_capture(path) as connection:
         cursor = connection.cursor()
         with connection:
@@ -407,12 +413,13 @@ def run_capture(command, address, count):
             db.validate_capture(cursor, metadata)
         missing = list(db.iter_missing_blocks(cursor, plan))
         print(f"Capture: {path} ({len(missing)} of {len(plan)} blocks to read)", flush=True)
+        # ideally, iter_verified_blocks should immediately stop iteration if missing is empty
+        # so maybe we can just remove the if condition in that case
         if missing:
             transfer = connect_pegasus()
             for block in iter_verified_blocks(transfer, missing):
                 with connection:
                     db.store_blocks(cursor, (block,))
-        return int(export_capture(db.load_blocks(cursor), path, address, count, plan))
 
 
 def parse_args():
@@ -421,17 +428,22 @@ def parse_args():
     commands.add_parser("probe", help="read the DPCD branch ID")
     register = commands.add_parser("register", help="issue a GProbe register read")
     register.add_argument("address", type=lambda value: int(value, 0))
+
+    # probably easier to understand if we just flatten this and wrap address, count parameters as small inline functions
     for name, help_text in (
         ("memory", "read a complete GProbe memory range to stdout"),
         ("dump", "capture or resume a GProbe memory range in SQLite"),
-        ("export", "export an existing capture without opening NVAPI"),
     ):
         command = commands.add_parser(name, help=help_text)
         command.add_argument("address", type=lambda value: int(value, 0))
         command.add_argument("count", type=lambda value: int(value, 0))
+        if name == "dump":
+            command.add_argument("database", type=Path)
+    export = commands.add_parser("export", help="export a capture without opening NVAPI")
+    export.add_argument("database", type=Path)
     args = parser.parse_args()
     try:
-        if args.command in ("memory", "dump", "export"):
+        if args.command in ("memory", "dump"):
             validate_memory_range(args.address, args.count)
         if args.command == "register" and not 0 <= args.address <= 0xFFFF:
             raise ValueError("Register address must fit in 16 bits")
@@ -443,8 +455,10 @@ def parse_args():
 def main():
     args = parse_args()
     try:
+        if args.command == "dump":
+            run_capture(args.database, args.address, args.count)
         if args.command in ("dump", "export"):
-            return run_capture(args.command, args.address, args.count)
+            return int(export_capture(args.database))
         transfer = connect_pegasus(probe_only=args.command == "probe")
 
         if args.command == "register":

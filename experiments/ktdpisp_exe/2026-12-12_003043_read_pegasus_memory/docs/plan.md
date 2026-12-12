@@ -88,21 +88,21 @@ success. Save any experiment output you want to retain under
 ## Resumable dump
 
 ```powershell
-python read_pegasus.py dump 0xFF0000 0x10000
-python read_pegasus.py export 0xFF0000 0x10000
+python read_pegasus.py dump 0xFF0000 0x10000 artifacts/pegasus_rom.sqlite3
+python read_pegasus.py export artifacts/pegasus_rom.sqlite3
 ```
 
-`db.py` handles SQLite storage. `dump` uses
-`artifacts/pegasus_FF0000_10000.sqlite3` for this range and
-commits each complete block. Failed and short replies leave missing
-blocks. Rerun the same dump command against the same monitor to read
-only those blocks. A finished pass exports a `.bin` and
-`.missing.json`. The latter lists any `0xFF`-filled ranges and the
-binary's SHA-256. An incomplete export exits with status 1.
+`db.py` handles SQLite storage. `dump` writes to the database path
+you supply and commits each complete block. Failed and short replies
+leave missing blocks. Rerun the same dump command against the same
+monitor to read only those blocks. After the capture pass, the CLI
+exports a `.bin` and `.missing.json` alongside the database. The
+latter lists any `0xFF`-filled ranges and the binary's SHA-256. An
+incomplete export exits with status 1.
 
-After an interruption, `export` rebuilds both output files from the
-saved blocks without opening NVAPI. The SQLite capture remains the
-source for future resumes and exports.
+After an interruption, pass only the database path to `export`.
+It uses the saved address, length, and block plan to rebuild both
+output files without opening NVAPI.
 
 ## Offline tests
 
