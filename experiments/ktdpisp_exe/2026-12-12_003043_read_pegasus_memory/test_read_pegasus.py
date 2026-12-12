@@ -125,6 +125,7 @@ class CaptureTests(TestCase):
             capture = Path(directory) / "custom_dump.sqlite3"
             with redirect_stderr(StringIO()):
                 run_capture(capture, 0x400000, 205)
+                connect.assert_called_once_with()
                 self.assertTrue(capture.is_file())
                 self.assertFalse(capture.with_suffix(".bin").exists())
                 connect.reset_mock()
@@ -140,6 +141,7 @@ class CaptureTests(TestCase):
                 read_block.reset_mock()
                 read_block.side_effect = [b"b" * 100, b"c" * 5]
                 run_capture(capture, 0x400000, 205)
+                connect.assert_called_once_with()
                 self.assertFalse(export_capture(capture))
                 self.assertEqual(read_block.call_args_list, [
                     call(transfer, 0x400064, 100), call(transfer, 0x4000C8, 5),

@@ -338,10 +338,7 @@ def gprobe_read_memory(transfer, address, count):
     return bytes(data)
 
 
-def iter_verified_blocks(connect, plan):
-    if not plan:
-        return
-    transfer = connect()
+def iter_verified_blocks(transfer, plan):
     for address, size in plan:
         try:
             data = gprobe_read_memory_block(transfer, address, size)
@@ -424,7 +421,10 @@ def run_capture(path, address, count):
             db.validate_capture(cursor, metadata)
         missing = list(db.iter_missing_blocks(cursor, plan))
         print(f"Capture: {path} ({len(missing)} of {len(plan)} blocks to read)", flush=True)
-        for block in iter_verified_blocks(connect_pegasus, missing):
+        if not missing:
+            return
+        transfer = connect_pegasus()
+        for block in iter_verified_blocks(transfer, missing):
             with connection:
                 db.store_blocks(cursor, (block,))
 

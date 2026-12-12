@@ -101,3 +101,10 @@
     connection when the capture is complete. Flattened the CLI parser
     declarations with a shared argument helper. Extended the offline
     tests for irregular saved extents and complete captures.
+21. Moved connection initialization into the block loop and removed
+    the empty-plan guard. The first block opens the connection and
+    subsequent blocks reuse it. The offline test checks that each
+    nonempty pass opens one connection and a complete capture opens none.
+22. Moved the connection decision into `run_capture()`, where the
+    missing-block list is already available. The block iterator again
+    takes the initialized transfer callable directly.
