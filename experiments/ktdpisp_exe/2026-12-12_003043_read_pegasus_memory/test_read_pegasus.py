@@ -9,21 +9,21 @@ from unittest import TestCase
 from unittest.mock import call, patch
 
 import db
+from dp_aux import AuxError
 from read_pegasus import (
     AUX_PACKET_REPLY_DELAY,
-    AuxError,
     GPROBE_READ_MEMORY,
     GPROBE_READ_REGISTER,
-    aux_find_pegasus,
-    aux_probe_port,
-    aux_read_gprobe_reply,
     export_capture,
+    get_pegasus_aux_ids,
+    gprobe_read_frame,
     gprobe_read_memory,
     gprobe_read_memory_block,
     gprobe_read_register,
     main,
     plan_memory_reads,
-    prepare_aux_packet,
+    prepare_gprobe_packet,
+    read_aux_branch_id,
     run_capture,
 )
 
@@ -39,23 +39,23 @@ TRAILER_DATA = bytes.fromhex("01 01 00 00 50 45 47 47 bc ff ff")
 
 class PrepareAuxPacketTests(TestCase):
     def test_memory_packet_matches_vendor_trace(self):
-        packet = prepare_aux_packet(GPROBE_READ_MEMORY, 0x43FFEC, 11)
+        packet = prepare_gprobe_packet(GPROBE_READ_MEMORY, 0x43FFEC, 11)
         self.assertEqual(packet.frame, TRAILER_REQUEST)
 
     def test_register_packet_matches_vendor_trace(self):
-        packet = prepare_aux_packet(GPROBE_READ_REGISTER, 0x8004)
+        packet = prepare_gprobe_packet(GPROBE_READ_REGISTER, 0x8004)
         self.assertEqual(packet.frame, REGISTER_REQUEST)
 
     def test_memory_guard_checks_both_ends_of_read(self):
         for address, count in ((0x8004, 2), (0xFFFFFF, 2), (0x400000, 101)):
             with self.subTest(address=address, count=count), self.assertRaises(ValueError):
-                prepare_aux_packet(GPROBE_READ_MEMORY, address, count)
-        packet = prepare_aux_packet(GPROBE_READ_MEMORY, 0xFFFFFF, 1)
+                prepare_gprobe_packet(GPROBE_READ_MEMORY, address, count)
+        packet = prepare_gprobe_packet(GPROBE_READ_MEMORY, 0xFFFFFF, 1)
         self.assertEqual(packet.frame[7:15], bytes.fromhex("00 ff ff ff 00 00 00 01"))
 
     def test_register_address_must_fit_in_16_bits(self):
         with self.assertRaises(ValueError):
-            prepare_aux_packet(GPROBE_READ_REGISTER, 0x10000)
+            prepare_gprobe_packet(GPROBE_READ_REGISTER, 0x10000)
 
 
 class MemoryRangeTests(TestCase):
@@ -65,7 +65,7 @@ class MemoryRangeTests(TestCase):
         ])
 
     def test_read_rejects_invalid_range_before_any_transfer(self):
-        with patch("read_pegasus.aux_transfer") as transfer, self.assertRaises(ValueError):
+        with patch("dp_aux.aux_transfer") as transfer, self.assertRaises(ValueError):
             gprobe_read_memory(DISPLAY_ID, 0xFFFF00, 257)
         transfer.assert_not_called()
 
@@ -115,8 +115,8 @@ class CaptureTests(TestCase):
             ])
 
     @patch("read_pegasus.gprobe_read_memory_block")
-    @patch("read_pegasus.aux_initialize")
-    @patch("read_pegasus.aux_transfer", return_value=b"Dp4320")
+    @patch("dp_aux.aux_initialize")
+    @patch("dp_aux.aux_transfer", return_value=b"Dp4320")
     def test_capture_exports_gaps_and_resumes_only_missing_blocks(self, transfer, initialize, read_block):
         initialize.return_value = [DISPLAY_ID]
         read_block.side_effect = [b"a" * 100, AuxError("read failed"), b"x" * 4]
@@ -161,19 +161,19 @@ class CaptureTests(TestCase):
 
 class GProbeTransferTests(TestCase):
     def setUp(self):
-        patcher = patch("read_pegasus.aux_transfer")
+        patcher = patch("dp_aux.aux_transfer")
         self.transfer = patcher.start()
         self.addCleanup(patcher.stop)
 
-    def test_probe_port_reads_branch_id(self):
+    def test_read_aux_branch_id(self):
         self.transfer.return_value = b"PEGGG\0"
-        self.assertEqual(aux_probe_port(DISPLAY_ID), b"PEGGG\0")
+        self.assertEqual(read_aux_branch_id(DISPLAY_ID), b"PEGGG\0")
         self.transfer.assert_called_once_with(DISPLAY_ID, 1, 0x00503, 6)
 
     def test_discovery_uses_first_pegasus_app_port(self):
         self.transfer.side_effect = [AuxError("unavailable"), b"Dp1.4\0", b"PEGGG\0"]
         with redirect_stderr(StringIO()):
-            display_id, branch_id = aux_find_pegasus(
+            display_id, branch_id = get_pegasus_aux_ids(
                 [0x1111, 0x2222, 0x3333, 0x4444]
             )
         self.assertEqual((display_id, branch_id), (0x3333, b"PEGGG\0"))
@@ -186,7 +186,7 @@ class GProbeTransferTests(TestCase):
     def test_discovery_accepts_dp4320(self):
         self.transfer.return_value = b"Dp4320"
         self.assertEqual(
-            aux_find_pegasus([0x80061082]),
+            get_pegasus_aux_ids([0x80061082]),
             (0x80061082, b"Dp4320"),
         )
         self.transfer.assert_called_once_with(0x80061082, 1, 0x00503, 6)
@@ -195,15 +195,15 @@ class GProbeTransferTests(TestCase):
         self.transfer.return_value = b"Dp1.4\0"
         stderr = StringIO()
         with redirect_stderr(stderr), self.assertRaisesRegex(AuxError, "No supported Pegasus"):
-            aux_find_pegasus([0x1111])
+            get_pegasus_aux_ids([0x1111])
         self.assertIn("Dp1.4", stderr.getvalue())
         self.transfer.assert_called_once_with(0x1111, 1, 0x00503, 6)
 
-    def test_read_gprobe_reply_assembles_and_decodes_aux_transfers(self):
+    def test_read_gprobe_frame_assembles_raw_aux_transfers(self):
         self.transfer.side_effect = [
             TRAILER_REPLY[:2], TRAILER_REPLY[2:18], TRAILER_REPLY[18:],
         ]
-        self.assertEqual(aux_read_gprobe_reply(DISPLAY_ID), TRAILER_REPLY[5:-1])
+        self.assertEqual(gprobe_read_frame(DISPLAY_ID), TRAILER_REPLY)
         self.assertEqual(self.transfer.call_args_list, [
             call(DISPLAY_ID, 6, 0x60, 2),
             call(DISPLAY_ID, 6, 0x60, 16),

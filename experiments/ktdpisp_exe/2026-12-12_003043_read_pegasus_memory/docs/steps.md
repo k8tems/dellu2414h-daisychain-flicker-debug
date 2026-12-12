@@ -126,3 +126,13 @@
     a valid frame carrying the wrong reply opcode.
 27. Renamed the AUX reply reader to `aux_read_gprobe_reply()` to
     reflect that it returns the decoded reply body.
+28. Split I²C-over-AUX chunk reads into `aux_read_i2c()`. The GProbe
+    reader assembles the raw frame and the exchange calls the separate
+    decoder. Renamed device-specific discovery to
+    `get_pegasus_aux_ids()` and updated the offline tests.
+29. Renamed the branch ID reader to `read_aux_branch_id()`.
+30. Extracted the NVIDIA binding and generic AUX operations into
+    `dp_aux.py`, imported as `aux`. Windows reserves `AUX` as a
+    filename even with an extension. Kept the branch ID reader,
+    Pegasus discovery and GProbe logic in `read_pegasus.py`. Updated
+    the offline tests to patch the transport in the new module.

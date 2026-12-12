@@ -1,7 +1,6 @@
 """Read Pegasus device information through NVIDIA DisplayPort AUX."""
 
 import argparse
-import ctypes
 from dataclasses import dataclass
 from hashlib import sha256
 import json
@@ -10,6 +9,8 @@ import sys
 from time import sleep
 
 import db
+import dp_aux as aux
+from dp_aux import AuxError
 
 
 BRANCH_ID_ADDRESS = 0x00503
@@ -25,36 +26,11 @@ MAX_GPROBE_MEMORY_REPLY = 0x7F - 5
 MAX_MEMORY_REQUEST_SIZE = min(100, MAX_GPROBE_MEMORY_REPLY)
 MEMORY_BOUNDARY_SIZE = 0x10000
 DUMP_FILL_BYTE = 0xFF
-AUX_CHUNK_SIZE = 16
 AUX_PACKET_REPLY_DELAY = 0.03
-
-NVAPI_INITIALIZE = 0x0150E828
-NVAPI_ENUM_PHYSICAL_GPUS = 0xE5AC921F
-NVAPI_GPU_GET_CONNECTED_DISPLAY_IDS = 0x0078DBA2
-NVAPI_DP_AUX_CHANNEL_CONTROL = 0x8EB56969
-NVAPI_MAX_PHYSICAL_GPUS = 64
-NV_MONITOR_CONN_TYPE_DP = 7
-NV_DISPLAY_IS_CONNECTED = 1 << 6
-NV_DP_AUX_REQUEST_VERSION = 0x00010028
-NV_DP_AUX_REQUEST_SIZE = 0x68
-
-NATIVE_AUX_READ = 1
-I2C_WRITE = 2
-I2C_READ = 3
-I2C_READ_MOT = 6
-NV_AUX_RETRY = 2
-AUX_ATTEMPTS = 2
 
 GPROBE_READ_REGISTER = 0x06
 GPROBE_READ_MEMORY = 0x52
 GPROBE_PREFIX = b"\xC2\x00\x00"
-
-_nvapi_aux_control = None
-
-
-class AuxError(RuntimeError):
-    pass
-
 
 @dataclass(frozen=True)
 class GProbePacket:
@@ -62,145 +38,14 @@ class GProbePacket:
     frame: bytes
 
 
-class NvAuxRequest(ctypes.Structure):
-    _fields_ = [
-        ("version", ctypes.c_uint32),
-        ("display_id", ctypes.c_uint32),
-        ("command", ctypes.c_uint32),
-        ("address", ctypes.c_uint32),
-        ("data", ctypes.c_uint8 * AUX_CHUNK_SIZE),
-        ("length_minus_one", ctypes.c_uint32),
-        ("result", ctypes.c_uint32),
-        ("reserved", ctypes.c_uint8 * 0x40),
-    ]
+def read_aux_branch_id(display_id):
+    return aux.aux_transfer(display_id, aux.NATIVE_AUX_READ, BRANCH_ID_ADDRESS, 6)
 
 
-class NvGpuDisplayId(ctypes.Structure):
-    _fields_ = [
-        ("version", ctypes.c_uint32),
-        ("connector_type", ctypes.c_int32),
-        ("display_id", ctypes.c_uint32),
-        ("flags", ctypes.c_uint32),
-    ]
-
-
-def aux_initialize():
-    global _nvapi_aux_control
-    if sys.platform != "win32" or ctypes.sizeof(ctypes.c_void_p) != 8:
-        raise AuxError("This experiment requires 64-bit Python on Windows")
-    if ctypes.sizeof(NvAuxRequest) != NV_DP_AUX_REQUEST_SIZE:
-        raise AuxError("Unexpected NVIDIA AUX request layout")
-
-    # LOAD_LIBRARY_SEARCH_SYSTEM32
-    library = ctypes.CDLL("nvapi64.dll", winmode=0x00000800)
-    query = library.nvapi_QueryInterface
-    query.argtypes = [ctypes.c_uint32]
-    query.restype = ctypes.c_void_p
-
-    init_pointer = query(NVAPI_INITIALIZE)
-    aux_pointer = query(NVAPI_DP_AUX_CHANNEL_CONTROL)
-    if not init_pointer or not aux_pointer:
-        raise AuxError("Required NVAPI entry point is unavailable")
-    initialize = ctypes.CFUNCTYPE(ctypes.c_int32)(init_pointer)
-    aux_control = ctypes.CFUNCTYPE(
-        ctypes.c_int32,
-        ctypes.c_uint32,
-        ctypes.POINTER(NvAuxRequest),
-        ctypes.c_uint32,
-    )(aux_pointer)
-    status = initialize()
-    if status != 0:
-        raise AuxError(f"NvAPI_Initialize returned {status}")
-    _nvapi_aux_control = aux_control
-    return aux_connected_display_ids(query)
-
-
-def aux_connected_display_ids(query):
-    enum_pointer = query(NVAPI_ENUM_PHYSICAL_GPUS)
-    display_pointer = query(NVAPI_GPU_GET_CONNECTED_DISPLAY_IDS)
-    if not enum_pointer or not display_pointer:
-        raise AuxError("NVAPI display enumeration entry point is unavailable")
-
-    enum_gpus = ctypes.CFUNCTYPE(
-        ctypes.c_int32, ctypes.POINTER(ctypes.c_void_p), ctypes.POINTER(ctypes.c_uint32)
-    )(enum_pointer)
-    get_displays = ctypes.CFUNCTYPE(
-        ctypes.c_int32,
-        ctypes.c_void_p,
-        ctypes.POINTER(NvGpuDisplayId),
-        ctypes.POINTER(ctypes.c_uint32),
-        ctypes.c_uint32,
-    )(display_pointer)
-    handles = (ctypes.c_void_p * NVAPI_MAX_PHYSICAL_GPUS)()
-    gpu_count = ctypes.c_uint32()
-    status = enum_gpus(handles, ctypes.byref(gpu_count))
-    if status != 0:
-        raise AuxError(f"NvAPI_EnumPhysicalGPUs returned {status}")
-
-    display_ids = []
-    for handle in handles[:gpu_count.value]:
-        count = ctypes.c_uint32()
-        status = get_displays(handle, None, ctypes.byref(count), 0)
-        if status != 0:
-            raise AuxError(
-                f"NvAPI_GPU_GetConnectedDisplayIds count query returned {status}"
-            )
-        if count.value == 0:
-            continue
-        displays = (NvGpuDisplayId * count.value)()
-        for display in displays:
-            display.version = (1 << 16) | ctypes.sizeof(NvGpuDisplayId)
-        status = get_displays(handle, displays, ctypes.byref(count), 0)
-        if status != 0:
-            raise AuxError(f"NvAPI_GPU_GetConnectedDisplayIds returned {status}")
-        for display in displays[:count.value]:
-            if (
-                display.connector_type == NV_MONITOR_CONN_TYPE_DP
-                and display.flags & NV_DISPLAY_IS_CONNECTED
-            ):
-                display_ids.append(display.display_id)
-    return list(dict.fromkeys(display_ids))
-
-
-def aux_transfer(display_id, command, address, count, payload=b""):
-    if _nvapi_aux_control is None:
-        raise AuxError("NVAPI AUX is not initialized")
-    if not 1 <= count <= AUX_CHUNK_SIZE:
-        raise ValueError("An AUX transfer must be 1–16 bytes")
-    if payload and len(payload) != count:
-        raise ValueError("Payload length differs from transfer length")
-
-    for attempt in range(AUX_ATTEMPTS):
-        request = NvAuxRequest()
-        request.version = NV_DP_AUX_REQUEST_VERSION
-        request.display_id = display_id
-        request.command = command
-        request.address = address
-        request.length_minus_one = count - 1
-        if payload:
-            request.data[:count] = payload
-        status = _nvapi_aux_control(
-            display_id, ctypes.byref(request), NV_DP_AUX_REQUEST_SIZE
-        )
-        if status != 0:
-            raise AuxError(f"NVAPI AUX command {command} returned {status}")
-        if request.result == 0:
-            return bytes(request.data[:count])
-        if request.result != NV_AUX_RETRY or attempt == AUX_ATTEMPTS - 1:
-            raise AuxError(
-                f"AUX command {command} returned result 0x{request.result:X}"
-            )
-        sleep(0.3)
-
-
-def aux_probe_port(display_id):
-    return aux_transfer(display_id, NATIVE_AUX_READ, BRANCH_ID_ADDRESS, 6)
-
-
-def aux_find_pegasus(display_ids):
+def get_pegasus_aux_ids(display_ids):
     for display_id in display_ids:
         try:
-            branch_id = aux_probe_port(display_id)
+            branch_id = read_aux_branch_id(display_id)
         except AuxError as error:
             print(
                 f"Display 0x{display_id:08X}: branch ID read failed ({error})",
@@ -213,19 +58,13 @@ def aux_find_pegasus(display_ids):
     raise AuxError("No supported Pegasus branch found on connected NVIDIA DisplayPort outputs")
 
 
-def aux_read_gprobe_reply(display_id):
-    """Read a complete DDC frame and return its decoded GProbe body."""
-    header = aux_transfer(display_id, I2C_READ_MOT, I2C_ADDRESS, 2)
+def gprobe_read_frame(display_id):
+    """Read the raw GProbe DDC frame over I²C-over-AUX."""
+    header = aux.aux_read_i2c(display_id, I2C_ADDRESS, 2, more=True)
     if len(header) != 2 or header[0] != I2C_ADDRESS or not (header[1] & 0x80):
         raise AuxError(f"Unexpected GProbe DDC reply header: {header.hex(' ')}")
     remaining = (header[1] & 0x7F) + 1
-    frame = bytearray(header)
-    while remaining:
-        count = min(remaining, AUX_CHUNK_SIZE)
-        remaining -= count
-        command = I2C_READ_MOT if remaining else I2C_READ
-        frame.extend(aux_transfer(display_id, command, I2C_ADDRESS, count))
-    return decode_gprobe_frame(bytes(frame))
+    return header + aux.aux_read_i2c(display_id, I2C_ADDRESS, remaining)
 
 
 def xor_bytes(initial, data):
@@ -248,7 +87,7 @@ def decode_gprobe_frame(reply):
     return body
 
 
-def prepare_aux_packet(opcode, address, count=None):
+def prepare_gprobe_packet(opcode, address, count=None):
     if opcode == GPROBE_READ_REGISTER:
         if count is not None or not 0 <= address <= 0xFFFF:
             raise ValueError("A register read takes only a 16-bit address")
@@ -279,10 +118,10 @@ def prepare_aux_packet(opcode, address, count=None):
 
 def gprobe_exchange(display_id, packet):
     # Send the GProbe read command over I²C before fetching its reply.
-    aux_transfer(display_id, I2C_WRITE, I2C_ADDRESS, len(packet.frame), packet.frame)
+    aux.aux_transfer(display_id, aux.I2C_WRITE, I2C_ADDRESS, len(packet.frame), packet.frame)
     sleep(AUX_PACKET_REPLY_DELAY)
 
-    body = aux_read_gprobe_reply(display_id)
+    body = decode_gprobe_frame(gprobe_read_frame(display_id))
     if body[1] != packet.opcode:
         raise AuxError(
             f"Unexpected GProbe reply opcode 0x{body[1]:02X}, expected 0x{packet.opcode:02X}"
@@ -291,7 +130,7 @@ def gprobe_exchange(display_id, packet):
 
 
 def gprobe_read_register(display_id, register):
-    packet = prepare_aux_packet(GPROBE_READ_REGISTER, register)
+    packet = prepare_gprobe_packet(GPROBE_READ_REGISTER, register)
     reply = gprobe_exchange(display_id, packet)
     if len(reply) < 6:
         raise AuxError(f"GProbe register reply is too short: {reply.hex(' ')}")
@@ -325,7 +164,7 @@ def plan_memory_reads(
 def gprobe_read_memory_block(display_id, address, count):
     # Memory reads might reach some registers, but we haven't verified that on
     # Pegasus. Play it safe and use gprobe_read_register() for register addresses.
-    packet = prepare_aux_packet(GPROBE_READ_MEMORY, address, count)
+    packet = prepare_gprobe_packet(GPROBE_READ_MEMORY, address, count)
     reply = gprobe_exchange(display_id, packet)
     data = reply[2:]
     if len(data) != count:
@@ -409,7 +248,7 @@ def export_capture(path):
 
 
 def connect_pegasus(*, probe_only=False):
-    display_id, branch_id = aux_find_pegasus(aux_initialize())
+    display_id, branch_id = get_pegasus_aux_ids(aux.aux_initialize())
     branch_name = branch_id.rstrip(b"\0").decode("ascii", errors="backslashreplace")
     print(
         f"Display 0x{display_id:08X}: branch ID {branch_name}",
